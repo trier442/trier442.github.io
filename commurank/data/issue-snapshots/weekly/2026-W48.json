@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W48",
   "label": "2026.11.23 ~ 11.29",
-  "collected_at": "2026-11-28T22:38:40.905075+09:00",
+  "collected_at": "2026-11-29T06:02:48.395761+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -514,6 +514,46 @@
       "change": 0
     },
     {
+      "id": "i36ddd5fd",
+      "title": "‘민주당은’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "민주당은"
+      ],
+      "source_count": 4,
+      "post_count": 4,
+      "score": 110.66,
+      "peak_score": 86.61,
+      "appearances": 4,
+      "sources": [
+        "루리웹",
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 24,
+          "title": "김민석이 지금 못�i아내면 민주당은 완전 멸망임",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10204927",
+          "score": 69.27
+        },
+        {
+          "source": "클리앙",
+          "rank": 92,
+          "title": "당원의 민주당은 어떻게든 살릴려고 기를 썼겠지만",
+          "url": "https://www.clien.net/service/board/park/19299809?od=T31&po=0&category=0&groupCd=",
+          "score": 54.59
+        }
+      ],
+      "first_seen": "2026-09-30T08:46:44.153676+09:00",
+      "last_seen": "2026-11-29T06:02:48.395761+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 14,
+      "change": 1
+    },
+    {
       "id": "i91f13db9",
       "title": "AI 포팅으로 난리난 GTA6",
       "keywords": [
@@ -553,48 +593,8 @@
       "last_seen": "2026-11-27T13:46:21.707350+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
-      "change": 0
-    },
-    {
-      "id": "i36ddd5fd",
-      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "민주당"
-      ],
-      "source_count": 4,
-      "post_count": 4,
-      "score": 109.54,
-      "peak_score": 86.61,
-      "appearances": 3,
-      "sources": [
-        "루리웹",
-        "뽐뿌",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 36,
-          "title": "지금 민주당 상황은 워렌 버핏도 말한 적 있죠.",
-          "url": "https://www.clien.net/service/board/park/19299787?od=T31&po=0&category=0&groupCd=",
-          "score": 63.93
-        },
-        {
-          "source": "인벤",
-          "rank": 72,
-          "title": "이번 집회로 확실히 알게된 민주당 및 민주진영 지지층 분포도",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2757467",
-          "score": 56.99
-        }
-      ],
-      "first_seen": "2026-09-30T08:46:44.153676+09:00",
-      "last_seen": "2026-11-28T22:38:40.905075+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 15,
-      "change": 0
+      "change": -1
     },
     {
       "id": "i4dea1b92",
@@ -682,7 +682,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 17,
-      "change": 3
+      "change": 0
     },
     {
       "id": "i2a188a14",
@@ -722,7 +722,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 18,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i01009091",
@@ -770,7 +770,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 19,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "ia11a6822",
@@ -812,7 +812,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 20,
-      "change": -2
+      "change": 0
     }
   ]
 }
