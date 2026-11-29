@@ -2,9 +2,9 @@
   "version": 1,
   "date": "2026-11-29",
   "label": "2026년 11월 29일",
-  "collected_at": "2026-11-29T10:58:20.095822+09:00",
+  "collected_at": "2026-11-29T11:26:13.741366+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘반드시’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #ai. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘반드시’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #미국. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
@@ -12,9 +12,9 @@
     "realtime_posts": 100,
     "daily_posts": 100,
     "daily_issues": 10,
-    "keywords": 12,
-    "top100_views": 1099153,
-    "top100_comments": 8227
+    "keywords": 6,
+    "top100_views": 1138613,
+    "top100_comments": 8845
   },
   "highlights": [
     {
@@ -25,18 +25,36 @@
     },
     {
       "type": "post",
-      "title": "스시자로 때문에 Sns에서 사이버야차중인 한일병원들",
+      "title": "\"당신은 이 중 한명과 반드시 결혼하셔야 합니다.\"",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553206?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553147?m=humor"
     },
     {
       "type": "keyword",
-      "title": "#ai",
-      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
-      "keyword": "ai"
+      "title": "#미국",
+      "text": "4개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
+      "keyword": "미국"
     }
   ],
   "top_posts": [
+    {
+      "title": "\"당신은 이 중 한명과 반드시 결혼하셔야 합니다.\"",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553147?m=humor",
+      "first_seen": "2026-11-29T10:58:20.095822+09:00",
+      "last_seen": "2026-11-29T11:26:13.741366+09:00",
+      "peak_score": 97.02,
+      "max_views": 27050,
+      "max_likes": 62,
+      "max_comments": 73,
+      "appearances": 2,
+      "score": 107.22,
+      "views": 27050,
+      "likes": 62,
+      "comments": 73,
+      "change": 1
+    },
     {
       "title": "스시자로 때문에 Sns에서 사이버야차중인 한일병원들",
       "source": "루리웹",
@@ -49,29 +67,11 @@
       "max_likes": 55,
       "max_comments": 61,
       "appearances": 1,
-      "score": 105.85,
+      "score": 105.81,
       "views": 21998,
       "likes": 55,
       "comments": 61,
-      "change": "NEW"
-    },
-    {
-      "title": "\"당신은 이 중 한명과 반드시 결혼하셔야 합니다.\"",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553147?m=humor",
-      "first_seen": "2026-11-29T10:58:20.095822+09:00",
-      "last_seen": "2026-11-29T10:58:20.095822+09:00",
-      "peak_score": 95.77,
-      "max_views": 27050,
-      "max_likes": 62,
-      "max_comments": 73,
-      "appearances": 1,
-      "score": 105.16,
-      "views": 27050,
-      "likes": 62,
-      "comments": 73,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "무릎에 인공 관절 수술",
@@ -85,11 +85,29 @@
       "max_likes": 46,
       "max_comments": 75,
       "appearances": 1,
-      "score": 104.33,
+      "score": 104.29,
       "views": 15556,
       "likes": 46,
       "comments": 75,
-      "change": -2
+      "change": 0
+    },
+    {
+      "title": "마지막으로 먹은 음식이 이 고양이 이름이라면",
+      "source": "루리웹",
+      "category": "생활",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553705?m=humor",
+      "first_seen": "2026-11-29T11:26:13.741366+09:00",
+      "last_seen": "2026-11-29T11:26:13.741366+09:00",
+      "peak_score": 94.38,
+      "max_views": 8634,
+      "max_likes": 37,
+      "max_comments": 67,
+      "appearances": 1,
+      "score": 103.77,
+      "views": 8634,
+      "likes": 37,
+      "comments": 67,
+      "change": "NEW"
     },
     {
       "title": "영화) 아바타는 왜 이렇게 끈적지게 지구정복 밈이 붙냐",
@@ -103,11 +121,11 @@
       "max_likes": 47,
       "max_comments": 63,
       "appearances": 1,
-      "score": 103.33,
+      "score": 103.29,
       "views": 7100,
       "likes": 47,
       "comments": 63,
-      "change": -2
+      "change": -1
     },
     {
       "title": "AI 기본소득하면 자주 언급되는게 로마의 빵과 서커스 라더라",
@@ -121,11 +139,11 @@
       "max_likes": 91,
       "max_comments": 76,
       "appearances": 1,
-      "score": 103.23,
+      "score": 103.19,
       "views": 20639,
       "likes": 91,
       "comments": 76,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "\"베트남 사람들이 한국의 낚시터에서 부적절한 행동\".jpg",
@@ -139,11 +157,11 @@
       "max_likes": 154,
       "max_comments": 61,
       "appearances": 1,
-      "score": 103.2,
+      "score": 103.16,
       "views": 18817,
       "likes": 154,
       "comments": 61,
-      "change": -3
+      "change": -1
     },
     {
       "title": "팔팔이 시발 커피탓은 씹ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
@@ -151,114 +169,56 @@
       "category": "유머",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482364&_dcbest=1&page=1",
       "first_seen": "2026-11-29T10:58:20.095822+09:00",
-      "last_seen": "2026-11-29T10:58:20.095822+09:00",
+      "last_seen": "2026-11-29T11:26:13.741366+09:00",
       "peak_score": 92.58,
-      "max_views": 23164,
-      "max_likes": 422,
-      "max_comments": 409,
+      "max_views": 24682,
+      "max_likes": 439,
+      "max_comments": 418,
+      "appearances": 2,
+      "score": 102.78,
+      "views": 24682,
+      "likes": 439,
+      "comments": 418,
+      "change": -1
+    },
+    {
+      "title": "프랑스 공항에서 여행 가방이 내려지는 순간",
+      "source": "루리웹",
+      "category": "생활",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553089?m=humor",
+      "first_seen": "2026-11-29T11:26:13.741366+09:00",
+      "last_seen": "2026-11-29T11:26:13.741366+09:00",
+      "peak_score": 93.0,
+      "max_views": 24948,
+      "max_likes": 60,
+      "max_comments": 44,
       "appearances": 1,
-      "score": 101.97,
-      "views": 23164,
-      "likes": 422,
-      "comments": 409,
+      "score": 102.39,
+      "views": 24948,
+      "likes": 60,
+      "comments": 44,
       "change": "NEW"
     },
     {
-      "title": "구글 연구원 : 사람들의 현실부정 경향이 너무 심하다.",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482307&_dcbest=1&page=1",
-      "first_seen": "2026-11-29T06:02:48.395761+09:00",
-      "last_seen": "2026-11-29T10:58:20.095822+09:00",
-      "peak_score": 85.26,
-      "max_views": 28011,
-      "max_likes": 223,
-      "max_comments": 604,
-      "appearances": 2,
-      "score": 95.46,
-      "views": 28011,
-      "likes": 223,
-      "comments": 604,
-      "change": -4
-    },
-    {
-      "title": "[네이버페이] 12원",
+      "title": "[네이버페이] 일일적립, 클릭 28원, 라이브예고 3원",
       "source": "루리웹",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/109447",
-      "first_seen": "2026-11-29T06:02:48.395761+09:00",
-      "last_seen": "2026-11-29T10:58:20.095822+09:00",
-      "peak_score": 83.68,
-      "max_views": 30986,
-      "max_likes": 48,
-      "max_comments": 4,
-      "appearances": 2,
-      "score": 93.88,
-      "views": 30986,
-      "likes": 48,
-      "comments": 4,
-      "change": -4
-    },
-    {
-      "title": "오싹오싹 공포의 11수생 블로그",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482290&_dcbest=1&page=1",
-      "first_seen": "2026-11-29T06:02:48.395761+09:00",
-      "last_seen": "2026-11-29T10:58:20.095822+09:00",
-      "peak_score": 78.77,
-      "max_views": 38358,
-      "max_likes": 262,
-      "max_comments": 384,
-      "appearances": 2,
-      "score": 88.97,
-      "views": 38358,
-      "likes": 262,
-      "comments": 384,
-      "change": -4
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109451",
+      "first_seen": "2026-11-29T11:26:13.741366+09:00",
+      "last_seen": "2026-11-29T11:26:13.741366+09:00",
+      "peak_score": 89.19,
+      "max_views": 22836,
+      "max_likes": 129,
+      "max_comments": 16,
+      "appearances": 1,
+      "score": 98.58,
+      "views": 22836,
+      "likes": 129,
+      "comments": 16,
+      "change": "NEW"
     }
   ],
   "rising": [
-    {
-      "source": "루리웹",
-      "title": "[네이버페이] 12원",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/109447",
-      "category": "이슈",
-      "views": 30986,
-      "likes": 48,
-      "comments": 4,
-      "score": 79.82,
-      "change": 0,
-      "current_rank": 5,
-      "new_entry": false,
-      "delta_views": 4328,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 100.0,
-      "rising_rank": 1,
-      "window_minutes": 296
-    },
-    {
-      "source": "루리웹",
-      "title": "스시자로 때문에 Sns에서 사이버야차중인 한일병원들",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553206?m=humor",
-      "category": "이슈",
-      "views": 21998,
-      "likes": 55,
-      "comments": 61,
-      "score": 96.46,
-      "change": "NEW",
-      "current_rank": 1,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 82.51,
-      "rising_rank": 2,
-      "window_minutes": 296
-    },
     {
       "source": "루리웹",
       "title": "\"당신은 이 중 한명과 반드시 결혼하셔야 합니다.\"",
@@ -267,7 +227,127 @@
       "views": 27050,
       "likes": 62,
       "comments": 73,
-      "score": 95.77,
+      "score": 97.02,
+      "change": 1,
+      "current_rank": 1,
+      "new_entry": false,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 1,
+      "rising_score": 100.0,
+      "rising_rank": 1,
+      "window_minutes": 28
+    },
+    {
+      "source": "더쿠",
+      "title": "충청도 김치 진짜 이런지 궁금한 달글",
+      "url": "https://theqoo.net/hot/4421022098",
+      "category": "유머",
+      "views": 26626,
+      "likes": 0,
+      "comments": 284,
+      "score": 69.84,
+      "change": 10,
+      "current_rank": 21,
+      "new_entry": false,
+      "delta_views": 8833,
+      "delta_likes": 0,
+      "delta_comments": 71,
+      "rank_gain": 10,
+      "rising_score": 95.19,
+      "rising_rank": 2,
+      "window_minutes": 28
+    },
+    {
+      "source": "인벤",
+      "title": "동기화 99.8% 휴머로이드로봇",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2757572",
+      "category": "이슈",
+      "views": 1093,
+      "likes": 0,
+      "comments": 11,
+      "score": 71.45,
+      "change": 38,
+      "current_rank": 15,
+      "new_entry": false,
+      "delta_views": 986,
+      "delta_likes": 0,
+      "delta_comments": 11,
+      "rank_gain": 38,
+      "rising_score": 95.0,
+      "rising_rank": 3,
+      "window_minutes": 28
+    },
+    {
+      "source": "디시인사이드",
+      "title": "최연소 행시 수석합격자 \"AI커닝, 반드시 들통날 것\"",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482368&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 6560,
+      "likes": 59,
+      "comments": 92,
+      "score": 67.47,
+      "change": 0,
+      "current_rank": 29,
+      "new_entry": false,
+      "delta_views": 2752,
+      "delta_likes": 16,
+      "delta_comments": 30,
+      "rank_gain": 0,
+      "rising_score": 90.92,
+      "rising_rank": 4,
+      "window_minutes": 28
+    },
+    {
+      "source": "인벤",
+      "title": "10년 새 4배 뛴 생선 가격 근황",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2757563",
+      "category": "이슈",
+      "views": 3284,
+      "likes": 0,
+      "comments": 32,
+      "score": 76.06,
+      "change": 0,
+      "current_rank": 8,
+      "new_entry": false,
+      "delta_views": 927,
+      "delta_likes": 0,
+      "delta_comments": 6,
+      "rank_gain": 0,
+      "rising_score": 87.82,
+      "rising_rank": 5,
+      "window_minutes": 28
+    },
+    {
+      "source": "디시인사이드",
+      "title": "점점 한국화 되어가는 일본 근황",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482346&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 23094,
+      "likes": 119,
+      "comments": 333,
+      "score": 73.49,
+      "change": 0,
+      "current_rank": 10,
+      "new_entry": false,
+      "delta_views": 2105,
+      "delta_likes": 13,
+      "delta_comments": 38,
+      "rank_gain": 0,
+      "rising_score": 82.44,
+      "rising_rank": 6,
+      "window_minutes": 28
+    },
+    {
+      "source": "루리웹",
+      "title": "마지막으로 먹은 음식이 이 고양이 이름이라면",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553705?m=humor",
+      "category": "생활",
+      "views": 8634,
+      "likes": 37,
+      "comments": 67,
+      "score": 94.38,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -275,19 +355,39 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 82.22,
-      "rising_rank": 3,
-      "window_minutes": 296
+      "rising_score": 81.64,
+      "rising_rank": 7,
+      "window_minutes": 28
+    },
+    {
+      "source": "뽐뿌",
+      "title": "트럼프가 공개한 미국 우주군 군복",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10205053",
+      "category": "이슈",
+      "views": 9540,
+      "likes": 0,
+      "comments": 28,
+      "score": 55.48,
+      "change": 0,
+      "current_rank": 77,
+      "new_entry": false,
+      "delta_views": 4745,
+      "delta_likes": 0,
+      "delta_comments": 7,
+      "rank_gain": 0,
+      "rising_score": 81.41,
+      "rising_rank": 8,
+      "window_minutes": 28
     },
     {
       "source": "루리웹",
-      "title": "AI 기본소득하면 자주 언급되는게 로마의 빵과 서커스 라더라",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77552950?m=humor",
-      "category": "이슈",
-      "views": 20639,
-      "likes": 91,
-      "comments": 76,
-      "score": 93.84,
+      "title": "프랑스 공항에서 여행 가방이 내려지는 순간",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553089?m=humor",
+      "category": "생활",
+      "views": 24948,
+      "likes": 60,
+      "comments": 44,
+      "score": 93.0,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -295,19 +395,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.41,
-      "rising_rank": 4,
-      "window_minutes": 296
+      "rising_score": 81.06,
+      "rising_rank": 9,
+      "window_minutes": 28
     },
     {
-      "source": "디시인사이드",
-      "title": "팔팔이 시발 커피탓은 씹ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482364&_dcbest=1&page=1",
-      "category": "유머",
-      "views": 23164,
-      "likes": 422,
-      "comments": 409,
-      "score": 92.58,
+      "source": "루리웹",
+      "title": "[네이버페이] 일일적립, 클릭 28원, 라이브예고 3원",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109451",
+      "category": "이슈",
+      "views": 22836,
+      "likes": 129,
+      "comments": 16,
+      "score": 89.19,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -315,109 +415,9 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 80.88,
-      "rising_rank": 5,
-      "window_minutes": 296
-    },
-    {
-      "source": "더쿠",
-      "title": "8만원 롬앤 어드벤트 캘린더 깡",
-      "url": "https://theqoo.net/hot/4420927950",
-      "category": "이슈",
-      "views": 77473,
-      "likes": 0,
-      "comments": 273,
-      "score": 68.37,
-      "change": 9,
-      "current_rank": 24,
-      "new_entry": false,
-      "delta_views": 52212,
-      "delta_likes": 0,
-      "delta_comments": 85,
-      "rank_gain": 9,
-      "rising_score": 80.67,
-      "rising_rank": 6,
-      "window_minutes": 296
-    },
-    {
-      "source": "디시인사이드",
-      "title": "\"그만하자노ㅋㅋㅋㅋㅋ\"",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482356&_dcbest=1&page=1",
-      "category": "유머",
-      "views": 17507,
-      "likes": 167,
-      "comments": 140,
-      "score": 79.57,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 75.42,
-      "rising_rank": 7,
-      "window_minutes": 296
-    },
-    {
-      "source": "디시인사이드",
-      "title": "구글 연구원 : 사람들의 현실부정 경향이 너무 심하다.",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482307&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 28011,
-      "likes": 223,
-      "comments": 604,
-      "score": 59.1,
-      "change": 0,
-      "current_rank": 56,
-      "new_entry": false,
-      "delta_views": 9013,
-      "delta_likes": 54,
-      "delta_comments": 186,
-      "rank_gain": 0,
-      "rising_score": 75.0,
-      "rising_rank": 8,
-      "window_minutes": 296
-    },
-    {
-      "source": "인벤",
-      "title": "10년 새 4배 뛴 생선 가격 근황",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2757563",
-      "category": "이슈",
-      "views": 2357,
-      "likes": 0,
-      "comments": 26,
-      "score": 78.01,
-      "change": "NEW",
-      "current_rank": 7,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.76,
-      "rising_rank": 9,
-      "window_minutes": 296
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 현대사회에서 종교믿는게 이해안되는거",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482344&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 14825,
-      "likes": 182,
-      "comments": 453,
-      "score": 77.24,
-      "change": "NEW",
-      "current_rank": 8,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.44,
+      "rising_score": 79.46,
       "rising_rank": 10,
-      "window_minutes": 296
+      "window_minutes": 28
     }
   ],
   "issues": [
@@ -429,9 +429,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 114.24,
-      "peak_score": 104.77,
-      "appearances": 1,
+      "score": 117.51,
+      "peak_score": 106.02,
+      "appearances": 2,
       "sources": [
         "디시인사이드",
         "루리웹"
@@ -439,25 +439,25 @@
       "posts": [
         {
           "source": "루리웹",
-          "rank": 2,
+          "rank": 1,
           "title": "\"당신은 이 중 한명과 반드시 결혼하셔야 합니다.\"",
           "url": "https://bbs.ruliweb.com/best/board/300143/read/77553147?m=humor",
-          "score": 95.77
+          "score": 97.02
         },
         {
           "source": "디시인사이드",
-          "rank": 28,
+          "rank": 29,
           "title": "최연소 행시 수석합격자 \"AI커닝, 반드시 들통날 것\"",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482368&_dcbest=1&page=1",
-          "score": 67.16
+          "score": 67.47
         }
       ],
       "first_seen": "2026-10-29T18:48:34.177189+09:00",
-      "last_seen": "2026-11-29T10:58:20.095822+09:00",
+      "last_seen": "2026-11-29T11:26:13.741366+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 1,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i5d6688ff",
@@ -495,7 +495,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 2,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i01009091",
@@ -533,7 +533,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "iae209e51",
@@ -571,7 +571,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": -3
+      "change": 0
     },
     {
       "id": "i4e35ed8f",
@@ -581,9 +581,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 92.09,
+      "score": 94.11,
       "peak_score": 82.62,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "뽐뿌",
         "인벤"
@@ -591,25 +591,25 @@
       "posts": [
         {
           "source": "뽐뿌",
-          "rank": 14,
+          "rank": 92,
           "title": "오늘자 SBS 뉴스에 포착된 김민새의 섬뜩한 표정",
           "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10204816",
-          "score": 73.62
+          "score": 50.94
         },
         {
           "source": "인벤",
-          "rank": 62,
+          "rank": 98,
           "title": "연금 기금 반토막 뉴스에 기뻐하는 그들",
           "url": "https://www.inven.co.kr/board/webzine/2097/2757538",
-          "score": 56.19
+          "score": 49.68
         }
       ],
       "first_seen": "2026-11-29T10:58:20.095822+09:00",
-      "last_seen": "2026-11-29T10:58:20.095822+09:00",
+      "last_seen": "2026-11-29T11:26:13.741366+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i5b6084d0",
@@ -647,7 +647,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 6,
-      "change": -4
+      "change": 0
     },
     {
       "id": "i36ddd5fd",
@@ -685,7 +685,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 7,
-      "change": -4
+      "change": 0
     },
     {
       "id": "i1a0292b7",
@@ -723,7 +723,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 8,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "ia5d2a8c6",
@@ -764,7 +764,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 9,
-      "change": -5
+      "change": 0
     },
     {
       "id": "ifd5a2cc3",
@@ -802,7 +802,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 10,
-      "change": -5
+      "change": 0
     }
   ],
   "realtime_issues": [
@@ -814,8 +814,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 104.77,
-      "peak_score": 104.77,
+      "score": 106.02,
+      "peak_score": 106.02,
       "appearances": 1,
       "sources": [
         "디시인사이드",
@@ -824,89 +824,21 @@
       "posts": [
         {
           "source": "루리웹",
-          "rank": 2,
+          "rank": 1,
           "title": "\"당신은 이 중 한명과 반드시 결혼하셔야 합니다.\"",
           "url": "https://bbs.ruliweb.com/best/board/300143/read/77553147?m=humor",
-          "score": 95.77
+          "score": 97.02
         },
         {
           "source": "디시인사이드",
-          "rank": 28,
+          "rank": 29,
           "title": "최연소 행시 수석합격자 \"AI커닝, 반드시 들통날 것\"",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482368&_dcbest=1&page=1",
-          "score": 67.16
+          "score": 67.47
         }
       ],
       "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "id": "i5d6688ff",
-      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "네이버페이"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 88.82,
-      "peak_score": 88.82,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 5,
-          "title": "[네이버페이] 12원",
-          "url": "https://bbs.ruliweb.com/market/board/1020/read/109447",
-          "score": 79.82
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 94,
-          "title": "[란123] 네이버페이 77원 + 랜덤 포인트 받으세요 (+기타 497원)",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10204933",
-          "score": 51.08
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "i01009091",
-      "title": "‘김민석은’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "김민석은"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 85.59,
-      "peak_score": 85.59,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 9,
-          "title": "이사태가 터져도 김민석은 당원들 개무시중이네요",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10205039",
-          "score": 76.59
-        },
-        {
-          "source": "클리앙",
-          "rank": 79,
-          "title": "김민석은 민주당에 해악입니다",
-          "url": "https://www.clien.net/service/board/park/19299880?od=T31&po=0&category=0&groupCd=",
-          "score": 52.94
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i4e35ed8f",
@@ -916,8 +848,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 82.62,
-      "peak_score": 82.62,
+      "score": 59.94,
+      "peak_score": 59.94,
       "appearances": 1,
       "sources": [
         "뽐뿌",
@@ -926,275 +858,161 @@
       "posts": [
         {
           "source": "뽐뿌",
-          "rank": 14,
+          "rank": 92,
           "title": "오늘자 SBS 뉴스에 포착된 김민새의 섬뜩한 표정",
           "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10204816",
-          "score": 73.62
+          "score": 50.94
         },
         {
           "source": "인벤",
-          "rank": 62,
+          "rank": 98,
           "title": "연금 기금 반토막 뉴스에 기뻐하는 그들",
           "url": "https://www.inven.co.kr/board/webzine/2097/2757538",
-          "score": 56.19
+          "score": 49.68
         }
       ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i1a0292b7",
-      "title": "‘안되는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "안되는"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 77.34,
-      "peak_score": 77.34,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 25,
-          "title": "펌/ 요리할때 이야기하면 안되는 이유",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2757564",
-          "score": 68.34
-        },
-        {
-          "source": "루리웹",
-          "rank": 84,
-          "title": "함부로 포켓몬 여러명 키우면 안되는 이유...jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77554255?m=humor_only&t=now",
-          "score": 52.46
-        }
-      ],
-      "rank": 5,
-      "change": "NEW"
+      "rank": 2,
+      "change": 2
     }
   ],
   "keywords": [
     {
-      "keyword": "ai",
-      "score": 107.84,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 3,
+      "keyword": "미국",
+      "score": 147.52,
+      "post_count": 4,
+      "source_count": 4,
+      "best_rank": 14,
       "sources": [
+        "디시인사이드",
+        "루리웹",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 1,
+      "change": 5
+    },
+    {
+      "keyword": "ai",
+      "score": 119.73,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 13,
+      "sources": [
+        "디시인사이드",
         "루리웹",
         "인벤"
       ],
       "aliases": [],
-      "rank": 1,
-      "change": 10
+      "rank": 2,
+      "change": -1
+    },
+    {
+      "keyword": "뉴스",
+      "score": 112.87,
+      "post_count": 4,
+      "source_count": 3,
+      "best_rank": 69,
+      "sources": [
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 3,
+      "change": 2
     },
     {
       "keyword": "반드시",
-      "score": 107.75,
+      "score": 108.32,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 2,
+      "best_rank": 1,
       "sources": [
         "디시인사이드",
         "루리웹"
       ],
       "aliases": [],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "keyword": "김민석",
-      "score": 98.01,
-      "post_count": 3,
-      "source_count": 2,
-      "best_rank": 9,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "keyword": "네이버페",
-      "score": 93.94,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 5,
-      "sources": [
-        "루리웹",
-        "뽐뿌"
-      ],
-      "aliases": [],
       "rank": 4,
-      "change": "NEW"
+      "change": -2
     },
     {
-      "keyword": "뉴스",
-      "score": 93.39,
+      "keyword": "서울",
+      "score": 88.8,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 14,
+      "best_rank": 22,
       "sources": [
-        "뽐뿌",
-        "인벤"
+        "디시인사이드",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "미국",
-      "score": 91.14,
+      "keyword": "김민석",
+      "score": 76.18,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 15,
+      "best_rank": 75,
       "sources": [
-        "디시인사이드",
-        "뽐뿌"
+        "뽐뿌",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 6,
-      "change": "NEW"
-    },
-    {
-      "keyword": "민주당",
-      "score": 89.52,
-      "post_count": 3,
-      "source_count": 2,
-      "best_rank": 27,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 7,
-      "change": -5
-    },
-    {
-      "keyword": "안되",
-      "score": 86.07,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 25,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 8,
-      "change": "NEW"
-    },
-    {
-      "keyword": "아닌",
-      "score": 84.51,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 38,
-      "sources": [
-        "디시인사이드",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 9,
-      "change": "NEW"
-    },
-    {
-      "keyword": "차량",
-      "score": 83.59,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 37,
-      "sources": [
-        "루리웹",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 10,
-      "change": "NEW"
-    },
-    {
-      "keyword": "전직",
-      "score": 78.65,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 74,
-      "sources": [
-        "디시인사이드",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 11,
-      "change": "NEW"
-    },
-    {
-      "keyword": "집회",
-      "score": 78.2,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 66,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 12,
-      "change": -9
+      "change": -3
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "스시자로 때문에 Sns에서 사이버야차중인 한일병원들",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553206?m=humor",
-      "score": 96.46,
-      "views": 21998,
-      "comments": 61
+      "title": "\"당신은 이 중 한명과 반드시 결혼하셔야 합니다.\"",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77553147?m=humor",
+      "score": 97.02,
+      "views": 27050,
+      "comments": 73
     },
     {
       "source": "디시인사이드",
       "title": "팔팔이 시발 커피탓은 씹ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482364&_dcbest=1&page=1",
-      "score": 92.58,
-      "views": 23164,
-      "comments": 409
+      "score": 88.39,
+      "views": 24682,
+      "comments": 418
+    },
+    {
+      "source": "뽐뿌",
+      "title": "인천 학폭 영상",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10205050",
+      "score": 78.13,
+      "views": 6148,
+      "comments": 29
     },
     {
       "source": "인벤",
       "title": "10년 새 4배 뛴 생선 가격 근황",
       "url": "https://www.inven.co.kr/board/webzine/2097/2757563",
-      "score": 78.01,
-      "views": 2357,
-      "comments": 26
-    },
-    {
-      "source": "뽐뿌",
-      "title": "이사태가 터져도 김민석은 당원들 개무시중이네요",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10205039",
-      "score": 76.59,
-      "views": 7264,
-      "comments": 43
-    },
-    {
-      "source": "더쿠",
-      "title": "눈을 감고 빨간색 사과를 그려보면서 이 글을 들어와봐",
-      "url": "https://theqoo.net/hot/4420993281",
-      "score": 69.84,
-      "views": 31972,
-      "comments": 322
+      "score": 76.06,
+      "views": 3284,
+      "comments": 32
     },
     {
       "source": "클리앙",
-      "title": "아무리 미워도 민주당 안에서 정권재장출이 맞죠...",
-      "url": "https://www.clien.net/service/board/park/19299903?od=T31&po=0&category=0&groupCd=",
-      "score": 67.26,
-      "views": 222,
-      "comments": 9
+      "title": "미국 주식시장 근황",
+      "url": "https://www.clien.net/service/board/park/19299910?od=T31&po=0&category=0&groupCd=",
+      "score": 70.93,
+      "views": 664,
+      "comments": 5
+    },
+    {
+      "source": "더쿠",
+      "title": "회사 선배 여친이 내 인스타에 댓글 달았는데 내가 잘못한거야?",
+      "url": "https://theqoo.net/hot/4421045096",
+      "score": 70.0,
+      "views": 16008,
+      "comments": 273
     }
   ]
 }
