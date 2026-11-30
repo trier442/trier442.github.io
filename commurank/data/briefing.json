@@ -2,9 +2,9 @@
   "version": 1,
   "date": "2026-11-30",
   "label": "2026년 11월 30일",
-  "collected_at": "2026-11-30T18:45:19.720832+09:00",
+  "collected_at": "2026-11-30T19:14:27.114094+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘마라톤’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #이재명. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘이재명’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #1위. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
@@ -12,16 +12,16 @@
     "realtime_posts": 100,
     "daily_posts": 100,
     "daily_issues": 20,
-    "keywords": 15,
-    "top100_views": 1170108,
-    "top100_comments": 13358
+    "keywords": 14,
+    "top100_views": 1146303,
+    "top100_comments": 13555
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘마라톤’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
-      "issue_id": "ib6978d90"
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "text": "3개 커뮤니티에서 3개 관련 인기글이 포착됐습니다.",
+      "issue_id": "i039fd79c"
     },
     {
       "type": "post",
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#이재명",
+      "title": "#1위",
       "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
-      "keyword": "이재명"
+      "keyword": "1위"
     }
   ],
   "top_posts": [
@@ -49,11 +49,47 @@
       "max_likes": 97,
       "max_comments": 56,
       "appearances": 2,
-      "score": 106.76,
+      "score": 106.71,
       "views": 18200,
       "likes": 97,
       "comments": 56,
       "change": 0
+    },
+    {
+      "title": "인위적으로 어렵게 만들었다는게 뭔소리야?",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77566014?m=humor",
+      "first_seen": "2026-11-30T19:14:27.114094+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "peak_score": 97.29,
+      "max_views": 23302,
+      "max_likes": 114,
+      "max_comments": 86,
+      "appearances": 1,
+      "score": 106.68,
+      "views": 23302,
+      "likes": 114,
+      "comments": 86,
+      "change": "NEW"
+    },
+    {
+      "title": "군대 갈 사람 부족 “우울증 있어도 현역 가능성”…국방부 새 병역 기준에 ‘시끌",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77566703?m=humor",
+      "first_seen": "2026-11-30T19:14:27.114094+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "peak_score": 96.19,
+      "max_views": 12932,
+      "max_likes": 135,
+      "max_comments": 106,
+      "appearances": 1,
+      "score": 105.58,
+      "views": 12932,
+      "likes": 135,
+      "comments": 106,
+      "change": "NEW"
     },
     {
       "title": "마라톤 교통체증 체감하는 짤.gif",
@@ -67,11 +103,11 @@
       "max_likes": 59,
       "max_comments": 92,
       "appearances": 1,
-      "score": 104.81,
+      "score": 104.77,
       "views": 21022,
       "likes": 59,
       "comments": 92,
-      "change": "NEW"
+      "change": -2
     },
     {
       "title": "성경에 등재되지 못한 위경 모음.",
@@ -85,11 +121,29 @@
       "max_likes": 61,
       "max_comments": 56,
       "appearances": 1,
-      "score": 104.56,
+      "score": 104.52,
       "views": 10406,
       "likes": 61,
       "comments": 56,
-      "change": -1
+      "change": -2
+    },
+    {
+      "title": "충격적인 성폭행범 처벌 레전드.jpg",
+      "source": "루리웹",
+      "category": "유머",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77567722?m=humor",
+      "first_seen": "2026-11-30T19:14:27.114094+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "peak_score": 95.09,
+      "max_views": 27895,
+      "max_likes": 124,
+      "max_comments": 125,
+      "appearances": 1,
+      "score": 104.48,
+      "views": 27895,
+      "likes": 124,
+      "comments": 125,
+      "change": "NEW"
     },
     {
       "title": "중국 짭프라 통수의 통수 최신 근황.jpg",
@@ -103,11 +157,11 @@
       "max_likes": 118,
       "max_comments": 105,
       "appearances": 1,
-      "score": 104.48,
+      "score": 104.44,
       "views": 28258,
       "likes": 118,
       "comments": 105,
-      "change": "NEW"
+      "change": -3
     },
     {
       "title": "성공하면 100억 한다 vs 안한다",
@@ -121,11 +175,11 @@
       "max_likes": 87,
       "max_comments": 97,
       "appearances": 1,
-      "score": 104.33,
+      "score": 104.29,
       "views": 15226,
       "likes": 87,
       "comments": 97,
-      "change": "NEW"
+      "change": -3
     },
     {
       "title": "어느 AV배우가 연애를 두려워하게 된 이유",
@@ -139,7 +193,7 @@
       "max_likes": 101,
       "max_comments": 72,
       "appearances": 1,
-      "score": 104.18,
+      "score": 104.14,
       "views": 35133,
       "likes": 101,
       "comments": 72,
@@ -157,77 +211,163 @@
       "max_likes": 71,
       "max_comments": 60,
       "appearances": 1,
-      "score": 103.89,
+      "score": 103.85,
       "views": 12208,
       "likes": 71,
       "comments": 60,
-      "change": -3
-    },
-    {
-      "title": "사람죽였지만 뉘우친 히로인",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77561211?m=humor",
-      "first_seen": "2026-11-30T03:44:57.722993+09:00",
-      "last_seen": "2026-11-30T03:44:57.722993+09:00",
-      "peak_score": 95.08,
-      "max_views": 19000,
-      "max_likes": 139,
-      "max_comments": 69,
-      "appearances": 1,
-      "score": 103.22,
-      "views": 19000,
-      "likes": 139,
-      "comments": 69,
-      "change": -3
-    },
-    {
-      "title": "AV배우에 긁힌 중국인들",
-      "source": "루리웹",
-      "category": "연예",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77563861?m=humor",
-      "first_seen": "2026-11-30T10:19:47.391078+09:00",
-      "last_seen": "2026-11-30T10:19:47.391078+09:00",
-      "peak_score": 94.5,
-      "max_views": 15946,
-      "max_likes": 78,
-      "max_comments": 66,
-      "appearances": 1,
-      "score": 103.18,
-      "views": 15946,
-      "likes": 78,
-      "comments": 66,
-      "change": -3
-    },
-    {
-      "title": "어제자 강남 대로변 머스탱ㅋㅋ.mp4",
-      "source": "루리웹",
-      "category": "유머",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77563817?m=humor",
-      "first_seen": "2026-11-30T09:53:22.552079+09:00",
-      "last_seen": "2026-11-30T09:53:22.552079+09:00",
-      "peak_score": 92.43,
-      "max_views": 13648,
-      "max_likes": 43,
-      "max_comments": 65,
-      "appearances": 1,
-      "score": 101.08,
-      "views": 13648,
-      "likes": 43,
-      "comments": 65,
       "change": -3
     }
   ],
   "rising": [
     {
-      "source": "루리웹",
-      "title": "마라톤 교통체증 체감하는 짤.gif",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77566147?m=humor",
+      "source": "디시인사이드",
+      "title": "혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482627&_dcbest=1&page=1",
+      "category": "생활",
+      "views": 4700,
+      "likes": 22,
+      "comments": 183,
+      "score": 64.55,
+      "change": 3,
+      "current_rank": 46,
+      "new_entry": false,
+      "delta_views": 2750,
+      "delta_likes": 11,
+      "delta_comments": 80,
+      "rank_gain": 3,
+      "rising_score": 92.77,
+      "rising_rank": 1,
+      "window_minutes": 29
+    },
+    {
+      "source": "더쿠",
+      "title": "이 댓글 보니까 오픈런 유행도 다르게 보임",
+      "url": "https://theqoo.net/hot/4422499114",
+      "category": "이슈",
+      "views": 30991,
+      "likes": 0,
+      "comments": 352,
+      "score": 70.53,
+      "change": 37,
+      "current_rank": 21,
+      "new_entry": false,
+      "delta_views": 16847,
+      "delta_likes": 0,
+      "delta_comments": 185,
+      "rank_gain": 37,
+      "rising_score": 91.85,
+      "rising_rank": 2,
+      "window_minutes": 29
+    },
+    {
+      "source": "디시인사이드",
+      "title": "이제야 보이는 일본의 집값",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482612&_dcbest=1&page=1",
+      "category": "생활",
+      "views": 18665,
+      "likes": 225,
+      "comments": 430,
+      "score": 80.09,
+      "change": 0,
+      "current_rank": 6,
+      "new_entry": false,
+      "delta_views": 2080,
+      "delta_likes": 16,
+      "delta_comments": 23,
+      "rank_gain": 0,
+      "rising_score": 87.61,
+      "rising_rank": 3,
+      "window_minutes": 29
+    },
+    {
+      "source": "인벤",
+      "title": "To.투컷 저작권 뺏긴 존박 입장문",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2758126",
       "category": "유머",
-      "views": 21022,
-      "likes": 59,
-      "comments": 92,
-      "score": 95.42,
+      "views": 1928,
+      "likes": 3,
+      "comments": 17,
+      "score": 81.72,
+      "change": 6,
+      "current_rank": 4,
+      "new_entry": false,
+      "delta_views": 1225,
+      "delta_likes": 0,
+      "delta_comments": 11,
+      "rank_gain": 6,
+      "rising_score": 86.2,
+      "rising_rank": 4,
+      "window_minutes": 29
+    },
+    {
+      "source": "인벤",
+      "title": "방생금지 부창부수 커플",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2758123",
+      "category": "이슈",
+      "views": 1747,
+      "likes": 0,
+      "comments": 8,
+      "score": 67.76,
+      "change": 0,
+      "current_rank": 28,
+      "new_entry": false,
+      "delta_views": 747,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 86.11,
+      "rising_rank": 5,
+      "window_minutes": 29
+    },
+    {
+      "source": "인벤",
+      "title": "회사 퇴사하지 마세요",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2758110",
+      "category": "생활",
+      "views": 4623,
+      "likes": 0,
+      "comments": 31,
+      "score": 71.03,
+      "change": 0,
+      "current_rank": 20,
+      "new_entry": false,
+      "delta_views": 914,
+      "delta_likes": 0,
+      "delta_comments": 4,
+      "rank_gain": 0,
+      "rising_score": 85.95,
+      "rising_rank": 6,
+      "window_minutes": 29
+    },
+    {
+      "source": "디시인사이드",
+      "title": "싱글벙글 세종 칼부림 범인 정체",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482613&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 17699,
+      "likes": 160,
+      "comments": 345,
+      "score": 77.4,
+      "change": 0,
+      "current_rank": 8,
+      "new_entry": false,
+      "delta_views": 2166,
+      "delta_likes": 9,
+      "delta_comments": 24,
+      "rank_gain": 0,
+      "rising_score": 83.14,
+      "rising_rank": 7,
+      "window_minutes": 29
+    },
+    {
+      "source": "루리웹",
+      "title": "인위적으로 어렵게 만들었다는게 뭔소리야?",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77566014?m=humor",
+      "category": "이슈",
+      "views": 23302,
+      "likes": 114,
+      "comments": 86,
+      "score": 97.29,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -235,19 +375,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 82.08,
-      "rising_rank": 1,
-      "window_minutes": 506
+      "rising_score": 82.86,
+      "rising_rank": 8,
+      "window_minutes": 29
     },
     {
       "source": "루리웹",
-      "title": "중국 짭프라 통수의 통수 최신 근황.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77565954?m=humor",
+      "title": "군대 갈 사람 부족 “우울증 있어도 현역 가능성”…국방부 새 병역 기준에 ‘시끌",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77566703?m=humor",
       "category": "이슈",
-      "views": 28258,
-      "likes": 118,
-      "comments": 105,
-      "score": 95.09,
+      "views": 12932,
+      "likes": 135,
+      "comments": 106,
+      "score": 96.19,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -255,172 +395,71 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.94,
-      "rising_rank": 2,
-      "window_minutes": 506
-    },
-    {
-      "source": "루리웹",
-      "title": "성공하면 100억 한다 vs 안한다",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77567266?m=humor",
-      "category": "이슈",
-      "views": 15226,
-      "likes": 87,
-      "comments": 97,
-      "score": 94.94,
-      "change": "NEW",
-      "current_rank": 3,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 81.87,
-      "rising_rank": 3,
-      "window_minutes": 506
-    },
-    {
-      "source": "디시인사이드",
-      "title": "이제야 보이는 일본의 집값",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482612&_dcbest=1&page=1",
-      "category": "생활",
-      "views": 16585,
-      "likes": 209,
-      "comments": 407,
-      "score": 81.64,
-      "change": "NEW",
-      "current_rank": 4,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 76.29,
-      "rising_rank": 4,
-      "window_minutes": 506
-    },
-    {
-      "source": "뽐뿌",
-      "title": "이재명 대통령 등산자체가 쑈입니다.",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10206339",
-      "category": "이슈",
-      "views": 5818,
-      "likes": 47,
-      "comments": 33,
-      "score": 80.48,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 75.8,
-      "rising_rank": 5,
-      "window_minutes": 506
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 세종 칼부림 범인 정체",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482613&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 15533,
-      "likes": 151,
-      "comments": 321,
-      "score": 79.35,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 75.33,
-      "rising_rank": 6,
-      "window_minutes": 506
-    },
-    {
-      "source": "인벤",
-      "title": "회사 퇴사하지 마세요",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758110",
-      "category": "생활",
-      "views": 3709,
-      "likes": 0,
-      "comments": 27,
-      "score": 78.38,
-      "change": "NEW",
-      "current_rank": 7,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.92,
-      "rising_rank": 7,
-      "window_minutes": 506
-    },
-    {
-      "source": "뽐뿌",
-      "title": "한준호) 이 쓰레기, 곧 날아갈 듯 합니다",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10206541",
-      "category": "이슈",
-      "views": 8180,
-      "likes": 65,
-      "comments": 35,
-      "score": 77.48,
-      "change": "NEW",
-      "current_rank": 8,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.54,
-      "rising_rank": 8,
-      "window_minutes": 506
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 좆같이 맛없는 음료",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482608&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 19623,
-      "likes": 96,
-      "comments": 436,
-      "score": 76.8,
-      "change": "NEW",
-      "current_rank": 9,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.26,
+      "rising_score": 82.4,
       "rising_rank": 9,
-      "window_minutes": 506
+      "window_minutes": 29
     },
     {
-      "source": "인벤",
-      "title": "To.투컷 저작권 뺏긴 존박 입장문",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758126",
-      "category": "유머",
-      "views": 703,
-      "likes": 3,
-      "comments": 6,
-      "score": 76.18,
-      "change": "NEW",
-      "current_rank": 10,
-      "new_entry": true,
-      "delta_views": 0,
+      "source": "클리앙",
+      "title": "같이 사는 분이 이재명 밑창 보더니 하는 말이",
+      "url": "https://www.clien.net/service/board/park/19300528?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1542,
+      "likes": 0,
+      "comments": 13,
+      "score": 73.5,
+      "change": 19,
+      "current_rank": 12,
+      "new_entry": false,
+      "delta_views": 1172,
       "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.0,
+      "delta_comments": 8,
+      "rank_gain": 19,
+      "rising_score": 82.38,
       "rising_rank": 10,
-      "window_minutes": 506
+      "window_minutes": 29
     }
   ],
   "issues": [
+    {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 113.97,
+      "peak_score": 97.48,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 12,
+          "title": "같이 사는 분이 이재명 밑창 보더니 하는 말이",
+          "url": "https://www.clien.net/service/board/park/19300528?od=T31&po=0&category=0&groupCd=",
+          "score": 73.5
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 46,
+          "title": "혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482627&_dcbest=1&page=1",
+          "score": 64.55
+        }
+      ],
+      "first_seen": "2026-09-27T13:38:37.715424+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 1,
+      "change": 1
+    },
     {
       "id": "ib6978d90",
       "title": "‘마라톤’ 관련 글이 여러 커뮤니티에서 화제",
@@ -456,54 +495,8 @@
       "last_seen": "2026-11-30T18:45:19.720832+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 111.95,
-      "peak_score": 97.48,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 5,
-          "title": "이재명 대통령 등산자체가 쑈입니다.",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10206339",
-          "score": 80.48
-        },
-        {
-          "source": "클리앙",
-          "rank": 31,
-          "title": "같이 사는 분이 이재명 밑창 보더니 하는 말이",
-          "url": "https://www.clien.net/service/board/park/19300528?od=T31&po=0&category=0&groupCd=",
-          "score": 67.31
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 49,
-          "title": "혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482627&_dcbest=1&page=1",
-          "score": 63.78
-        }
-      ],
-      "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-11-30T18:45:19.720832+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 3,
       "rank": 2,
-      "change": "NEW"
+      "change": -1
     },
     {
       "id": "i29f25407",
@@ -541,7 +534,7 @@
       "latest_source_count": 2,
       "latest_post_count": 4,
       "rank": 3,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i0a80db83",
@@ -583,7 +576,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i38928fe2",
@@ -623,7 +616,45 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": -2
+      "change": 0
+    },
+    {
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "네이버페이"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 94.54,
+      "peak_score": 85.07,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 10,
+          "title": "[쉐이크쉑] 네이버페이 결제시 50% 할인 (12/1~4)",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/109480",
+          "score": 76.07
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 88,
+          "title": "[네이버페이] 네이버예약 20원 받으세요",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=121356",
+          "score": 55.57
+        }
+      ],
+      "first_seen": "2026-09-28T07:08:45.324597+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 6,
+      "change": "NEW"
     },
     {
       "id": "ifd5a2cc3",
@@ -660,8 +691,8 @@
       "last_seen": "2026-11-30T10:19:47.391078+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": -2
+      "rank": 7,
+      "change": -1
     },
     {
       "id": "ib92d7d28",
@@ -698,8 +729,8 @@
       "last_seen": "2026-11-30T03:44:57.722993+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 7,
-      "change": -2
+      "rank": 8,
+      "change": -1
     },
     {
       "id": "ib1a9381e",
@@ -737,57 +768,19 @@
       "last_seen": "2026-11-30T09:53:22.552079+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": -2
-    },
-    {
-      "id": "ie861fdd4",
-      "title": "‘솔직히’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "솔직히"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 88.49,
-      "peak_score": 77.0,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 45,
-          "title": "왕뚜껑 중에 >>김치 왕뚜껑<<이라는 게 있거든요 이게 솔직히 국물라면 1등이라고 생각합니다",
-          "url": "https://theqoo.net/hot/4421866798",
-          "score": 64.05
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 86,
-          "title": "난 솔직히 장기적으로 보면 반도체 하락뷰임",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482506&_dcbest=1&page=1",
-          "score": 54.01
-        }
-      ],
-      "first_seen": "2026-11-30T03:44:57.722993+09:00",
-      "last_seen": "2026-11-30T09:53:22.552079+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 9,
-      "change": -2
+      "change": -1
     },
     {
-      "id": "i1a0292b7",
-      "title": "‘안되는’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i73215f7c",
+      "title": "‘얼마나’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "안되는"
+        "얼마나"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 87.13,
-      "peak_score": 77.66,
+      "score": 90.07,
+      "peak_score": 80.6,
       "appearances": 1,
       "sources": [
         "디시인사이드",
@@ -796,121 +789,215 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 25,
-          "title": "한국이 이민 받으면 절대 안되는 이유",
-          "url": "https://www.clien.net/service/board/park/19300186?od=T31&po=0&category=0&groupCd=",
-          "score": 68.66
+          "rank": 19,
+          "title": "한동훈은 당원게시판 글쓴적 없다고 주장하는데 클리앙분들은 얼마나 믿으시나요?",
+          "url": "https://www.clien.net/service/board/park/19300534?od=T31&po=0&category=0&groupCd=",
+          "score": 71.6
         },
         {
           "source": "디시인사이드",
-          "rank": 83,
-          "title": "스윗스윗 아빠가 딸을 절대 혼내면 안되는 이유",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482450&_dcbest=1&page=1",
-          "score": 52.08
+          "rank": 72,
+          "title": "이주완 박사 하닉 1000주를 20만에 팔았으니 얼마나 열받겠노",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482581&_dcbest=1&page=1",
+          "score": 59.41
         }
       ],
-      "first_seen": "2026-09-30T05:15:44.512747+09:00",
-      "last_seen": "2026-11-30T03:44:57.722993+09:00",
+      "first_seen": "2026-10-15T18:22:11.215736+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 10,
-      "change": -2
+      "change": "NEW"
     }
   ],
   "realtime_issues": [
     {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "이재명"
+        "네이버페이"
       ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 97.48,
-      "peak_score": 97.48,
+      "source_count": 2,
+      "post_count": 2,
+      "score": 85.07,
+      "peak_score": 85.07,
       "appearances": 1,
       "sources": [
-        "디시인사이드",
-        "뽐뿌",
-        "클리앙"
+        "루리웹",
+        "뽐뿌"
       ],
       "posts": [
         {
+          "source": "루리웹",
+          "rank": 10,
+          "title": "[쉐이크쉑] 네이버페이 결제시 50% 할인 (12/1~4)",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/109480",
+          "score": 76.07
+        },
+        {
           "source": "뽐뿌",
-          "rank": 5,
-          "title": "이재명 대통령 등산자체가 쑈입니다.",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10206339",
-          "score": 80.48
-        },
-        {
-          "source": "클리앙",
-          "rank": 31,
-          "title": "같이 사는 분이 이재명 밑창 보더니 하는 말이",
-          "url": "https://www.clien.net/service/board/park/19300528?od=T31&po=0&category=0&groupCd=",
-          "score": 67.31
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 49,
-          "title": "혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482627&_dcbest=1&page=1",
-          "score": 63.78
+          "rank": 88,
+          "title": "[네이버페이] 네이버예약 20원 받으세요",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=121356",
+          "score": 55.57
         }
       ],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "id": "ib6978d90",
-      "title": "‘마라톤’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "마라톤"
+        "이재명"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 104.42,
-      "peak_score": 104.42,
+      "score": 82.5,
+      "peak_score": 82.5,
       "appearances": 1,
       "sources": [
-        "루리웹",
-        "인벤"
+        "디시인사이드",
+        "클리앙"
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 1,
-          "title": "마라톤 교통체증 체감하는 짤.gif",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77566147?m=humor",
-          "score": 95.42
+          "source": "클리앙",
+          "rank": 12,
+          "title": "같이 사는 분이 이재명 밑창 보더니 하는 말이",
+          "url": "https://www.clien.net/service/board/park/19300528?od=T31&po=0&category=0&groupCd=",
+          "score": 73.5
         },
         {
-          "source": "인벤",
-          "rank": 30,
-          "title": "구급차 길막까지 하는 마라톤 참가자들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758119",
-          "score": 67.62
+          "source": "디시인사이드",
+          "rank": 46,
+          "title": "혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482627&_dcbest=1&page=1",
+          "score": 64.55
         }
       ],
       "rank": 2,
+      "change": -1
+    },
+    {
+      "id": "i73215f7c",
+      "title": "‘얼마나’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "얼마나"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 80.6,
+      "peak_score": 80.6,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 19,
+          "title": "한동훈은 당원게시판 글쓴적 없다고 주장하는데 클리앙분들은 얼마나 믿으시나요?",
+          "url": "https://www.clien.net/service/board/park/19300534?od=T31&po=0&category=0&groupCd=",
+          "score": 71.6
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 72,
+          "title": "이주완 박사 하닉 1000주를 20만에 팔았으니 얼마나 열받겠노",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482581&_dcbest=1&page=1",
+          "score": 59.41
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "i5b759866",
+      "title": "시그널 2 예고편",
+      "keywords": [
+        "예고편",
+        "시그널"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 75.56,
+      "peak_score": 75.56,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 32,
+          "title": "시그널 2 예고편",
+          "url": "https://www.clien.net/service/board/park/19300530?od=T31&po=0&category=0&groupCd=",
+          "score": 67.56
+        },
+        {
+          "source": "인벤",
+          "rank": 77,
+          "title": "시그널 2 예고편",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758127",
+          "score": 58.66
+        }
+      ],
+      "rank": 4,
+      "change": 1
+    },
+    {
+      "id": "ie1741c16",
+      "title": "‘이렇게’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이렇게"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 73.98,
+      "peak_score": 73.98,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 45,
+          "title": "' 야만의 시대 ' 는 어떻게 이렇게 바뀐걸까요?",
+          "url": "https://www.clien.net/service/board/park/19300539?od=T31&po=0&category=0&groupCd=",
+          "score": 64.98
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 57,
+          "title": "일본 경제는 왜 이렇게 망했을까?",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482585&_dcbest=1&page=1",
+          "score": 61.37
+        }
+      ],
+      "rank": 5,
       "change": "NEW"
     },
     {
       "id": "i74f86ddb",
       "title": "AI 노래 1위 저격한 김재중…현대판 러다이트 운동? 정당한 이의 제기?",
       "keywords": [
-        "ai",
-        "현대판",
-        "제기",
-        "1위",
-        "러다이트",
-        "김재중",
+        "이의",
         "저격한",
-        "정당한"
+        "러다이트",
+        "운동",
+        "김재중",
+        "정당한",
+        "현대판"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 74.21,
-      "peak_score": 74.21,
+      "score": 69.02,
+      "peak_score": 69.02,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -919,21 +1006,21 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 36,
+          "rank": 60,
           "title": "AI 노래 1위 저격한 김재중…현대판 러다이트 운동? 정당한 이의 제기?",
           "url": "https://www.inven.co.kr/board/webzine/2097/2758116",
-          "score": 66.21
+          "score": 61.02
         },
         {
           "source": "클리앙",
-          "rank": 43,
+          "rank": 80,
           "title": "AI 노래 1위 저격한 김재중…현대판 러다이트 운동? 정당한 이의 제기?",
           "url": "https://www.clien.net/service/board/park/19300515?od=T31&po=0&category=0&groupCd=",
-          "score": 64.99
+          "score": 57.66
         }
       ],
-      "rank": 3,
-      "change": "NEW"
+      "rank": 6,
+      "change": -3
     },
     {
       "id": "i5231e902",
@@ -944,8 +1031,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 73.81,
-      "peak_score": 73.81,
+      "score": 67.46,
+      "peak_score": 67.46,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -954,97 +1041,60 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 38,
+          "rank": 71,
           "title": "태권도 성인반 신청하는 이유",
           "url": "https://www.inven.co.kr/board/webzine/2097/2758109",
-          "score": 65.81
+          "score": 59.46
         },
         {
           "source": "더쿠",
-          "rank": 78,
+          "rank": 91,
           "title": "”안녕하세요. 태권도 성인반 신청하고 싶어서 연락드렸습니다.“",
           "url": "https://theqoo.net/hot/4422419330",
-          "score": 57.26
+          "score": 55.11
         }
       ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i5b759866",
-      "title": "시그널 2 예고편",
-      "keywords": [
-        "시그널",
-        "예고편"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 70.56,
-      "peak_score": 70.56,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 55,
-          "title": "시그널 2 예고편",
-          "url": "https://www.clien.net/service/board/park/19300530?od=T31&po=0&category=0&groupCd=",
-          "score": 62.56
-        },
-        {
-          "source": "인벤",
-          "rank": 65,
-          "title": "시그널 2 예고편",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758127",
-          "score": 60.4
-        }
-      ],
-      "rank": 5,
-      "change": "NEW"
+      "rank": 7,
+      "change": -3
     }
   ],
   "keywords": [
     {
-      "keyword": "이재명",
-      "score": 129.44,
+      "keyword": "1위",
+      "score": 115.37,
       "post_count": 3,
       "source_count": 3,
-      "best_rank": 5,
+      "best_rank": 26,
       "sources": [
         "디시인사이드",
-        "뽐뿌",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 1,
-      "change": "NEW"
+      "change": 2
     },
     {
-      "keyword": "않는",
-      "score": 127.29,
-      "post_count": 3,
-      "source_count": 3,
+      "keyword": "이재명",
+      "score": 97.41,
+      "post_count": 2,
+      "source_count": 2,
       "best_rank": 12,
       "sources": [
         "디시인사이드",
-        "뽐뿌",
-        "인벤"
+        "클리앙"
       ],
       "aliases": [],
       "rank": 2,
-      "change": "NEW"
+      "change": -1
     },
     {
-      "keyword": "1위",
-      "score": 116.9,
+      "keyword": "ai",
+      "score": 93.29,
       "post_count": 3,
-      "source_count": 3,
-      "best_rank": 36,
+      "source_count": 2,
+      "best_rank": 27,
       "sources": [
-        "루리웹",
         "인벤",
         "클리앙"
       ],
@@ -1053,145 +1103,81 @@
       "change": "NEW"
     },
     {
-      "keyword": "마라톤",
-      "score": 108.0,
+      "keyword": "네이버페",
+      "score": 92.41,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 1,
+      "best_rank": 10,
       "sources": [
         "루리웹",
-        "인벤"
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "vs",
-      "score": 107.88,
+      "keyword": "않는",
+      "score": 91.73,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 3,
+      "best_rank": 14,
       "sources": [
         "디시인사이드",
-        "루리웹"
+        "인벤"
       ],
       "aliases": [],
       "rank": 5,
-      "change": "NEW"
+      "change": -3
     },
     {
-      "keyword": "일본",
-      "score": 104.78,
-      "post_count": 3,
+      "keyword": "얼마나",
+      "score": 90.01,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 4,
+      "best_rank": 19,
       "sources": [
         "디시인사이드",
         "클리앙"
       ],
       "aliases": [],
       "rank": 6,
-      "change": -2
+      "change": "NEW"
     },
     {
-      "keyword": "러다이트",
-      "score": 91.13,
+      "keyword": "정부",
+      "score": 88.07,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 36,
       "sources": [
-        "인벤",
+        "디시인사이드",
         "클리앙"
       ],
-      "aliases": [
-        "ai",
-        "김재중",
-        "노래",
-        "운동",
-        "이의"
-      ],
+      "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "클로드",
-      "score": 87.83,
+      "keyword": "이렇게",
+      "score": 87.69,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 47,
+      "best_rank": 45,
       "sources": [
         "디시인사이드",
-        "인벤"
+        "클리앙"
       ],
       "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "넷플릭스",
-      "score": 85.83,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 52,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 9,
-      "change": "NEW"
-    },
-    {
-      "keyword": "커플",
-      "score": 85.81,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 20,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 10,
-      "change": "NEW"
-    },
-    {
-      "keyword": "성인반",
-      "score": 85.55,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 38,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [
-        "태권"
-      ],
-      "rank": 11,
-      "change": "NEW"
-    },
-    {
-      "keyword": "미래",
-      "score": 85.26,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 48,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "aliases": [],
-      "rank": 12,
-      "change": "NEW"
-    },
-    {
       "keyword": "시그널",
-      "score": 85.05,
+      "score": 86.83,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 55,
+      "best_rank": 32,
       "sources": [
         "인벤",
         "클리앙"
@@ -1199,85 +1185,135 @@
       "aliases": [
         "예고편"
       ],
-      "rank": 13,
-      "change": "NEW"
+      "rank": 9,
+      "change": 4
     },
     {
       "keyword": "남경주",
-      "score": 77.65,
+      "score": 85.41,
       "post_count": 4,
       "source_count": 1,
-      "best_rank": 25,
+      "best_rank": 5,
       "sources": [
         "더쿠"
       ],
       "aliases": [],
-      "rank": 14,
-      "change": "NEW"
+      "rank": 10,
+      "change": 4
     },
     {
-      "keyword": "대해",
-      "score": 76.59,
+      "keyword": "클로드",
+      "score": 82.57,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 77,
+      "best_rank": 59,
       "sources": [
-        "루리웹",
+        "디시인사이드",
         "인벤"
       ],
       "aliases": [],
-      "rank": 15,
-      "change": "NEW"
+      "rank": 11,
+      "change": -3
+    },
+    {
+      "keyword": "러다이트",
+      "score": 82.06,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 60,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [
+        "김재중",
+        "노래",
+        "운동",
+        "이의",
+        "저격한"
+      ],
+      "rank": 12,
+      "change": -5
+    },
+    {
+      "keyword": "넷플릭스",
+      "score": 79.94,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 64,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 13,
+      "change": -4
+    },
+    {
+      "keyword": "성인반",
+      "score": 78.84,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 71,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "aliases": [
+        "태권"
+      ],
+      "rank": 14,
+      "change": -3
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "마라톤 교통체증 체감하는 짤.gif",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77566147?m=humor",
-      "score": 95.42,
-      "views": 21022,
-      "comments": 92
+      "title": "인위적으로 어렵게 만들었다는게 뭔소리야?",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77566014?m=humor",
+      "score": 97.29,
+      "views": 23302,
+      "comments": 86
+    },
+    {
+      "source": "인벤",
+      "title": "To.투컷 저작권 뺏긴 존박 입장문",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2758126",
+      "score": 81.72,
+      "views": 1928,
+      "comments": 17
+    },
+    {
+      "source": "더쿠",
+      "title": "현재 남경주 사건 기괴한 점.txt",
+      "url": "https://theqoo.net/hot/4422543968",
+      "score": 81.0,
+      "views": 23729,
+      "comments": 479
     },
     {
       "source": "디시인사이드",
       "title": "이제야 보이는 일본의 집값",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482612&_dcbest=1&page=1",
-      "score": 81.64,
-      "views": 16585,
-      "comments": 407
-    },
-    {
-      "source": "뽐뿌",
-      "title": "이재명 대통령 등산자체가 쑈입니다.",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10206339",
-      "score": 80.48,
-      "views": 5818,
-      "comments": 33
-    },
-    {
-      "source": "인벤",
-      "title": "회사 퇴사하지 마세요",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758110",
-      "score": 78.38,
-      "views": 3709,
-      "comments": 27
+      "score": 80.09,
+      "views": 18665,
+      "comments": 430
     },
     {
       "source": "클리앙",
       "title": "李 대통령 '용인·평택 전력·용수 조달 어려워…준비된 호남으로 가라'",
       "url": "https://www.clien.net/service/board/park/19300527?od=T31&po=0&category=0&groupCd=",
-      "score": 72.93,
-      "views": 797,
-      "comments": 10
+      "score": 79.03,
+      "views": 1686,
+      "comments": 25
     },
     {
-      "source": "더쿠",
-      "title": "주요국가 마운자로 가격",
-      "url": "https://theqoo.net/hot/4422442989",
-      "score": 69.05,
-      "views": 32244,
-      "comments": 474
+      "source": "뽐뿌",
+      "title": "동양인에게 시비걸은 흑인의 최후",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=795865",
+      "score": 76.58,
+      "views": 21645,
+      "comments": 52
     }
   ]
 }

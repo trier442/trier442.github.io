@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-11",
   "label": "2026년 11월",
-  "collected_at": "2026-11-30T18:45:19.720832+09:00",
+  "collected_at": "2026-11-30T19:14:27.114094+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -582,9 +582,9 @@
       ],
       "source_count": 2,
       "post_count": 5,
-      "score": 125.48,
+      "score": 125.82,
       "peak_score": 103.28,
-      "appearances": 13,
+      "appearances": 14,
       "sources": [
         "루리웹",
         "뽐뿌"
@@ -592,21 +592,21 @@
       "posts": [
         {
           "source": "루리웹",
-          "rank": 5,
-          "title": "[네이버페이] 12원",
-          "url": "https://bbs.ruliweb.com/market/board/1020/read/109447",
-          "score": 79.82
+          "rank": 10,
+          "title": "[쉐이크쉑] 네이버페이 결제시 50% 할인 (12/1~4)",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/109480",
+          "score": 76.07
         },
         {
           "source": "뽐뿌",
-          "rank": 94,
-          "title": "[란123] 네이버페이 77원 + 랜덤 포인트 받으세요 (+기타 497원)",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10204933",
-          "score": 51.08
+          "rank": 88,
+          "title": "[네이버페이] 네이버예약 20원 받으세요",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=121356",
+          "score": 55.57
         }
       ],
       "first_seen": "2026-09-28T07:08:45.324597+09:00",
-      "last_seen": "2026-11-29T10:58:20.095822+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 14,
@@ -691,7 +691,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 16,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i7b918478",
@@ -731,7 +731,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 17,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i039fd79c",
@@ -741,9 +741,9 @@
       ],
       "source_count": 3,
       "post_count": 3,
-      "score": 122.02,
+      "score": 122.34,
       "peak_score": 97.48,
-      "appearances": 14,
+      "appearances": 15,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -753,33 +753,26 @@
       ],
       "posts": [
         {
-          "source": "뽐뿌",
-          "rank": 5,
-          "title": "이재명 대통령 등산자체가 쑈입니다.",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10206339",
-          "score": 80.48
-        },
-        {
           "source": "클리앙",
-          "rank": 31,
+          "rank": 12,
           "title": "같이 사는 분이 이재명 밑창 보더니 하는 말이",
           "url": "https://www.clien.net/service/board/park/19300528?od=T31&po=0&category=0&groupCd=",
-          "score": 67.31
+          "score": 73.5
         },
         {
           "source": "디시인사이드",
-          "rank": 49,
+          "rank": 46,
           "title": "혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482627&_dcbest=1&page=1",
-          "score": 63.78
+          "score": 64.55
         }
       ],
       "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-11-30T18:45:19.720832+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 3,
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
       "rank": 18,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i27245075",
@@ -821,7 +814,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 19,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i0cdcc665",
@@ -862,7 +855,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 20,
-      "change": -2
+      "change": 0
     }
   ]
 }

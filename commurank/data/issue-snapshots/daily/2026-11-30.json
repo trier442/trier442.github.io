@@ -3,9 +3,48 @@
   "period": "daily",
   "key": "2026-11-30",
   "label": "2026년 11월 30일",
-  "collected_at": "2026-11-30T18:45:19.720832+09:00",
+  "collected_at": "2026-11-30T19:14:27.114094+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
+    {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 113.97,
+      "peak_score": 97.48,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 12,
+          "title": "같이 사는 분이 이재명 밑창 보더니 하는 말이",
+          "url": "https://www.clien.net/service/board/park/19300528?od=T31&po=0&category=0&groupCd=",
+          "score": 73.5
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 46,
+          "title": "혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482627&_dcbest=1&page=1",
+          "score": 64.55
+        }
+      ],
+      "first_seen": "2026-09-27T13:38:37.715424+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 1,
+      "change": 1
+    },
     {
       "id": "ib6978d90",
       "title": "‘마라톤’ 관련 글이 여러 커뮤니티에서 화제",
@@ -41,54 +80,8 @@
       "last_seen": "2026-11-30T18:45:19.720832+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 111.95,
-      "peak_score": 97.48,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 5,
-          "title": "이재명 대통령 등산자체가 쑈입니다.",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10206339",
-          "score": 80.48
-        },
-        {
-          "source": "클리앙",
-          "rank": 31,
-          "title": "같이 사는 분이 이재명 밑창 보더니 하는 말이",
-          "url": "https://www.clien.net/service/board/park/19300528?od=T31&po=0&category=0&groupCd=",
-          "score": 67.31
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 49,
-          "title": "혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482627&_dcbest=1&page=1",
-          "score": 63.78
-        }
-      ],
-      "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-11-30T18:45:19.720832+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 3,
       "rank": 2,
-      "change": "NEW"
+      "change": -1
     },
     {
       "id": "i29f25407",
@@ -126,7 +119,7 @@
       "latest_source_count": 2,
       "latest_post_count": 4,
       "rank": 3,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i0a80db83",
@@ -168,7 +161,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i38928fe2",
@@ -208,7 +201,45 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": -2
+      "change": 0
+    },
+    {
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "네이버페이"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 94.54,
+      "peak_score": 85.07,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 10,
+          "title": "[쉐이크쉑] 네이버페이 결제시 50% 할인 (12/1~4)",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/109480",
+          "score": 76.07
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 88,
+          "title": "[네이버페이] 네이버예약 20원 받으세요",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=121356",
+          "score": 55.57
+        }
+      ],
+      "first_seen": "2026-09-28T07:08:45.324597+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 6,
+      "change": "NEW"
     },
     {
       "id": "ifd5a2cc3",
@@ -245,8 +276,8 @@
       "last_seen": "2026-11-30T10:19:47.391078+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": -2
+      "rank": 7,
+      "change": -1
     },
     {
       "id": "ib92d7d28",
@@ -283,8 +314,8 @@
       "last_seen": "2026-11-30T03:44:57.722993+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 7,
-      "change": -2
+      "rank": 8,
+      "change": -1
     },
     {
       "id": "ib1a9381e",
@@ -322,8 +353,46 @@
       "last_seen": "2026-11-30T09:53:22.552079+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": -2
+      "rank": 9,
+      "change": -1
+    },
+    {
+      "id": "i73215f7c",
+      "title": "‘얼마나’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "얼마나"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.07,
+      "peak_score": 80.6,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 19,
+          "title": "한동훈은 당원게시판 글쓴적 없다고 주장하는데 클리앙분들은 얼마나 믿으시나요?",
+          "url": "https://www.clien.net/service/board/park/19300534?od=T31&po=0&category=0&groupCd=",
+          "score": 71.6
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 72,
+          "title": "이주완 박사 하닉 1000주를 20만에 팔았으니 얼마나 열받겠노",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482581&_dcbest=1&page=1",
+          "score": 59.41
+        }
+      ],
+      "first_seen": "2026-10-15T18:22:11.215736+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 10,
+      "change": "NEW"
     },
     {
       "id": "ie861fdd4",
@@ -360,7 +429,7 @@
       "last_seen": "2026-11-30T09:53:22.552079+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
+      "rank": 11,
       "change": -2
     },
     {
@@ -398,8 +467,130 @@
       "last_seen": "2026-11-30T03:44:57.722993+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 10,
+      "rank": 12,
       "change": -2
+    },
+    {
+      "id": "i5b759866",
+      "title": "시그널 2 예고편",
+      "keywords": [
+        "예고편",
+        "시그널"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 87.05,
+      "peak_score": 75.56,
+      "appearances": 2,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 32,
+          "title": "시그널 2 예고편",
+          "url": "https://www.clien.net/service/board/park/19300530?od=T31&po=0&category=0&groupCd=",
+          "score": 67.56
+        },
+        {
+          "source": "인벤",
+          "rank": 77,
+          "title": "시그널 2 예고편",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758127",
+          "score": 58.66
+        }
+      ],
+      "first_seen": "2026-11-30T18:45:19.720832+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 13,
+      "change": 5
+    },
+    {
+      "id": "i74f86ddb",
+      "title": "AI 노래 1위 저격한 김재중…현대판 러다이트 운동? 정당한 이의 제기?",
+      "keywords": [
+        "이의",
+        "저격한",
+        "러다이트",
+        "운동",
+        "김재중",
+        "정당한",
+        "현대판"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 85.7,
+      "peak_score": 74.21,
+      "appearances": 2,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 60,
+          "title": "AI 노래 1위 저격한 김재중…현대판 러다이트 운동? 정당한 이의 제기?",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758116",
+          "score": 61.02
+        },
+        {
+          "source": "클리앙",
+          "rank": 80,
+          "title": "AI 노래 1위 저격한 김재중…현대판 러다이트 운동? 정당한 이의 제기?",
+          "url": "https://www.clien.net/service/board/park/19300515?od=T31&po=0&category=0&groupCd=",
+          "score": 57.66
+        }
+      ],
+      "first_seen": "2026-11-30T18:45:19.720832+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 14,
+      "change": -1
+    },
+    {
+      "id": "i5231e902",
+      "title": "태권도 성인반 신청하는 이유",
+      "keywords": [
+        "태권도",
+        "성인반"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 85.3,
+      "peak_score": 73.81,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 71,
+          "title": "태권도 성인반 신청하는 이유",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2758109",
+          "score": 59.46
+        },
+        {
+          "source": "더쿠",
+          "rank": 91,
+          "title": "”안녕하세요. 태권도 성인반 신청하고 싶어서 연락드렸습니다.“",
+          "url": "https://theqoo.net/hot/4422419330",
+          "score": 55.11
+        }
+      ],
+      "first_seen": "2026-11-30T18:45:19.720832+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 15,
+      "change": -1
     },
     {
       "id": "id50390b0",
@@ -436,8 +627,8 @@
       "last_seen": "2026-11-30T10:19:47.391078+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 11,
-      "change": -2
+      "rank": 16,
+      "change": -5
     },
     {
       "id": "i4d38d081",
@@ -474,91 +665,45 @@
       "last_seen": "2026-11-30T10:19:47.391078+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 12,
-      "change": -2
+      "rank": 17,
+      "change": -5
     },
     {
-      "id": "i74f86ddb",
-      "title": "AI 노래 1위 저격한 김재중…현대판 러다이트 운동? 정당한 이의 제기?",
+      "id": "ie1741c16",
+      "title": "‘이렇게’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "ai",
-        "현대판",
-        "제기",
-        "1위",
-        "러다이트",
-        "김재중",
-        "저격한",
-        "정당한"
+        "이렇게"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 83.68,
-      "peak_score": 74.21,
+      "score": 83.45,
+      "peak_score": 73.98,
       "appearances": 1,
       "sources": [
-        "인벤",
+        "디시인사이드",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 36,
-          "title": "AI 노래 1위 저격한 김재중…현대판 러다이트 운동? 정당한 이의 제기?",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758116",
-          "score": 66.21
-        },
-        {
           "source": "클리앙",
-          "rank": 43,
-          "title": "AI 노래 1위 저격한 김재중…현대판 러다이트 운동? 정당한 이의 제기?",
-          "url": "https://www.clien.net/service/board/park/19300515?od=T31&po=0&category=0&groupCd=",
-          "score": 64.99
-        }
-      ],
-      "first_seen": "2026-11-30T18:45:19.720832+09:00",
-      "last_seen": "2026-11-30T18:45:19.720832+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 13,
-      "change": "NEW"
-    },
-    {
-      "id": "i5231e902",
-      "title": "태권도 성인반 신청하는 이유",
-      "keywords": [
-        "태권도",
-        "성인반"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 83.28,
-      "peak_score": 73.81,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 38,
-          "title": "태권도 성인반 신청하는 이유",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758109",
-          "score": 65.81
+          "rank": 45,
+          "title": "' 야만의 시대 ' 는 어떻게 이렇게 바뀐걸까요?",
+          "url": "https://www.clien.net/service/board/park/19300539?od=T31&po=0&category=0&groupCd=",
+          "score": 64.98
         },
         {
-          "source": "더쿠",
-          "rank": 78,
-          "title": "”안녕하세요. 태권도 성인반 신청하고 싶어서 연락드렸습니다.“",
-          "url": "https://theqoo.net/hot/4422419330",
-          "score": 57.26
+          "source": "디시인사이드",
+          "rank": 57,
+          "title": "일본 경제는 왜 이렇게 망했을까?",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482585&_dcbest=1&page=1",
+          "score": 61.37
         }
       ],
-      "first_seen": "2026-11-30T18:45:19.720832+09:00",
-      "last_seen": "2026-11-30T18:45:19.720832+09:00",
+      "first_seen": "2026-10-06T07:11:34.783452+09:00",
+      "last_seen": "2026-11-30T19:14:27.114094+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
+      "rank": 18,
       "change": "NEW"
     },
     {
@@ -597,7 +742,7 @@
       "last_seen": "2026-11-30T03:44:57.722993+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 15,
+      "rank": 19,
       "change": -4
     },
     {
@@ -635,161 +780,8 @@
       "last_seen": "2026-11-30T09:53:22.552079+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
-      "change": -4
-    },
-    {
-      "id": "i1adf40a5",
-      "title": "‘지지율’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "지지율"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 82.05,
-      "peak_score": 72.58,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 50,
-          "title": "대통령 국정수행 지지율 36.3%. 3주만에 하락",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10205904",
-          "score": 63.58
-        },
-        {
-          "source": "인벤",
-          "rank": 67,
-          "title": "[속보] 민주당 지지율 와르르…국힘, 尹정부 이후 4년 반만에 민주 10%포인트 이상 앞질러",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2757855",
-          "score": 59.83
-        }
-      ],
-      "first_seen": "2026-11-30T09:53:22.552079+09:00",
-      "last_seen": "2026-11-30T09:53:22.552079+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 17,
-      "change": -4
-    },
-    {
-      "id": "i5b759866",
-      "title": "시그널 2 예고편",
-      "keywords": [
-        "시그널",
-        "예고편"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 80.03,
-      "peak_score": 70.56,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 55,
-          "title": "시그널 2 예고편",
-          "url": "https://www.clien.net/service/board/park/19300530?od=T31&po=0&category=0&groupCd=",
-          "score": 62.56
-        },
-        {
-          "source": "인벤",
-          "rank": 65,
-          "title": "시그널 2 예고편",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758127",
-          "score": 60.4
-        }
-      ],
-      "first_seen": "2026-11-30T18:45:19.720832+09:00",
-      "last_seen": "2026-11-30T18:45:19.720832+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 18,
-      "change": "NEW"
-    },
-    {
-      "id": "ife021da2",
-      "title": "‘난리난’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "난리난"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 78.46,
-      "peak_score": 67.99,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 63,
-          "title": "지금 외국에서 난리난 개 영상",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77562950?m=humor_only&t=now",
-          "score": 57.99
-        },
-        {
-          "source": "더쿠",
-          "rank": 72,
-          "title": "실시간 경성스캔들 엔딩 따라해서 뎡배 난리난(n) 100일의거짓말",
-          "url": "https://theqoo.net/hot/4421700209",
-          "score": 56.42
-        }
-      ],
-      "first_seen": "2026-09-29T11:40:38.000414+09:00",
-      "last_seen": "2026-11-30T03:44:57.722993+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 19,
-      "change": -5
-    },
-    {
-      "id": "i4df4554c",
-      "title": "‘거짓말’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "거짓말"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 76.73,
-      "peak_score": 67.26,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 62,
-          "title": "오늘자 마지막화 레전드로 끝난 <100일의 거짓말>",
-          "url": "https://theqoo.net/hot/4421689991",
-          "score": 58.26
-        },
-        {
-          "source": "루리웹",
-          "rank": 93,
-          "title": "거짓말.. 안에는 아무것도 없잖아요...manhwa",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77562937?m=humor_only&t=now",
-          "score": 49.64
-        }
-      ],
-      "first_seen": "2026-11-30T03:44:57.722993+09:00",
-      "last_seen": "2026-11-30T03:44:57.722993+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
-      "change": -5
+      "change": -4
     }
   ]
 }
