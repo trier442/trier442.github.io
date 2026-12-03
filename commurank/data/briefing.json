@@ -1,373 +1,293 @@
 {
   "version": 1,
-  "date": "2026-12-02",
-  "label": "2026년 12월 02일",
-  "collected_at": "2026-12-02T19:57:49.274271+09:00",
+  "date": "2026-12-03",
+  "label": "2026년 12월 03일",
+  "collected_at": "2026-12-03T20:59:27.178059+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘아이돌’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #중국. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘자율주행’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #이재명. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
-    "ok_sources": 5,
-    "cached_sources": 1,
+    "ok_sources": 6,
+    "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 11,
-    "keywords": 14,
-    "top100_views": 1050890,
-    "top100_comments": 11136
+    "daily_issues": 6,
+    "keywords": 17,
+    "top100_views": 888048,
+    "top100_comments": 8578
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "3개 커뮤니티에서 3개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i11fa4c33"
+      "title": "‘자율주행’ 관련 글이 여러 커뮤니티에서 화제",
+      "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
+      "issue_id": "iadfd6f34"
     },
     {
       "type": "post",
-      "title": "\"1080p 60fps면 충분해\"",
+      "title": "교수님의 자율주행 무차별 팩폭 ㄷㄷㄷㄷㄷ",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77579354?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77606714?m=humor"
     },
     {
       "type": "keyword",
-      "title": "#중국",
-      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
-      "keyword": "중국"
+      "title": "#이재명",
+      "text": "3개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
+      "keyword": "이재명"
     }
   ],
   "top_posts": [
     {
-      "title": "\"1080p 60fps면 충분해\"",
+      "title": "교수님의 자율주행 무차별 팩폭 ㄷㄷㄷㄷㄷ",
       "source": "루리웹",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77579354?m=humor",
-      "first_seen": "2026-12-01T20:42:37.497372+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "peak_score": 98.52,
-      "max_views": 28791,
-      "max_likes": 118,
-      "max_comments": 101,
-      "appearances": 4,
-      "score": 109.74,
-      "views": 28791,
-      "likes": 118,
-      "comments": 101,
-      "change": 0
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77606714?m=humor",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 97.27,
+      "max_views": 24792,
+      "max_likes": 132,
+      "max_comments": 130,
+      "appearances": 1,
+      "score": 106.66,
+      "views": 24792,
+      "likes": 132,
+      "comments": 130,
+      "change": "NEW"
     },
     {
-      "title": "그시절 폭력계 히로인 특징",
+      "title": "픽시브 팬박스 근황",
       "source": "루리웹",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77579049?m=humor",
-      "first_seen": "2026-12-01T20:42:37.497372+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "peak_score": 96.88,
-      "max_views": 22638,
-      "max_likes": 73,
-      "max_comments": 76,
-      "appearances": 4,
-      "score": 108.1,
-      "views": 22638,
-      "likes": 73,
-      "comments": 76,
-      "change": 0
-    },
-    {
-      "title": "KV) 디나미스 원 끝났네",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77580649?m=humor",
-      "first_seen": "2026-12-01T21:13:18.093306+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "peak_score": 94.66,
-      "max_views": 18823,
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77606223?m=humor",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 95.74,
+      "max_views": 26365,
       "max_likes": 158,
-      "max_comments": 102,
-      "appearances": 3,
-      "score": 105.43,
-      "views": 18823,
+      "max_comments": 91,
+      "appearances": 1,
+      "score": 105.13,
+      "views": 26365,
       "likes": 158,
-      "comments": 102,
-      "change": 0
-    },
-    {
-      "title": "황영조 : 동남아처럼 새벽 2시에 해라 ㄷㄷ.jpg",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=running&no=9173",
-      "first_seen": "2026-12-02T18:30:57.974351+09:00",
-      "last_seen": "2026-12-02T18:30:57.974351+09:00",
-      "peak_score": 82.86,
-      "max_views": 9606,
-      "max_likes": 51,
-      "max_comments": 36,
-      "appearances": 1,
-      "score": 92.13,
-      "views": 9606,
-      "likes": 51,
-      "comments": 36,
-      "change": 0
-    },
-    {
-      "title": "부천 인천 노쇼범 검거 완료 (실시간) + 추가 상황",
-      "source": "인벤",
-      "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758945",
-      "first_seen": "2026-12-02T18:30:57.974351+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "peak_score": 81.85,
-      "max_views": 4808,
-      "max_likes": 25,
-      "max_comments": 33,
-      "appearances": 2,
-      "score": 92.05,
-      "views": 4808,
-      "likes": 25,
-      "comments": 33,
-      "change": 0
-    },
-    {
-      "title": "(ㅇㅎ?) 12월에 오픈카 운전하는 누나",
-      "source": "인벤",
-      "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758955",
-      "first_seen": "2026-12-02T18:30:57.974351+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "peak_score": 80.0,
-      "max_views": 1931,
-      "max_likes": 2,
-      "max_comments": 5,
-      "appearances": 2,
-      "score": 90.2,
-      "views": 1931,
-      "likes": 2,
-      "comments": 5,
-      "change": 0
-    },
-    {
-      "title": "ㅇㅎ)스포츠올타임 역대 goat는 누구?",
-      "source": "인벤",
-      "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758941",
-      "first_seen": "2026-12-02T18:30:57.974351+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "peak_score": 77.94,
-      "max_views": 5854,
-      "max_likes": 1,
-      "max_comments": 40,
-      "appearances": 2,
-      "score": 88.14,
-      "views": 5854,
-      "likes": 1,
-      "comments": 40,
-      "change": 0
-    },
-    {
-      "title": "속보) 경기 초등학교 절반 이상, 2년간 북한 수업 김일성 생일이언제인지",
-      "source": "디시인사이드",
-      "category": "스포츠",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482972&_dcbest=1&page=1",
-      "first_seen": "2026-12-02T19:57:49.274271+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "peak_score": 78.13,
-      "max_views": 8357,
-      "max_likes": 216,
-      "max_comments": 276,
-      "appearances": 1,
-      "score": 87.52,
-      "views": 8357,
-      "likes": 216,
-      "comments": 276,
+      "comments": 91,
       "change": "NEW"
     },
     {
-      "title": "송도 최고급 아파트의 품격",
-      "source": "인벤",
+      "title": "LG, 60년 TV 역사의 종료",
+      "source": "루리웹",
       "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758966",
-      "first_seen": "2026-12-02T19:57:49.274271+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "peak_score": 77.34,
-      "max_views": 3018,
-      "max_likes": 10,
-      "max_comments": 20,
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77605889?m=humor",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 95.5,
+      "max_views": 41201,
+      "max_likes": 195,
+      "max_comments": 172,
       "appearances": 1,
-      "score": 86.73,
-      "views": 3018,
-      "likes": 10,
-      "comments": 20,
+      "score": 104.89,
+      "views": 41201,
+      "likes": 195,
+      "comments": 172,
       "change": "NEW"
     },
     {
-      "title": "싱글벙글 AI노래가 1위한게 납득되는 이유.jpg",
+      "title": "솔직히 우리퉁 영결 인정해야되는 이유",
       "source": "디시인사이드",
       "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482959&_dcbest=1&page=1",
-      "first_seen": "2026-12-02T19:57:49.274271+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "peak_score": 75.39,
-      "max_views": 22074,
-      "max_likes": 209,
-      "max_comments": 267,
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483253&_dcbest=1&page=1",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 84.03,
+      "max_views": 9329,
+      "max_likes": 368,
+      "max_comments": 127,
       "appearances": 1,
-      "score": 84.78,
-      "views": 22074,
-      "likes": 209,
-      "comments": 267,
+      "score": 93.42,
+      "views": 9329,
+      "likes": 368,
+      "comments": 127,
+      "change": "NEW"
+    },
+    {
+      "title": "회사로 사람 아닌 게 전화를 걸어왔습니다",
+      "source": "더쿠",
+      "category": "생활",
+      "url": "https://theqoo.net/hot/4425738254",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 80.53,
+      "max_views": 63740,
+      "max_likes": 0,
+      "max_comments": 578,
+      "appearances": 1,
+      "score": 89.92,
+      "views": 63740,
+      "likes": 0,
+      "comments": 578,
+      "change": "NEW"
+    },
+    {
+      "title": "유시민이 약 한번 뿌렸더니.",
+      "source": "인벤",
+      "category": "이슈",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2759410",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 79.14,
+      "max_views": 1396,
+      "max_likes": 7,
+      "max_comments": 12,
+      "appearances": 1,
+      "score": 88.53,
+      "views": 1396,
+      "likes": 7,
+      "comments": 12,
+      "change": "NEW"
+    },
+    {
+      "title": "부산 태권도 성인반 근황",
+      "source": "더쿠",
+      "category": "이슈",
+      "url": "https://theqoo.net/hot/4425839392",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 78.84,
+      "max_views": 46161,
+      "max_likes": 0,
+      "max_comments": 516,
+      "appearances": 1,
+      "score": 88.23,
+      "views": 46161,
+      "likes": 0,
+      "comments": 516,
+      "change": "NEW"
+    },
+    {
+      "title": "싱글벙글 중국 이미지가 점점 좆박기 시작한 과정",
+      "source": "디시인사이드",
+      "category": "이슈",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483227&_dcbest=1&page=1",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 78.66,
+      "max_views": 18477,
+      "max_likes": 183,
+      "max_comments": 498,
+      "appearances": 1,
+      "score": 88.05,
+      "views": 18477,
+      "likes": 183,
+      "comments": 498,
+      "change": "NEW"
+    },
+    {
+      "title": "이재명과 윤석열의 공통점을 찾은거 같습니다",
+      "source": "클리앙",
+      "category": "이슈",
+      "url": "https://www.clien.net/service/board/park/19302089?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 78.6,
+      "max_views": 951,
+      "max_likes": 7,
+      "max_comments": 26,
+      "appearances": 1,
+      "score": 87.99,
+      "views": 951,
+      "likes": 7,
+      "comments": 26,
+      "change": "NEW"
+    },
+    {
+      "title": "구자욱이 이적한게 왜 이렇게 난리 날 일인지 3줄요약해줄사람",
+      "source": "더쿠",
+      "category": "이슈",
+      "url": "https://theqoo.net/hot/4425623541",
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "peak_score": 78.05,
+      "max_views": 80742,
+      "max_likes": 0,
+      "max_comments": 644,
+      "appearances": 1,
+      "score": 87.44,
+      "views": 80742,
+      "likes": 0,
+      "comments": 644,
       "change": "NEW"
     }
   ],
   "rising": [
     {
-      "source": "디시인사이드",
-      "title": "와들와들 실체를 알아버린 한국인들",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482954&_dcbest=1&page=1",
+      "source": "루리웹",
+      "title": "교수님의 자율주행 무차별 팩폭 ㄷㄷㄷㄷㄷ",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77606714?m=humor",
       "category": "이슈",
-      "views": 18899,
-      "likes": 224,
-      "comments": 355,
-      "score": 74.52,
-      "change": 5,
-      "current_rank": 9,
-      "new_entry": false,
-      "delta_views": 10851,
-      "delta_likes": 141,
-      "delta_comments": 237,
-      "rank_gain": 5,
-      "rising_score": 96.79,
+      "views": 24792,
+      "likes": 132,
+      "comments": 130,
+      "score": 97.27,
+      "change": "NEW",
+      "current_rank": 1,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 82.85,
       "rising_rank": 1,
-      "window_minutes": 87
+      "window_minutes": 1502
     },
     {
       "source": "루리웹",
-      "title": "테슬라가 절대 망하면 안 되는 이유",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77584702?m=humor_only&t=now",
+      "title": "픽시브 팬박스 근황",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77606223?m=humor",
       "category": "이슈",
-      "views": 2884,
-      "likes": 32,
-      "comments": 19,
-      "score": 57.4,
-      "change": 8,
-      "current_rank": 62,
-      "new_entry": false,
+      "views": 26365,
+      "likes": 158,
+      "comments": 91,
+      "score": 95.74,
+      "change": "NEW",
+      "current_rank": 2,
+      "new_entry": true,
       "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
-      "rank_gain": 8,
-      "rising_score": 93.75,
+      "rank_gain": 0,
+      "rising_score": 82.21,
       "rising_rank": 2,
-      "window_minutes": 87
+      "window_minutes": 1502
     },
     {
-      "source": "디시인사이드",
-      "title": "버닝썬 취재한 다큐 감독이 한말인데 진짜 무서움 시발",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482948&_dcbest=1&page=1",
-      "category": "스포츠",
-      "views": 10156,
-      "likes": 201,
-      "comments": 232,
-      "score": 62.34,
-      "change": 0,
-      "current_rank": 36,
-      "new_entry": false,
-      "delta_views": 6228,
-      "delta_likes": 71,
-      "delta_comments": 133,
+      "source": "루리웹",
+      "title": "LG, 60년 TV 역사의 종료",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77605889?m=humor",
+      "category": "이슈",
+      "views": 41201,
+      "likes": 195,
+      "comments": 172,
+      "score": 95.5,
+      "change": "NEW",
+      "current_rank": 3,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 85.71,
+      "rising_score": 82.11,
       "rising_rank": 3,
-      "window_minutes": 87
-    },
-    {
-      "source": "더쿠",
-      "title": "중국 악개들이 조직적으로 담그려는 중인 아이돌.jpg",
-      "url": "https://theqoo.net/hot/4424555831",
-      "category": "연예",
-      "views": 51570,
-      "likes": 0,
-      "comments": 335,
-      "score": 74.53,
-      "change": 53,
-      "current_rank": 8,
-      "new_entry": false,
-      "delta_views": 42778,
-      "delta_likes": 0,
-      "delta_comments": 262,
-      "rank_gain": 53,
-      "rising_score": 84.86,
-      "rising_rank": 4,
-      "window_minutes": 87
+      "window_minutes": 1502
     },
     {
       "source": "디시인사이드",
-      "title": "논술 뚫은 수험생 충격적 근황...",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482953&_dcbest=1&page=1",
+      "title": "솔직히 우리퉁 영결 인정해야되는 이유",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483253&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 9744,
-      "likes": 94,
-      "comments": 107,
-      "score": 56.68,
-      "change": 0,
-      "current_rank": 70,
-      "new_entry": false,
-      "delta_views": 7013,
-      "delta_likes": 41,
-      "delta_comments": 37,
-      "rank_gain": 0,
-      "rising_score": 80.95,
-      "rising_rank": 5,
-      "window_minutes": 87
-    },
-    {
-      "source": "루리웹",
-      "title": "네이버 로그인할 때 빡치는 경우.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77584708?m=humor_only&t=now",
-      "category": "이슈",
-      "views": 2605,
-      "likes": 36,
-      "comments": 10,
-      "score": 57.84,
-      "change": 6,
-      "current_rank": 61,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 6,
-      "rising_score": 75.0,
-      "rising_rank": 6,
-      "window_minutes": 87
-    },
-    {
-      "source": "루리웹",
-      "title": "주식)비사ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ앙",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77584675?m=humor_only&t=now",
-      "category": "이슈",
-      "views": 168,
-      "likes": 6,
-      "comments": 8,
-      "score": 56.75,
-      "change": 6,
-      "current_rank": 69,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 6,
-      "rising_score": 75.0,
-      "rising_rank": 7,
-      "window_minutes": 87
-    },
-    {
-      "source": "디시인사이드",
-      "title": "속보) 경기 초등학교 절반 이상, 2년간 북한 수업 김일성 생일이언제인지",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482972&_dcbest=1&page=1",
-      "category": "스포츠",
-      "views": 8357,
-      "likes": 216,
-      "comments": 276,
-      "score": 78.13,
+      "views": 9329,
+      "likes": 368,
+      "comments": 127,
+      "score": 84.03,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -375,19 +295,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.81,
-      "rising_rank": 8,
-      "window_minutes": 87
+      "rising_score": 77.29,
+      "rising_rank": 4,
+      "window_minutes": 1502
     },
     {
-      "source": "인벤",
-      "title": "송도 최고급 아파트의 품격",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758966",
-      "category": "이슈",
-      "views": 3018,
-      "likes": 10,
-      "comments": 20,
-      "score": 77.34,
+      "source": "더쿠",
+      "title": "회사로 사람 아닌 게 전화를 걸어왔습니다",
+      "url": "https://theqoo.net/hot/4425738254",
+      "category": "생활",
+      "views": 63740,
+      "likes": 0,
+      "comments": 578,
+      "score": 80.53,
       "change": "NEW",
       "current_rank": 5,
       "new_entry": true,
@@ -395,19 +315,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.48,
-      "rising_rank": 9,
-      "window_minutes": 87
+      "rising_score": 75.82,
+      "rising_rank": 5,
+      "window_minutes": 1502
     },
     {
-      "source": "디시인사이드",
-      "title": "싱글벙글 AI노래가 1위한게 납득되는 이유.jpg",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482959&_dcbest=1&page=1",
+      "source": "인벤",
+      "title": "유시민이 약 한번 뿌렸더니.",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2759410",
       "category": "이슈",
-      "views": 22074,
-      "likes": 209,
-      "comments": 267,
-      "score": 75.39,
+      "views": 1396,
+      "likes": 7,
+      "comments": 12,
+      "score": 79.14,
       "change": "NEW",
       "current_rank": 6,
       "new_entry": true,
@@ -415,814 +335,699 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 73.66,
+      "rising_score": 75.24,
+      "rising_rank": 6,
+      "window_minutes": 1502
+    },
+    {
+      "source": "더쿠",
+      "title": "부산 태권도 성인반 근황",
+      "url": "https://theqoo.net/hot/4425839392",
+      "category": "이슈",
+      "views": 46161,
+      "likes": 0,
+      "comments": 516,
+      "score": 78.84,
+      "change": "NEW",
+      "current_rank": 7,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.11,
+      "rising_rank": 7,
+      "window_minutes": 1502
+    },
+    {
+      "source": "디시인사이드",
+      "title": "싱글벙글 중국 이미지가 점점 좆박기 시작한 과정",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483227&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 18477,
+      "likes": 183,
+      "comments": 498,
+      "score": 78.66,
+      "change": "NEW",
+      "current_rank": 8,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.04,
+      "rising_rank": 8,
+      "window_minutes": 1502
+    },
+    {
+      "source": "클리앙",
+      "title": "이재명과 윤석열의 공통점을 찾은거 같습니다",
+      "url": "https://www.clien.net/service/board/park/19302089?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 951,
+      "likes": 7,
+      "comments": 26,
+      "score": 78.6,
+      "change": "NEW",
+      "current_rank": 9,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.01,
+      "rising_rank": 9,
+      "window_minutes": 1502
+    },
+    {
+      "source": "더쿠",
+      "title": "구자욱이 이적한게 왜 이렇게 난리 날 일인지 3줄요약해줄사람",
+      "url": "https://theqoo.net/hot/4425623541",
+      "category": "이슈",
+      "views": 80742,
+      "likes": 0,
+      "comments": 644,
+      "score": 78.05,
+      "change": "NEW",
+      "current_rank": 10,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 74.78,
       "rising_rank": 10,
-      "window_minutes": 87
+      "window_minutes": 1502
     }
   ],
   "issues": [
     {
-      "id": "i11fa4c33",
-      "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "iadfd6f34",
+      "title": "‘자율주행’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "아이돌"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 108.02,
-      "peak_score": 91.53,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 8,
-          "title": "중국 악개들이 조직적으로 담그려는 중인 아이돌.jpg",
-          "url": "https://theqoo.net/hot/4424555831",
-          "score": 74.53
-        },
-        {
-          "source": "인벤",
-          "rank": 24,
-          "title": "아이돌 천룡인 경호 VS 도가 지나친 사생팬",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758973",
-          "score": 66.47
-        },
-        {
-          "source": "루리웹",
-          "rank": 96,
-          "title": "억울해 죽을만한 아이돌 병역 면제 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77584664?m=humor_only&t=now",
-          "score": 52.41
-        }
-      ],
-      "first_seen": "2026-11-21T03:46:35.486063+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 3,
-      "rank": 1,
-      "change": 6
-    },
-    {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명"
+        "자율주행"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 93.51,
-      "peak_score": 82.02,
-      "appearances": 2,
+      "score": 115.74,
+      "peak_score": 106.27,
+      "appearances": 1,
       "sources": [
-        "디시인사이드",
+        "루리웹",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 1,
+          "title": "교수님의 자율주행 무차별 팩폭 ㄷㄷㄷㄷㄷ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77606714?m=humor",
+          "score": 97.27
+        },
+        {
+          "source": "클리앙",
+          "rank": 71,
+          "title": "정의선 '자율주행 늦었다…2년 후 테슬라·중국차 따라잡을 것'",
+          "url": "https://www.clien.net/service/board/park/19302071?od=T31&po=0&category=0&groupCd=",
+          "score": 58.69
+        }
+      ],
+      "first_seen": "2026-11-22T06:05:11.286872+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "ie9cfd2f7",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명",
+        "기념사"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 103.98,
+      "peak_score": 89.51,
+      "appearances": 1,
+      "sources": [
         "뽐뿌",
+        "인벤",
         "클리앙"
       ],
       "posts": [
         {
           "source": "뽐뿌",
-          "rank": 12,
-          "title": "유작가는 이재명 대표가 가장 힘들때 홀로 쉴드 쳐준 유일한 스피커 였습니다.",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208510",
-          "score": 73.02
+          "rank": 19,
+          "title": "이재명 대통령 X 떳네요.jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10210166",
+          "score": 72.51
         },
         {
-          "source": "디시인사이드",
-          "rank": 98,
-          "title": "이재명 트위터 댓글 근황 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482924&_dcbest=1&page=1",
-          "score": 51.91
+          "source": "인벤",
+          "rank": 54,
+          "title": "12.3 국민주권의 날 기념식 이재명 대통령 기념사 전문",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759406",
+          "score": 61.63
+        },
+        {
+          "source": "클리앙",
+          "rank": 76,
+          "title": "이재명 대통령,국민 주권의 날 기념사",
+          "url": "https://www.clien.net/service/board/park/19302078?od=T31&po=0&category=0&groupCd=",
+          "score": 56.95
         }
       ],
-      "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
+      "first_seen": "2026-12-03T20:59:27.178059+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
       "rank": 2,
-      "change": 0
+      "change": "NEW"
     },
     {
-      "id": "i5781c296",
-      "title": "‘네이버’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ie1741c16",
+      "title": "‘이렇게’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "네이버"
+        "이렇게"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 92.69,
-      "peak_score": 83.22,
+      "score": 96.52,
+      "peak_score": 87.05,
       "appearances": 1,
       "sources": [
-        "루리웹",
-        "뽐뿌"
+        "더쿠",
+        "디시인사이드"
       ],
       "posts": [
         {
-          "source": "뽐뿌",
+          "source": "더쿠",
           "rank": 10,
-          "title": "[네이버] 국내산 냉장 육회 육사시미 반반세트 300g (8,900원/3,500원)",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753492",
-          "score": 74.22
+          "title": "구자욱이 이적한게 왜 이렇게 난리 날 일인지 3줄요약해줄사람",
+          "url": "https://theqoo.net/hot/4425623541",
+          "score": 78.05
         },
         {
-          "source": "루리웹",
-          "rank": 61,
-          "title": "네이버 로그인할 때 빡치는 경우.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77584708?m=humor_only&t=now",
-          "score": 57.84
+          "source": "디시인사이드",
+          "rank": 67,
+          "title": "억까하는게 아니고 이렇게 사는게 인생이라면 안태어나는게 맞는듯",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483216&_dcbest=1&page=1",
+          "score": 59.35
         }
       ],
-      "first_seen": "2026-09-27T20:23:34.525151+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
+      "first_seen": "2026-10-06T07:11:34.783452+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
       "change": "NEW"
     },
     {
-      "id": "i8271934a",
-      "title": "인스타에 올라온 유준상 자필 사과문 남경주 탄원 철회",
-      "keywords": [
-        "철회",
-        "유준상",
-        "남경주",
-        "자필",
-        "탄원",
-        "사과문"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 92.68,
-      "peak_score": 82.21,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 8,
-          "title": "인스타에 올라온 유준상 자필 사과문 남경주 탄원 철회",
-          "url": "https://theqoo.net/hot/4424511834",
-          "score": 73.21
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 49,
-          "title": "유준상, ‘제자 성폭행’ 남경주 선처 탄원 공식 철회 “사건 실체 모른 채 경솔했다” 자필 사과문",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482955&_dcbest=1&page=1",
-          "score": 60.41
-        }
-      ],
-      "first_seen": "2026-12-02T18:30:57.974351+09:00",
-      "last_seen": "2026-12-02T18:30:57.974351+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 4,
-      "change": -3
-    },
-    {
       "id": "ib92d7d28",
-      "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
+      "title": "검스 카리나",
       "keywords": [
+        "검스",
         "카리나"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 90.23,
-      "peak_score": 77.74,
-      "appearances": 2,
+      "post_count": 2,
+      "score": 90.81,
+      "peak_score": 81.34,
+      "appearances": 1,
       "sources": [
-        "디시인사이드",
+        "뽐뿌",
         "인벤"
       ],
       "posts": [
         {
           "source": "인벤",
-          "rank": 52,
-          "title": "(ㅇㅎ?) 카리나 따라 한 수련수련",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758961",
-          "score": 59.63
+          "rank": 16,
+          "title": "검스 카리나",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759411",
+          "score": 73.34
         },
         {
-          "source": "디시인사이드",
-          "rank": 74,
-          "title": "싱글벙글 카리나 산타영상 보면 드는 생각",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482917&_dcbest=1&page=1",
-          "score": 56.11
+          "source": "뽐뿌",
+          "rank": 82,
+          "title": "카리나, 오늘 행사장 검스 사진",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10210257",
+          "score": 54.85
         }
       ],
       "first_seen": "2026-11-15T01:38:34.059465+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": -2
+      "rank": 4,
+      "change": 1
     },
     {
-      "id": "ie8226b0b",
-      "title": "‘워렌버핏’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i11fa4c33",
+      "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "워렌버핏"
+        "아이돌"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 83.08,
-      "peak_score": 73.61,
+      "score": 82.47,
+      "peak_score": 73.0,
       "appearances": 1,
       "sources": [
-        "뽐뿌",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "posts": [
         {
-          "source": "뽐뿌",
-          "rank": 31,
-          "title": "워렌버핏 젊은시절 패션 수준",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208914",
-          "score": 64.61
+          "source": "더쿠",
+          "rank": 42,
+          "title": "쓱자욱 소식을 접한 삼성팬 아이돌",
+          "url": "https://theqoo.net/hot/4425898886",
+          "score": 64.0
         },
         {
-          "source": "클리앙",
-          "rank": 65,
-          "title": "워렌버핏 별세 (향년96세)",
-          "url": "https://www.clien.net/service/board/park/19301563?od=T31&po=0&category=0&groupCd=",
-          "score": 56.99
+          "source": "인벤",
+          "rank": 50,
+          "title": "올해의 ㅇㅎ 3인방 아이돌?",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759401",
+          "score": 61.86
         }
       ],
-      "first_seen": "2026-12-02T19:57:49.274271+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
+      "first_seen": "2026-11-21T03:46:35.486063+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": -4
+    },
+    {
+      "id": "ifbd41891",
+      "title": "세무냥이 구속영장 기각.jpg",
+      "keywords": [
+        "구속영장",
+        "기각"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 79.31,
+      "peak_score": 69.84,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 51,
+          "title": "세무냥이 구속영장 기각.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77610150?m=humor_only&t=now",
+          "score": 61.84
+        },
+        {
+          "source": "인벤",
+          "rank": 53,
+          "title": "[속보]'AI 커닝' 세무사 수석 합격자 구속영장 기각",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759413",
+          "score": 61.74
+        }
+      ],
+      "first_seen": "2026-12-01T20:42:37.497372+09:00",
+      "last_seen": "2026-12-03T20:59:27.178059+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 6,
       "change": "NEW"
-    },
-    {
-      "id": "i15c5b9e4",
-      "title": "‘루이비통’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "루이비통"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 80.7,
-      "peak_score": 71.23,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 38,
-          "title": "60만원짜리 루이비통 여권지갑을 사는 이유",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758936",
-          "score": 62.23
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 80,
-          "title": "싱글벙글 루이비통 여권지갑 사면 받는 서비스",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482945&_dcbest=1&page=1",
-          "score": 55.52
-        }
-      ],
-      "first_seen": "2026-12-02T18:30:57.974351+09:00",
-      "last_seen": "2026-12-02T18:30:57.974351+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 7,
-      "change": -3
-    },
-    {
-      "id": "i36ddd5fd",
-      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "민주당"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 79.88,
-      "peak_score": 70.41,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 44,
-          "title": "민주당 ‘조희대 탄핵’ 당론 채택 뒤···이 대통령·민주당 지지율 ‘최저치’",
-          "url": "https://www.clien.net/service/board/park/19301556?od=T31&po=0&category=0&groupCd=",
-          "score": 61.41
-        },
-        {
-          "source": "인벤",
-          "rank": 71,
-          "title": "뉴일베 기준 민주당 미자격자 명단",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758962",
-          "score": 56.48
-        }
-      ],
-      "first_seen": "2026-09-30T08:46:44.153676+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 8,
-      "change": "NEW"
-    },
-    {
-      "id": "i4c37e845",
-      "title": "올해 MBC 연기대상 후보자들",
-      "keywords": [
-        "올해",
-        "연기대상",
-        "mbc",
-        "후보자들"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 79.33,
-      "peak_score": 69.86,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 39,
-          "title": "올해 MBC 연기대상 후보자들",
-          "url": "https://www.clien.net/service/board/park/19301566?od=T31&po=0&category=0&groupCd=",
-          "score": 61.86
-        },
-        {
-          "source": "인벤",
-          "rank": 49,
-          "title": "올해 MBC 연기대상 후보자들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758980",
-          "score": 60.4
-        }
-      ],
-      "first_seen": "2026-12-02T19:57:49.274271+09:00",
-      "last_seen": "2026-12-02T19:57:49.274271+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 9,
-      "change": "NEW"
-    },
-    {
-      "id": "i2d3c9cf7",
-      "title": "‘성폭행’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "성폭행"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 78.88,
-      "peak_score": 69.41,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 49,
-          "title": "유준상, ‘제자 성폭행’ 남경주 선처 탄원 공식 철회 “사건 실체 모른 채 경솔했다” 자필 사과문",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482955&_dcbest=1&page=1",
-          "score": 60.41
-        },
-        {
-          "source": "더쿠",
-          "rank": 50,
-          "title": "유준상, ‘제자 성폭행 혐의’ 남경주 탄원서 제출 철회 “사과, 말로만 끝내지 않을 것”",
-          "url": "https://theqoo.net/hot/4424515925",
-          "score": 60.37
-        }
-      ],
-      "first_seen": "2026-12-02T18:30:57.974351+09:00",
-      "last_seen": "2026-12-02T18:30:57.974351+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 10,
-      "change": -5
     }
   ],
   "realtime_issues": [
     {
+      "id": "ie9cfd2f7",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명",
+        "기념사"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 89.51,
+      "peak_score": 89.51,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 19,
+          "title": "이재명 대통령 X 떳네요.jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10210166",
+          "score": 72.51
+        },
+        {
+          "source": "인벤",
+          "rank": 54,
+          "title": "12.3 국민주권의 날 기념식 이재명 대통령 기념사 전문",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759406",
+          "score": 61.63
+        },
+        {
+          "source": "클리앙",
+          "rank": 76,
+          "title": "이재명 대통령,국민 주권의 날 기념사",
+          "url": "https://www.clien.net/service/board/park/19302078?od=T31&po=0&category=0&groupCd=",
+          "score": 56.95
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "iadfd6f34",
+      "title": "‘자율주행’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "자율주행"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 106.27,
+      "peak_score": 106.27,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 1,
+          "title": "교수님의 자율주행 무차별 팩폭 ㄷㄷㄷㄷㄷ",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77606714?m=humor",
+          "score": 97.27
+        },
+        {
+          "source": "클리앙",
+          "rank": 71,
+          "title": "정의선 '자율주행 늦었다…2년 후 테슬라·중국차 따라잡을 것'",
+          "url": "https://www.clien.net/service/board/park/19302071?od=T31&po=0&category=0&groupCd=",
+          "score": 58.69
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "ie1741c16",
+      "title": "‘이렇게’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이렇게"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 87.05,
+      "peak_score": 87.05,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 10,
+          "title": "구자욱이 이적한게 왜 이렇게 난리 날 일인지 3줄요약해줄사람",
+          "url": "https://theqoo.net/hot/4425623541",
+          "score": 78.05
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 67,
+          "title": "억까하는게 아니고 이렇게 사는게 인생이라면 안태어나는게 맞는듯",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483216&_dcbest=1&page=1",
+          "score": 59.35
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "ib92d7d28",
+      "title": "검스 카리나",
+      "keywords": [
+        "검스",
+        "카리나"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 81.34,
+      "peak_score": 81.34,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 16,
+          "title": "검스 카리나",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759411",
+          "score": 73.34
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 82,
+          "title": "카리나, 오늘 행사장 검스 사진",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10210257",
+          "score": 54.85
+        }
+      ],
+      "rank": 4,
+      "change": 3
+    },
+    {
       "id": "i11fa4c33",
       "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
         "아이돌"
       ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 91.53,
-      "peak_score": 91.53,
+      "source_count": 2,
+      "post_count": 2,
+      "score": 73.0,
+      "peak_score": 73.0,
       "appearances": 1,
       "sources": [
         "더쿠",
-        "루리웹",
         "인벤"
       ],
       "posts": [
         {
           "source": "더쿠",
-          "rank": 8,
-          "title": "중국 악개들이 조직적으로 담그려는 중인 아이돌.jpg",
-          "url": "https://theqoo.net/hot/4424555831",
-          "score": 74.53
+          "rank": 42,
+          "title": "쓱자욱 소식을 접한 삼성팬 아이돌",
+          "url": "https://theqoo.net/hot/4425898886",
+          "score": 64.0
         },
         {
           "source": "인벤",
-          "rank": 24,
-          "title": "아이돌 천룡인 경호 VS 도가 지나친 사생팬",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758973",
-          "score": 66.47
-        },
-        {
-          "source": "루리웹",
-          "rank": 96,
-          "title": "억울해 죽을만한 아이돌 병역 면제 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77584664?m=humor_only&t=now",
-          "score": 52.41
-        }
-      ],
-      "rank": 1,
-      "change": 6
-    },
-    {
-      "id": "i5781c296",
-      "title": "‘네이버’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "네이버"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 83.22,
-      "peak_score": 83.22,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 10,
-          "title": "[네이버] 국내산 냉장 육회 육사시미 반반세트 300g (8,900원/3,500원)",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753492",
-          "score": 74.22
-        },
-        {
-          "source": "루리웹",
-          "rank": 61,
-          "title": "네이버 로그인할 때 빡치는 경우.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77584708?m=humor_only&t=now",
-          "score": 57.84
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 82.02,
-      "peak_score": 82.02,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 12,
-          "title": "유작가는 이재명 대표가 가장 힘들때 홀로 쉴드 쳐준 유일한 스피커 였습니다.",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208510",
-          "score": 73.02
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 98,
-          "title": "이재명 트위터 댓글 근황 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482924&_dcbest=1&page=1",
-          "score": 51.91
-        }
-      ],
-      "rank": 3,
-      "change": 0
-    },
-    {
-      "id": "ie8226b0b",
-      "title": "‘워렌버핏’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "워렌버핏"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 73.61,
-      "peak_score": 73.61,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 31,
-          "title": "워렌버핏 젊은시절 패션 수준",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10208914",
-          "score": 64.61
-        },
-        {
-          "source": "클리앙",
-          "rank": 65,
-          "title": "워렌버핏 별세 (향년96세)",
-          "url": "https://www.clien.net/service/board/park/19301563?od=T31&po=0&category=0&groupCd=",
-          "score": 56.99
-        }
-      ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i36ddd5fd",
-      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "민주당"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 70.41,
-      "peak_score": 70.41,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 44,
-          "title": "민주당 ‘조희대 탄핵’ 당론 채택 뒤···이 대통령·민주당 지지율 ‘최저치’",
-          "url": "https://www.clien.net/service/board/park/19301556?od=T31&po=0&category=0&groupCd=",
-          "score": 61.41
-        },
-        {
-          "source": "인벤",
-          "rank": 71,
-          "title": "뉴일베 기준 민주당 미자격자 명단",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758962",
-          "score": 56.48
+          "rank": 50,
+          "title": "올해의 ㅇㅎ 3인방 아이돌?",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759401",
+          "score": 61.86
         }
       ],
       "rank": 5,
-      "change": "NEW"
+      "change": -4
     },
     {
-      "id": "i4c37e845",
-      "title": "올해 MBC 연기대상 후보자들",
+      "id": "ifbd41891",
+      "title": "세무냥이 구속영장 기각.jpg",
       "keywords": [
-        "올해",
-        "연기대상",
-        "mbc",
-        "후보자들"
+        "구속영장",
+        "기각"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 69.86,
-      "peak_score": 69.86,
+      "score": 69.84,
+      "peak_score": 69.84,
       "appearances": 1,
       "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 39,
-          "title": "올해 MBC 연기대상 후보자들",
-          "url": "https://www.clien.net/service/board/park/19301566?od=T31&po=0&category=0&groupCd=",
-          "score": 61.86
-        },
-        {
-          "source": "인벤",
-          "rank": 49,
-          "title": "올해 MBC 연기대상 후보자들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758980",
-          "score": 60.4
-        }
-      ],
-      "rank": 6,
-      "change": "NEW"
-    },
-    {
-      "id": "ib92d7d28",
-      "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "카리나"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 68.63,
-      "peak_score": 68.63,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
+        "루리웹",
         "인벤"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 52,
-          "title": "(ㅇㅎ?) 카리나 따라 한 수련수련",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2758961",
-          "score": 59.63
+          "source": "루리웹",
+          "rank": 51,
+          "title": "세무냥이 구속영장 기각.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77610150?m=humor_only&t=now",
+          "score": 61.84
         },
         {
-          "source": "디시인사이드",
-          "rank": 74,
-          "title": "싱글벙글 카리나 산타영상 보면 드는 생각",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482917&_dcbest=1&page=1",
-          "score": 56.11
+          "source": "인벤",
+          "rank": 53,
+          "title": "[속보]'AI 커닝' 세무사 수석 합격자 구속영장 기각",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759413",
+          "score": 61.74
         }
       ],
-      "rank": 7,
-      "change": -5
+      "rank": 6,
+      "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "중국",
-      "score": 131.48,
+      "keyword": "이재명",
+      "score": 131.49,
+      "post_count": 4,
+      "source_count": 3,
+      "best_rank": 9,
+      "sources": [
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 1,
+      "change": 5
+    },
+    {
+      "keyword": "카리나",
+      "score": 124.82,
       "post_count": 3,
       "source_count": 3,
-      "best_rank": 8,
+      "best_rank": 11,
       "sources": [
-        "더쿠",
+        "디시인사이드",
         "뽐뿌",
         "인벤"
       ],
       "aliases": [],
-      "rank": 1,
-      "change": 15
+      "rank": 2,
+      "change": 10
     },
     {
-      "keyword": "아이돌",
-      "score": 123.25,
+      "keyword": "일본",
+      "score": 112.23,
       "post_count": 3,
       "source_count": 3,
-      "best_rank": 8,
+      "best_rank": 20,
       "sources": [
-        "더쿠",
-        "루리웹",
+        "디시인사이드",
+        "뽐뿌",
         "인벤"
       ],
       "aliases": [],
-      "rank": 2,
-      "change": 16
-    },
-    {
-      "keyword": "특징",
-      "score": 107.95,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 3,
-      "sources": [
-        "더쿠",
-        "루리웹"
-      ],
-      "aliases": [],
       "rank": 3,
-      "change": -1
+      "change": "NEW"
     },
     {
-      "keyword": "네이버",
-      "score": 95.71,
-      "post_count": 2,
+      "keyword": "유시민",
+      "score": 110.26,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 6,
       "sources": [
-        "루리웹",
-        "뽐뿌"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "인스타",
-      "score": 92.27,
-      "post_count": 2,
+      "keyword": "자율주행",
+      "score": 109.5,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 20,
+      "best_rank": 1,
       "sources": [
-        "더쿠",
-        "인벤"
+        "루리웹",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "이재명",
-      "score": 89.33,
+      "keyword": "구자욱",
+      "score": 104.37,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 12,
+      "best_rank": 10,
       "sources": [
-        "디시인사이드",
-        "뽐뿌"
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 6,
-      "change": -3
+      "change": "NEW"
     },
     {
-      "keyword": "되는",
-      "score": 89.08,
+      "keyword": "이렇게",
+      "score": 95.74,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 25,
+      "best_rank": 10,
       "sources": [
         "더쿠",
-        "루리웹"
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "연기대상",
-      "score": 88.8,
+      "keyword": "아닌",
+      "score": 95.37,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 39,
+      "best_rank": 5,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "루리웹"
       ],
-      "aliases": [
-        "mbc",
-        "올해",
-        "후보자들"
-      ],
+      "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "워렌버핏",
-      "score": 87.74,
+      "keyword": "중국",
+      "score": 93.87,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 31,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 9,
-      "change": "NEW"
-    },
-    {
-      "keyword": "수준",
-      "score": 86.41,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 31,
+      "best_rank": 8,
       "sources": [
         "디시인사이드",
         "뽐뿌"
       ],
       "aliases": [],
-      "rank": 10,
-      "change": 2
+      "rank": 9,
+      "change": -8
     },
     {
-      "keyword": "민주당",
-      "score": 84.94,
+      "keyword": "올해",
+      "score": 93.66,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 44,
+      "best_rank": 18,
+      "sources": [
+        "루리웹",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 10,
+      "change": "NEW"
+    },
+    {
+      "keyword": "기념사",
+      "score": 92.15,
+      "post_count": 3,
+      "source_count": 2,
+      "best_rank": 46,
       "sources": [
         "인벤",
         "클리앙"
@@ -1232,27 +1037,27 @@
       "change": "NEW"
     },
     {
-      "keyword": "카리나",
-      "score": 83.32,
+      "keyword": "조국",
+      "score": 90.59,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 52,
+      "best_rank": 22,
       "sources": [
-        "디시인사이드",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 12,
-      "change": -6
+      "change": "NEW"
     },
     {
-      "keyword": "코리아",
-      "score": 83.21,
+      "keyword": "검스",
+      "score": 89.83,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 35,
+      "best_rank": 16,
       "sources": [
-        "디시인사이드",
+        "뽐뿌",
         "인벤"
       ],
       "aliases": [],
@@ -1260,68 +1065,84 @@
       "change": "NEW"
     },
     {
-      "keyword": "한국",
-      "score": 81.65,
+      "keyword": "아이돌",
+      "score": 88.82,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 41,
+      "best_rank": 42,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 14,
+      "change": -12
+    },
+    {
+      "keyword": "구속영장",
+      "score": 87.06,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 51,
+      "sources": [
+        "루리웹",
+        "인벤"
+      ],
+      "aliases": [
+        "기각"
+      ],
+      "rank": 15,
       "change": "NEW"
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "\"1080p 60fps면 충분해\"",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77579354?m=humor",
-      "score": 98.52,
-      "views": 28791,
-      "comments": 101
+      "title": "교수님의 자율주행 무차별 팩폭 ㄷㄷㄷㄷㄷ",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77606714?m=humor",
+      "score": 97.27,
+      "views": 24792,
+      "comments": 130
     },
     {
       "source": "디시인사이드",
-      "title": "속보) 경기 초등학교 절반 이상, 2년간 북한 수업 김일성 생일이언제인지",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482972&_dcbest=1&page=1",
-      "score": 78.13,
-      "views": 8357,
-      "comments": 276
-    },
-    {
-      "source": "인벤",
-      "title": "송도 최고급 아파트의 품격",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2758966",
-      "score": 77.34,
-      "views": 3018,
-      "comments": 20
+      "title": "솔직히 우리퉁 영결 인정해야되는 이유",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483253&_dcbest=1&page=1",
+      "score": 84.03,
+      "views": 9329,
+      "comments": 127
     },
     {
       "source": "더쿠",
-      "title": "중국 악개들이 조직적으로 담그려는 중인 아이돌.jpg",
-      "url": "https://theqoo.net/hot/4424555831",
-      "score": 74.53,
-      "views": 51570,
-      "comments": 335
+      "title": "회사로 사람 아닌 게 전화를 걸어왔습니다",
+      "url": "https://theqoo.net/hot/4425738254",
+      "score": 80.53,
+      "views": 63740,
+      "comments": 578
     },
     {
-      "source": "뽐뿌",
-      "title": "[네이버] 국내산 냉장 육회 육사시미 반반세트 300g (8,900원/3,500원)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753492",
-      "score": 74.22,
-      "views": 7721,
-      "comments": 5
+      "source": "인벤",
+      "title": "유시민이 약 한번 뿌렸더니.",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2759410",
+      "score": 79.14,
+      "views": 1396,
+      "comments": 12
     },
     {
       "source": "클리앙",
-      "title": "호남반도체 용수 충분하고 문제없다고 하신 분들 있나요?",
-      "url": "https://www.clien.net/service/board/park/19301562?od=T31&po=0&category=0&groupCd=",
-      "score": 74.05,
-      "views": 622,
-      "comments": 19
+      "title": "이재명과 윤석열의 공통점을 찾은거 같습니다",
+      "url": "https://www.clien.net/service/board/park/19302089?od=T31&po=0&category=0&groupCd=",
+      "score": 78.6,
+      "views": 951,
+      "comments": 26
+    },
+    {
+      "source": "뽐뿌",
+      "title": "이재명 대통령 X 떳네요.jpg",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10210166",
+      "score": 72.51,
+      "views": 12414,
+      "comments": 72
     }
   ]
 }
