@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "date": "2026-12-04",
-  "label": "2026년 12월 04일",
-  "collected_at": "2026-12-04T17:18:43.865574+09:00",
+  "date": "2026-12-05",
+  "label": "2026년 12월 05일",
+  "collected_at": "2026-12-05T01:27:31.141375+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘주우재가 입어서 품절대란 났던 패딩 근황’입니다. 실시간 키워드 상위: #한국. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘대처법’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #한국. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
@@ -13,381 +13,221 @@
     "daily_posts": 100,
     "daily_issues": 4,
     "keywords": 10,
-    "top100_views": 1047387,
-    "top100_comments": 11766
+    "top100_views": 639320,
+    "top100_comments": 5781
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "주우재가 입어서 품절대란 났던 패딩 근황",
+      "title": "‘대처법’ 관련 글이 여러 커뮤니티에서 화제",
       "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i609d4d72"
+      "issue_id": "i18d9a958"
     },
     {
       "type": "post",
-      "title": "주우재가 입어서 품절대란 났던 패딩 근황",
+      "title": "지금 코인계에는 원피스가 생긴 상황임.jpg",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77616740?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77620837?m=humor"
     },
     {
       "type": "keyword",
       "title": "#한국",
-      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
+      "text": "3개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
       "keyword": "한국"
     }
   ],
   "top_posts": [
     {
-      "title": "주우재가 입어서 품절대란 났던 패딩 근황",
+      "title": "지금 코인계에는 원피스가 생긴 상황임.jpg",
       "source": "루리웹",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77616740?m=humor",
-      "first_seen": "2026-12-04T16:48:07.843702+09:00",
-      "last_seen": "2026-12-04T16:48:07.843702+09:00",
-      "peak_score": 98.54,
-      "max_views": 28285,
-      "max_likes": 168,
-      "max_comments": 94,
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77620837?m=humor",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 99.38,
+      "max_views": 32929,
+      "max_likes": 169,
+      "max_comments": 105,
       "appearances": 1,
-      "score": 107.88,
-      "views": 28285,
-      "likes": 168,
-      "comments": 94,
-      "change": 0
-    },
-    {
-      "title": "수업중 \"성관계 후 여친 안아줘라\"…중1 교사 항소심서 '무죄'",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77618455?m=humor",
-      "first_seen": "2026-12-04T17:18:43.865574+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
-      "peak_score": 98.12,
-      "max_views": 14508,
-      "max_likes": 94,
-      "max_comments": 83,
-      "appearances": 1,
-      "score": 107.51,
-      "views": 14508,
-      "likes": 94,
-      "comments": 83,
+      "score": 108.77,
+      "views": 32929,
+      "likes": 169,
+      "comments": 105,
       "change": "NEW"
     },
     {
-      "title": "\"내 게임은 다른 가챠게임들하고는 달라\".JPG",
+      "title": "일본여행에서 위스키 가챠라는걸 해봤는데",
       "source": "루리웹",
-      "category": "게임",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77616476?m=humor",
-      "first_seen": "2026-12-04T16:48:07.843702+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
-      "peak_score": 95.77,
-      "max_views": 16316,
-      "max_likes": 59,
-      "max_comments": 104,
-      "appearances": 2,
-      "score": 105.97,
-      "views": 16316,
-      "likes": 59,
-      "comments": 104,
-      "change": 0
-    },
-    {
-      "title": "도씨인데 딸이름 추천좀",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77615344?m=humor",
-      "first_seen": "2026-12-04T16:48:07.843702+09:00",
-      "last_seen": "2026-12-04T16:48:07.843702+09:00",
-      "peak_score": 94.52,
-      "max_views": 21431,
-      "max_likes": 53,
-      "max_comments": 116,
+      "category": "생활",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77623831?m=humor",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 93.84,
+      "max_views": 10587,
+      "max_likes": 65,
+      "max_comments": 76,
       "appearances": 1,
-      "score": 103.86,
-      "views": 21431,
-      "likes": 53,
-      "comments": 116,
-      "change": -2
-    },
-    {
-      "title": "대한민국 킥라니 근황 (당당함 주의)",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77618492?m=humor",
-      "first_seen": "2026-12-04T17:18:43.865574+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
-      "peak_score": 93.0,
-      "max_views": 12872,
-      "max_likes": 76,
-      "max_comments": 82,
-      "appearances": 1,
-      "score": 102.39,
-      "views": 12872,
-      "likes": 76,
-      "comments": 82,
+      "score": 103.23,
+      "views": 10587,
+      "likes": 65,
+      "comments": 76,
       "change": "NEW"
     },
     {
-      "title": "대통령 씨발 존나 웃기네 ㅋㅋㅋㅋㅋㅋㅋ",
-      "source": "디시인사이드",
-      "category": "유머",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483538&_dcbest=1&page=1",
-      "first_seen": "2026-12-04T16:48:07.843702+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
-      "peak_score": 85.99,
-      "max_views": 18009,
-      "max_likes": 282,
-      "max_comments": 853,
-      "appearances": 2,
-      "score": 96.19,
-      "views": 18009,
-      "likes": 282,
-      "comments": 853,
-      "change": -2
+      "title": "위스키 입문용으로 좋은거",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77624844?m=humor",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 86.81,
+      "max_views": 4241,
+      "max_likes": 24,
+      "max_comments": 74,
+      "appearances": 1,
+      "score": 96.2,
+      "views": 4241,
+      "likes": 24,
+      "comments": 74,
+      "change": "NEW"
     },
     {
-      "title": "그돈씨 방어 근황",
+      "title": "오늘 폭락 이유.jpg",
       "source": "뽐뿌",
       "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10211213",
-      "first_seen": "2026-12-04T16:48:07.843702+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
-      "peak_score": 85.64,
-      "max_views": 22382,
-      "max_likes": 0,
-      "max_comments": 59,
-      "appearances": 2,
-      "score": 95.84,
-      "views": 22382,
-      "likes": 0,
-      "comments": 59,
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=465422",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 82.68,
+      "max_views": 22893,
+      "max_likes": 18,
+      "max_comments": 17,
+      "appearances": 1,
+      "score": 92.07,
+      "views": 22893,
+      "likes": 18,
+      "comments": 17,
       "change": "NEW"
     },
     {
-      "title": "[일마존]일마존 블프 할인 추천 가방들(탐탁,벨로이)",
+      "title": "[네이버] 굿스마일컴퍼니 트릭컬 넨도로이드 스핔이 (61,600원) 예약판매",
       "source": "루리웹",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/109607",
-      "first_seen": "2026-12-04T16:48:07.843702+09:00",
-      "last_seen": "2026-12-04T16:48:07.843702+09:00",
-      "peak_score": 85.86,
-      "max_views": 26184,
-      "max_likes": 38,
-      "max_comments": 31,
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109627",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 78.57,
+      "max_views": 13296,
+      "max_likes": 16,
+      "max_comments": 10,
       "appearances": 1,
-      "score": 95.2,
-      "views": 26184,
-      "likes": 38,
-      "comments": 31,
-      "change": -3
+      "score": 87.96,
+      "views": 13296,
+      "likes": 16,
+      "comments": 10,
+      "change": "NEW"
     },
     {
-      "title": "여친이랑 커플 교사인데 여친이 돈 때문에 짜친대",
-      "source": "더쿠",
+      "title": "와이프가 카리나 산타 영상 봤냐고 물었을 때 대처법",
+      "source": "인벤",
       "category": "유머",
-      "url": "https://theqoo.net/hot/4426824776",
-      "first_seen": "2026-12-04T16:48:07.843702+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
-      "peak_score": 81.68,
-      "max_views": 50142,
+      "url": "https://www.inven.co.kr/board/webzine/2097/2759860",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 77.41,
+      "max_views": 2775,
       "max_likes": 0,
-      "max_comments": 547,
-      "appearances": 2,
-      "score": 91.88,
-      "views": 50142,
+      "max_comments": 16,
+      "appearances": 1,
+      "score": 86.8,
+      "views": 2775,
       "likes": 0,
-      "comments": 547,
-      "change": -3
+      "comments": 16,
+      "change": "NEW"
     },
     {
-      "title": "일론 머스크 근황..jpg",
+      "title": "백종원이 운영하는 롤링파스타집 피자",
+      "source": "디시인사이드",
+      "category": "생활",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483726&_dcbest=1&page=1",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 75.44,
+      "max_views": 7469,
+      "max_likes": 81,
+      "max_comments": 57,
+      "appearances": 1,
+      "score": 84.83,
+      "views": 7469,
+      "likes": 81,
+      "comments": 57,
+      "change": "NEW"
+    },
+    {
+      "title": "구자욱 이제 인천 촌동네 가면 더이상 못하는거.jpg",
       "source": "디시인사이드",
       "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483561&_dcbest=1&page=1",
-      "first_seen": "2026-12-04T17:18:43.865574+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
-      "peak_score": 82.4,
-      "max_views": 18925,
-      "max_likes": 98,
-      "max_comments": 179,
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483722&_dcbest=1&page=1",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 74.3,
+      "max_views": 6636,
+      "max_likes": 190,
+      "max_comments": 69,
       "appearances": 1,
-      "score": 91.79,
-      "views": 18925,
-      "likes": 98,
-      "comments": 179,
+      "score": 83.69,
+      "views": 6636,
+      "likes": 190,
+      "comments": 69,
+      "change": "NEW"
+    },
+    {
+      "title": "소 급성 고창증 가스 제거 영상",
+      "source": "인벤",
+      "category": "이슈",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2759858",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 74.02,
+      "max_views": 3614,
+      "max_likes": 0,
+      "max_comments": 11,
+      "appearances": 1,
+      "score": 83.41,
+      "views": 3614,
+      "likes": 0,
+      "comments": 11,
+      "change": "NEW"
+    },
+    {
+      "title": "은마 분담금 9억이 과하다고?",
+      "source": "클리앙",
+      "category": "이슈",
+      "url": "https://www.clien.net/service/board/park/19302687?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "peak_score": 73.59,
+      "max_views": 378,
+      "max_likes": 0,
+      "max_comments": 5,
+      "appearances": 1,
+      "score": 82.98,
+      "views": 378,
+      "likes": 0,
+      "comments": 5,
       "change": "NEW"
     }
   ],
   "rising": [
     {
       "source": "루리웹",
-      "title": "\"내 게임은 다른 가챠게임들하고는 달라\".JPG",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77616476?m=humor",
-      "category": "게임",
-      "views": 16316,
-      "likes": 59,
-      "comments": 104,
-      "score": 95.77,
-      "change": 1,
-      "current_rank": 2,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 1,
-      "rising_score": 100.0,
-      "rising_rank": 1,
-      "window_minutes": 31
-    },
-    {
-      "source": "뽐뿌",
-      "title": "남편이 \"사\" 씨인데 어울리는 아기 이름이없어",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10211351",
+      "title": "지금 코인계에는 원피스가 생긴 상황임.jpg",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77620837?m=humor",
       "category": "이슈",
-      "views": 12162,
-      "likes": 0,
-      "comments": 159,
-      "score": 72.85,
-      "change": 0,
-      "current_rank": 20,
-      "new_entry": false,
-      "delta_views": 6663,
-      "delta_likes": 0,
-      "delta_comments": 88,
-      "rank_gain": 0,
-      "rising_score": 92.86,
-      "rising_rank": 2,
-      "window_minutes": 31
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 임진왜란 미스터리",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483559&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 4742,
-      "likes": 50,
-      "comments": 100,
-      "score": 65.37,
-      "change": 12,
-      "current_rank": 43,
-      "new_entry": false,
-      "delta_views": 3771,
-      "delta_likes": 42,
-      "delta_comments": 89,
-      "rank_gain": 12,
-      "rising_score": 91.74,
-      "rising_rank": 3,
-      "window_minutes": 31
-    },
-    {
-      "source": "인벤",
-      "title": "돈좀 주세요.jpg",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2759714",
-      "category": "이슈",
-      "views": 1698,
-      "likes": 0,
-      "comments": 16,
-      "score": 74.1,
-      "change": 44,
-      "current_rank": 12,
-      "new_entry": false,
-      "delta_views": 1689,
-      "delta_likes": 0,
-      "delta_comments": 16,
-      "rank_gain": 44,
-      "rising_score": 91.38,
-      "rising_rank": 4,
-      "window_minutes": 31
-    },
-    {
-      "source": "디시인사이드",
-      "title": "대통령 씨발 존나 웃기네 ㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483538&_dcbest=1&page=1",
-      "category": "유머",
-      "views": 18009,
-      "likes": 282,
-      "comments": 853,
-      "score": 83.88,
-      "change": 0,
-      "current_rank": 5,
-      "new_entry": false,
-      "delta_views": 3015,
-      "delta_likes": 26,
-      "delta_comments": 128,
-      "rank_gain": 0,
-      "rising_score": 90.46,
-      "rising_rank": 5,
-      "window_minutes": 31
-    },
-    {
-      "source": "인벤",
-      "title": "'취업안된다고 징징거리는 이슬람인' 이라는 제목으로 선동되는 이슬람 혐오 정서의 문제점.jpg",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2759713",
-      "category": "이슈",
-      "views": 1413,
-      "likes": 12,
-      "comments": 40,
-      "score": 80.54,
-      "change": 48,
-      "current_rank": 9,
-      "new_entry": false,
-      "delta_views": 1192,
-      "delta_likes": 12,
-      "delta_comments": 39,
-      "rank_gain": 48,
-      "rising_score": 90.19,
-      "rising_rank": 6,
-      "window_minutes": 31
-    },
-    {
-      "source": "더쿠",
-      "title": "여친이랑 커플 교사인데 여친이 돈 때문에 짜친대",
-      "url": "https://theqoo.net/hot/4426824776",
-      "category": "유머",
-      "views": 50142,
-      "likes": 0,
-      "comments": 547,
-      "score": 81.68,
-      "change": 0,
-      "current_rank": 8,
-      "new_entry": false,
-      "delta_views": 6535,
-      "delta_likes": 0,
-      "delta_comments": 53,
-      "rank_gain": 0,
-      "rising_score": 89.9,
-      "rising_rank": 7,
-      "window_minutes": 31
-    },
-    {
-      "source": "디시인사이드",
-      "title": "전직 대통령 욕하는 역대최강 성남시장님 ㄷㄷㄷㄷㄷㄷ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483534&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 10641,
-      "likes": 283,
-      "comments": 200,
-      "score": 71.31,
-      "change": 0,
-      "current_rank": 25,
-      "new_entry": false,
-      "delta_views": 1627,
-      "delta_likes": 42,
-      "delta_comments": 29,
-      "rank_gain": 0,
-      "rising_score": 83.4,
-      "rising_rank": 8,
-      "window_minutes": 31
-    },
-    {
-      "source": "루리웹",
-      "title": "수업중 \"성관계 후 여친 안아줘라\"…중1 교사 항소심서 '무죄'",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77618455?m=humor",
-      "category": "이슈",
-      "views": 14508,
-      "likes": 94,
-      "comments": 83,
-      "score": 98.12,
+      "views": 32929,
+      "likes": 169,
+      "comments": 105,
+      "score": 99.38,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -395,162 +235,316 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 83.21,
-      "rising_rank": 9,
-      "window_minutes": 31
+      "rising_score": 83.74,
+      "rising_rank": 1,
+      "window_minutes": 489
+    },
+    {
+      "source": "루리웹",
+      "title": "일본여행에서 위스키 가챠라는걸 해봤는데",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77623831?m=humor",
+      "category": "생활",
+      "views": 10587,
+      "likes": 65,
+      "comments": 76,
+      "score": 93.84,
+      "change": "NEW",
+      "current_rank": 2,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 81.41,
+      "rising_rank": 2,
+      "window_minutes": 489
+    },
+    {
+      "source": "루리웹",
+      "title": "위스키 입문용으로 좋은거",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77624844?m=humor",
+      "category": "이슈",
+      "views": 4241,
+      "likes": 24,
+      "comments": 74,
+      "score": 86.81,
+      "change": "NEW",
+      "current_rank": 3,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 78.46,
+      "rising_rank": 3,
+      "window_minutes": 489
+    },
+    {
+      "source": "뽐뿌",
+      "title": "오늘 폭락 이유.jpg",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=465422",
+      "category": "이슈",
+      "views": 22893,
+      "likes": 18,
+      "comments": 17,
+      "score": 82.68,
+      "change": "NEW",
+      "current_rank": 4,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 76.73,
+      "rising_rank": 4,
+      "window_minutes": 489
+    },
+    {
+      "source": "루리웹",
+      "title": "[네이버] 굿스마일컴퍼니 트릭컬 넨도로이드 스핔이 (61,600원) 예약판매",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109627",
+      "category": "이슈",
+      "views": 13296,
+      "likes": 16,
+      "comments": 10,
+      "score": 78.57,
+      "change": "NEW",
+      "current_rank": 5,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.0,
+      "rising_rank": 5,
+      "window_minutes": 489
+    },
+    {
+      "source": "인벤",
+      "title": "와이프가 카리나 산타 영상 봤냐고 물었을 때 대처법",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2759860",
+      "category": "유머",
+      "views": 2775,
+      "likes": 0,
+      "comments": 16,
+      "score": 77.41,
+      "change": "NEW",
+      "current_rank": 6,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 74.51,
+      "rising_rank": 6,
+      "window_minutes": 489
     },
     {
       "source": "디시인사이드",
-      "title": "이거 진지하게 뭐하는 새끼임?????",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483557&_dcbest=1&page=1",
+      "title": "백종원이 운영하는 롤링파스타집 피자",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483726&_dcbest=1&page=1",
+      "category": "생활",
+      "views": 7469,
+      "likes": 81,
+      "comments": 57,
+      "score": 75.44,
+      "change": "NEW",
+      "current_rank": 7,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 73.68,
+      "rising_rank": 7,
+      "window_minutes": 489
+    },
+    {
+      "source": "디시인사이드",
+      "title": "구자욱 이제 인천 촌동네 가면 더이상 못하는거.jpg",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483722&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 13808,
-      "likes": 86,
-      "comments": 131,
-      "score": 73.91,
-      "change": 3,
-      "current_rank": 13,
-      "new_entry": false,
-      "delta_views": 4420,
-      "delta_likes": 18,
-      "delta_comments": 20,
-      "rank_gain": 3,
-      "rising_score": 82.81,
+      "views": 6636,
+      "likes": 190,
+      "comments": 69,
+      "score": 74.3,
+      "change": "NEW",
+      "current_rank": 8,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 73.21,
+      "rising_rank": 8,
+      "window_minutes": 489
+    },
+    {
+      "source": "인벤",
+      "title": "소 급성 고창증 가스 제거 영상",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2759858",
+      "category": "이슈",
+      "views": 3614,
+      "likes": 0,
+      "comments": 11,
+      "score": 74.02,
+      "change": "NEW",
+      "current_rank": 9,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 73.09,
+      "rising_rank": 9,
+      "window_minutes": 489
+    },
+    {
+      "source": "클리앙",
+      "title": "은마 분담금 9억이 과하다고?",
+      "url": "https://www.clien.net/service/board/park/19302687?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 378,
+      "likes": 0,
+      "comments": 5,
+      "score": 73.59,
+      "change": "NEW",
+      "current_rank": 10,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 72.91,
       "rising_rank": 10,
-      "window_minutes": 31
+      "window_minutes": 489
     }
   ],
   "issues": [
     {
-      "id": "i609d4d72",
-      "title": "주우재가 입어서 품절대란 났던 패딩 근황",
+      "id": "i18d9a958",
+      "title": "‘대처법’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "입어서",
-        "품절대란",
-        "났던",
-        "패딩",
-        "주우재가"
+        "대처법"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 116.01,
-      "peak_score": 106.54,
+      "score": 95.88,
+      "peak_score": 86.41,
       "appearances": 1,
       "sources": [
-        "루리웹",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 1,
-          "title": "주우재가 입어서 품절대란 났던 패딩 근황",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77616740?m=humor",
-          "score": 98.54
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 23,
-          "title": "주우재가 입어서 품절대란 났던 30만원짜리 패딩 근황.jpg",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10211296",
-          "score": 70.75
-        }
-      ],
-      "first_seen": "2026-12-04T16:48:07.843702+09:00",
-      "last_seen": "2026-12-04T16:48:07.843702+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 1,
-      "change": 0
-    },
-    {
-      "id": "ie8a3d77a",
-      "title": "무인기 윤석열 23년 받았네요.",
-      "keywords": [
-        "윤석열",
-        "무인기",
-        "23년"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 91.55,
-      "peak_score": 79.06,
-      "appearances": 2,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 39,
-          "title": "무인기 윤석열 23년 받았네요.",
-          "url": "https://www.clien.net/service/board/park/19302518?od=T31&po=0&category=0&groupCd=",
-          "score": 67.03
-        },
-        {
-          "source": "인벤",
-          "rank": 67,
-          "title": "평양 무인기' 윤석열·김용현, 징역 30년→징역 23년",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2759702",
-          "score": 59.47
-        }
-      ],
-      "first_seen": "2026-12-04T16:48:07.843702+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 2,
-      "change": 0
-    },
-    {
-      "id": "i837ccf59",
-      "title": "‘백종원’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "백종원"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 82.71,
-      "peak_score": 73.24,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
+        "더쿠",
         "인벤"
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 45,
-          "title": "백종원 모욕죄 대량고소 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77619393?m=humor_only&t=now",
-          "score": 64.24
+          "source": "인벤",
+          "rank": 6,
+          "title": "와이프가 카리나 산타 영상 봤냐고 물었을 때 대처법",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759860",
+          "score": 77.41
         },
         {
-          "source": "인벤",
-          "rank": 57,
-          "title": "백종원 ㄷㄷ",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2759718",
-          "score": 60.6
+          "source": "더쿠",
+          "rank": 82,
+          "title": "파도파도 괴담만 나오는 일본의 수술시 임부 대처법",
+          "url": "https://theqoo.net/hot/4427321690",
+          "score": 55.89
         }
       ],
-      "first_seen": "2026-12-04T17:18:43.865574+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "i858958f8",
+      "title": "‘상황이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "상황이"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 88.47,
+      "peak_score": 79.0,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 15,
+          "title": "이재명정권은 진짜 정신차려야 해요 지금 유시민이 맞네 틀리네 할 상황이 아닙니다.",
+          "url": "https://www.clien.net/service/board/park/19302683?od=T31&po=0&category=0&groupCd=",
+          "score": 70.0
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 43,
+          "title": "오픈 ai 상황이 진짜 안좋아진거같은 이유",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=465423",
+          "score": 63.9
+        }
+      ],
+      "first_seen": "2026-12-05T01:27:31.141375+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i2272efa7",
+      "title": "‘리센느’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "리센느"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 80.87,
+      "peak_score": 70.4,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 60,
+          "title": "리센느 리브님 쇼츠 모음",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759871",
+          "score": 60.4
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 71,
+          "title": "리센느 제나 최근에 샴푸바꿨다! 한방샴푸 냄새때문인 듯ㄷㄷㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483725&_dcbest=1&page=1",
+          "score": 59.09
+        }
+      ],
+      "first_seen": "2026-09-27T12:58:49.050910+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
       "rank": 3,
       "change": "NEW"
     },
     {
-      "id": "i89c5681f",
-      "title": "‘테슬라’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ia0fd1514",
+      "title": "‘유시민’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "테슬라"
+        "유시민"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 81.04,
-      "peak_score": 71.57,
+      "score": 79.36,
+      "peak_score": 69.89,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -559,21 +553,21 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 51,
-          "title": "AI5 달린 테슬라 모델 언제 나올까요?",
-          "url": "https://www.clien.net/service/board/park/19302534?od=T31&po=0&category=0&groupCd=",
-          "score": 62.57
+          "rank": 56,
+          "title": "유시민, 동물농장",
+          "url": "https://www.clien.net/service/board/park/19302676?od=T31&po=0&category=0&groupCd=",
+          "score": 60.89
         },
         {
           "source": "인벤",
-          "rank": 74,
-          "title": "외국 사례 역광으로 전방주시가 안 되는데 테슬라 FSD 역주행 차량 회피",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2759709",
-          "score": 57.69
+          "rank": 90,
+          "title": "“유시민, 선전·선동하는 돼지 됐다···입으로 쌓은 업 어찌 용서 받으려고”",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759840",
+          "score": 54.03
         }
       ],
-      "first_seen": "2026-10-13T08:48:40.085192+09:00",
-      "last_seen": "2026-12-04T17:18:43.865574+09:00",
+      "first_seen": "2026-10-28T23:25:48.055704+09:00",
+      "last_seen": "2026-12-05T01:27:31.141375+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
@@ -582,85 +576,117 @@
   ],
   "realtime_issues": [
     {
-      "id": "ie8a3d77a",
-      "title": "무인기 윤석열 23년 받았네요.",
+      "id": "i2272efa7",
+      "title": "‘리센느’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "윤석열",
-        "무인기",
-        "23년"
+        "리센느"
       ],
       "source_count": 2,
-      "post_count": 2,
-      "score": 75.03,
-      "peak_score": 75.03,
+      "post_count": 3,
+      "score": 70.4,
+      "peak_score": 70.4,
       "appearances": 1,
       "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 39,
-          "title": "무인기 윤석열 23년 받았네요.",
-          "url": "https://www.clien.net/service/board/park/19302518?od=T31&po=0&category=0&groupCd=",
-          "score": 67.03
-        },
-        {
-          "source": "인벤",
-          "rank": 67,
-          "title": "평양 무인기' 윤석열·김용현, 징역 30년→징역 23년",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2759702",
-          "score": 59.47
-        }
-      ],
-      "rank": 1,
-      "change": 0
-    },
-    {
-      "id": "i837ccf59",
-      "title": "‘백종원’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "백종원"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 73.24,
-      "peak_score": 73.24,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
+        "디시인사이드",
         "인벤"
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 45,
-          "title": "백종원 모욕죄 대량고소 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77619393?m=humor_only&t=now",
-          "score": 64.24
+          "source": "인벤",
+          "rank": 60,
+          "title": "리센느 리브님 쇼츠 모음",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759871",
+          "score": 60.4
         },
         {
+          "source": "디시인사이드",
+          "rank": 71,
+          "title": "리센느 제나 최근에 샴푸바꿨다! 한방샴푸 냄새때문인 듯ㄷㄷㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483725&_dcbest=1&page=1",
+          "score": 59.09
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "i18d9a958",
+      "title": "‘대처법’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대처법"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 86.41,
+      "peak_score": 86.41,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
           "source": "인벤",
-          "rank": 57,
-          "title": "백종원 ㄷㄷ",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2759718",
-          "score": 60.6
+          "rank": 6,
+          "title": "와이프가 카리나 산타 영상 봤냐고 물었을 때 대처법",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759860",
+          "score": 77.41
+        },
+        {
+          "source": "더쿠",
+          "rank": 82,
+          "title": "파도파도 괴담만 나오는 일본의 수술시 임부 대처법",
+          "url": "https://theqoo.net/hot/4427321690",
+          "score": 55.89
         }
       ],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "id": "i89c5681f",
-      "title": "‘테슬라’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i858958f8",
+      "title": "‘상황이’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "테슬라"
+        "상황이"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 71.57,
-      "peak_score": 71.57,
+      "score": 79.0,
+      "peak_score": 79.0,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 15,
+          "title": "이재명정권은 진짜 정신차려야 해요 지금 유시민이 맞네 틀리네 할 상황이 아닙니다.",
+          "url": "https://www.clien.net/service/board/park/19302683?od=T31&po=0&category=0&groupCd=",
+          "score": 70.0
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 43,
+          "title": "오픈 ai 상황이 진짜 안좋아진거같은 이유",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=465423",
+          "score": 63.9
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "ia0fd1514",
+      "title": "‘유시민’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "유시민"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 69.89,
+      "peak_score": 69.89,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -669,103 +695,104 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 51,
-          "title": "AI5 달린 테슬라 모델 언제 나올까요?",
-          "url": "https://www.clien.net/service/board/park/19302534?od=T31&po=0&category=0&groupCd=",
-          "score": 62.57
+          "rank": 56,
+          "title": "유시민, 동물농장",
+          "url": "https://www.clien.net/service/board/park/19302676?od=T31&po=0&category=0&groupCd=",
+          "score": 60.89
         },
         {
           "source": "인벤",
-          "rank": 74,
-          "title": "외국 사례 역광으로 전방주시가 안 되는데 테슬라 FSD 역주행 차량 회피",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2759709",
-          "score": 57.69
+          "rank": 90,
+          "title": "“유시민, 선전·선동하는 돼지 됐다···입으로 쌓은 업 어찌 용서 받으려고”",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2759840",
+          "score": 54.03
         }
       ],
-      "rank": 3,
+      "rank": 4,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
       "keyword": "한국",
-      "score": 118.2,
-      "post_count": 3,
+      "score": 126.82,
+      "post_count": 4,
       "source_count": 3,
-      "best_rank": 24,
+      "best_rank": 13,
       "sources": [
-        "더쿠",
         "디시인사이드",
-        "루리웹"
+        "루리웹",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 1,
-      "change": 10
+      "change": 0
     },
     {
-      "keyword": "여친",
-      "score": 112.98,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 1,
+      "keyword": "있다",
+      "score": 116.34,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 13,
       "sources": [
-        "더쿠",
-        "루리웹"
+        "디시인사이드",
+        "루리웹",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "keyword": "계엄",
-      "score": 99.3,
-      "post_count": 3,
+      "keyword": "카리나",
+      "score": 96.8,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 21,
+      "best_rank": 6,
       "sources": [
-        "더쿠",
+        "뽐뿌",
         "인벤"
       ],
       "aliases": [],
       "rank": 3,
-      "change": -1
+      "change": "NEW"
     },
     {
-      "keyword": "이재명",
-      "score": 99.2,
+      "keyword": "상황",
+      "score": 95.78,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 17,
+      "best_rank": 15,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "뽐뿌",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 4,
-      "change": 0
+      "change": "NEW"
     },
     {
-      "keyword": "아기",
-      "score": 93.2,
-      "post_count": 2,
+      "keyword": "유시민",
+      "score": 95.37,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 20,
+      "best_rank": 15,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 5,
-      "change": -2
+      "change": "NEW"
     },
     {
-      "keyword": "백종원",
-      "score": 87.48,
+      "keyword": "대처법",
+      "score": 95.24,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 45,
+      "best_rank": 6,
       "sources": [
-        "루리웹",
+        "더쿠",
         "인벤"
       ],
       "aliases": [],
@@ -773,59 +800,56 @@
       "change": "NEW"
     },
     {
-      "keyword": "무인기",
-      "score": 87.23,
+      "keyword": "ai",
+      "score": 94.28,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 39,
+      "best_rank": 18,
       "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [
-        "23년",
-        "윤석열"
-      ],
-      "rank": 7,
-      "change": -2
-    },
-    {
-      "keyword": "내용",
-      "score": 84.68,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 32,
-      "sources": [
-        "디시인사이드",
+        "뽐뿌",
         "클리앙"
       ],
       "aliases": [],
-      "rank": 8,
-      "change": 1
+      "rank": 7,
+      "change": "NEW"
     },
     {
-      "keyword": "테슬라",
-      "score": 84.08,
+      "keyword": "리센느",
+      "score": 87.16,
+      "post_count": 3,
+      "source_count": 2,
+      "best_rank": 60,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 8,
+      "change": "NEW"
+    },
+    {
+      "keyword": "찍은",
+      "score": 80.83,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 51,
+      "best_rank": 72,
       "sources": [
-        "인벤",
-        "클리앙"
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 9,
       "change": "NEW"
     },
     {
-      "keyword": "내가",
-      "score": 81.06,
+      "keyword": "사고",
+      "score": 78.4,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 65,
+      "best_rank": 64,
       "sources": [
-        "디시인사이드",
-        "루리웹"
+        "루리웹",
+        "인벤"
       ],
       "aliases": [],
       "rank": 10,
@@ -835,51 +859,51 @@
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "수업중 \"성관계 후 여친 안아줘라\"…중1 교사 항소심서 '무죄'",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77618455?m=humor",
-      "score": 98.12,
-      "views": 14508,
-      "comments": 83
+      "title": "지금 코인계에는 원피스가 생긴 상황임.jpg",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77620837?m=humor",
+      "score": 99.38,
+      "views": 32929,
+      "comments": 105
     },
     {
       "source": "뽐뿌",
-      "title": "그돈씨 방어 근황",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10211213",
-      "score": 85.64,
-      "views": 22382,
-      "comments": 59
-    },
-    {
-      "source": "디시인사이드",
-      "title": "대통령 씨발 존나 웃기네 ㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483538&_dcbest=1&page=1",
-      "score": 83.88,
-      "views": 18009,
-      "comments": 853
-    },
-    {
-      "source": "더쿠",
-      "title": "여친이랑 커플 교사인데 여친이 돈 때문에 짜친대",
-      "url": "https://theqoo.net/hot/4426824776",
-      "score": 81.68,
-      "views": 50142,
-      "comments": 547
+      "title": "오늘 폭락 이유.jpg",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=465422",
+      "score": 82.68,
+      "views": 22893,
+      "comments": 17
     },
     {
       "source": "인벤",
-      "title": "'취업안된다고 징징거리는 이슬람인' 이라는 제목으로 선동되는 이슬람 혐오 정서의 문제점.jpg",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2759713",
-      "score": 80.54,
-      "views": 1413,
-      "comments": 40
+      "title": "와이프가 카리나 산타 영상 봤냐고 물었을 때 대처법",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2759860",
+      "score": 77.41,
+      "views": 2775,
+      "comments": 16
+    },
+    {
+      "source": "디시인사이드",
+      "title": "백종원이 운영하는 롤링파스타집 피자",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483726&_dcbest=1&page=1",
+      "score": 75.44,
+      "views": 7469,
+      "comments": 57
     },
     {
       "source": "클리앙",
-      "title": "김세의 아주 독기 올랐네요",
-      "url": "https://www.clien.net/service/board/park/19302527?od=T31&po=0&category=0&groupCd=",
-      "score": 78.54,
-      "views": 2656,
-      "comments": 6
+      "title": "은마 분담금 9억이 과하다고?",
+      "url": "https://www.clien.net/service/board/park/19302687?od=T31&po=0&category=0&groupCd=",
+      "score": 73.59,
+      "views": 378,
+      "comments": 5
+    },
+    {
+      "source": "더쿠",
+      "title": "핫게 웹툰 언니가 거의 뭐 부처 같은 이유...jpg",
+      "url": "https://theqoo.net/hot/4427348334",
+      "score": 69.05,
+      "views": 50478,
+      "comments": 508
     }
   ]
 }
