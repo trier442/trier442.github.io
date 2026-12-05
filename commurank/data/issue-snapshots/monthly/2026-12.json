@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-06T01:37:14.318663+09:00",
+  "collected_at": "2026-12-06T06:37:33.584659+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -731,6 +731,45 @@
       "change": 0
     },
     {
+      "id": "ib92d7d28",
+      "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "카리나"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 97.3,
+      "peak_score": 81.34,
+      "appearances": 5,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 66,
+          "title": "ㅇㅎ) 카리나 블랙 치마 검정 스타킹",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=streamer&no=7065",
+          "score": 58.03
+        },
+        {
+          "source": "인벤",
+          "rank": 69,
+          "title": "에스파 카리나",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760192",
+          "score": 57.32
+        }
+      ],
+      "first_seen": "2026-11-15T01:38:34.059465+09:00",
+      "last_seen": "2026-12-06T06:37:33.584659+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 19,
+      "change": 1
+    },
+    {
       "id": "i8a227138",
       "title": "남편이 \"사\" 씨인데 어울리는 아기 이름이없어",
       "keywords": [
@@ -766,47 +805,8 @@
       "last_seen": "2026-12-05T09:00:15.500221+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 19,
-      "change": 0
-    },
-    {
-      "id": "ib92d7d28",
-      "title": "‘카리나’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "카리나"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 96.39,
-      "peak_score": 81.34,
-      "appearances": 4,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 28,
-          "title": "카리나 VS 지젤",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2759436",
-          "score": 68.88
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 38,
-          "title": "오늘자 카리나 윈터.... 근황 ㄷㄷㄷㄷㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483236&_dcbest=1&page=1",
-          "score": 64.26
-        }
-      ],
-      "first_seen": "2026-11-15T01:38:34.059465+09:00",
-      "last_seen": "2026-12-03T22:13:39.540062+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
       "rank": 20,
-      "change": 0
+      "change": -1
     }
   ]
 }
