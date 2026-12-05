@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-05T08:29:14.189067+09:00",
+  "collected_at": "2026-12-05T09:00:15.500221+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,15 +11,54 @@
   "rankings": {
     "realtime": [
       {
-        "id": "ide4c8ac6",
-        "title": "‘전도연’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1329883f",
+        "title": "30대 방사선사가 몰래 락스 넣은 주사 맞은 피해자 글",
         "keywords": [
-          "전도연"
+          "방사선사가",
+          "넣은",
+          "락스",
+          "몰래",
+          "맞은",
+          "피해자"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 102.5,
-        "peak_score": 102.5,
+        "score": 106.96,
+        "peak_score": 106.96,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "루리웹"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 1,
+            "title": "30대 방사선사가 몰래 락스 넣은 주사 맞은 피해자 글",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77625814?m=humor",
+            "score": 98.96
+          },
+          {
+            "source": "더쿠",
+            "rank": 11,
+            "title": "30대남 방사선사가 몰래 락스, 세제 넣은 주사 맞은 피해자 글",
+            "url": "https://theqoo.net/hot/4427471209",
+            "score": 79.53
+          }
+        ],
+        "rank": 1,
+        "change": "NEW"
+      },
+      {
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "인스타"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 98.48,
+        "peak_score": 98.48,
         "appearances": 1,
         "sources": [
           "뽐뿌",
@@ -28,21 +67,55 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 4,
-            "title": "전도연 가장 좋았던 영화 3개는?",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92534",
-            "score": 93.5
+            "rank": 3,
+            "title": "하루만에 인스타 조회수 900만 찍은 K리그 영상",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10211457",
+            "score": 89.48
           },
           {
             "source": "인벤",
-            "rank": 50,
-            "title": "배우 전도연, 미 크리틱스 초이스 여우주연상 후보에 오르다. 한국 배우로써 최초",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2759898",
-            "score": 60.4
+            "rank": 39,
+            "title": "후방 ㅡ 박하늘 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759888",
+            "score": 65.33
           }
         ],
-        "rank": 1,
+        "rank": 2,
         "change": "NEW"
+      },
+      {
+        "id": "ide4c8ac6",
+        "title": "‘전도연’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "전도연"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 91.98,
+        "peak_score": 91.98,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 7,
+            "title": "전도연 가장 좋았던 영화 3개는?",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92534",
+            "score": 82.98
+          },
+          {
+            "source": "인벤",
+            "rank": 62,
+            "title": "배우 전도연, 미 크리틱스 초이스 여우주연상 후보에 오르다. 한국 배우로써 최초",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759898",
+            "score": 59.32
+          }
+        ],
+        "rank": 3,
+        "change": -2
       },
       {
         "id": "ic393b72a",
@@ -62,20 +135,54 @@
         "posts": [
           {
             "source": "더쿠",
-            "rank": 8,
+            "rank": 10,
             "title": "사업적관계(?)로 돌연 공개 취소된 구독자 92만 토스 컨텐츠",
             "url": "https://theqoo.net/hot/4427532678",
             "score": 80.0
           },
           {
             "source": "디시인사이드",
-            "rank": 51,
+            "rank": 64,
             "title": "김계란을 당황시킨 이근의 집 공개 컨텐츠..jpg",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483795&_dcbest=1&page=1",
-            "score": 60.37
+            "score": 58.95
           }
         ],
-        "rank": 2,
+        "rank": 4,
+        "change": -2
+      },
+      {
+        "id": "ibef4b4bc",
+        "title": "‘무서운’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "무서운"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 88.29,
+        "peak_score": 88.29,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 12,
+            "title": "주식할때 제일 무서운 상황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759900",
+            "score": 79.29
+          },
+          {
+            "source": "루리웹",
+            "rank": 54,
+            "title": "무서운 쇼타콘",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77626710?m=humor_only&t=now",
+            "score": 61.1
+          }
+        ],
+        "rank": 5,
         "change": "NEW"
       },
       {
@@ -87,8 +194,8 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 85.62,
-        "peak_score": 85.62,
+        "score": 82.39,
+        "peak_score": 82.39,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -97,88 +204,54 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 11,
+            "rank": 16,
             "title": "남편이 \"사\" 씨인데 어울리는 아기 이름이없어",
             "url": "https://www.inven.co.kr/board/webzine/2097/2759889",
-            "score": 77.62
+            "score": 74.39
           },
           {
             "source": "디시인사이드",
-            "rank": 33,
+            "rank": 36,
             "title": "남편이 \"사\" 씨인데 이름 같이 고민해줘.jpg",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483824&_dcbest=1&page=1",
-            "score": 65.81
+            "score": 66.03
           }
         ],
-        "rank": 3,
-        "change": "NEW"
+        "rank": 6,
+        "change": -3
       },
       {
-        "id": "i38e53b2a",
-        "title": "‘비트코인’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i73215f7c",
+        "title": "‘얼마나’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "비트코인"
+          "얼마나"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 73.26,
-        "peak_score": 73.26,
+        "score": 74.89,
+        "peak_score": 74.89,
         "appearances": 1,
         "sources": [
           "루리웹",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 36,
-            "title": "망해버린 비트코인 근황",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10212138",
-            "score": 64.26
-          },
-          {
-            "source": "루리웹",
-            "rank": 69,
-            "title": "뭐? 비트코인 말고 금 사라고?",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77626524?m=humor_only&t=now",
-            "score": 57.1
-          }
-        ],
-        "rank": 4,
-        "change": "NEW"
-      },
-      {
-        "id": "idf3ea247",
-        "title": "‘원피스’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "원피스"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 70.98,
-        "peak_score": 70.98,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
           "인벤"
         ],
         "posts": [
           {
             "source": "인벤",
-            "rank": 42,
-            "title": "아이들 미연 시원하게 파인 원피스",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2759880",
-            "score": 61.98
+            "rank": 37,
+            "title": "이재명정부가 언론의 호위를 얼마나 받고있는지 알아보자",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759896",
+            "score": 65.89
           },
           {
-            "source": "뽐뿌",
-            "rank": 66,
-            "title": "지금 코인에 원피스 생김",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=465407",
-            "score": 57.91
+            "source": "루리웹",
+            "rank": 84,
+            "title": "전세계 남자들이 동시에 사정하면 얼마나 될까?",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77626672?m=humor_only&t=now",
+            "score": 54.48
           }
         ],
-        "rank": 5,
+        "rank": 7,
         "change": "NEW"
       },
       {
@@ -189,8 +262,8 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 70.23,
-        "peak_score": 70.23,
+        "score": 63.38,
+        "peak_score": 63.38,
         "appearances": 1,
         "sources": [
           "뽐뿌",
@@ -198,59 +271,68 @@
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 44,
-            "title": "한준호) 원강보건 전문대 졸업 사진 ㄷㄷ..jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10212094",
-            "score": 61.23
-          },
-          {
             "source": "클리앙",
-            "rank": 67,
+            "rank": 85,
             "title": "한준호 원광보건전문대 졸업사진",
             "url": "https://www.clien.net/service/board/park/19302702?od=T31&po=0&category=0&groupCd=",
-            "score": 57.69
-          }
-        ],
-        "rank": 6,
-        "change": "NEW"
-      },
-      {
-        "id": "i7b918478",
-        "title": "‘일본의’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "일본의"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 64.8,
-        "peak_score": 64.8,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 74,
-            "title": "일본의 라피더스 반도체가 성공하기 어렵다고 보는 이유",
-            "url": "https://www.clien.net/service/board/park/19302718?od=T31&po=0&category=0&groupCd=",
-            "score": 55.8
+            "score": 54.38
           },
           {
-            "source": "더쿠",
-            "rank": 100,
-            "title": "파도파도 괴담만 나오는 일본의 수술시 임부 대처법",
-            "url": "https://theqoo.net/hot/4427321690",
-            "score": 48.58
+            "source": "뽐뿌",
+            "rank": 93,
+            "title": "한준호) 원강보건 전문대 졸업 사진 ㄷㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10212094",
+            "score": 52.32
           }
         ],
-        "rank": 7,
-        "change": "NEW"
+        "rank": 8,
+        "change": -2
       }
     ],
     "daily": [
+      {
+        "id": "i1329883f",
+        "title": "30대 방사선사가 몰래 락스 넣은 주사 맞은 피해자 글",
+        "keywords": [
+          "방사선사가",
+          "넣은",
+          "락스",
+          "몰래",
+          "맞은",
+          "피해자"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 116.43,
+        "peak_score": 106.96,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "루리웹"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 1,
+            "title": "30대 방사선사가 몰래 락스 넣은 주사 맞은 피해자 글",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77625814?m=humor",
+            "score": 98.96
+          },
+          {
+            "source": "더쿠",
+            "rank": 11,
+            "title": "30대남 방사선사가 몰래 락스, 세제 넣은 주사 맞은 피해자 글",
+            "url": "https://theqoo.net/hot/4427471209",
+            "score": 79.53
+          }
+        ],
+        "first_seen": "2026-12-03T22:13:39.540062+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 1,
+        "change": "NEW"
+      },
       {
         "id": "ide4c8ac6",
         "title": "‘전도연’ 관련 글이 여러 커뮤니티에서 화제",
@@ -259,8 +341,46 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 111.97,
+        "score": 113.99,
         "peak_score": 102.5,
+        "appearances": 2,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 7,
+            "title": "전도연 가장 좋았던 영화 3개는?",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92534",
+            "score": 82.98
+          },
+          {
+            "source": "인벤",
+            "rank": 62,
+            "title": "배우 전도연, 미 크리틱스 초이스 여우주연상 후보에 오르다. 한국 배우로써 최초",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759898",
+            "score": 59.32
+          }
+        ],
+        "first_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 2,
+        "change": -1
+      },
+      {
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "인스타"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 107.95,
+        "peak_score": 98.48,
         "appearances": 1,
         "sources": [
           "뽐뿌",
@@ -269,24 +389,24 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 4,
-            "title": "전도연 가장 좋았던 영화 3개는?",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92534",
-            "score": 93.5
+            "rank": 3,
+            "title": "하루만에 인스타 조회수 900만 찍은 K리그 영상",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10211457",
+            "score": 89.48
           },
           {
             "source": "인벤",
-            "rank": 50,
-            "title": "배우 전도연, 미 크리틱스 초이스 여우주연상 후보에 오르다. 한국 배우로써 최초",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2759898",
-            "score": 60.4
+            "rank": 39,
+            "title": "후방 ㅡ 박하늘 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759888",
+            "score": 65.33
           }
         ],
-        "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
+        "first_seen": "2026-09-29T08:23:09.958029+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 1,
+        "rank": 3,
         "change": "NEW"
       },
       {
@@ -297,9 +417,9 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 98.47,
+        "score": 100.49,
         "peak_score": 89.0,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "더쿠",
           "디시인사이드"
@@ -307,25 +427,25 @@
         "posts": [
           {
             "source": "더쿠",
-            "rank": 8,
+            "rank": 10,
             "title": "사업적관계(?)로 돌연 공개 취소된 구독자 92만 토스 컨텐츠",
             "url": "https://theqoo.net/hot/4427532678",
             "score": 80.0
           },
           {
             "source": "디시인사이드",
-            "rank": 51,
+            "rank": 64,
             "title": "김계란을 당황시킨 이근의 집 공개 컨텐츠..jpg",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483795&_dcbest=1&page=1",
-            "score": 60.37
+            "score": 58.95
           }
         ],
         "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 2,
-        "change": "NEW"
+        "rank": 4,
+        "change": -2
       },
       {
         "id": "i18d9a958",
@@ -362,8 +482,46 @@
         "last_seen": "2026-12-05T02:14:53.576227+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 3,
+        "rank": 5,
         "change": -2
+      },
+      {
+        "id": "ibef4b4bc",
+        "title": "‘무서운’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "무서운"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 97.76,
+        "peak_score": 88.29,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 12,
+            "title": "주식할때 제일 무서운 상황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759900",
+            "score": 79.29
+          },
+          {
+            "source": "루리웹",
+            "rank": 54,
+            "title": "무서운 쇼타콘",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77626710?m=humor_only&t=now",
+            "score": 61.1
+          }
+        ],
+        "first_seen": "2026-11-26T12:13:36.723206+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
+        "change": "NEW"
       },
       {
         "id": "i8a227138",
@@ -374,9 +532,9 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 95.09,
+        "score": 97.11,
         "peak_score": 85.62,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "디시인사이드",
           "인벤"
@@ -384,25 +542,25 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 11,
+            "rank": 16,
             "title": "남편이 \"사\" 씨인데 어울리는 아기 이름이없어",
             "url": "https://www.inven.co.kr/board/webzine/2097/2759889",
-            "score": 77.62
+            "score": 74.39
           },
           {
             "source": "디시인사이드",
-            "rank": 33,
+            "rank": 36,
             "title": "남편이 \"사\" 씨인데 이름 같이 고민해줘.jpg",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483824&_dcbest=1&page=1",
-            "score": 65.81
+            "score": 66.03
           }
         ],
         "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": "NEW"
+        "rank": 7,
+        "change": -3
       },
       {
         "id": "i858958f8",
@@ -439,8 +597,46 @@
         "last_seen": "2026-12-05T02:14:53.576227+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
+        "rank": 8,
         "change": -3
+      },
+      {
+        "id": "i73215f7c",
+        "title": "‘얼마나’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "얼마나"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 84.36,
+        "peak_score": 74.89,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 37,
+            "title": "이재명정부가 언론의 호위를 얼마나 받고있는지 알아보자",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759896",
+            "score": 65.89
+          },
+          {
+            "source": "루리웹",
+            "rank": 84,
+            "title": "전세계 남자들이 동시에 사정하면 얼마나 될까?",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77626672?m=humor_only&t=now",
+            "score": 54.48
+          }
+        ],
+        "first_seen": "2026-10-15T18:22:11.215736+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 9,
+        "change": "NEW"
       },
       {
         "id": "i2272efa7",
@@ -477,8 +673,8 @@
         "last_seen": "2026-12-05T02:14:53.576227+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 6,
-        "change": -3
+        "rank": 10,
+        "change": -4
       },
       {
         "id": "i38e53b2a",
@@ -515,8 +711,46 @@
         "last_seen": "2026-12-05T08:29:14.189067+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": "NEW"
+        "rank": 11,
+        "change": -4
+      },
+      {
+        "id": "i6c8d8ce2",
+        "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "한준호"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.72,
+        "peak_score": 70.23,
+        "appearances": 2,
+        "sources": [
+          "뽐뿌",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 85,
+            "title": "한준호 원광보건전문대 졸업사진",
+            "url": "https://www.clien.net/service/board/park/19302702?od=T31&po=0&category=0&groupCd=",
+            "score": 54.38
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 93,
+            "title": "한준호) 원강보건 전문대 졸업 사진 ㄷㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10212094",
+            "score": 52.32
+          }
+        ],
+        "first_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 12,
+        "change": -3
       },
       {
         "id": "idf3ea247",
@@ -553,46 +787,8 @@
         "last_seen": "2026-12-05T08:29:14.189067+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": "NEW"
-      },
-      {
-        "id": "i6c8d8ce2",
-        "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한준호"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 79.7,
-        "peak_score": 70.23,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 44,
-            "title": "한준호) 원강보건 전문대 졸업 사진 ㄷㄷ..jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10212094",
-            "score": 61.23
-          },
-          {
-            "source": "클리앙",
-            "rank": 67,
-            "title": "한준호 원광보건전문대 졸업사진",
-            "url": "https://www.clien.net/service/board/park/19302702?od=T31&po=0&category=0&groupCd=",
-            "score": 57.69
-          }
-        ],
-        "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 9,
-        "change": "NEW"
+        "rank": 13,
+        "change": -5
       },
       {
         "id": "ia0fd1514",
@@ -629,8 +825,8 @@
         "last_seen": "2026-12-05T01:27:31.141375+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": -6
+        "rank": 14,
+        "change": -4
       },
       {
         "id": "i7b918478",
@@ -667,8 +863,8 @@
         "last_seen": "2026-12-05T08:29:14.189067+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": "NEW"
+        "rank": 15,
+        "change": -4
       }
     ],
     "weekly": [
@@ -750,6 +946,50 @@
         "change": 0
       },
       {
+        "id": "i1329883f",
+        "title": "30대 방사선사가 몰래 락스 넣은 주사 맞은 피해자 글",
+        "keywords": [
+          "방사선사가",
+          "넣은",
+          "락스",
+          "몰래",
+          "맞은",
+          "피해자"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 118.45,
+        "peak_score": 106.96,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 1,
+            "title": "30대 방사선사가 몰래 락스 넣은 주사 맞은 피해자 글",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77625814?m=humor",
+            "score": 98.96
+          },
+          {
+            "source": "더쿠",
+            "rank": 11,
+            "title": "30대남 방사선사가 몰래 락스, 세제 넣은 주사 맞은 피해자 글",
+            "url": "https://theqoo.net/hot/4427471209",
+            "score": 79.53
+          }
+        ],
+        "first_seen": "2026-12-03T22:13:39.540062+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 3,
+        "change": "NEW"
+      },
+      {
         "id": "i039fd79c",
         "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -785,8 +1025,8 @@
         "last_seen": "2026-12-02T19:57:49.274271+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 3,
-        "change": 0
+        "rank": 4,
+        "change": -1
       },
       {
         "id": "i609d4d72",
@@ -827,7 +1067,45 @@
         "last_seen": "2026-12-04T16:48:07.843702+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
+        "rank": 5,
+        "change": -1
+      },
+      {
+        "id": "ide4c8ac6",
+        "title": "‘전도연’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "전도연"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 113.99,
+        "peak_score": 102.5,
+        "appearances": 2,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 7,
+            "title": "전도연 가장 좋았던 영화 3개는?",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92534",
+            "score": 82.98
+          },
+          {
+            "source": "인벤",
+            "rank": 62,
+            "title": "배우 전도연, 미 크리틱스 초이스 여우주연상 후보에 오르다. 한국 배우로써 최초",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759898",
+            "score": 59.32
+          }
+        ],
+        "first_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
         "change": 0
       },
       {
@@ -865,46 +1143,8 @@
         "last_seen": "2026-11-30T18:45:19.720832+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
-        "change": 0
-      },
-      {
-        "id": "ide4c8ac6",
-        "title": "‘전도연’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "전도연"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 111.97,
-        "peak_score": 102.5,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 4,
-            "title": "전도연 가장 좋았던 영화 3개는?",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92534",
-            "score": 93.5
-          },
-          {
-            "source": "인벤",
-            "rank": 50,
-            "title": "배우 전도연, 미 크리틱스 초이스 여우주연상 후보에 오르다. 한국 배우로써 최초",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2759898",
-            "score": 60.4
-          }
-        ],
-        "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 6,
-        "change": "NEW"
+        "rank": 7,
+        "change": -2
       },
       {
         "id": "i11fa4c33",
@@ -942,8 +1182,46 @@
         "last_seen": "2026-12-03T20:59:27.178059+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
+        "rank": 8,
         "change": -1
+      },
+      {
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "인스타"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 107.95,
+        "peak_score": 98.48,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 3,
+            "title": "하루만에 인스타 조회수 900만 찍은 K리그 영상",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10211457",
+            "score": 89.48
+          },
+          {
+            "source": "인벤",
+            "rank": 39,
+            "title": "후방 ㅡ 박하늘 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759888",
+            "score": 65.33
+          }
+        ],
+        "first_seen": "2026-09-29T08:23:09.958029+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 9,
+        "change": "NEW"
       },
       {
         "id": "i4c8bdd1e",
@@ -980,8 +1258,8 @@
         "last_seen": "2026-12-01T21:13:18.093306+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": -1
+        "rank": 10,
+        "change": -2
       },
       {
         "id": "ie9cfd2f7",
@@ -1027,8 +1305,8 @@
         "last_seen": "2026-12-03T20:59:27.178059+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 9,
-        "change": -1
+        "rank": 11,
+        "change": -2
       },
       {
         "id": "i29f25407",
@@ -1065,8 +1343,46 @@
         "last_seen": "2026-11-30T10:19:47.391078+09:00",
         "latest_source_count": 2,
         "latest_post_count": 4,
-        "rank": 10,
-        "change": -1
+        "rank": 12,
+        "change": -2
+      },
+      {
+        "id": "ic393b72a",
+        "title": "‘컨텐츠’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "컨텐츠"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 100.49,
+        "peak_score": 89.0,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 10,
+            "title": "사업적관계(?)로 돌연 공개 취소된 구독자 92만 토스 컨텐츠",
+            "url": "https://theqoo.net/hot/4427532678",
+            "score": 80.0
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 64,
+            "title": "김계란을 당황시킨 이근의 집 공개 컨텐츠..jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483795&_dcbest=1&page=1",
+            "score": 58.95
+          }
+        ],
+        "first_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 13,
+        "change": 1
       },
       {
         "id": "ie1741c16",
@@ -1105,8 +1421,8 @@
         "last_seen": "2026-12-03T20:59:27.178059+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": -1
+        "rank": 14,
+        "change": -3
       },
       {
         "id": "i93b2a229",
@@ -1143,8 +1459,8 @@
         "last_seen": "2026-12-01T21:13:18.093306+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": -1
+        "rank": 15,
+        "change": -3
       },
       {
         "id": "i0a80db83",
@@ -1185,46 +1501,8 @@
         "last_seen": "2026-11-30T10:19:47.391078+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
-        "change": -1
-      },
-      {
-        "id": "ic393b72a",
-        "title": "‘컨텐츠’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "컨텐츠"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 98.47,
-        "peak_score": 89.0,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 8,
-            "title": "사업적관계(?)로 돌연 공개 취소된 구독자 92만 토스 컨텐츠",
-            "url": "https://theqoo.net/hot/4427532678",
-            "score": 80.0
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 51,
-            "title": "김계란을 당황시킨 이근의 집 공개 컨텐츠..jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483795&_dcbest=1&page=1",
-            "score": 60.37
-          }
-        ],
-        "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 14,
-        "change": "NEW"
+        "rank": 16,
+        "change": -3
       },
       {
         "id": "i18d9a958",
@@ -1261,8 +1539,46 @@
         "last_seen": "2026-12-05T02:14:53.576227+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
+        "rank": 17,
         "change": -2
+      },
+      {
+        "id": "ibef4b4bc",
+        "title": "‘무서운’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "무서운"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 97.76,
+        "peak_score": 88.29,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 12,
+            "title": "주식할때 제일 무서운 상황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759900",
+            "score": 79.29
+          },
+          {
+            "source": "루리웹",
+            "rank": 54,
+            "title": "무서운 쇼타콘",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77626710?m=humor_only&t=now",
+            "score": 61.1
+          }
+        ],
+        "first_seen": "2026-11-26T12:13:36.723206+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 18,
+        "change": "NEW"
       },
       {
         "id": "ib92d7d28",
@@ -1300,86 +1616,8 @@
         "last_seen": "2026-12-03T22:13:39.540062+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 16,
-        "change": -2
-      },
-      {
-        "id": "i91f13db9",
-        "title": "‘gta6’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "gta6"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 95.57,
-        "peak_score": 85.1,
-        "appearances": 1,
-        "sources": [
-          "루리웹",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 10,
-            "title": "약후) GTA6 다운로드 중인 신재은",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2758245",
-            "score": 75.1
-          },
-          {
-            "source": "루리웹",
-            "rank": 72,
-            "title": "남미 게이머들이 보는 GTA6 주인공 커플의 '빈곤' 설정",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77575245?m=humor_only&t=now",
-            "score": 55.67
-          }
-        ],
-        "first_seen": "2026-10-17T19:34:33.819752+09:00",
-        "last_seen": "2026-12-01T07:57:08.794210+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 17,
-        "change": -2
-      },
-      {
-        "id": "i38928fe2",
-        "title": "신장식 조국혁신당대표 반개혁 지역구 30곳 후보 다내겠습니다",
-        "keywords": [
-          "30곳",
-          "지역구",
-          "반개혁"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 95.26,
-        "peak_score": 85.79,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 12,
-            "title": "신장식 조국혁신당대표 반개혁 지역구 30곳 후보 다내겠습니다",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2757831",
-            "score": 77.79
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 27,
-            "title": "조국혁신당] 민주당 반개혁 지역구 30곳 공개하겠습니다.",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10205724",
-            "score": 68.32
-          }
-        ],
-        "first_seen": "2026-11-30T03:44:57.722993+09:00",
-        "last_seen": "2026-11-30T03:44:57.722993+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": -2
+        "rank": 19,
+        "change": -3
       },
       {
         "id": "i8a227138",
@@ -1390,9 +1628,9 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 95.09,
+        "score": 97.11,
         "peak_score": 85.62,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "디시인사이드",
           "인벤"
@@ -1400,63 +1638,25 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 11,
+            "rank": 16,
             "title": "남편이 \"사\" 씨인데 어울리는 아기 이름이없어",
             "url": "https://www.inven.co.kr/board/webzine/2097/2759889",
-            "score": 77.62
+            "score": 74.39
           },
           {
             "source": "디시인사이드",
-            "rank": 33,
+            "rank": 36,
             "title": "남편이 \"사\" 씨인데 이름 같이 고민해줘.jpg",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483824&_dcbest=1&page=1",
-            "score": 65.81
+            "score": 66.03
           }
         ],
         "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": "NEW"
-      },
-      {
-        "id": "i5781c296",
-        "title": "‘네이버’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "네이버"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 94.71,
-        "peak_score": 83.22,
-        "appearances": 2,
-        "sources": [
-          "루리웹",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 10,
-            "title": "[네이버] 국내산 냉장 육회 육사시미 반반세트 300g (8,900원/3,500원)",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753492",
-            "score": 74.22
-          },
-          {
-            "source": "루리웹",
-            "rank": 61,
-            "title": "네이버 로그인할 때 빡치는 경우.jpg",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77584708?m=humor_only&t=now",
-            "score": 57.84
-          }
-        ],
-        "first_seen": "2026-09-27T20:23:34.525151+09:00",
-        "last_seen": "2026-12-02T19:57:49.274271+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 20,
-        "change": -3
+        "change": -1
       }
     ],
     "monthly": [
@@ -1538,6 +1738,50 @@
         "change": 0
       },
       {
+        "id": "i1329883f",
+        "title": "30대 방사선사가 몰래 락스 넣은 주사 맞은 피해자 글",
+        "keywords": [
+          "방사선사가",
+          "넣은",
+          "락스",
+          "몰래",
+          "맞은",
+          "피해자"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 118.45,
+        "peak_score": 106.96,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 1,
+            "title": "30대 방사선사가 몰래 락스 넣은 주사 맞은 피해자 글",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77625814?m=humor",
+            "score": 98.96
+          },
+          {
+            "source": "더쿠",
+            "rank": 11,
+            "title": "30대남 방사선사가 몰래 락스, 세제 넣은 주사 맞은 피해자 글",
+            "url": "https://theqoo.net/hot/4427471209",
+            "score": 79.53
+          }
+        ],
+        "first_seen": "2026-12-03T22:13:39.540062+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 3,
+        "change": "NEW"
+      },
+      {
         "id": "i609d4d72",
         "title": "주우재가 입어서 품절대란 났던 패딩 근황",
         "keywords": [
@@ -1576,8 +1820,8 @@
         "last_seen": "2026-12-04T16:48:07.843702+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 3,
-        "change": 0
+        "rank": 4,
+        "change": -1
       },
       {
         "id": "ide4c8ac6",
@@ -1587,9 +1831,9 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 111.97,
+        "score": 113.99,
         "peak_score": 102.5,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "뽐뿌",
           "인벤"
@@ -1597,25 +1841,25 @@
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 4,
+            "rank": 7,
             "title": "전도연 가장 좋았던 영화 3개는?",
             "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92534",
-            "score": 93.5
+            "score": 82.98
           },
           {
             "source": "인벤",
-            "rank": 50,
+            "rank": 62,
             "title": "배우 전도연, 미 크리틱스 초이스 여우주연상 후보에 오르다. 한국 배우로써 최초",
             "url": "https://www.inven.co.kr/board/webzine/2097/2759898",
-            "score": 60.4
+            "score": 59.32
           }
         ],
         "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": "NEW"
+        "rank": 5,
+        "change": -1
       },
       {
         "id": "i11fa4c33",
@@ -1653,8 +1897,46 @@
         "last_seen": "2026-12-03T20:59:27.178059+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
+        "rank": 6,
         "change": -1
+      },
+      {
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "인스타"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 107.95,
+        "peak_score": 98.48,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 3,
+            "title": "하루만에 인스타 조회수 900만 찍은 K리그 영상",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10211457",
+            "score": 89.48
+          },
+          {
+            "source": "인벤",
+            "rank": 39,
+            "title": "후방 ㅡ 박하늘 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759888",
+            "score": 65.33
+          }
+        ],
+        "first_seen": "2026-09-29T08:23:09.958029+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 7,
+        "change": "NEW"
       },
       {
         "id": "i4c8bdd1e",
@@ -1691,8 +1973,8 @@
         "last_seen": "2026-12-01T21:13:18.093306+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
-        "change": -1
+        "rank": 8,
+        "change": -2
       },
       {
         "id": "ie9cfd2f7",
@@ -1738,8 +2020,8 @@
         "last_seen": "2026-12-03T20:59:27.178059+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 7,
-        "change": -1
+        "rank": 9,
+        "change": -2
       },
       {
         "id": "i039fd79c",
@@ -1777,8 +2059,46 @@
         "last_seen": "2026-12-02T19:57:49.274271+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": -1
+        "rank": 10,
+        "change": -2
+      },
+      {
+        "id": "ic393b72a",
+        "title": "‘컨텐츠’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "컨텐츠"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 100.49,
+        "peak_score": 89.0,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 10,
+            "title": "사업적관계(?)로 돌연 공개 취소된 구독자 92만 토스 컨텐츠",
+            "url": "https://theqoo.net/hot/4427532678",
+            "score": 80.0
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 64,
+            "title": "김계란을 당황시킨 이근의 집 공개 컨텐츠..jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483795&_dcbest=1&page=1",
+            "score": 58.95
+          }
+        ],
+        "first_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 11,
+        "change": 0
       },
       {
         "id": "i93b2a229",
@@ -1815,8 +2135,8 @@
         "last_seen": "2026-12-01T21:13:18.093306+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": -1
+        "rank": 12,
+        "change": -3
       },
       {
         "id": "ie1741c16",
@@ -1854,46 +2174,8 @@
         "last_seen": "2026-12-03T20:59:27.178059+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": -1
-      },
-      {
-        "id": "ic393b72a",
-        "title": "‘컨텐츠’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "컨텐츠"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 98.47,
-        "peak_score": 89.0,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 8,
-            "title": "사업적관계(?)로 돌연 공개 취소된 구독자 92만 토스 컨텐츠",
-            "url": "https://theqoo.net/hot/4427532678",
-            "score": 80.0
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 51,
-            "title": "김계란을 당황시킨 이근의 집 공개 컨텐츠..jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483795&_dcbest=1&page=1",
-            "score": 60.37
-          }
-        ],
-        "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 11,
-        "change": "NEW"
+        "rank": 13,
+        "change": -3
       },
       {
         "id": "i18d9a958",
@@ -1930,8 +2212,85 @@
         "last_seen": "2026-12-05T02:14:53.576227+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
+        "rank": 14,
         "change": -2
+      },
+      {
+        "id": "ibef4b4bc",
+        "title": "‘무서운’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "무서운"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 97.76,
+        "peak_score": 88.29,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 12,
+            "title": "주식할때 제일 무서운 상황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759900",
+            "score": 79.29
+          },
+          {
+            "source": "루리웹",
+            "rank": 54,
+            "title": "무서운 쇼타콘",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77626710?m=humor_only&t=now",
+            "score": 61.1
+          }
+        ],
+        "first_seen": "2026-11-26T12:13:36.723206+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 15,
+        "change": "NEW"
+      },
+      {
+        "id": "i8a227138",
+        "title": "남편이 \"사\" 씨인데 어울리는 아기 이름이없어",
+        "keywords": [
+          "남편이",
+          "씨인데"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 97.11,
+        "peak_score": 85.62,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 16,
+            "title": "남편이 \"사\" 씨인데 어울리는 아기 이름이없어",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2759889",
+            "score": 74.39
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 36,
+            "title": "남편이 \"사\" 씨인데 이름 같이 고민해줘.jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483824&_dcbest=1&page=1",
+            "score": 66.03
+          }
+        ],
+        "first_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-05T09:00:15.500221+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 16,
+        "change": -1
       },
       {
         "id": "ib92d7d28",
@@ -1969,8 +2328,8 @@
         "last_seen": "2026-12-03T22:13:39.540062+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 13,
-        "change": -2
+        "rank": 17,
+        "change": -4
       },
       {
         "id": "i91f13db9",
@@ -2007,47 +2366,8 @@
         "last_seen": "2026-12-01T07:57:08.794210+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 14,
-        "change": -2
-      },
-      {
-        "id": "i8a227138",
-        "title": "남편이 \"사\" 씨인데 어울리는 아기 이름이없어",
-        "keywords": [
-          "남편이",
-          "씨인데"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 95.09,
-        "peak_score": 85.62,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 11,
-            "title": "남편이 \"사\" 씨인데 어울리는 아기 이름이없어",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2759889",
-            "score": 77.62
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 33,
-            "title": "남편이 \"사\" 씨인데 이름 같이 고민해줘.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483824&_dcbest=1&page=1",
-            "score": 65.81
-          }
-        ],
-        "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-05T08:29:14.189067+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 15,
-        "change": "NEW"
+        "rank": 18,
+        "change": -4
       },
       {
         "id": "i5781c296",
@@ -2084,7 +2404,7 @@
         "last_seen": "2026-12-02T19:57:49.274271+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
+        "rank": 19,
         "change": -3
       },
       {
@@ -2127,120 +2447,6 @@
         "last_seen": "2026-12-02T18:30:57.974351+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 17,
-        "change": -3
-      },
-      {
-        "id": "i995eeaea",
-        "title": "‘캐릭터’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "캐릭터"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 92.49,
-        "peak_score": 83.02,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 17,
-            "title": "얼탱얼탱 레딧 밈 캐릭터 상표권 출원한 유튜버...jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=483276&_dcbest=1&page=1",
-            "score": 74.02
-          },
-          {
-            "source": "인벤",
-            "rank": 61,
-            "title": "시대를 앞서간 여장남자 캐릭터",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2759432",
-            "score": 60.25
-          }
-        ],
-        "first_seen": "2026-12-03T22:13:39.540062+09:00",
-        "last_seen": "2026-12-03T22:13:39.540062+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": -3
-      },
-      {
-        "id": "i705545dd",
-        "title": "‘디자인’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "디자인"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 91.68,
-        "peak_score": 82.21,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "루리웹"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 13,
-            "title": "남미새들 사이에서 유행하는 케이크 디자인 (약후방)",
-            "url": "https://theqoo.net/hot/4422874604",
-            "score": 73.21
-          },
-          {
-            "source": "루리웹",
-            "rank": 80,
-            "title": "흔한 씹덕애니의 가짜 광기와 진짜 광기의 교복 디자인",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77575320?m=humor_only&t=now",
-            "score": 53.51
-          }
-        ],
-        "first_seen": "2026-12-01T07:57:08.794210+09:00",
-        "last_seen": "2026-12-01T07:57:08.794210+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -3
-      },
-      {
-        "id": "i2c099e33",
-        "title": "‘외국인’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "외국인"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 91.6,
-        "peak_score": 80.11,
-        "appearances": 2,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 25,
-            "title": "낙태권에 대한 외국인 남성의 논쟁",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=482826&_dcbest=1&page=1",
-            "score": 69.43
-          },
-          {
-            "source": "더쿠",
-            "rank": 69,
-            "title": "오늘자 외국인 마운자로 처방에 대한 일본 보건복지부장관 회견",
-            "url": "https://theqoo.net/hot/4423436110",
-            "score": 57.42
-          }
-        ],
-        "first_seen": "2026-10-02T04:00:21.148239+09:00",
-        "last_seen": "2026-12-01T21:13:18.093306+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
         "change": -3
       }
