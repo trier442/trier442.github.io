@@ -1,312 +1,232 @@
 {
   "version": 1,
-  "date": "2026-12-07",
-  "label": "2026년 12월 07일",
-  "collected_at": "2026-12-07T20:53:28.652635+09:00",
+  "date": "2026-12-08",
+  "label": "2026년 12월 08일",
+  "collected_at": "2026-12-08T08:46:08.727515+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘대한민국’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #일본. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘없다고’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #일본. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 20,
-    "keywords": 15,
-    "top100_views": 1022231,
-    "top100_comments": 10251
+    "daily_issues": 5,
+    "keywords": 12,
+    "top100_views": 999921,
+    "top100_comments": 6824
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘대한민국’ 관련 글이 여러 커뮤니티에서 화제",
+      "title": "‘없다고’ 관련 글이 여러 커뮤니티에서 화제",
       "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i4c8bdd1e"
+      "issue_id": "i5f36ce55"
     },
     {
       "type": "post",
-      "title": "지속적 표적 비추천 분석 상황",
+      "title": "슬더스2)왜 저 수비 강화가 쇼크인지 이해시켜드림",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77652869?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77661532?m=humor"
     },
     {
       "type": "keyword",
       "title": "#일본",
-      "text": "3개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
+      "text": "5개 커뮤니티 · 6개 인기글에서 함께 등장했습니다.",
       "keyword": "일본"
     }
   ],
   "top_posts": [
     {
-      "title": "지속적 표적 비추천 분석 상황",
+      "title": "슬더스2)왜 저 수비 강화가 쇼크인지 이해시켜드림",
       "source": "루리웹",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77652869?m=humor",
-      "first_seen": "2026-12-07T18:57:07.565376+09:00",
-      "last_seen": "2026-12-07T18:57:07.565376+09:00",
-      "peak_score": 99.38,
-      "max_views": 20263,
-      "max_likes": 207,
-      "max_comments": 113,
-      "appearances": 1,
-      "score": 108.6,
-      "views": 20263,
-      "likes": 207,
-      "comments": 113,
-      "change": 0
-    },
-    {
-      "title": "샘 알트만 \"특이점 진입 중, 12개월 내 1000년의 과학 발전 볼 것\"",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77649990?m=humor",
-      "first_seen": "2026-12-07T10:17:34.131450+09:00",
-      "last_seen": "2026-12-07T11:20:35.078979+09:00",
-      "peak_score": 98.09,
-      "max_views": 17354,
-      "max_likes": 96,
-      "max_comments": 66,
-      "appearances": 2,
-      "score": 107.49,
-      "views": 17354,
-      "likes": 96,
-      "comments": 66,
-      "change": 0
-    },
-    {
-      "title": "야겜 만들겠다는 한국인 근황",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77654574?m=humor",
-      "first_seen": "2026-12-07T20:53:28.652635+09:00",
-      "last_seen": "2026-12-07T20:53:28.652635+09:00",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77661532?m=humor",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
       "peak_score": 96.61,
-      "max_views": 32441,
-      "max_likes": 307,
-      "max_comments": 71,
+      "max_views": 15294,
+      "max_likes": 72,
+      "max_comments": 80,
       "appearances": 1,
       "score": 106.0,
-      "views": 32441,
-      "likes": 307,
-      "comments": 71,
+      "views": 15294,
+      "likes": 72,
+      "comments": 80,
       "change": "NEW"
     },
     {
-      "title": "대한민국 AI기술이 3위인 이유",
+      "title": "슬더스) 이새끼 진짜 인간의 마음이 없다고!!",
       "source": "루리웹",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77650368?m=humor",
-      "first_seen": "2026-12-07T10:17:34.131450+09:00",
-      "last_seen": "2026-12-07T11:20:35.078979+09:00",
-      "peak_score": 96.59,
-      "max_views": 12425,
-      "max_likes": 134,
-      "max_comments": 88,
-      "appearances": 2,
-      "score": 105.99,
-      "views": 12425,
-      "likes": 134,
-      "comments": 88,
-      "change": -1
-    },
-    {
-      "title": "KV) 김용하총괄의 직접 반박 의견표명",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77653492?m=humor",
-      "first_seen": "2026-12-07T18:57:07.565376+09:00",
-      "last_seen": "2026-12-07T18:57:07.565376+09:00",
-      "peak_score": 96.19,
-      "max_views": 14880,
-      "max_likes": 151,
-      "max_comments": 76,
-      "appearances": 1,
-      "score": 105.41,
-      "views": 14880,
-      "likes": 151,
-      "comments": 76,
-      "change": -1
-    },
-    {
-      "title": "햄스터 굴 철거",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77648071?m=humor",
-      "first_seen": "2026-12-07T04:12:39.148070+09:00",
-      "last_seen": "2026-12-07T04:12:39.148070+09:00",
-      "peak_score": 97.08,
-      "max_views": 14482,
-      "max_likes": 78,
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77661824?m=humor",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "peak_score": 96.46,
+      "max_views": 13699,
+      "max_likes": 58,
       "max_comments": 47,
       "appearances": 1,
-      "score": 105.08,
-      "views": 14482,
-      "likes": 78,
+      "score": 105.85,
+      "views": 13699,
+      "likes": 58,
       "comments": 47,
-      "change": -1
-    },
-    {
-      "title": "무너진 몸 되돌리는 루틴 6단계",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77655822?m=humor",
-      "first_seen": "2026-12-07T20:53:28.652635+09:00",
-      "last_seen": "2026-12-07T20:53:28.652635+09:00",
-      "peak_score": 95.21,
-      "max_views": 18559,
-      "max_likes": 74,
-      "max_comments": 104,
-      "appearances": 1,
-      "score": 104.6,
-      "views": 18559,
-      "likes": 74,
-      "comments": 104,
       "change": "NEW"
     },
     {
-      "title": "싱글벙글 가수 김장훈 근황.jpg",
+      "title": "IMF 사태를 겪었던 한국 사람들이 불공평과 불합리함을 느꼈던 사건",
       "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77661487?m=humor",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "peak_score": 95.09,
+      "max_views": 25816,
+      "max_likes": 200,
+      "max_comments": 70,
+      "appearances": 1,
+      "score": 104.48,
+      "views": 25816,
+      "likes": 200,
+      "comments": 70,
+      "change": "NEW"
+    },
+    {
+      "title": "해외에서 반응 안좋은 오만과편견 넷플릭스 드라마",
+      "source": "더쿠",
       "category": "연예",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77648455?m=humor",
-      "first_seen": "2026-12-07T05:56:19.879003+09:00",
-      "last_seen": "2026-12-07T05:56:19.879003+09:00",
-      "peak_score": 96.19,
-      "max_views": 13375,
-      "max_likes": 156,
-      "max_comments": 43,
+      "url": "https://theqoo.net/hot/4430897337",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "peak_score": 87.0,
+      "max_views": 58031,
+      "max_likes": 0,
+      "max_comments": 348,
       "appearances": 1,
-      "score": 104.33,
-      "views": 13375,
-      "likes": 156,
-      "comments": 43,
-      "change": -2
+      "score": 96.39,
+      "views": 58031,
+      "likes": 0,
+      "comments": 348,
+      "change": "NEW"
     },
     {
-      "title": "왜 배워야하는지 이해가 안되는 과목들",
-      "source": "루리웹",
+      "title": "어제부터 일본에서 말많은 새 넷플 예능",
+      "source": "더쿠",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77650442?m=humor",
-      "first_seen": "2026-12-07T10:17:34.131450+09:00",
-      "last_seen": "2026-12-07T11:20:35.078979+09:00",
-      "peak_score": 93.41,
-      "max_views": 11188,
-      "max_likes": 39,
-      "max_comments": 101,
-      "appearances": 2,
-      "score": 102.81,
-      "views": 11188,
-      "likes": 39,
-      "comments": 101,
-      "change": -2
+      "url": "https://theqoo.net/hot/4430885650",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "peak_score": 82.53,
+      "max_views": 62771,
+      "max_likes": 0,
+      "max_comments": 350,
+      "appearances": 1,
+      "score": 91.92,
+      "views": 62771,
+      "likes": 0,
+      "comments": 350,
+      "change": "NEW"
     },
     {
-      "title": "나라빚 삭제하려는 일본 근황",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77649192?m=humor",
-      "first_seen": "2026-12-07T04:12:39.148070+09:00",
-      "last_seen": "2026-12-07T04:12:39.148070+09:00",
-      "peak_score": 94.67,
-      "max_views": 13825,
-      "max_likes": 109,
-      "max_comments": 59,
+      "title": "개인 카페에서 육아휴직 쓰려하자 대표가 쌍욕",
+      "source": "인벤",
+      "category": "생활",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2760873",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "peak_score": 79.36,
+      "max_views": 2296,
+      "max_likes": 0,
+      "max_comments": 36,
       "appearances": 1,
-      "score": 102.67,
-      "views": 13825,
-      "likes": 109,
-      "comments": 59,
-      "change": -2
+      "score": 88.75,
+      "views": 2296,
+      "likes": 0,
+      "comments": 36,
+      "change": "NEW"
+    },
+    {
+      "title": "한준호를 범죄자체는 없다고 강행한다면",
+      "source": "뽐뿌",
+      "category": "이슈",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215610",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "peak_score": 78.65,
+      "max_views": 1017,
+      "max_likes": 20,
+      "max_comments": 18,
+      "appearances": 1,
+      "score": 88.04,
+      "views": 1017,
+      "likes": 20,
+      "comments": 18,
+      "change": "NEW"
+    },
+    {
+      "title": "대참사난 이번 디즈니 신작 영화...jpg",
+      "source": "더쿠",
+      "category": "연예",
+      "url": "https://theqoo.net/hot/4430855640",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "peak_score": 76.37,
+      "max_views": 68684,
+      "max_likes": 0,
+      "max_comments": 248,
+      "appearances": 1,
+      "score": 85.76,
+      "views": 68684,
+      "likes": 0,
+      "comments": 248,
+      "change": "NEW"
+    },
+    {
+      "title": "사람마다 엄청 갈린다는 치약 짜는 양 jpg",
+      "source": "뽐뿌",
+      "category": "이슈",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215529",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "peak_score": 75.78,
+      "max_views": 2501,
+      "max_likes": 0,
+      "max_comments": 20,
+      "appearances": 1,
+      "score": 85.17,
+      "views": 2501,
+      "likes": 0,
+      "comments": 20,
+      "change": "NEW"
+    },
+    {
+      "title": "남친이 고졸이여서 부모님 결혼 반대",
+      "source": "더쿠",
+      "category": "이슈",
+      "url": "https://theqoo.net/hot/4430895097",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "peak_score": 75.68,
+      "max_views": 40476,
+      "max_likes": 0,
+      "max_comments": 349,
+      "appearances": 1,
+      "score": 85.07,
+      "views": 40476,
+      "likes": 0,
+      "comments": 349,
+      "change": "NEW"
     }
   ],
   "rising": [
     {
-      "source": "뽐뿌",
-      "title": "10년전 서울 차 없는 날이 그립네",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=running&no=9212",
-      "category": "이슈",
-      "views": 9639,
-      "likes": 4,
-      "comments": 31,
-      "score": 75.57,
-      "change": 32,
-      "current_rank": 9,
-      "new_entry": false,
-      "delta_views": 7316,
-      "delta_likes": 2,
-      "delta_comments": 14,
-      "rank_gain": 32,
-      "rising_score": 100.0,
-      "rising_rank": 1,
-      "window_minutes": 116
-    },
-    {
-      "source": "더쿠",
-      "title": "이삭이순채 알바생이 바이럴되는게 화가 났다는 배달 기사ㅋㅋㅋㅋ.jpg",
-      "url": "https://theqoo.net/hot/4430423399",
-      "category": "유머",
-      "views": 68657,
-      "likes": 0,
-      "comments": 745,
-      "score": 77.05,
-      "change": 0,
-      "current_rank": 6,
-      "new_entry": false,
-      "delta_views": 46239,
-      "delta_likes": 0,
-      "delta_comments": 386,
-      "rank_gain": 0,
-      "rising_score": 90.0,
-      "rising_rank": 2,
-      "window_minutes": 116
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 남녀 8명을 유리돔에 2년간 가두면 생기는 일",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484678&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 13738,
-      "likes": 80,
-      "comments": 186,
-      "score": 59.6,
-      "change": 0,
-      "current_rank": 60,
-      "new_entry": false,
-      "delta_views": 8714,
-      "delta_likes": 50,
-      "delta_comments": 107,
-      "rank_gain": 0,
-      "rising_score": 88.54,
-      "rising_rank": 3,
-      "window_minutes": 116
-    },
-    {
-      "source": "디시인사이드",
-      "title": "아 초대형 렉카가 물었구나",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484677&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 14414,
-      "likes": 189,
-      "comments": 227,
-      "score": 64.47,
-      "change": 0,
-      "current_rank": 39,
-      "new_entry": false,
-      "delta_views": 7128,
-      "delta_likes": 55,
-      "delta_comments": 81,
-      "rank_gain": 0,
-      "rising_score": 84.72,
-      "rising_rank": 4,
-      "window_minutes": 116
-    },
-    {
       "source": "루리웹",
-      "title": "야겜 만들겠다는 한국인 근황",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77654574?m=humor",
+      "title": "슬더스2)왜 저 수비 강화가 쇼크인지 이해시켜드림",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77661532?m=humor",
       "category": "이슈",
-      "views": 32441,
-      "likes": 307,
-      "comments": 71,
+      "views": 15294,
+      "likes": 72,
+      "comments": 80,
       "score": 96.61,
       "change": "NEW",
       "current_rank": 1,
@@ -316,18 +236,18 @@
       "delta_comments": 0,
       "rank_gain": 0,
       "rising_score": 82.58,
-      "rising_rank": 5,
-      "window_minutes": 116
+      "rising_rank": 1,
+      "window_minutes": 713
     },
     {
       "source": "루리웹",
-      "title": "무너진 몸 되돌리는 루틴 6단계",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77655822?m=humor",
+      "title": "슬더스) 이새끼 진짜 인간의 마음이 없다고!!",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77661824?m=humor",
       "category": "이슈",
-      "views": 18559,
-      "likes": 74,
-      "comments": 104,
-      "score": 95.21,
+      "views": 13699,
+      "likes": 58,
+      "comments": 47,
+      "score": 96.46,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -335,19 +255,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.99,
-      "rising_rank": 6,
-      "window_minutes": 116
+      "rising_score": 82.51,
+      "rising_rank": 2,
+      "window_minutes": 713
     },
     {
       "source": "루리웹",
-      "title": "야스오라 글 보면 한 몇달 지나면 이지랄 할꺼 같긴함",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77657628?m=humor",
+      "title": "IMF 사태를 겪었던 한국 사람들이 불공평과 불합리함을 느꼈던 사건",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77661487?m=humor",
       "category": "이슈",
-      "views": 7466,
-      "likes": 123,
-      "comments": 92,
-      "score": 88.84,
+      "views": 25816,
+      "likes": 200,
+      "comments": 70,
+      "score": 95.09,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -355,19 +275,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 79.31,
-      "rising_rank": 7,
-      "window_minutes": 116
+      "rising_score": 81.94,
+      "rising_rank": 3,
+      "window_minutes": 713
     },
     {
-      "source": "디시인사이드",
-      "title": "걍 아예 삼성 남을 생각이 없던거 아님?",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484709&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 11225,
-      "likes": 311,
-      "comments": 104,
-      "score": 82.24,
+      "source": "더쿠",
+      "title": "해외에서 반응 안좋은 오만과편견 넷플릭스 드라마",
+      "url": "https://theqoo.net/hot/4430897337",
+      "category": "연예",
+      "views": 58031,
+      "likes": 0,
+      "comments": 348,
+      "score": 87.0,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -375,19 +295,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.54,
-      "rising_rank": 8,
-      "window_minutes": 116
+      "rising_score": 78.54,
+      "rising_rank": 4,
+      "window_minutes": 713
     },
     {
-      "source": "뽐뿌",
-      "title": "빅초이) 지지도는 이동형에게 따져라",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10214652",
+      "source": "더쿠",
+      "title": "어제부터 일본에서 말많은 새 넷플 예능",
+      "url": "https://theqoo.net/hot/4430885650",
       "category": "이슈",
-      "views": 5401,
-      "likes": 53,
-      "comments": 13,
-      "score": 77.38,
+      "views": 62771,
+      "likes": 0,
+      "comments": 350,
+      "score": 82.53,
       "change": "NEW",
       "current_rank": 5,
       "new_entry": true,
@@ -395,19 +315,39 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.5,
-      "rising_rank": 9,
-      "window_minutes": 116
+      "rising_score": 76.66,
+      "rising_rank": 5,
+      "window_minutes": 713
     },
     {
-      "source": "더쿠",
-      "title": "대박 멘헤라 식당에 옴",
-      "url": "https://theqoo.net/hot/4430502755",
-      "category": "유머",
-      "views": 44653,
+      "source": "인벤",
+      "title": "개인 카페에서 육아휴직 쓰려하자 대표가 쌍욕",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2760873",
+      "category": "생활",
+      "views": 2296,
       "likes": 0,
-      "comments": 466,
-      "score": 76.53,
+      "comments": 36,
+      "score": 79.36,
+      "change": "NEW",
+      "current_rank": 6,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.33,
+      "rising_rank": 6,
+      "window_minutes": 713
+    },
+    {
+      "source": "뽐뿌",
+      "title": "한준호를 범죄자체는 없다고 강행한다면",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215610",
+      "category": "이슈",
+      "views": 1017,
+      "likes": 20,
+      "comments": 18,
+      "score": 78.65,
       "change": "NEW",
       "current_rank": 7,
       "new_entry": true,
@@ -415,283 +355,109 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.14,
+      "rising_score": 75.03,
+      "rising_rank": 7,
+      "window_minutes": 713
+    },
+    {
+      "source": "더쿠",
+      "title": "대참사난 이번 디즈니 신작 영화...jpg",
+      "url": "https://theqoo.net/hot/4430855640",
+      "category": "연예",
+      "views": 68684,
+      "likes": 0,
+      "comments": 248,
+      "score": 76.37,
+      "change": "NEW",
+      "current_rank": 8,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 74.08,
+      "rising_rank": 8,
+      "window_minutes": 713
+    },
+    {
+      "source": "뽐뿌",
+      "title": "사람마다 엄청 갈린다는 치약 짜는 양 jpg",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215529",
+      "category": "이슈",
+      "views": 2501,
+      "likes": 0,
+      "comments": 20,
+      "score": 75.78,
+      "change": "NEW",
+      "current_rank": 9,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 73.83,
+      "rising_rank": 9,
+      "window_minutes": 713
+    },
+    {
+      "source": "더쿠",
+      "title": "남친이 고졸이여서 부모님 결혼 반대",
+      "url": "https://theqoo.net/hot/4430895097",
+      "category": "이슈",
+      "views": 40476,
+      "likes": 0,
+      "comments": 349,
+      "score": 75.68,
+      "change": "NEW",
+      "current_rank": 10,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 73.79,
       "rising_rank": 10,
-      "window_minutes": 116
+      "window_minutes": 713
     }
   ],
   "issues": [
     {
-      "id": "i4c8bdd1e",
-      "title": "‘대한민국’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i5f36ce55",
+      "title": "‘없다고’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "대한민국"
+        "없다고"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 115.06,
-      "peak_score": 105.59,
+      "score": 114.93,
+      "peak_score": 105.46,
       "appearances": 1,
       "sources": [
-        "디시인사이드",
-        "루리웹"
+        "루리웹",
+        "뽐뿌"
       ],
       "posts": [
         {
           "source": "루리웹",
           "rank": 2,
-          "title": "대한민국 AI기술이 3위인 이유",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77650368?m=humor",
-          "score": 96.59
+          "title": "슬더스) 이새끼 진짜 인간의 마음이 없다고!!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77661824?m=humor",
+          "score": 96.46
         },
         {
-          "source": "디시인사이드",
+          "source": "뽐뿌",
           "rank": 7,
-          "title": "요즘 대한민국 근황",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484588&_dcbest=1&page=1",
-          "score": 79.68
+          "title": "한준호를 범죄자체는 없다고 강행한다면",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215610",
+          "score": 78.65
         }
       ],
-      "first_seen": "2026-10-08T13:29:25.370320+09:00",
-      "last_seen": "2026-12-07T11:20:35.078979+09:00",
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 1,
-      "change": 0
-    },
-    {
-      "id": "i6c8d8ce2",
-      "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "한준호"
-      ],
-      "source_count": 3,
-      "post_count": 7,
-      "score": 114.17,
-      "peak_score": 93.68,
-      "appearances": 2,
-      "sources": [
-        "뽐뿌",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 10,
-          "title": "한준호 논란 정리 (2026년 12월 7일 기준)",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2760771",
-          "score": 75.33
-        },
-        {
-          "source": "클리앙",
-          "rank": 44,
-          "title": "jtbc 한준호 단독",
-          "url": "https://www.clien.net/service/board/park/19303846?od=T31&po=0&category=0&groupCd=",
-          "score": 63.92
-        }
-      ],
-      "first_seen": "2026-12-05T08:29:14.189067+09:00",
-      "last_seen": "2026-12-07T20:53:28.652635+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 2,
-      "change": 0
-    },
-    {
-      "id": "i1a0292b7",
-      "title": "‘안되는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "안되는"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 111.88,
-      "peak_score": 102.41,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 3,
-          "title": "왜 배워야하는지 이해가 안되는 과목들",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77650442?m=humor",
-          "score": 93.41
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 97,
-          "title": "의외로 커뮤니티센터가 절대로 하면 안되는 행동",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484530&_dcbest=1&page=1",
-          "score": 52.19
-        }
-      ],
-      "first_seen": "2026-09-30T05:15:44.512747+09:00",
-      "last_seen": "2026-12-07T10:17:34.131450+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 3,
-      "change": 0
-    },
-    {
-      "id": "ib1a9381e",
-      "title": "조국혁신당 긴급 알림 < 한준호 허위사실 유포 금지 >",
-      "keywords": [
-        "알림",
-        "금지",
-        "긴급",
-        "허위사실",
-        "한준호",
-        "조국혁신당"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 96.82,
-      "peak_score": 87.35,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 4,
-          "title": "조국혁신당 긴급 알림 < 한준호 허위사실 유포 금지 >",
-          "url": "https://www.clien.net/service/board/park/19303827?od=T31&po=0&category=0&groupCd=",
-          "score": 79.35
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 9,
-          "title": "조국혁신당 긴급 알림 < 한준호 허위사실 유포 금지 >",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10214741",
-          "score": 75.77
-        }
-      ],
-      "first_seen": "2026-11-30T09:53:22.552079+09:00",
-      "last_seen": "2026-12-07T18:57:07.565376+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 4,
-      "change": 0
-    },
-    {
-      "id": "if5f4621a",
-      "title": "‘났다는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "났다는"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 96.47,
-      "peak_score": 87.0,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 5,
-          "title": "이삭이순채 알바생이 바이럴되는게 화가 났다는 배달 기사ㅋㅋㅋㅋ.jpg",
-          "url": "https://theqoo.net/hot/4430423399",
-          "score": 78.0
-        },
-        {
-          "source": "인벤",
-          "rank": 18,
-          "title": "실시간 스레드에서 난리 났다는 QWER 쵸단 드럼 동영상 숏츠",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2760735",
-          "score": 71.89
-        }
-      ],
-      "first_seen": "2026-12-07T18:57:07.565376+09:00",
-      "last_seen": "2026-12-07T18:57:07.565376+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 5,
-      "change": 0
-    },
-    {
-      "id": "i7f108081",
-      "title": "‘이삭이순채’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이삭이순채"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 96.47,
-      "peak_score": 87.0,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 5,
-          "title": "이삭이순채 알바생이 바이럴되는게 화가 났다는 배달 기사ㅋㅋㅋㅋ.jpg",
-          "url": "https://theqoo.net/hot/4430423399",
-          "score": 78.0
-        },
-        {
-          "source": "루리웹",
-          "rank": 97,
-          "title": "이삭이순채 새 영상 배달기사 썰",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77656457?m=humor_only&t=now",
-          "score": 51.8
-        }
-      ],
-      "first_seen": "2026-12-07T18:57:07.565376+09:00",
-      "last_seen": "2026-12-07T18:57:07.565376+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 6,
-      "change": 0
-    },
-    {
-      "id": "i8d98180a",
-      "title": "‘본인이’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "본인이"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 95.17,
-      "peak_score": 83.68,
-      "appearances": 2,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 9,
-          "title": "한준호) 본인이 주장한 한준호의 일생 요약 ㅋㅋ",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10214235",
-          "score": 74.68
-        },
-        {
-          "source": "클리앙",
-          "rank": 83,
-          "title": "한준호는 본인이 했던 말 때문에 모든 이력이 검증대상이 됐죠.",
-          "url": "https://www.clien.net/service/board/park/19303424?od=T31&po=0&category=0&groupCd=",
-          "score": 54.39
-        }
-      ],
-      "first_seen": "2026-12-07T04:12:39.148070+09:00",
-      "last_seen": "2026-12-07T05:56:19.879003+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 7,
-      "change": 0
+      "change": "NEW"
     },
     {
       "id": "i7b918478",
@@ -701,124 +467,133 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 94.52,
-      "peak_score": 85.05,
+      "score": 101.0,
+      "peak_score": 91.53,
       "appearances": 1,
       "sources": [
         "더쿠",
-        "루리웹"
+        "인벤"
       ],
       "posts": [
         {
           "source": "더쿠",
-          "rank": 8,
-          "title": "지금 일본에서 난리난 뉴스 장면",
-          "url": "https://theqoo.net/hot/4430305294",
-          "score": 76.05
+          "rank": 5,
+          "title": "어제부터 일본에서 말많은 새 넷플 예능",
+          "url": "https://theqoo.net/hot/4430885650",
+          "score": 82.53
         },
         {
-          "source": "루리웹",
-          "rank": 25,
-          "title": "요즘 잘나가는 게임회사 '캡콤'이 일본에서 5위인 이유",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77656486?m=humor_only&t=now",
-          "score": 68.62
+          "source": "인벤",
+          "rank": 27,
+          "title": "일본에서 합성 아니냐며 논란이였던 사진",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760863",
+          "score": 67.07
         }
       ],
       "first_seen": "2026-10-03T04:55:10.124887+09:00",
-      "last_seen": "2026-12-07T18:57:07.565376+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": 0
+      "rank": 2,
+      "change": 6
     },
-    {
-      "id": "icbf99b36",
-      "title": "‘있습니다’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "있습니다"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 93.98,
-      "peak_score": 84.51,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 10,
-          "title": "정청래는 대통령이 무엇을 추진하고자 하는지 이미 알고 있습니다.",
-          "url": "https://www.clien.net/service/board/park/19303830?od=T31&po=0&category=0&groupCd=",
-          "score": 75.51
-        },
-        {
-          "source": "더쿠",
-          "rank": 20,
-          "title": "안녕하세요, SM엔터테인먼트입니다. 당사는 최근 온라인상에서 소속 아티스트를 대상으로 각종 권익 침해 행위가 발생하고 있는 상황을 엄중하게 인식하고 있습니다.",
-          "url": "https://theqoo.net/hot/4430393015",
-          "score": 71.68
-        }
-      ],
-      "first_seen": "2026-12-07T18:57:07.565376+09:00",
-      "last_seen": "2026-12-07T18:57:07.565376+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 9,
-      "change": 0
-    },
-    {
-      "id": "i6c9318cd",
-      "title": "‘우리나라’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "우리나라"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 93.84,
-      "peak_score": 84.37,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 14,
-          "title": "우리나라 팬들은 진짜 기괴하다 소녀시대 티파니 콘서트건만 해도..결혼한다고 외면하는게 존나 웃겨",
-          "url": "https://theqoo.net/hot/4429868787",
-          "score": 75.37
-        },
-        {
-          "source": "클리앙",
-          "rank": 16,
-          "title": "우리나라 세금의 큰문제는 하위 80%는 전세계 최저급 세금을 내면서 모른다는거",
-          "url": "https://www.clien.net/service/board/park/19303572?od=T31&po=0&category=0&groupCd=",
-          "score": 73.72
-        }
-      ],
-      "first_seen": "2026-12-07T11:20:35.078979+09:00",
-      "last_seen": "2026-12-07T11:20:35.078979+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 10,
-      "change": 0
-    }
-  ],
-  "realtime_issues": [
     {
       "id": "i6c8d8ce2",
-      "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
+      "title": "한준호 임명 강행할 분위기라 하네요.",
       "keywords": [
-        "한준호"
+        "한준호",
+        "임명"
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 85.33,
-      "peak_score": 85.33,
+      "score": 88.92,
+      "peak_score": 78.45,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 24,
+          "title": "‘파일럿’ 논란 한준호 “오케스트라에도 있었다”",
+          "url": "https://www.clien.net/service/board/park/19304036?od=T31&po=0&category=0&groupCd=",
+          "score": 67.45
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 79,
+          "title": "한준호 임명 강행",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215561",
+          "score": 58.09
+        },
+        {
+          "source": "클리앙",
+          "rank": 46,
+          "title": "한준호 임명 강행할 분위기라 하네요.",
+          "url": "https://www.clien.net/service/board/park/19304025?od=T31&po=0&category=0&groupCd=",
+          "score": 63.77
+        }
+      ],
+      "first_seen": "2026-12-05T08:29:14.189067+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 3,
+      "change": -1
+    },
+    {
+      "id": "icbcc6f0d",
+      "title": "‘12월’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "12월"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 79.21,
+      "peak_score": 69.74,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 62,
+          "title": "뭔가 이상하다는 12월 일본 기온ㄷㄷ",
+          "url": "https://theqoo.net/hot/4430813044",
+          "score": 60.74
+        },
+        {
+          "source": "인벤",
+          "rank": 77,
+          "title": "12월 8일 화요일 날씨 + 운세",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760875",
+          "score": 58.96
+        }
+      ],
+      "first_seen": "2026-10-14T15:47:19.348544+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "ia58453fb",
+      "title": "트럼프 '민주당, 셧다운.시 아시아.미군 철수'",
+      "keywords": [
+        "트럼프",
+        "아시아",
+        "셧다운",
+        "미군"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 71.68,
+      "peak_score": 62.21,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -826,138 +601,293 @@
       ],
       "posts": [
         {
+          "source": "클리앙",
+          "rank": 88,
+          "title": "트럼프 '민주당, 셧다운.시 아시아.미군 철수'",
+          "url": "https://www.clien.net/service/board/park/19304026?od=T31&po=0&category=0&groupCd=",
+          "score": 54.21
+        },
+        {
           "source": "인벤",
-          "rank": 10,
-          "title": "한준호 논란 정리 (2026년 12월 7일 기준)",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2760771",
-          "score": 75.33
+          "rank": 96,
+          "title": "트럼프 \"野, 셧다운 강행하면 아시아·유럽 미군 이동시켜야\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760858",
+          "score": 53.08
+        }
+      ],
+      "first_seen": "2026-12-08T08:46:08.727515+09:00",
+      "last_seen": "2026-12-08T08:46:08.727515+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": "NEW"
+    }
+  ],
+  "realtime_issues": [
+    {
+      "id": "i6c8d8ce2",
+      "title": "한준호 임명 강행할 분위기라 하네요.",
+      "keywords": [
+        "한준호",
+        "임명"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 78.45,
+      "peak_score": 78.45,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 24,
+          "title": "‘파일럿’ 논란 한준호 “오케스트라에도 있었다”",
+          "url": "https://www.clien.net/service/board/park/19304036?od=T31&po=0&category=0&groupCd=",
+          "score": 67.45
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 79,
+          "title": "한준호 임명 강행",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215561",
+          "score": 58.09
         },
         {
           "source": "클리앙",
-          "rank": 44,
-          "title": "jtbc 한준호 단독",
-          "url": "https://www.clien.net/service/board/park/19303846?od=T31&po=0&category=0&groupCd=",
-          "score": 63.92
+          "rank": 46,
+          "title": "한준호 임명 강행할 분위기라 하네요.",
+          "url": "https://www.clien.net/service/board/park/19304025?od=T31&po=0&category=0&groupCd=",
+          "score": 63.77
         }
       ],
       "rank": 1,
-      "change": "NEW"
+      "change": 0
     },
     {
-      "id": "ife021da2",
-      "title": "‘난리난’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i5f36ce55",
+      "title": "‘없다고’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "난리난"
+        "없다고"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 78.57,
-      "peak_score": 78.57,
+      "score": 105.46,
+      "peak_score": 105.46,
       "appearances": 1,
       "sources": [
-        "더쿠",
+        "루리웹",
         "뽐뿌"
       ],
       "posts": [
         {
-          "source": "뽐뿌",
-          "rank": 24,
-          "title": "1살 유아 폭행으로 난리난 미국 근황",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10214921",
-          "score": 69.57
+          "source": "루리웹",
+          "rank": 2,
+          "title": "슬더스) 이새끼 진짜 인간의 마음이 없다고!!",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77661824?m=humor",
+          "score": 96.46
         },
         {
-          "source": "더쿠",
-          "rank": 68,
-          "title": "지금 일본에서 난리난 뉴스 장면",
-          "url": "https://theqoo.net/hot/4430305294",
-          "score": 56.95
+          "source": "뽐뿌",
+          "rank": 7,
+          "title": "한준호를 범죄자체는 없다고 강행한다면",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215610",
+          "score": 78.65
         }
       ],
       "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i7b918478",
+      "title": "‘일본에서’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "일본에서"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 91.53,
+      "peak_score": 91.53,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 5,
+          "title": "어제부터 일본에서 말많은 새 넷플 예능",
+          "url": "https://theqoo.net/hot/4430885650",
+          "score": 82.53
+        },
+        {
+          "source": "인벤",
+          "rank": 27,
+          "title": "일본에서 합성 아니냐며 논란이였던 사진",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760863",
+          "score": 67.07
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "icbcc6f0d",
+      "title": "‘12월’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "12월"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 69.74,
+      "peak_score": 69.74,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 62,
+          "title": "뭔가 이상하다는 12월 일본 기온ㄷㄷ",
+          "url": "https://theqoo.net/hot/4430813044",
+          "score": 60.74
+        },
+        {
+          "source": "인벤",
+          "rank": 77,
+          "title": "12월 8일 화요일 날씨 + 운세",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760875",
+          "score": 58.96
+        }
+      ],
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "ia58453fb",
+      "title": "트럼프 '민주당, 셧다운.시 아시아.미군 철수'",
+      "keywords": [
+        "트럼프",
+        "아시아",
+        "셧다운",
+        "미군"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 62.21,
+      "peak_score": 62.21,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 88,
+          "title": "트럼프 '민주당, 셧다운.시 아시아.미군 철수'",
+          "url": "https://www.clien.net/service/board/park/19304026?od=T31&po=0&category=0&groupCd=",
+          "score": 54.21
+        },
+        {
+          "source": "인벤",
+          "rank": 96,
+          "title": "트럼프 \"野, 셧다운 강행하면 아시아·유럽 미군 이동시켜야\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2760858",
+          "score": 53.08
+        }
+      ],
+      "rank": 5,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
       "keyword": "일본",
-      "score": 127.85,
-      "post_count": 4,
-      "source_count": 3,
-      "best_rank": 16,
+      "score": 192.31,
+      "post_count": 6,
+      "source_count": 5,
+      "best_rank": 5,
       "sources": [
         "더쿠",
-        "인벤",
-        "클리앙"
+        "디시인사이드",
+        "루리웹",
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 1,
-      "change": 5
-    },
-    {
-      "keyword": "상황",
-      "score": 104.4,
-      "post_count": 3,
-      "source_count": 2,
-      "best_rank": 11,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "aliases": [],
-      "rank": 2,
       "change": 0
     },
     {
       "keyword": "한준호",
-      "score": 102.66,
-      "post_count": 3,
+      "score": 120.37,
+      "post_count": 6,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 7,
       "sources": [
-        "인벤",
+        "뽐뿌",
         "클리앙"
       ],
       "aliases": [],
-      "rank": 3,
-      "change": -2
+      "rank": 2,
+      "change": 1
     },
     {
-      "keyword": "정부",
-      "score": 95.88,
+      "keyword": "없다고",
+      "score": 111.98,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 21,
+      "best_rank": 2,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "루리웹",
+        "뽐뿌"
+      ],
+      "aliases": [],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "keyword": "인간",
+      "score": 107.82,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 2,
+      "sources": [
+        "루리웹",
+        "인벤"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "주가",
-      "score": 93.15,
-      "post_count": 2,
+      "keyword": "한국",
+      "score": 107.77,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 31,
+      "best_rank": 3,
       "sources": [
         "루리웹",
-        "뽐뿌"
+        "클리앙"
       ],
       "aliases": [],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "최대",
-      "score": 92.47,
+      "keyword": "남친",
+      "score": 94.45,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 31,
+      "best_rank": 10,
       "sources": [
-        "뽐뿌",
+        "더쿠",
         "인벤"
       ],
       "aliases": [],
@@ -965,67 +895,67 @@
       "change": "NEW"
     },
     {
-      "keyword": "단독",
-      "score": 91.55,
-      "post_count": 3,
+      "keyword": "실제",
+      "score": 93.95,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 44,
+      "best_rank": 17,
       "sources": [
-        "인벤",
-        "클리앙"
+        "디시인사이드",
+        "인벤"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "인식",
-      "score": 89.62,
+      "keyword": "임명",
+      "score": 84.3,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 23,
+      "best_rank": 46,
       "sources": [
-        "더쿠",
-        "인벤"
+        "뽐뿌",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "중국",
-      "score": 89.33,
+      "keyword": "학교",
+      "score": 83.24,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 32,
+      "best_rank": 63,
       "sources": [
         "디시인사이드",
-        "인벤"
+        "루리웹"
       ],
       "aliases": [],
       "rank": 9,
       "change": "NEW"
     },
     {
-      "keyword": "난리난",
-      "score": 88.91,
+      "keyword": "역대",
+      "score": 83.22,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 24,
+      "best_rank": 36,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "디시인사이드",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 10,
       "change": "NEW"
     },
     {
-      "keyword": "발생",
-      "score": 87.1,
+      "keyword": "12월",
+      "score": 82.32,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 38,
+      "best_rank": 62,
       "sources": [
         "더쿠",
         "인벤"
@@ -1035,110 +965,72 @@
       "change": "NEW"
     },
     {
-      "keyword": "vs",
-      "score": 87.08,
+      "keyword": "트럼프",
+      "score": 75.18,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 22,
+      "best_rank": 88,
       "sources": [
-        "디시인사이드",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
-      "aliases": [],
+      "aliases": [
+        "미군",
+        "셧다운",
+        "아시아"
+      ],
       "rank": 12,
-      "change": "NEW"
-    },
-    {
-      "keyword": "댓글",
-      "score": 85.93,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 30,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "aliases": [],
-      "rank": 13,
-      "change": "NEW"
-    },
-    {
-      "keyword": "의사",
-      "score": 79.9,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 74,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 14,
-      "change": "NEW"
-    },
-    {
-      "keyword": "대해",
-      "score": 75.1,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 91,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 15,
       "change": "NEW"
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "야겜 만들겠다는 한국인 근황",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77654574?m=humor",
+      "title": "슬더스2)왜 저 수비 강화가 쇼크인지 이해시켜드림",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77661532?m=humor",
       "score": 96.61,
-      "views": 32441,
-      "comments": 71
-    },
-    {
-      "source": "디시인사이드",
-      "title": "걍 아예 삼성 남을 생각이 없던거 아님?",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484709&_dcbest=1&page=1",
-      "score": 82.24,
-      "views": 11225,
-      "comments": 104
-    },
-    {
-      "source": "뽐뿌",
-      "title": "빅초이) 지지도는 이동형에게 따져라",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10214652",
-      "score": 77.38,
-      "views": 5401,
-      "comments": 13
+      "views": 15294,
+      "comments": 80
     },
     {
       "source": "더쿠",
-      "title": "이삭이순채 알바생이 바이럴되는게 화가 났다는 배달 기사ㅋㅋㅋㅋ.jpg",
-      "url": "https://theqoo.net/hot/4430423399",
-      "score": 77.05,
-      "views": 68657,
-      "comments": 745
+      "title": "해외에서 반응 안좋은 오만과편견 넷플릭스 드라마",
+      "url": "https://theqoo.net/hot/4430897337",
+      "score": 87.0,
+      "views": 58031,
+      "comments": 348
     },
     {
       "source": "인벤",
-      "title": "한준호 논란 정리 (2026년 12월 7일 기준)",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2760771",
-      "score": 75.33,
-      "views": 1292,
-      "comments": 26
+      "title": "개인 카페에서 육아휴직 쓰려하자 대표가 쌍욕",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2760873",
+      "score": 79.36,
+      "views": 2296,
+      "comments": 36
+    },
+    {
+      "source": "뽐뿌",
+      "title": "한준호를 범죄자체는 없다고 강행한다면",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215610",
+      "score": 78.65,
+      "views": 1017,
+      "comments": 18
+    },
+    {
+      "source": "디시인사이드",
+      "title": "개처망한 똥럭시 ㅋㅋㅋㅋㅋ",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484784&_dcbest=1&page=1",
+      "score": 71.05,
+      "views": 6957,
+      "comments": 154
     },
     {
       "source": "클리앙",
-      "title": "각하 정치를 좀 대국적으로…",
-      "url": "https://www.clien.net/service/board/park/19303869?od=T31&po=0&category=0&groupCd=",
-      "score": 73.57,
-      "views": 793,
-      "comments": 8
+      "title": "이야 엔비디아는 저가 매수의 기회가 왔군요",
+      "url": "https://www.clien.net/service/board/park/19304028?od=T31&po=0&category=0&groupCd=",
+      "score": 67.83,
+      "views": 1965,
+      "comments": 10
     }
   ]
 }
