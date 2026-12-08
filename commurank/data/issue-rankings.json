@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-08T21:06:09.724641+09:00",
+  "collected_at": "2026-12-09T05:56:39.410277+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,15 +11,83 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i9f5e1ed4",
-        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i6c8d8ce2",
+        "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "인스타"
+          "한준호"
         ],
         "source_count": 2,
         "post_count": 4,
-        "score": 106.78,
-        "peak_score": 106.78,
+        "score": 90.53,
+        "peak_score": 90.53,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 6,
+            "title": "한준호) 끝났네요 ㄷㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216762",
+            "score": 79.53
+          },
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "한준호 이건 좀 웃겼네요",
+            "url": "https://www.clien.net/service/board/park/19304481?od=T31&po=0&category=0&groupCd=",
+            "score": 78.11
+          }
+        ],
+        "rank": 1,
+        "change": "NEW"
+      },
+      {
+        "id": "ib9d51c39",
+        "title": "‘만들기’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "만들기"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 83.17,
+        "peak_score": 83.17,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "루리웹"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 14,
+            "title": "뜨개질로 아오바 비니 만들기",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485267&_dcbest=1&page=1",
+            "score": 74.17
+          },
+          {
+            "source": "루리웹",
+            "rank": 19,
+            "title": "손오공과 치치짤 만들기",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77672290?m=humor_only&t=now",
+            "score": 72.61
+          }
+        ],
+        "rank": 2,
+        "change": "NEW"
+      },
+      {
+        "id": "ib3876eed",
+        "title": "‘사람의’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "사람의"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.8,
+        "peak_score": 81.8,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -27,1006 +95,99 @@
         ],
         "posts": [
           {
+            "source": "인벤",
+            "rank": 18,
+            "title": "의외로 결혼 안한 사람의 삶이 힘든 이유",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2761321",
+            "score": 72.8
+          },
+          {
             "source": "디시인사이드",
-            "rank": 3,
-            "title": "강민호 인스타 스토리...jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485065&_dcbest=1&page=1",
-            "score": 95.78
-          },
-          {
-            "source": "인벤",
-            "rank": 45,
-            "title": "후방 ㅡ 산타복 수련 인스타",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761251",
-            "score": 61.07
-          }
-        ],
-        "rank": 1,
-        "change": "NEW"
-      },
-      {
-        "id": "ide40d74c",
-        "title": "‘뉴진스’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "뉴진스"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 79.24,
-        "peak_score": 79.24,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 26,
-            "title": "뉴진스 2진스로 복귀",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216306",
-            "score": 69.24
-          },
-          {
-            "source": "더쿠",
-            "rank": 56,
-            "title": "4인 뉴진스 사진 공개한지 4개월여만에…'2인조 뉴진스' 공식화 [종합]",
-            "url": "https://theqoo.net/hot/4431495034",
-            "score": 59.58
-          }
-        ],
-        "rank": 2,
-        "change": 3
-      },
-      {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "조희대"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 87.43,
-        "peak_score": 87.43,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 10,
-            "title": "조희대 탄핵안 금주 중 처리하기로 당에서 결정했습니다. - 김용민 의원 페북 / 조희대 탄핵 가즈아!!!",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761258",
-            "score": 78.43
-          },
-          {
-            "source": "클리앙",
-            "rank": 88,
-            "title": "현직 부장판사 '조희대 탄핵 반대, 개인 실명으로 의견 밝혀야'",
-            "url": "https://www.clien.net/service/board/park/19304371?od=T31&po=0&category=0&groupCd=",
-            "score": 52.68
+            "rank": 91,
+            "title": "싱글벙글 똑똑한 사람의 창의력이란 이런 것.gif",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485217&_dcbest=1&page=1",
+            "score": 52.33
           }
         ],
         "rank": 3,
-        "change": "NEW"
-      },
-      {
-        "id": "i69318b6d",
-        "title": "‘탄핵안’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "탄핵안"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 87.43,
-        "peak_score": 87.43,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 10,
-            "title": "조희대 탄핵안 금주 중 처리하기로 당에서 결정했습니다. - 김용민 의원 페북 / 조희대 탄핵 가즈아!!!",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761258",
-            "score": 78.43
-          },
-          {
-            "source": "클리앙",
-            "rank": 91,
-            "title": "트럼프 탄핵안 하원에 올렸네요.",
-            "url": "https://www.clien.net/service/board/park/19304379?od=T31&po=0&category=0&groupCd=",
-            "score": 52.05
-          }
-        ],
-        "rank": 4,
-        "change": "NEW"
-      },
-      {
-        "id": "i366212d8",
-        "title": "넥타이 5초 만에 매는 법",
-        "keywords": [
-          "만에",
-          "넥타이",
-          "매는",
-          "5초"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 77.37,
-        "peak_score": 77.37,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 25,
-            "title": "넥타이 5초 만에 매는 법",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761256",
-            "score": 69.37
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 85,
-            "title": "넥타이 5초 만에 매는 법",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215705",
-            "score": 53.25
-          }
-        ],
-        "rank": 5,
-        "change": "NEW"
-      },
-      {
-        "id": "i33fa585f",
-        "title": "‘구자욱’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "구자욱"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 68.89,
-        "peak_score": 68.89,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 53,
-            "title": "[KBO] 울먹이면서 수상소감 말하는 구자욱...x",
-            "url": "https://theqoo.net/hot/4431529623",
-            "score": 59.89
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 62,
-            "title": "SSG 랜더스 구자욱 입갤 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485017&_dcbest=1&page=1",
-            "score": 57.51
-          }
-        ],
-        "rank": 6,
-        "change": "NEW"
-      },
-      {
-        "id": "i2d271735",
-        "title": "‘64세’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "64세"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 68.78,
-        "peak_score": 68.78,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 54,
-            "title": "64세 할아버지",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761255",
-            "score": 59.78
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 94,
-            "title": "64세 할재 미친 피지컬 수준",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216538",
-            "score": 51.28
-          }
-        ],
-        "rank": 7,
         "change": "NEW"
       }
     ],
     "daily": [
-      {
-        "id": "i9f5e1ed4",
-        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "인스타"
-        ],
-        "source_count": 2,
-        "post_count": 4,
-        "score": 118.25,
-        "peak_score": 106.78,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 3,
-            "title": "강민호 인스타 스토리...jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485065&_dcbest=1&page=1",
-            "score": 95.78
-          },
-          {
-            "source": "인벤",
-            "rank": 45,
-            "title": "후방 ㅡ 산타복 수련 인스타",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761251",
-            "score": 61.07
-          }
-        ],
-        "first_seen": "2026-09-29T08:23:09.958029+09:00",
-        "last_seen": "2026-12-08T21:06:09.724641+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 4,
-        "rank": 1,
-        "change": "NEW"
-      },
-      {
-        "id": "i5f36ce55",
-        "title": "‘없다고’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "없다고"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 116.95,
-        "peak_score": 105.46,
-        "appearances": 2,
-        "sources": [
-          "루리웹",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "루리웹",
-            "rank": 2,
-            "title": "슬더스) 이새끼 진짜 인간의 마음이 없다고!!",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77661824?m=humor",
-            "score": 95.21
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 54,
-            "title": "한준호를 범죄자체는 없다고 강행한다면",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215610",
-            "score": 60.39
-          }
-        ],
-        "first_seen": "2026-12-08T08:46:08.727515+09:00",
-        "last_seen": "2026-12-08T10:15:23.768730+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 2,
-        "change": -1
-      },
-      {
-        "id": "i5a1ee9c8",
-        "title": "‘정청래’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "정청래"
-        ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 106.75,
-        "peak_score": 90.26,
-        "appearances": 2,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 29,
-            "title": "정청래 대표의 비공식사진 유출자 색출합시다.",
-            "url": "https://www.clien.net/service/board/park/19304302?od=T31&po=0&category=0&groupCd=",
-            "score": 66.85
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 96,
-            "title": "이재명도 한수 접는다는 정청래 능력",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484911&_dcbest=1&page=1",
-            "score": 52.3
-          }
-        ],
-        "first_seen": "2026-11-25T12:10:13.932366+09:00",
-        "last_seen": "2026-12-08T17:40:24.964557+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 3,
-        "change": -1
-      },
       {
         "id": "i6c8d8ce2",
         "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
           "한준호"
         ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 103.01,
-        "peak_score": 86.52,
-        "appearances": 2,
+        "source_count": 2,
+        "post_count": 4,
+        "score": 102.0,
+        "peak_score": 90.53,
+        "appearances": 1,
         "sources": [
-          "디시인사이드",
           "뽐뿌",
-          "인벤",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 17,
-            "title": "[속보] 한준호 논란에 소환된 이재명 10년 전 경고… \"상습 거짓말하는 머슴 절대 안 돼\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761145",
-            "score": 69.52
+            "source": "뽐뿌",
+            "rank": 6,
+            "title": "한준호) 끝났네요 ㄷㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216762",
+            "score": 79.53
           },
           {
             "source": "클리앙",
-            "rank": 46,
-            "title": "한준호 미래 예측.JPG",
-            "url": "https://www.clien.net/service/board/park/19304286?od=T31&po=0&category=0&groupCd=",
-            "score": 62.07
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 59,
-            "title": "박정훈 페북업) 한준호 후보자, 투포환 1등도 거짓말?",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484944&_dcbest=1&page=1",
-            "score": 60.0
+            "rank": 9,
+            "title": "한준호 이건 좀 웃겼네요",
+            "url": "https://www.clien.net/service/board/park/19304481?od=T31&po=0&category=0&groupCd=",
+            "score": 78.11
           }
         ],
         "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-08T17:40:24.964557+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
-        "rank": 4,
-        "change": -1
-      },
-      {
-        "id": "ide40d74c",
-        "title": "‘뉴진스’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "뉴진스"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 102.17,
-        "peak_score": 89.68,
-        "appearances": 2,
-        "sources": [
-          "더쿠",
-          "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 26,
-            "title": "뉴진스 2진스로 복귀",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216306",
-            "score": 69.24
-          },
-          {
-            "source": "더쿠",
-            "rank": 56,
-            "title": "4인 뉴진스 사진 공개한지 4개월여만에…'2인조 뉴진스' 공식화 [종합]",
-            "url": "https://theqoo.net/hot/4431495034",
-            "score": 59.58
-          }
-        ],
-        "first_seen": "2026-11-06T03:58:30.973216+09:00",
-        "last_seen": "2026-12-08T21:06:09.724641+09:00",
+        "last_seen": "2026-12-09T05:56:39.410277+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 5,
-        "change": 2
+        "latest_post_count": 4,
+        "rank": 1,
+        "change": 3
       },
       {
-        "id": "i9937e3ca",
-        "title": "‘일가족’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "ib9d51c39",
+        "title": "‘만들기’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "일가족"
+          "만들기"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 101.4,
-        "peak_score": 91.93,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 5,
-            "title": "어제자 HDA 사용 추정되는 고속도로 일가족 사망사고",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=984284",
-            "score": 82.93
-          },
-          {
-            "source": "클리앙",
-            "rank": 13,
-            "title": "빚 때문에? 제주서 일가족 3명 숨진 채 발견···보고받은 이 대통령은 ‘울컥’",
-            "url": "https://www.clien.net/service/board/park/19304298?od=T31&po=0&category=0&groupCd=",
-            "score": 73.13
-          }
-        ],
-        "first_seen": "2026-12-08T17:40:24.964557+09:00",
-        "last_seen": "2026-12-08T17:40:24.964557+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 6,
-        "change": -2
-      },
-      {
-        "id": "ic0f94f69",
-        "title": "‘추정되는’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "추정되는"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 101.4,
-        "peak_score": 91.93,
+        "score": 92.64,
+        "peak_score": 83.17,
         "appearances": 1,
         "sources": [
           "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 5,
-            "title": "어제자 HDA 사용 추정되는 고속도로 일가족 사망사고",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=984284",
-            "score": 82.93
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 76,
-            "title": "09년생 방금 또 킬러로 추정되는 수2 5분컷 ㅋㅋ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484937&_dcbest=1&page=1",
-            "score": 56.79
-          }
-        ],
-        "first_seen": "2026-12-08T17:40:24.964557+09:00",
-        "last_seen": "2026-12-08T17:40:24.964557+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 7,
-        "change": -2
-      },
-      {
-        "id": "i7b918478",
-        "title": "‘일본에서’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "일본에서"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 101.0,
-        "peak_score": 91.53,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 5,
-            "title": "어제부터 일본에서 말많은 새 넷플 예능",
-            "url": "https://theqoo.net/hot/4430885650",
-            "score": 82.53
-          },
-          {
-            "source": "인벤",
-            "rank": 27,
-            "title": "일본에서 합성 아니냐며 논란이였던 사진",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2760863",
-            "score": 67.07
-          }
-        ],
-        "first_seen": "2026-10-03T04:55:10.124887+09:00",
-        "last_seen": "2026-12-08T08:46:08.727515+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 8,
-        "change": -2
-      },
-      {
-        "id": "if125474e",
-        "title": "‘브이로그’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "브이로그"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 98.57,
-        "peak_score": 89.1,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 5,
-            "title": "40대 노처녀의 브이로그",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215364",
-            "score": 80.1
-          },
-          {
-            "source": "인벤",
-            "rank": 42,
-            "title": "19, ㅇㅎ) 일본 자취녀의 퇴근 후 브이로그",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2760888",
-            "score": 62.85
-          }
-        ],
-        "first_seen": "2026-11-25T11:36:04.941684+09:00",
-        "last_seen": "2026-12-08T10:15:23.768730+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 9,
-        "change": -1
-      },
-      {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "조희대"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 96.9,
-        "peak_score": 87.43,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 10,
-            "title": "조희대 탄핵안 금주 중 처리하기로 당에서 결정했습니다. - 김용민 의원 페북 / 조희대 탄핵 가즈아!!!",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761258",
-            "score": 78.43
-          },
-          {
-            "source": "클리앙",
-            "rank": 88,
-            "title": "현직 부장판사 '조희대 탄핵 반대, 개인 실명으로 의견 밝혀야'",
-            "url": "https://www.clien.net/service/board/park/19304371?od=T31&po=0&category=0&groupCd=",
-            "score": 52.68
-          }
-        ],
-        "first_seen": "2026-10-03T17:31:33.747059+09:00",
-        "last_seen": "2026-12-08T21:06:09.724641+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 10,
-        "change": "NEW"
-      },
-      {
-        "id": "i69318b6d",
-        "title": "‘탄핵안’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "탄핵안"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 96.9,
-        "peak_score": 87.43,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 10,
-            "title": "조희대 탄핵안 금주 중 처리하기로 당에서 결정했습니다. - 김용민 의원 페북 / 조희대 탄핵 가즈아!!!",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761258",
-            "score": 78.43
-          },
-          {
-            "source": "클리앙",
-            "rank": 91,
-            "title": "트럼프 탄핵안 하원에 올렸네요.",
-            "url": "https://www.clien.net/service/board/park/19304379?od=T31&po=0&category=0&groupCd=",
-            "score": 52.05
-          }
-        ],
-        "first_seen": "2026-12-08T21:06:09.724641+09:00",
-        "last_seen": "2026-12-08T21:06:09.724641+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 11,
-        "change": "NEW"
-      },
-      {
-        "id": "i928f6ef3",
-        "title": "뷔페 혼밥 인증을 보고 사람들이 놀란 이유.jpg",
-        "keywords": [
-          "놀란",
-          "혼밥"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 96.47,
-        "peak_score": 87.0,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 7,
-            "title": "뷔페 혼밥 인증을 보고 사람들이 놀란 이유.jpg",
-            "url": "https://theqoo.net/hot/4430984265",
-            "score": 79.0
-          },
-          {
-            "source": "인벤",
-            "rank": 12,
-            "title": "부페 혼밥 인증에 사람들이 놀란 이유",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2760907",
-            "score": 73.26
-          }
-        ],
-        "first_seen": "2026-12-08T10:15:23.768730+09:00",
-        "last_seen": "2026-12-08T10:15:23.768730+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 12,
-        "change": -3
-      },
-      {
-        "id": "i8952cfb1",
-        "title": "‘gisa’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "gisa"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 90.26,
-        "peak_score": 79.79,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "클리앙"
+          "루리웹"
         ],
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 16,
-            "title": "박진만 \"원태인 4년 뒤에는 부담 갖지말고 자유의 몸이 되길\".gisa",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484953&_dcbest=1&page=1",
-            "score": 69.79
+            "rank": 14,
+            "title": "뜨개질로 아오바 비니 만들기",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485267&_dcbest=1&page=1",
+            "score": 74.17
           },
           {
-            "source": "클리앙",
-            "rank": 66,
-            "title": "마드리드 건축상 받은 수성못 고오급 화장실.gisa",
-            "url": "https://www.clien.net/service/board/park/19304285?od=T31&po=0&category=0&groupCd=",
-            "score": 58.47
+            "source": "루리웹",
+            "rank": 19,
+            "title": "손오공과 치치짤 만들기",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77672290?m=humor_only&t=now",
+            "score": 72.61
           }
         ],
-        "first_seen": "2026-12-08T17:40:24.964557+09:00",
-        "last_seen": "2026-12-08T17:40:24.964557+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 13,
-        "change": -3
-      },
-      {
-        "id": "i09291af0",
-        "title": "‘코스프레’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "코스프레"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 88.9,
-        "peak_score": 79.43,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 21,
-            "title": "프래그마타 코스프레",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2760906",
-            "score": 70.43
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 49,
-            "title": "싱글벙글 성경에 묘사된 실제 천사 코스프레 ㄷㄷ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484785&_dcbest=1&page=1",
-            "score": 61.3
-          }
-        ],
-        "first_seen": "2026-12-08T10:15:23.768730+09:00",
-        "last_seen": "2026-12-08T10:15:23.768730+09:00",
+        "first_seen": "2026-12-09T05:56:39.410277+09:00",
+        "last_seen": "2026-12-09T05:56:39.410277+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": -3
-      },
-      {
-        "id": "ife021da2",
-        "title": "‘난리난’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "난리난"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 87.0,
-        "peak_score": 77.53,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 21,
-            "title": "스레드에서 난리난 16만원짜리 케이크 ㄷㄷㄷㄷ",
-            "url": "https://theqoo.net/hot/4431385436",
-            "score": 68.53
-          },
-          {
-            "source": "인벤",
-            "rank": 26,
-            "title": "난리난 영국 대영박물관",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761149",
-            "score": 67.26
-          }
-        ],
-        "first_seen": "2026-09-29T11:40:38.000414+09:00",
-        "last_seen": "2026-12-08T17:40:24.964557+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 15,
-        "change": -3
-      },
-      {
-        "id": "i366212d8",
-        "title": "넥타이 5초 만에 매는 법",
-        "keywords": [
-          "만에",
-          "넥타이",
-          "매는",
-          "5초"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 86.84,
-        "peak_score": 77.37,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 25,
-            "title": "넥타이 5초 만에 매는 법",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761256",
-            "score": 69.37
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 85,
-            "title": "넥타이 5초 만에 매는 법",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10215705",
-            "score": 53.25
-          }
-        ],
-        "first_seen": "2026-12-08T21:06:09.724641+09:00",
-        "last_seen": "2026-12-08T21:06:09.724641+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 16,
-        "change": "NEW"
-      },
-      {
-        "id": "ib6978d90",
-        "title": "‘마라톤’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "마라톤"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 82.87,
-        "peak_score": 73.4,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 36,
-            "title": "경부고속도로 마라톤 어떨까요",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=running&no=9221",
-            "score": 64.4
-          },
-          {
-            "source": "더쿠",
-            "rank": 84,
-            "title": "결국 공식 사과문 올린 부산 브릿지 마라톤",
-            "url": "https://theqoo.net/hot/4430936394",
-            "score": 55.68
-          }
-        ],
-        "first_seen": "2026-10-06T11:19:29.813850+09:00",
-        "last_seen": "2026-12-08T10:15:23.768730+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 17,
-        "change": -4
-      },
-      {
-        "id": "icbcc6f0d",
-        "title": "‘12월’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "12월"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 79.21,
-        "peak_score": 69.74,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 62,
-            "title": "뭔가 이상하다는 12월 일본 기온ㄷㄷ",
-            "url": "https://theqoo.net/hot/4430813044",
-            "score": 60.74
-          },
-          {
-            "source": "인벤",
-            "rank": 77,
-            "title": "12월 8일 화요일 날씨 + 운세",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2760875",
-            "score": 58.96
-          }
-        ],
-        "first_seen": "2026-10-14T15:47:19.348544+09:00",
-        "last_seen": "2026-12-08T08:46:08.727515+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": -4
-      },
-      {
-        "id": "i33fa585f",
-        "title": "‘구자욱’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "구자욱"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 78.36,
-        "peak_score": 68.89,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 53,
-            "title": "[KBO] 울먹이면서 수상소감 말하는 구자욱...x",
-            "url": "https://theqoo.net/hot/4431529623",
-            "score": 59.89
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 62,
-            "title": "SSG 랜더스 구자욱 입갤 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=485017&_dcbest=1&page=1",
-            "score": 57.51
-          }
-        ],
-        "first_seen": "2026-12-08T21:06:09.724641+09:00",
-        "last_seen": "2026-12-08T21:06:09.724641+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": "NEW"
-      },
-      {
-        "id": "i2d271735",
-        "title": "‘64세’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "64세"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 78.25,
-        "peak_score": 68.78,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 54,
-            "title": "64세 할아버지",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761255",
-            "score": 59.78
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 94,
-            "title": "64세 할재 미친 피지컬 수준",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216538",
-            "score": 51.28
-          }
-        ],
-        "first_seen": "2026-12-08T21:06:09.724641+09:00",
-        "last_seen": "2026-12-08T21:06:09.724641+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 20,
+        "rank": 2,
         "change": "NEW"
       }
     ],
@@ -1067,7 +228,47 @@
         "latest_source_count": 2,
         "latest_post_count": 4,
         "rank": 1,
-        "change": "NEW"
+        "change": 0
+      },
+      {
+        "id": "i6c8d8ce2",
+        "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "한준호"
+        ],
+        "source_count": 3,
+        "post_count": 7,
+        "score": 117.64,
+        "peak_score": 93.68,
+        "appearances": 5,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 6,
+            "title": "한준호) 끝났네요 ㄷㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216762",
+            "score": 79.53
+          },
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "한준호 이건 좀 웃겼네요",
+            "url": "https://www.clien.net/service/board/park/19304481?od=T31&po=0&category=0&groupCd=",
+            "score": 78.11
+          }
+        ],
+        "first_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-09T05:56:39.410277+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 4,
+        "rank": 2,
+        "change": 1
       },
       {
         "id": "i5f36ce55",
@@ -1104,53 +305,6 @@
         "last_seen": "2026-12-08T10:15:23.768730+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 2,
-        "change": -1
-      },
-      {
-        "id": "i6c8d8ce2",
-        "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한준호"
-        ],
-        "source_count": 3,
-        "post_count": 7,
-        "score": 116.73,
-        "peak_score": 93.68,
-        "appearances": 4,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 17,
-            "title": "[속보] 한준호 논란에 소환된 이재명 10년 전 경고… \"상습 거짓말하는 머슴 절대 안 돼\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761145",
-            "score": 69.52
-          },
-          {
-            "source": "클리앙",
-            "rank": 46,
-            "title": "한준호 미래 예측.JPG",
-            "url": "https://www.clien.net/service/board/park/19304286?od=T31&po=0&category=0&groupCd=",
-            "score": 62.07
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 59,
-            "title": "박정훈 페북업) 한준호 후보자, 투포환 1등도 거짓말?",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484944&_dcbest=1&page=1",
-            "score": 60.0
-          }
-        ],
-        "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-08T17:40:24.964557+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
         "rank": 3,
         "change": -1
       },
@@ -1190,7 +344,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 4,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i1a0292b7",
@@ -1228,7 +382,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 5,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i5a1ee9c8",
@@ -1268,7 +422,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 6,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i7b918478",
@@ -1307,7 +461,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 7,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ide40d74c",
@@ -1346,7 +500,7 @@
         "latest_source_count": 2,
         "latest_post_count": 3,
         "rank": 8,
-        "change": 1
+        "change": 0
       },
       {
         "id": "i9937e3ca",
@@ -1384,7 +538,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 9,
-        "change": -2
+        "change": 0
       },
       {
         "id": "ic0f94f69",
@@ -1422,7 +576,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 10,
-        "change": -2
+        "change": 0
       },
       {
         "id": "if125474e",
@@ -1460,7 +614,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 11,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i1060e3b1",
@@ -1498,7 +652,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 12,
-        "change": "NEW"
+        "change": 0
       },
       {
         "id": "i69318b6d",
@@ -1536,7 +690,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 13,
-        "change": "NEW"
+        "change": 0
       },
       {
         "id": "ib1a9381e",
@@ -1579,7 +733,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 14,
-        "change": -3
+        "change": 0
       },
       {
         "id": "i928f6ef3",
@@ -1618,7 +772,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 15,
-        "change": -3
+        "change": 0
       },
       {
         "id": "if5f4621a",
@@ -1656,7 +810,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 16,
-        "change": -3
+        "change": 0
       },
       {
         "id": "i7f108081",
@@ -1694,7 +848,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 17,
-        "change": -3
+        "change": 0
       },
       {
         "id": "i8d98180a",
@@ -1732,7 +886,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 18,
-        "change": -3
+        "change": 0
       },
       {
         "id": "icbf99b36",
@@ -1770,7 +924,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 19,
-        "change": -3
+        "change": 0
       },
       {
         "id": "i6c9318cd",
@@ -1808,7 +962,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 20,
-        "change": -3
+        "change": 0
       }
     ],
     "monthly": [
@@ -1939,6 +1093,46 @@
         "change": 0
       },
       {
+        "id": "i6c8d8ce2",
+        "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "한준호"
+        ],
+        "source_count": 3,
+        "post_count": 7,
+        "score": 120.67,
+        "peak_score": 93.68,
+        "appearances": 10,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 6,
+            "title": "한준호) 끝났네요 ㄷㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10216762",
+            "score": 79.53
+          },
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "한준호 이건 좀 웃겼네요",
+            "url": "https://www.clien.net/service/board/park/19304481?od=T31&po=0&category=0&groupCd=",
+            "score": 78.11
+          }
+        ],
+        "first_seen": "2026-12-05T08:29:14.189067+09:00",
+        "last_seen": "2026-12-09T05:56:39.410277+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 4,
+        "rank": 4,
+        "change": 1
+      },
+      {
         "id": "i9f5e1ed4",
         "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -1974,53 +1168,6 @@
         "last_seen": "2026-12-08T21:06:09.724641+09:00",
         "latest_source_count": 2,
         "latest_post_count": 4,
-        "rank": 4,
-        "change": 14
-      },
-      {
-        "id": "i6c8d8ce2",
-        "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한준호"
-        ],
-        "source_count": 3,
-        "post_count": 7,
-        "score": 120.19,
-        "peak_score": 93.68,
-        "appearances": 9,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 17,
-            "title": "[속보] 한준호 논란에 소환된 이재명 10년 전 경고… \"상습 거짓말하는 머슴 절대 안 돼\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2761145",
-            "score": 69.52
-          },
-          {
-            "source": "클리앙",
-            "rank": 46,
-            "title": "한준호 미래 예측.JPG",
-            "url": "https://www.clien.net/service/board/park/19304286?od=T31&po=0&category=0&groupCd=",
-            "score": 62.07
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 59,
-            "title": "박정훈 페북업) 한준호 후보자, 투포환 1등도 거짓말?",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484944&_dcbest=1&page=1",
-            "score": 60.0
-          }
-        ],
-        "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-08T17:40:24.964557+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
         "rank": 5,
         "change": -1
       },
@@ -2060,7 +1207,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 6,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i4c8bdd1e",
@@ -2099,7 +1246,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 7,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i1329883f",
@@ -2143,7 +1290,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 8,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i153ac4c4",
@@ -2181,7 +1328,7 @@
         "latest_source_count": 2,
         "latest_post_count": 3,
         "rank": 9,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i5f36ce55",
@@ -2219,7 +1366,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 10,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i1e941339",
@@ -2257,7 +1404,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 11,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i609d4d72",
@@ -2299,7 +1446,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 12,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i38e53b2a",
@@ -2338,7 +1485,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 13,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ibadbb9af",
@@ -2376,7 +1523,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 14,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ide4c8ac6",
@@ -2414,7 +1561,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 15,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i1a0292b7",
@@ -2452,7 +1599,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 16,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i11fa4c33",
@@ -2491,7 +1638,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 17,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i5a1ee9c8",
@@ -2531,7 +1678,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 18,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i7b918478",
