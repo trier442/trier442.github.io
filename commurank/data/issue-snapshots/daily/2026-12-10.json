@@ -3,21 +3,20 @@
   "period": "daily",
   "key": "2026-12-10",
   "label": "2026년 12월 10일",
-  "collected_at": "2026-12-10T08:15:22.067632+09:00",
+  "collected_at": "2026-12-10T17:32:51.009042+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
       "id": "i6c8d8ce2",
-      "title": "조상호 변호사: 한준호 후보자 가짜뉴스허위사실 SNS,커뮤글들 수집중",
+      "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "한준호",
-        "후보자"
+        "한준호"
       ],
       "source_count": 3,
       "post_count": 5,
-      "score": 108.21,
+      "score": 109.65,
       "peak_score": 89.72,
-      "appearances": 2,
+      "appearances": 3,
       "sources": [
         "디시인사이드",
         "뽐뿌",
@@ -26,47 +25,64 @@
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 23,
-          "title": "[단독] 한준호, 6년 전 인터뷰선 ‘풍남초 출신’…학적 기록엔 없었다",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2761799",
-          "score": 70.22
+          "source": "클리앙",
+          "rank": 12,
+          "title": "한준호 놀이 참여합니다",
+          "url": "https://www.clien.net/service/board/park/19305522?od=T31&po=0&category=0&groupCd=",
+          "score": 71.69
         },
         {
           "source": "뽐뿌",
-          "rank": 39,
-          "title": "한준호 태권도 3단도 허언이었나 봐요..",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10217299",
-          "score": 64.78
-        },
-        {
-          "source": "클리앙",
-          "rank": 44,
-          "title": "한준호 청문회 통과되면 너무 실망스러울것 같아요.",
-          "url": "https://www.clien.net/service/board/park/19305059?od=T31&po=0&category=0&groupCd=",
-          "score": 62.68
-        },
-        {
-          "source": "인벤",
-          "rank": 69,
-          "title": "조상호 변호사: 한준호 후보자 가짜뉴스허위사실 SNS,커뮤글들 수집중",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2761793",
-          "score": 57.51
-        },
-        {
-          "source": "클리앙",
-          "rank": 95,
-          "title": "한준호 후보자 논란 정리 (12.10.자), 심각한순서대로...",
-          "url": "https://www.clien.net/service/board/park/19305050?od=T31&po=0&category=0&groupCd=",
-          "score": 52.46
+          "rank": 38,
+          "title": "한준호 새 별명 지어준 마봉춘",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10218992",
+          "score": 62.93
         }
       ],
       "first_seen": "2026-12-05T08:29:14.189067+09:00",
-      "last_seen": "2026-12-10T08:15:22.067632+09:00",
-      "latest_source_count": 3,
+      "last_seen": "2026-12-10T17:32:51.009042+09:00",
+      "latest_source_count": 2,
       "latest_post_count": 5,
       "rank": 1,
       "change": 0
+    },
+    {
+      "id": "icbcc6f0d",
+      "title": "‘12월’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "12월"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 99.02,
+      "peak_score": 89.55,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 4,
+          "title": "싱글벙글 자영업자들 “이런 12월 처음 본다”",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=486062&_dcbest=1&page=1",
+          "score": 80.55
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 90,
+          "title": "신한플레이 쏠야구 퀴즈 12월 10일 정답",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10218144",
+          "score": 52.79
+        }
+      ],
+      "first_seen": "2026-10-14T15:47:19.348544+09:00",
+      "last_seen": "2026-12-10T17:32:51.009042+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": "NEW"
     },
     {
       "id": "ia15358e5",
@@ -108,8 +124,8 @@
       "last_seen": "2026-12-10T04:23:08.798071+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": 0
+      "rank": 3,
+      "change": -1
     },
     {
       "id": "i5f878cab",
@@ -148,8 +164,8 @@
       "last_seen": "2026-12-10T08:15:22.067632+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": "NEW"
+      "rank": 4,
+      "change": -1
     },
     {
       "id": "i33fa585f",
@@ -186,8 +202,8 @@
       "last_seen": "2026-12-10T08:15:22.067632+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": 0
+      "rank": 5,
+      "change": -1
     },
     {
       "id": "i7a63b56d",
@@ -224,8 +240,8 @@
       "last_seen": "2026-12-10T08:15:22.067632+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
+      "rank": 6,
+      "change": -1
     },
     {
       "id": "ie276dcc6",
@@ -262,8 +278,8 @@
       "last_seen": "2026-12-10T04:23:08.798071+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": -3
+      "rank": 7,
+      "change": -1
     },
     {
       "id": "i044f8e67",
@@ -305,7 +321,45 @@
       "last_seen": "2026-12-10T08:15:22.067632+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
+      "rank": 8,
+      "change": -1
+    },
+    {
+      "id": "i1b672c00",
+      "title": "‘치이카와’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "치이카와"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 87.52,
+      "peak_score": 78.05,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 19,
+          "title": "점장님이 빼돌려준 치이카와 해피밀",
+          "url": "https://theqoo.net/hot/4433369617",
+          "score": 69.05
+        },
+        {
+          "source": "인벤",
+          "rank": 61,
+          "title": "맥날 치이카와 콜라보 행사 근황",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2762084",
+          "score": 58.92
+        }
+      ],
+      "first_seen": "2026-12-06T12:40:58.454128+09:00",
+      "last_seen": "2026-12-10T17:32:51.009042+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
       "change": "NEW"
     },
     {
@@ -344,8 +398,8 @@
       "last_seen": "2026-12-10T04:23:08.798071+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": -3
+      "rank": 10,
+      "change": -2
     },
     {
       "id": "i1652b65c",
@@ -382,7 +436,83 @@
       "last_seen": "2026-12-10T08:15:22.067632+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
+      "rank": 11,
+      "change": -2
+    },
+    {
+      "id": "ic2f0aa64",
+      "title": "‘콜라보’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "콜라보"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 77.39,
+      "peak_score": 67.92,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 61,
+          "title": "맥날 치이카와 콜라보 행사 근황",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2762084",
+          "score": 58.92
+        },
+        {
+          "source": "더쿠",
+          "rank": 81,
+          "title": "2026 해리포터 x 의류 브랜드 콜라보 한일전",
+          "url": "https://theqoo.net/hot/4433450576",
+          "score": 54.37
+        }
+      ],
+      "first_seen": "2026-12-10T17:32:51.009042+09:00",
+      "last_seen": "2026-12-10T17:32:51.009042+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 12,
+      "change": "NEW"
+    },
+    {
+      "id": "i0e90b422",
+      "title": "‘가능성’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "가능성"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 77.15,
+      "peak_score": 67.68,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 66,
+          "title": "어도어 “이수만 떠난 에스파 더 잘돼”…다니엘 측과 ‘민희진 대체 가능성’ 공방",
+          "url": "https://theqoo.net/hot/4433508013",
+          "score": 58.68
+        },
+        {
+          "source": "인벤",
+          "rank": 75,
+          "title": "제주 30대 여성 사건, 타살 가능성 없음으로 결론",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2762073",
+          "score": 55.75
+        }
+      ],
+      "first_seen": "2026-12-10T17:32:51.009042+09:00",
+      "last_seen": "2026-12-10T17:32:51.009042+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 13,
       "change": "NEW"
     },
     {
@@ -422,8 +552,86 @@
       "last_seen": "2026-12-10T04:23:08.798071+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 10,
+      "rank": 14,
       "change": -4
+    },
+    {
+      "id": "ibc7a7b69",
+      "title": "롯데온 개인정보 유출 공지",
+      "keywords": [
+        "유출",
+        "롯데온",
+        "개인정보"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 73.68,
+      "peak_score": 64.21,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 73,
+          "title": "롯데온 개인정보 유출 공지",
+          "url": "https://theqoo.net/hot/4433445300",
+          "score": 56.21
+        },
+        {
+          "source": "인벤",
+          "rank": 95,
+          "title": "롯데온, 고객 714만명 개인정보 유출…배송지·주문정보 등 포함",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2762071",
+          "score": 52.21
+        }
+      ],
+      "first_seen": "2026-12-10T17:32:51.009042+09:00",
+      "last_seen": "2026-12-10T17:32:51.009042+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 15,
+      "change": "NEW"
+    },
+    {
+      "id": "i1c073f0d",
+      "title": "‘브랜드’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "브랜드"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 72.84,
+      "peak_score": 63.37,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "루리웹"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 81,
+          "title": "2026 해리포터 x 의류 브랜드 콜라보 한일전",
+          "url": "https://theqoo.net/hot/4433450576",
+          "score": 54.37
+        },
+        {
+          "source": "루리웹",
+          "rank": 87,
+          "title": "MCU) 브랜드 뉴 데이 개봉 이후 이미지 가장 크게 바뀐 캐릭터",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77689045?m=humor_only&t=now",
+          "score": 53.33
+        }
+      ],
+      "first_seen": "2026-12-10T17:32:51.009042+09:00",
+      "last_seen": "2026-12-10T17:32:51.009042+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 16,
+      "change": "NEW"
     }
   ]
 }
