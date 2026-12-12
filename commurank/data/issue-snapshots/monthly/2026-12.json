@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-12T06:26:29.312447+09:00",
+  "collected_at": "2026-12-12T18:24:37.567806+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -684,6 +684,44 @@
       "change": 0
     },
     {
+      "id": "ifca7da37",
+      "title": "‘아닙니다’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "아닙니다"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 112.27,
+      "peak_score": 102.8,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 3,
+          "title": "저는 순채가 아닙니다...'이삭 토스트 대유행에 쏟아지는 곡소리들'",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77709600?m=humor",
+          "score": 93.8
+        },
+        {
+          "source": "클리앙",
+          "rank": 37,
+          "title": "재판 자꾸 호도하는데 대선후보 되고 기소된게 아닙니다",
+          "url": "https://www.clien.net/service/board/park/19306863?od=T31&po=0&category=0&groupCd=",
+          "score": 65.95
+        }
+      ],
+      "first_seen": "2026-12-12T18:24:37.567806+09:00",
+      "last_seen": "2026-12-12T18:24:37.567806+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 18,
+      "change": "NEW"
+    },
+    {
       "id": "i1a0292b7",
       "title": "‘안되는’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -718,8 +756,8 @@
       "last_seen": "2026-12-07T10:17:34.131450+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 18,
-      "change": 0
+      "rank": 19,
+      "change": -1
     },
     {
       "id": "i03ea8d1f",
@@ -757,45 +795,6 @@
       "last_seen": "2026-12-12T06:26:29.312447+09:00",
       "latest_source_count": 2,
       "latest_post_count": 4,
-      "rank": 19,
-      "change": "NEW"
-    },
-    {
-      "id": "i11fa4c33",
-      "title": "‘아이돌’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "아이돌"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 109.46,
-      "peak_score": 91.53,
-      "appearances": 3,
-      "sources": [
-        "더쿠",
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 42,
-          "title": "쓱자욱 소식을 접한 삼성팬 아이돌",
-          "url": "https://theqoo.net/hot/4425898886",
-          "score": 64.0
-        },
-        {
-          "source": "인벤",
-          "rank": 50,
-          "title": "올해의 ㅇㅎ 3인방 아이돌?",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2759401",
-          "score": 61.86
-        }
-      ],
-      "first_seen": "2026-11-21T03:46:35.486063+09:00",
-      "last_seen": "2026-12-03T20:59:27.178059+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
       "change": -1
     }
