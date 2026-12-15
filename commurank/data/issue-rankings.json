@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-15T08:21:10.278367+09:00",
+  "collected_at": "2026-12-15T12:39:08.642097+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,91 +11,142 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i6c8d8ce2",
-        "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "한준호"
-        ],
-        "source_count": 3,
-        "post_count": 6,
-        "score": 87.71,
-        "peak_score": 87.71,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 28,
-            "title": "(김어준) : 한준호 돕겠다. 최대성과 내길 바란다.",
-            "url": "https://www.clien.net/service/board/park/19308345?od=T31&po=0&category=0&groupCd=",
-            "score": 68.71
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 37,
-            "title": "속보]범여권 사민당 “대통령, 한준호 임명 철회하라”",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488792&_dcbest=1&page=1",
-            "score": 64.65
-          },
-          {
-            "source": "인벤",
-            "rank": 80,
-            "title": "한준호 장관 임명 재가를 평가한 쇼츠.",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2763627",
-            "score": 55.52
-          }
-        ],
-        "rank": 1,
-        "change": 0
-      },
-      {
         "id": "i039fd79c",
         "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
           "이재명"
         ],
-        "source_count": 2,
+        "source_count": 3,
         "post_count": 3,
-        "score": 83.78,
-        "peak_score": 83.78,
+        "score": 86.15,
+        "peak_score": 86.15,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "뽐뿌"
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 23,
+            "title": "2026 G20 마이애미 정상회의 - 이재명 김혜경 대통령 부부",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763761",
+            "score": 69.15
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 56,
+            "title": "홍사훈) 이재명 대통령, 양심상 더 이상 지지 못한다",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224925",
+            "score": 60.96
+          },
+          {
+            "source": "클리앙",
+            "rank": 77,
+            "title": "지금 이재명, 한준호 옹호 하는 사람들이 작업계정 같습니다.",
+            "url": "https://www.clien.net/service/board/park/19308514?od=T31&po=0&category=0&groupCd=",
+            "score": 57.78
+          }
+        ],
+        "rank": 1,
+        "change": 1
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 83.4,
+        "peak_score": 83.4,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 15,
-            "title": "\"이재명 국민 반대에도 임명 강행..국민을 폭력적 지배\"",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224202",
-            "score": 73.78
+            "rank": 33,
+            "title": "민주당 초선 '의원들 무력감이 크다'",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224812",
+            "score": 66.4
+          },
+          {
+            "source": "클리앙",
+            "rank": 81,
+            "title": "'조중동은 민주당 망하게 할 사람 기가막히게 알아본다'",
+            "url": "https://www.clien.net/service/board/park/19308508?od=T31&po=0&category=0&groupCd=",
+            "score": 56.65
+          },
+          {
+            "source": "인벤",
+            "rank": 82,
+            "title": "민주당 또F 또 만듬",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763735",
+            "score": 56.29
+          }
+        ],
+        "rank": 2,
+        "change": "NEW"
+      },
+      {
+        "id": "i58024816",
+        "title": "오늘 출시된 찢 정부가 만든 모두의 ai 근황",
+        "keywords": [
+          "ai",
+          "모두의",
+          "출시한"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 88.66,
+        "peak_score": 88.66,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 10,
+            "title": "오늘 출시된 찢 정부가 만든 모두의 ai 근황",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488902&_dcbest=1&page=1",
+            "score": 78.66
+          },
+          {
+            "source": "더쿠",
+            "rank": 80,
+            "title": "SKT에서 출시한 모두의 ai 에이닷올 근황 검증",
+            "url": "https://theqoo.net/hot/4436700427",
+            "score": 56.89
           },
           {
             "source": "디시인사이드",
             "rank": 17,
-            "title": "이재명 측근의 유서 내용",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488777&_dcbest=1&page=1",
-            "score": 72.68
+            "title": "오늘 출시한 모두의 AI 근황.jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488887&_dcbest=1&page=1",
+            "score": 71.27
           }
         ],
-        "rank": 2,
-        "change": 1
+        "rank": 3,
+        "change": "NEW"
       },
       {
-        "id": "i6a048271",
-        "title": "‘kbs’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i95988c84",
+        "title": "‘g20’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "kbs"
+          "g20"
         ],
         "source_count": 2,
-        "post_count": 3,
-        "score": 66.58,
-        "peak_score": 66.58,
+        "post_count": 2,
+        "score": 78.15,
+        "peak_score": 78.15,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -103,55 +154,161 @@
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 70,
-            "title": "박지원 ( KBS 우리말 겨루기 )",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488781&_dcbest=1&page=1",
-            "score": 56.58
+            "source": "인벤",
+            "rank": 23,
+            "title": "2026 G20 마이애미 정상회의 - 이재명 김혜경 대통령 부부",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763761",
+            "score": 69.15
           },
           {
-            "source": "인벤",
-            "rank": 85,
-            "title": "도쿄에서 K팝 ‘떼창’…국경 없는 KBS ‘뮤직뱅크’",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2763646",
-            "score": 54.6
+            "source": "디시인사이드",
+            "rank": 48,
+            "title": "G20 만찬 혜카총통",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488899&_dcbest=1&page=1",
+            "score": 63.37
           }
         ],
-        "rank": 3,
+        "rank": 4,
         "change": "NEW"
       },
       {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i2adf7e46",
+        "title": "서울 반포아파트 둘이 싸움남",
         "keywords": [
-          "조희대"
+          "서울",
+          "싸움남"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 67.26,
-        "peak_score": 67.26,
+        "score": 74.58,
+        "peak_score": 74.58,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 32,
+            "title": "서울 반포아파트 둘이 싸움남",
+            "url": "https://theqoo.net/hot/4436673283",
+            "score": 66.58
+          },
+          {
+            "source": "인벤",
+            "rank": 58,
+            "title": "서울 최상급지 50억 반포 아파트간 싸움남",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763754",
+            "score": 60.81
+          }
+        ],
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i6c8d8ce2",
+        "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "한준호"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 71.92,
+        "peak_score": 71.92,
+        "appearances": 1,
+        "sources": [
+          "인벤",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 67,
-            "title": "\"단 하루 만에 27만명\"…심상찮은 '조희대 탄핵' 역풍",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488755&_dcbest=1&page=1",
-            "score": 58.26
+            "source": "인벤",
+            "rank": 51,
+            "title": "‘숨겼던 모교’ 찾아간 한준호…“송구하다” 사과하자 동문들은 “축하”",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763752",
+            "score": 62.92
           },
           {
             "source": "클리앙",
-            "rank": 68,
-            "title": "조희대 탄핵 반대를 위한 부장판사회의.. 정족수 미달",
-            "url": "https://www.clien.net/service/board/park/19308334?od=T31&po=0&category=0&groupCd=",
-            "score": 57.5
+            "rank": 77,
+            "title": "지금 이재명, 한준호 옹호 하는 사람들이 작업계정 같습니다.",
+            "url": "https://www.clien.net/service/board/park/19308514?od=T31&po=0&category=0&groupCd=",
+            "score": 57.78
           }
         ],
-        "rank": 4,
+        "rank": 6,
+        "change": -5
+      },
+      {
+        "id": "iffc961bc",
+        "title": "유튜버가 광주에서 두달간 먹은 것들",
+        "keywords": [
+          "먹은",
+          "광주에서",
+          "것들",
+          "유튜버가"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 71.62,
+        "peak_score": 71.62,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 47,
+            "title": "유튜버가 광주에서 두달간 먹은 것들",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763756",
+            "score": 63.62
+          },
+          {
+            "source": "더쿠",
+            "rank": 52,
+            "title": "광주 두 달 살기한 유튜버가 광주에서 먹은 것들",
+            "url": "https://theqoo.net/hot/4436673282",
+            "score": 62.42
+          }
+        ],
+        "rank": 7,
+        "change": "NEW"
+      },
+      {
+        "id": "i6fac50a8",
+        "title": "‘에이닷올’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "에이닷올"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 68.4,
+        "peak_score": 68.4,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 65,
+            "title": "에이닷올 펠리컨 성공했다",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488897&_dcbest=1&page=1",
+            "score": 59.4
+          },
+          {
+            "source": "더쿠",
+            "rank": 80,
+            "title": "SKT에서 출시한 모두의 ai 에이닷올 근황 검증",
+            "url": "https://theqoo.net/hot/4436700427",
+            "score": 56.89
+          }
+        ],
+        "rank": 8,
         "change": "NEW"
       }
     ],
@@ -164,9 +321,9 @@
         ],
         "source_count": 3,
         "post_count": 6,
-        "score": 105.18,
+        "score": 107.2,
         "peak_score": 87.71,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "디시인사이드",
           "인벤",
@@ -174,33 +331,26 @@
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 28,
-            "title": "(김어준) : 한준호 돕겠다. 최대성과 내길 바란다.",
-            "url": "https://www.clien.net/service/board/park/19308345?od=T31&po=0&category=0&groupCd=",
-            "score": 68.71
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 37,
-            "title": "속보]범여권 사민당 “대통령, 한준호 임명 철회하라”",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488792&_dcbest=1&page=1",
-            "score": 64.65
-          },
-          {
             "source": "인벤",
-            "rank": 80,
-            "title": "한준호 장관 임명 재가를 평가한 쇼츠.",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2763627",
-            "score": 55.52
+            "rank": 51,
+            "title": "‘숨겼던 모교’ 찾아간 한준호…“송구하다” 사과하자 동문들은 “축하”",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763752",
+            "score": 62.92
+          },
+          {
+            "source": "클리앙",
+            "rank": 77,
+            "title": "지금 이재명, 한준호 옹호 하는 사람들이 작업계정 같습니다.",
+            "url": "https://www.clien.net/service/board/park/19308514?od=T31&po=0&category=0&groupCd=",
+            "score": 57.78
           }
         ],
         "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-15T08:21:10.278367+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 6,
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
         "rank": 1,
-        "change": 3
+        "change": 0
       },
       {
         "id": "i039fd79c",
@@ -208,37 +358,293 @@
         "keywords": [
           "이재명"
         ],
-        "source_count": 2,
+        "source_count": 3,
         "post_count": 3,
-        "score": 94.25,
-        "peak_score": 83.78,
-        "appearances": 1,
+        "score": 102.64,
+        "peak_score": 86.15,
+        "appearances": 2,
         "sources": [
           "디시인사이드",
-          "뽐뿌"
+          "뽐뿌",
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
+            "source": "인벤",
+            "rank": 23,
+            "title": "2026 G20 마이애미 정상회의 - 이재명 김혜경 대통령 부부",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763761",
+            "score": 69.15
+          },
+          {
             "source": "뽐뿌",
-            "rank": 15,
-            "title": "\"이재명 국민 반대에도 임명 강행..국민을 폭력적 지배\"",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224202",
-            "score": 73.78
+            "rank": 56,
+            "title": "홍사훈) 이재명 대통령, 양심상 더 이상 지지 못한다",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224925",
+            "score": 60.96
+          },
+          {
+            "source": "클리앙",
+            "rank": 77,
+            "title": "지금 이재명, 한준호 옹호 하는 사람들이 작업계정 같습니다.",
+            "url": "https://www.clien.net/service/board/park/19308514?od=T31&po=0&category=0&groupCd=",
+            "score": 57.78
+          }
+        ],
+        "first_seen": "2026-09-27T13:38:37.715424+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 2,
+        "change": 0
+      },
+      {
+        "id": "i58024816",
+        "title": "오늘 출시된 찢 정부가 만든 모두의 ai 근황",
+        "keywords": [
+          "ai",
+          "출시한"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 99.13,
+        "peak_score": 88.66,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 10,
+            "title": "오늘 출시된 찢 정부가 만든 모두의 ai 근황",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488902&_dcbest=1&page=1",
+            "score": 78.66
+          },
+          {
+            "source": "더쿠",
+            "rank": 80,
+            "title": "SKT에서 출시한 모두의 ai 에이닷올 근황 검증",
+            "url": "https://theqoo.net/hot/4436700427",
+            "score": 56.89
           },
           {
             "source": "디시인사이드",
             "rank": 17,
-            "title": "이재명 측근의 유서 내용",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488777&_dcbest=1&page=1",
-            "score": 72.68
+            "title": "오늘 출시한 모두의 AI 근황.jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488887&_dcbest=1&page=1",
+            "score": 71.27
           }
         ],
-        "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-15T08:21:10.278367+09:00",
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 2,
-        "change": 6
+        "rank": 3,
+        "change": "NEW"
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 97.87,
+        "peak_score": 83.4,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 33,
+            "title": "민주당 초선 '의원들 무력감이 크다'",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224812",
+            "score": 66.4
+          },
+          {
+            "source": "클리앙",
+            "rank": 81,
+            "title": "'조중동은 민주당 망하게 할 사람 기가막히게 알아본다'",
+            "url": "https://www.clien.net/service/board/park/19308508?od=T31&po=0&category=0&groupCd=",
+            "score": 56.65
+          },
+          {
+            "source": "인벤",
+            "rank": 82,
+            "title": "민주당 또F 또 만듬",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763735",
+            "score": 56.29
+          }
+        ],
+        "first_seen": "2026-09-30T08:46:44.153676+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 4,
+        "change": "NEW"
+      },
+      {
+        "id": "i95988c84",
+        "title": "‘g20’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "g20"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 87.62,
+        "peak_score": 78.15,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 23,
+            "title": "2026 G20 마이애미 정상회의 - 이재명 김혜경 대통령 부부",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763761",
+            "score": 69.15
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 48,
+            "title": "G20 만찬 혜카총통",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488899&_dcbest=1&page=1",
+            "score": 63.37
+          }
+        ],
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i2adf7e46",
+        "title": "서울 반포아파트 둘이 싸움남",
+        "keywords": [
+          "서울",
+          "싸움남"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 84.05,
+        "peak_score": 74.58,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 32,
+            "title": "서울 반포아파트 둘이 싸움남",
+            "url": "https://theqoo.net/hot/4436673283",
+            "score": 66.58
+          },
+          {
+            "source": "인벤",
+            "rank": 58,
+            "title": "서울 최상급지 50억 반포 아파트간 싸움남",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763754",
+            "score": 60.81
+          }
+        ],
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
+        "change": "NEW"
+      },
+      {
+        "id": "iffc961bc",
+        "title": "유튜버가 광주에서 두달간 먹은 것들",
+        "keywords": [
+          "먹은",
+          "광주에서",
+          "것들"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.09,
+        "peak_score": 71.62,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 47,
+            "title": "유튜버가 광주에서 두달간 먹은 것들",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763756",
+            "score": 63.62
+          },
+          {
+            "source": "더쿠",
+            "rank": 52,
+            "title": "광주 두 달 살기한 유튜버가 광주에서 먹은 것들",
+            "url": "https://theqoo.net/hot/4436673282",
+            "score": 62.42
+          }
+        ],
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 7,
+        "change": "NEW"
+      },
+      {
+        "id": "i6fac50a8",
+        "title": "‘에이닷올’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "에이닷올"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 77.87,
+        "peak_score": 68.4,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 65,
+            "title": "에이닷올 펠리컨 성공했다",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488897&_dcbest=1&page=1",
+            "score": 59.4
+          },
+          {
+            "source": "더쿠",
+            "rank": 80,
+            "title": "SKT에서 출시한 모두의 ai 에이닷올 근황 검증",
+            "url": "https://theqoo.net/hot/4436700427",
+            "score": 56.89
+          }
+        ],
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 8,
+        "change": "NEW"
       },
       {
         "id": "i6a048271",
@@ -275,8 +681,8 @@
         "last_seen": "2026-12-15T08:21:10.278367+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 3,
-        "change": "NEW"
+        "rank": 9,
+        "change": -6
       },
       {
         "id": "i1060e3b1",
@@ -313,8 +719,8 @@
         "last_seen": "2026-12-15T08:21:10.278367+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": "NEW"
+        "rank": 10,
+        "change": -6
       }
     ],
     "weekly": [
@@ -425,9 +831,9 @@
         ],
         "source_count": 3,
         "post_count": 6,
-        "score": 110.93,
+        "score": 112.37,
         "peak_score": 91.44,
-        "appearances": 2,
+        "appearances": 3,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -437,33 +843,26 @@
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 28,
-            "title": "(김어준) : 한준호 돕겠다. 최대성과 내길 바란다.",
-            "url": "https://www.clien.net/service/board/park/19308345?od=T31&po=0&category=0&groupCd=",
-            "score": 68.71
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 37,
-            "title": "속보]범여권 사민당 “대통령, 한준호 임명 철회하라”",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488792&_dcbest=1&page=1",
-            "score": 64.65
-          },
-          {
             "source": "인벤",
-            "rank": 80,
-            "title": "한준호 장관 임명 재가를 평가한 쇼츠.",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2763627",
-            "score": 55.52
+            "rank": 51,
+            "title": "‘숨겼던 모교’ 찾아간 한준호…“송구하다” 사과하자 동문들은 “축하”",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763752",
+            "score": 62.92
+          },
+          {
+            "source": "클리앙",
+            "rank": 77,
+            "title": "지금 이재명, 한준호 옹호 하는 사람들이 작업계정 같습니다.",
+            "url": "https://www.clien.net/service/board/park/19308514?od=T31&po=0&category=0&groupCd=",
+            "score": 57.78
           }
         ],
         "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-15T08:21:10.278367+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 6,
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
         "rank": 3,
-        "change": 1
+        "change": 0
       },
       {
         "id": "ie1741c16",
@@ -501,7 +900,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 4,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i36ddd5fd",
@@ -511,43 +910,137 @@
         ],
         "source_count": 3,
         "post_count": 3,
-        "score": 105.27,
+        "score": 107.29,
         "peak_score": 90.8,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "디시인사이드",
+          "뽐뿌",
           "인벤",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 14,
-            "title": "[TV조선] 민주당 E의원 충격 고백",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488410&_dcbest=1&page=1",
-            "score": 73.8
-          },
-          {
-            "source": "인벤",
-            "rank": 24,
-            "title": "다시는 내 인생에 민주당 찍을 일 없음",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2763415",
-            "score": 67.91
+            "source": "뽐뿌",
+            "rank": 33,
+            "title": "민주당 초선 '의원들 무력감이 크다'",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224812",
+            "score": 66.4
           },
           {
             "source": "클리앙",
-            "rank": 60,
-            "title": "민주당 80 석 ... 호남지역이 가능할까요?",
-            "url": "https://www.clien.net/service/board/park/19308007?od=T31&po=0&category=0&groupCd=",
-            "score": 58.6
+            "rank": 81,
+            "title": "'조중동은 민주당 망하게 할 사람 기가막히게 알아본다'",
+            "url": "https://www.clien.net/service/board/park/19308508?od=T31&po=0&category=0&groupCd=",
+            "score": 56.65
+          },
+          {
+            "source": "인벤",
+            "rank": 82,
+            "title": "민주당 또F 또 만듬",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763735",
+            "score": 56.29
           }
         ],
         "first_seen": "2026-09-30T08:46:44.153676+09:00",
-        "last_seen": "2026-12-14T16:10:52.552113+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
         "rank": 5,
         "change": 0
+      },
+      {
+        "id": "i039fd79c",
+        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "이재명"
+        ],
+        "source_count": 3,
+        "post_count": 4,
+        "score": 105.08,
+        "peak_score": 86.15,
+        "appearances": 3,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 23,
+            "title": "2026 G20 마이애미 정상회의 - 이재명 김혜경 대통령 부부",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763761",
+            "score": 69.15
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 56,
+            "title": "홍사훈) 이재명 대통령, 양심상 더 이상 지지 못한다",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224925",
+            "score": 60.96
+          },
+          {
+            "source": "클리앙",
+            "rank": 77,
+            "title": "지금 이재명, 한준호 옹호 하는 사람들이 작업계정 같습니다.",
+            "url": "https://www.clien.net/service/board/park/19308514?od=T31&po=0&category=0&groupCd=",
+            "score": 57.78
+          }
+        ],
+        "first_seen": "2026-09-27T13:38:37.715424+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 6,
+        "change": 1
+      },
+      {
+        "id": "i58024816",
+        "title": "오늘 출시된 찢 정부가 만든 모두의 ai 근황",
+        "keywords": [
+          "ai",
+          "출시한"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 99.13,
+        "peak_score": 88.66,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 10,
+            "title": "오늘 출시된 찢 정부가 만든 모두의 ai 근황",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488902&_dcbest=1&page=1",
+            "score": 78.66
+          },
+          {
+            "source": "더쿠",
+            "rank": 80,
+            "title": "SKT에서 출시한 모두의 ai 에이닷올 근황 검증",
+            "url": "https://theqoo.net/hot/4436700427",
+            "score": 56.89
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 17,
+            "title": "오늘 출시한 모두의 AI 근황.jpg",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488887&_dcbest=1&page=1",
+            "score": 71.27
+          }
+        ],
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
+        "rank": 7,
+        "change": "NEW"
       },
       {
         "id": "i0f001078",
@@ -584,47 +1077,8 @@
         "last_seen": "2026-12-14T14:35:21.496805+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
-        "change": 0
-      },
-      {
-        "id": "i039fd79c",
-        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "이재명"
-        ],
-        "source_count": 2,
-        "post_count": 4,
-        "score": 98.86,
-        "peak_score": 85.37,
-        "appearances": 2,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 15,
-            "title": "\"이재명 국민 반대에도 임명 강행..국민을 폭력적 지배\"",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224202",
-            "score": 73.78
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 17,
-            "title": "이재명 측근의 유서 내용",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488777&_dcbest=1&page=1",
-            "score": 72.68
-          }
-        ],
-        "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-15T08:21:10.278367+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 7,
-        "change": 1
+        "rank": 8,
+        "change": -2
       },
       {
         "id": "i9a0fa5b7",
@@ -661,7 +1115,7 @@
         "last_seen": "2026-12-14T14:35:21.496805+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
+        "rank": 9,
         "change": -1
       },
       {
@@ -699,8 +1153,8 @@
         "last_seen": "2026-12-14T14:35:21.496805+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": 0
+        "rank": 10,
+        "change": -1
       },
       {
         "id": "i533b29bd",
@@ -737,8 +1191,8 @@
         "last_seen": "2026-12-14T14:35:21.496805+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": 0
+        "rank": 11,
+        "change": -1
       },
       {
         "id": "iac9256cd",
@@ -775,8 +1229,46 @@
         "last_seen": "2026-12-14T16:10:52.552113+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": 0
+        "rank": 12,
+        "change": -1
+      },
+      {
+        "id": "i95988c84",
+        "title": "‘g20’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "g20"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 87.62,
+        "peak_score": 78.15,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 23,
+            "title": "2026 G20 마이애미 정상회의 - 이재명 김혜경 대통령 부부",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763761",
+            "score": 69.15
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 48,
+            "title": "G20 만찬 혜카총통",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488899&_dcbest=1&page=1",
+            "score": 63.37
+          }
+        ],
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 13,
+        "change": "NEW"
       },
       {
         "id": "i7e4b573a",
@@ -813,8 +1305,87 @@
         "last_seen": "2026-12-14T14:35:21.496805+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": 0
+        "rank": 14,
+        "change": -2
+      },
+      {
+        "id": "i2adf7e46",
+        "title": "서울 반포아파트 둘이 싸움남",
+        "keywords": [
+          "서울",
+          "싸움남"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 84.05,
+        "peak_score": 74.58,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 32,
+            "title": "서울 반포아파트 둘이 싸움남",
+            "url": "https://theqoo.net/hot/4436673283",
+            "score": 66.58
+          },
+          {
+            "source": "인벤",
+            "rank": 58,
+            "title": "서울 최상급지 50억 반포 아파트간 싸움남",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763754",
+            "score": 60.81
+          }
+        ],
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 15,
+        "change": "NEW"
+      },
+      {
+        "id": "iffc961bc",
+        "title": "유튜버가 광주에서 두달간 먹은 것들",
+        "keywords": [
+          "먹은",
+          "광주에서",
+          "것들"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.09,
+        "peak_score": 71.62,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 47,
+            "title": "유튜버가 광주에서 두달간 먹은 것들",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763756",
+            "score": 63.62
+          },
+          {
+            "source": "더쿠",
+            "rank": 52,
+            "title": "광주 두 달 살기한 유튜버가 광주에서 먹은 것들",
+            "url": "https://theqoo.net/hot/4436673282",
+            "score": 62.42
+          }
+        ],
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 16,
+        "change": "NEW"
       },
       {
         "id": "i567efd17",
@@ -851,8 +1422,8 @@
         "last_seen": "2026-12-14T02:37:39.872474+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
-        "change": 0
+        "rank": 17,
+        "change": -4
       },
       {
         "id": "i3ccc2d51",
@@ -889,8 +1460,8 @@
         "last_seen": "2026-12-14T16:10:52.552113+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": 0
+        "rank": 18,
+        "change": -4
       },
       {
         "id": "i4034e145",
@@ -928,83 +1499,45 @@
         "last_seen": "2026-12-14T14:35:21.496805+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": 0
+        "rank": 19,
+        "change": -4
       },
       {
-        "id": "i6a048271",
-        "title": "‘kbs’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i6fac50a8",
+        "title": "‘에이닷올’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "kbs"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 77.05,
-        "peak_score": 66.58,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 70,
-            "title": "박지원 ( KBS 우리말 겨루기 )",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488781&_dcbest=1&page=1",
-            "score": 56.58
-          },
-          {
-            "source": "인벤",
-            "rank": 85,
-            "title": "도쿄에서 K팝 ‘떼창’…국경 없는 KBS ‘뮤직뱅크’",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2763646",
-            "score": 54.6
-          }
-        ],
-        "first_seen": "2026-12-15T08:21:10.278367+09:00",
-        "last_seen": "2026-12-15T08:21:10.278367+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 16,
-        "change": "NEW"
-      },
-      {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "조희대"
+          "에이닷올"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 76.73,
-        "peak_score": 67.26,
+        "score": 77.87,
+        "peak_score": 68.4,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "클리앙"
+          "더쿠",
+          "디시인사이드"
         ],
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 67,
-            "title": "\"단 하루 만에 27만명\"…심상찮은 '조희대 탄핵' 역풍",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488755&_dcbest=1&page=1",
-            "score": 58.26
+            "rank": 65,
+            "title": "에이닷올 펠리컨 성공했다",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488897&_dcbest=1&page=1",
+            "score": 59.4
           },
           {
-            "source": "클리앙",
-            "rank": 68,
-            "title": "조희대 탄핵 반대를 위한 부장판사회의.. 정족수 미달",
-            "url": "https://www.clien.net/service/board/park/19308334?od=T31&po=0&category=0&groupCd=",
-            "score": 57.5
+            "source": "더쿠",
+            "rank": 80,
+            "title": "SKT에서 출시한 모두의 ai 에이닷올 근황 검증",
+            "url": "https://theqoo.net/hot/4436700427",
+            "score": 56.89
           }
         ],
-        "first_seen": "2026-10-03T17:31:33.747059+09:00",
-        "last_seen": "2026-12-15T08:21:10.278367+09:00",
+        "first_seen": "2026-12-15T12:39:08.642097+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
+        "rank": 20,
         "change": "NEW"
       }
     ],
@@ -1115,9 +1648,9 @@
         ],
         "source_count": 3,
         "post_count": 7,
-        "score": 127.71,
+        "score": 127.92,
         "peak_score": 97.03,
-        "appearances": 22,
+        "appearances": 23,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1127,31 +1660,24 @@
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 28,
-            "title": "(김어준) : 한준호 돕겠다. 최대성과 내길 바란다.",
-            "url": "https://www.clien.net/service/board/park/19308345?od=T31&po=0&category=0&groupCd=",
-            "score": 68.71
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 37,
-            "title": "속보]범여권 사민당 “대통령, 한준호 임명 철회하라”",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488792&_dcbest=1&page=1",
-            "score": 64.65
-          },
-          {
             "source": "인벤",
-            "rank": 80,
-            "title": "한준호 장관 임명 재가를 평가한 쇼츠.",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2763627",
-            "score": 55.52
+            "rank": 51,
+            "title": "‘숨겼던 모교’ 찾아간 한준호…“송구하다” 사과하자 동문들은 “축하”",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763752",
+            "score": 62.92
+          },
+          {
+            "source": "클리앙",
+            "rank": 77,
+            "title": "지금 이재명, 한준호 옹호 하는 사람들이 작업계정 같습니다.",
+            "url": "https://www.clien.net/service/board/park/19308514?od=T31&po=0&category=0&groupCd=",
+            "score": 57.78
           }
         ],
         "first_seen": "2026-12-05T08:29:14.189067+09:00",
-        "last_seen": "2026-12-15T08:21:10.278367+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 6,
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
         "rank": 3,
         "change": 0
       },
@@ -1202,9 +1728,9 @@
         ],
         "source_count": 3,
         "post_count": 4,
-        "score": 124.51,
+        "score": 124.99,
         "peak_score": 101.0,
-        "appearances": 9,
+        "appearances": 10,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1214,23 +1740,30 @@
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 15,
-            "title": "\"이재명 국민 반대에도 임명 강행..국민을 폭력적 지배\"",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224202",
-            "score": 73.78
+            "source": "인벤",
+            "rank": 23,
+            "title": "2026 G20 마이애미 정상회의 - 이재명 김혜경 대통령 부부",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763761",
+            "score": 69.15
           },
           {
-            "source": "디시인사이드",
-            "rank": 17,
-            "title": "이재명 측근의 유서 내용",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=488777&_dcbest=1&page=1",
-            "score": 72.68
+            "source": "뽐뿌",
+            "rank": 56,
+            "title": "홍사훈) 이재명 대통령, 양심상 더 이상 지지 못한다",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224925",
+            "score": 60.96
+          },
+          {
+            "source": "클리앙",
+            "rank": 77,
+            "title": "지금 이재명, 한준호 옹호 하는 사람들이 작업계정 같습니다.",
+            "url": "https://www.clien.net/service/board/park/19308514?od=T31&po=0&category=0&groupCd=",
+            "score": 57.78
           }
         ],
         "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-15T08:21:10.278367+09:00",
-        "latest_source_count": 2,
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 3,
         "latest_post_count": 3,
         "rank": 5,
         "change": 0
@@ -1787,45 +2320,51 @@
         "change": 0
       },
       {
-        "id": "iaeb79204",
-        "title": "40대부터 반드시 줄여야 할 음식",
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "음식",
-          "40대부터",
-          "줄여야",
-          "반드시"
+          "민주당"
         ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 112.68,
-        "peak_score": 103.21,
-        "appearances": 1,
+        "source_count": 3,
+        "post_count": 4,
+        "score": 113.2,
+        "peak_score": 90.8,
+        "appearances": 7,
         "sources": [
-          "루리웹",
-          "인벤"
+          "디시인사이드",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "루리웹",
-            "rank": 2,
-            "title": "40대부터 반드시 줄여야 할 음식",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77694793?m=humor",
-            "score": 95.21
+            "source": "뽐뿌",
+            "rank": 33,
+            "title": "민주당 초선 '의원들 무력감이 크다'",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10224812",
+            "score": 66.4
+          },
+          {
+            "source": "클리앙",
+            "rank": 81,
+            "title": "'조중동은 민주당 망하게 할 사람 기가막히게 알아본다'",
+            "url": "https://www.clien.net/service/board/park/19308508?od=T31&po=0&category=0&groupCd=",
+            "score": 56.65
           },
           {
             "source": "인벤",
-            "rank": 20,
-            "title": "40대부터 반드시 줄여야 되는 음식",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2762609",
-            "score": 68.38
+            "rank": 82,
+            "title": "민주당 또F 또 만듬",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2763735",
+            "score": 56.29
           }
         ],
-        "first_seen": "2026-12-12T02:59:04.637936+09:00",
-        "last_seen": "2026-12-12T02:59:04.637936+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
+        "first_seen": "2026-09-30T08:46:44.153676+09:00",
+        "last_seen": "2026-12-15T12:39:08.642097+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
         "rank": 20,
-        "change": 0
+        "change": "NEW"
       }
     ]
   }
