@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-16",
   "label": "2026년 12월 16일",
-  "collected_at": "2026-12-16T08:50:18.505271+09:00",
+  "collected_at": "2026-12-16T16:58:56.435869+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -60,7 +60,7 @@
       "latest_source_count": 4,
       "latest_post_count": 4,
       "rank": 1,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i039fd79c",
@@ -106,7 +106,7 @@
       "latest_source_count": 3,
       "latest_post_count": 6,
       "rank": 2,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i1adf40a5",
@@ -152,7 +152,7 @@
       "latest_source_count": 3,
       "latest_post_count": 5,
       "rank": 3,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "id42b365d",
@@ -198,7 +198,7 @@
       "latest_source_count": 3,
       "latest_post_count": 7,
       "rank": 4,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "ib95c19bf",
@@ -239,7 +239,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": -4
+      "change": 0
     },
     {
       "id": "i3af05d27",
@@ -277,7 +277,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 6,
-      "change": -4
+      "change": 0
     },
     {
       "id": "ia7821ac6",
@@ -325,6 +325,82 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 7,
+      "change": 0
+    },
+    {
+      "id": "i7f48cc7a",
+      "title": "‘반도체’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "반도체"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.18,
+      "peak_score": 80.71,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 14,
+          "title": "긴급) 트럼프, 시진핑과 반도체 분야 협력 합의",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489589&_dcbest=1&page=1",
+          "score": 71.71
+        },
+        {
+          "source": "인벤",
+          "rank": 73,
+          "title": "광주 반도체 온다며 월세 30% 인상… 공실 넘치는 상권은 한숨",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764278",
+          "score": 57.5
+        }
+      ],
+      "first_seen": "2026-09-27T18:31:46.541305+09:00",
+      "last_seen": "2026-12-16T16:58:56.435869+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
+    },
+    {
+      "id": "i91f13db9",
+      "title": "‘gta6’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "gta6"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 89.85,
+      "peak_score": 80.38,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 15,
+          "title": "싱글벙글 gta6 진짜로 관심 하나도 안가는 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489597&_dcbest=1&page=1",
+          "score": 71.38
+        },
+        {
+          "source": "인벤",
+          "rank": 35,
+          "title": "한국배경 GTA6",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764290",
+          "score": 62.42
+        }
+      ],
+      "first_seen": "2026-10-17T19:34:33.819752+09:00",
+      "last_seen": "2026-12-16T16:58:56.435869+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
       "change": "NEW"
     },
     {
@@ -362,8 +438,8 @@
       "last_seen": "2026-12-16T08:50:18.505271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 8,
-      "change": "NEW"
+      "rank": 10,
+      "change": -2
     },
     {
       "id": "i36ddd5fd",
@@ -400,7 +476,46 @@
       "last_seen": "2026-12-16T08:50:18.505271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
+      "rank": 11,
+      "change": -2
+    },
+    {
+      "id": "i286a2ca3",
+      "title": "혈액암(다발성골수종) 거의 정복됨",
+      "keywords": [
+        "다발성골수종",
+        "혈액암"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 81.0,
+      "peak_score": 71.53,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 31,
+          "title": "혈액암(다발성골수종) 거의 정복됨",
+          "url": "https://theqoo.net/hot/4437567835",
+          "score": 63.53
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 90,
+          "title": "혈액암(다발성골수종) 고닉 희소식 떳다 ㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489572&_dcbest=1&page=1",
+          "score": 54.88
+        }
+      ],
+      "first_seen": "2026-12-16T16:58:56.435869+09:00",
+      "last_seen": "2026-12-16T16:58:56.435869+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 12,
       "change": "NEW"
     },
     {
@@ -438,8 +553,8 @@
       "last_seen": "2026-12-16T01:53:12.672327+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 10,
-      "change": -7
+      "rank": 13,
+      "change": -3
     }
   ]
 }
