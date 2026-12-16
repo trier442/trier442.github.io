@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-17T03:51:53.419999+09:00",
+  "collected_at": "2026-12-17T05:14:06.825330+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,71 +11,38 @@
   "rankings": {
     "realtime": [
       {
-        "id": "ib3876eed",
-        "title": "‘모두의’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i46c87d19",
+        "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "모두의"
+          "대한항공",
+          "아시아나"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 82.61,
-        "peak_score": 82.61,
+        "score": 88.0,
+        "peak_score": 88.0,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "클리앙"
+          "더쿠",
+          "인벤"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 9,
-            "title": "모두의 ai 지린다",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489863&_dcbest=1&page=1",
-            "score": 73.61
+            "source": "더쿠",
+            "rank": 5,
+            "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
+            "url": "https://theqoo.net/hot/4437979305",
+            "score": 79.0
           },
           {
-            "source": "클리앙",
-            "rank": 14,
-            "title": "(향후에) 모두의 AI에 피클 연동 검토...?",
-            "url": "https://www.clien.net/service/board/park/19309532?od=T31&po=0&category=0&groupCd=",
-            "score": 71.19
+            "source": "인벤",
+            "rank": 55,
+            "title": "“아듀, 아시아나”…38년 역사 접고 ‘통합 대한항공’",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764496",
+            "score": 58.61
           }
         ],
         "rank": 1,
-        "change": "NEW"
-      },
-      {
-        "id": "i63c8d19c",
-        "title": "‘아들이’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "아들이"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 82.04,
-        "peak_score": 82.04,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 10,
-            "title": "아들이 의대에 합격했네요",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baby&no=54587",
-            "score": 73.04
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 34,
-            "title": "싱글벙글 고1 아들이 만든 발명품.jpg",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489835&_dcbest=1&page=1",
-            "score": 64.55
-          }
-        ],
-        "rank": 2,
         "change": "NEW"
       },
       {
@@ -86,27 +53,61 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 79.54,
-        "peak_score": 79.54,
+        "score": 86.43,
+        "peak_score": 86.43,
         "appearances": 1,
         "sources": [
-          "뽐뿌",
+          "디시인사이드",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 18,
-            "title": "이재명) 윤석열보다 낮은 지지율, 구조적 다수 '실패'",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10226952",
-            "score": 70.54
+            "source": "디시인사이드",
+            "rank": 6,
+            "title": "이재명 발언 못 했는데...트럼프, 돌연 회의 종료 선언",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489881&_dcbest=1&page=1",
+            "score": 77.43
           },
           {
             "source": "클리앙",
-            "rank": 49,
+            "rank": 60,
             "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
             "url": "https://www.clien.net/service/board/park/19309522?od=T31&po=0&category=0&groupCd=",
-            "score": 61.67
+            "score": 57.77
+          }
+        ],
+        "rank": 2,
+        "change": 1
+      },
+      {
+        "id": "i8a9c441e",
+        "title": "‘ai에’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "ai에"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 80.77,
+        "peak_score": 80.77,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "(향후에) 모두의 AI에 피클 연동 검토...?",
+            "url": "https://www.clien.net/service/board/park/19309532?od=T31&po=0&category=0&groupCd=",
+            "score": 71.77
+          },
+          {
+            "source": "더쿠",
+            "rank": 92,
+            "title": "미국에서 활동중인 전직 빅테크 프로덕트 총괄 현직 ai 관련 뉴스 레터 작가가 우리나라 모두의 ai에 대해 남긴 코멘트",
+            "url": "https://theqoo.net/hot/4437788843",
+            "score": 49.95
           }
         ],
         "rank": 3,
@@ -116,16 +117,17 @@
         "id": "i23dc24e9",
         "title": "이코노미스트 “한일 고위 당국자들, 상호방위조약까지 구상”",
         "keywords": [
-          "상호방위조약까지",
-          "당국자들",
           "구상",
+          "고위",
           "이코노미스트",
-          "한일"
+          "상호방위조약까지",
+          "한일",
+          "당국자들"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 73.94,
-        "peak_score": 73.94,
+        "score": 77.11,
+        "peak_score": 77.11,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -134,33 +136,106 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 25,
+            "rank": 14,
             "title": "이코노미스트 “한일 고위 당국자들, 상호방위조약까지 구상”",
             "url": "https://www.inven.co.kr/board/webzine/2097/2764493",
-            "score": 65.94
+            "score": 69.11
           },
           {
             "source": "클리앙",
-            "rank": 35,
+            "rank": 41,
             "title": "이코노미스트 “한일 고위 당국자들, 상호방위조약까지 구상”",
             "url": "https://www.clien.net/service/board/park/19309530?od=T31&po=0&category=0&groupCd=",
-            "score": 63.91
+            "score": 61.12
           }
         ],
         "rank": 4,
-        "change": "NEW"
+        "change": 0
       },
       {
-        "id": "iaee704c4",
-        "title": "도깨비 플레이 영상, 이거 생각났우...webp",
+        "id": "i4424f79f",
+        "title": "모두의 ai 지린다",
         "keywords": [
-          "플레이",
-          "도깨비"
+          "ai",
+          "모두의"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 71.03,
-        "peak_score": 71.03,
+        "score": 75.13,
+        "peak_score": 75.13,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 18,
+            "title": "모두의 ai 지린다",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489863&_dcbest=1&page=1",
+            "score": 67.13
+          },
+          {
+            "source": "더쿠",
+            "rank": 92,
+            "title": "미국에서 활동중인 전직 빅테크 프로덕트 총괄 현직 ai 관련 뉴스 레터 작가가 우리나라 모두의 ai에 대해 남긴 코멘트",
+            "url": "https://theqoo.net/hot/4437788843",
+            "score": 49.95
+          }
+        ],
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i54cc5255",
+        "title": "‘마지막’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "마지막"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 74.92,
+        "peak_score": 74.92,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 23,
+            "title": "싱글벙글 털바퀴의 마지막 작별 인사",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489885&_dcbest=1&page=1",
+            "score": 65.92
+          },
+          {
+            "source": "더쿠",
+            "rank": 95,
+            "title": "2026년 12월 16일 수요일 오후 10시 37분 아시아나항공 마지막 비행 종료",
+            "url": "https://theqoo.net/hot/4437893303",
+            "score": 49.89
+          }
+        ],
+        "rank": 6,
+        "change": "NEW"
+      },
+      {
+        "id": "ic3e0b1c1",
+        "title": "[단독] 장동혁, 18일 \"한동훈 복당 불가 넘어 법적 책임 물을 자료 공개\"",
+        "keywords": [
+          "자료",
+          "복당",
+          "한동훈",
+          "장동혁",
+          "법적",
+          "18일"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 74.17,
+        "peak_score": 74.17,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -169,58 +244,137 @@
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 40,
-            "title": "도깨비 플레이 영상, 이거 생각났우...webp",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489865&_dcbest=1&page=1",
-            "score": 63.03
+            "rank": 21,
+            "title": "[단독] 장동혁, 18일 \"한동훈 복당 불가 넘어 법적 책임 물을 자료 공개\"",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489873&_dcbest=1&page=1",
+            "score": 66.17
           },
           {
             "source": "인벤",
-            "rank": 55,
-            "title": "도깨비 플레이 영상 올라왔었네!!?",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764495",
-            "score": 60.4
+            "rank": 47,
+            "title": "단독] 장동혁, 18일 \"한동훈 복당 불가 넘어 법적 책임 물을 자료 공개\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764499",
+            "score": 59.98
           }
         ],
-        "rank": 5,
+        "rank": 7,
         "change": "NEW"
       },
       {
-        "id": "i36ddd5fd",
-        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "iaee704c4",
+        "title": "도깨비 플레이 영상 올라왔었네!!?",
         "keywords": [
-          "민주당"
+          "플레이",
+          "도깨비"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 65.26,
-        "peak_score": 65.26,
+        "score": 73.17,
+        "peak_score": 73.17,
         "appearances": 1,
         "sources": [
           "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 25,
+            "title": "도깨비 플레이 영상 올라왔었네!!?",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764495",
+            "score": 65.17
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 70,
+            "title": "도깨비 플레이 영상, 이거 생각났우...webp",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489865&_dcbest=1&page=1",
+            "score": 55.19
+          }
+        ],
+        "rank": 8,
+        "change": -3
+      }
+    ],
+    "daily": [
+      {
+        "id": "i039fd79c",
+        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "이재명"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 97.92,
+        "peak_score": 86.43,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 74,
-            "title": "다음 총선 민주당 쉽게 안질겁니다",
-            "url": "https://www.clien.net/service/board/park/19309518?od=T31&po=0&category=0&groupCd=",
-            "score": 56.26
+            "source": "디시인사이드",
+            "rank": 6,
+            "title": "이재명 발언 못 했는데...트럼프, 돌연 회의 종료 선언",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489881&_dcbest=1&page=1",
+            "score": 77.43
           },
           {
-            "source": "디시인사이드",
-            "rank": 97,
-            "title": "외신에 '탄핵 설명회'하다 쓴소리만 들은 민주당",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489815&_dcbest=1&page=1",
-            "score": 51.37
+            "source": "클리앙",
+            "rank": 60,
+            "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
+            "url": "https://www.clien.net/service/board/park/19309522?od=T31&po=0&category=0&groupCd=",
+            "score": 57.77
           }
         ],
-        "rank": 6,
+        "first_seen": "2026-09-27T13:38:37.715424+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 1,
+        "change": 1
+      },
+      {
+        "id": "i46c87d19",
+        "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "대한항공",
+          "아시아나"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 97.47,
+        "peak_score": 88.0,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 5,
+            "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
+            "url": "https://theqoo.net/hot/4437979305",
+            "score": 79.0
+          },
+          {
+            "source": "인벤",
+            "rank": 55,
+            "title": "“아듀, 아시아나”…38년 역사 접고 ‘통합 대한항공’",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764496",
+            "score": 58.61
+          }
+        ],
+        "first_seen": "2026-12-17T05:14:06.825330+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 2,
         "change": "NEW"
-      }
-    ],
-    "daily": [
+      },
       {
         "id": "i63c8d19c",
         "title": "‘아들이’ 관련 글이 여러 커뮤니티에서 화제",
@@ -256,62 +410,63 @@
         "last_seen": "2026-12-17T03:51:53.419999+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 1,
-        "change": "NEW"
+        "rank": 3,
+        "change": -2
       },
       {
-        "id": "i039fd79c",
-        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i8a9c441e",
+        "title": "‘ai에’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "이재명"
+          "ai에"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 89.01,
-        "peak_score": 79.54,
+        "score": 90.24,
+        "peak_score": 80.77,
         "appearances": 1,
         "sources": [
-          "뽐뿌",
+          "더쿠",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 18,
-            "title": "이재명) 윤석열보다 낮은 지지율, 구조적 다수 '실패'",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10226952",
-            "score": 70.54
+            "source": "클리앙",
+            "rank": 9,
+            "title": "(향후에) 모두의 AI에 피클 연동 검토...?",
+            "url": "https://www.clien.net/service/board/park/19309532?od=T31&po=0&category=0&groupCd=",
+            "score": 71.77
           },
           {
-            "source": "클리앙",
-            "rank": 49,
-            "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
-            "url": "https://www.clien.net/service/board/park/19309522?od=T31&po=0&category=0&groupCd=",
-            "score": 61.67
+            "source": "더쿠",
+            "rank": 92,
+            "title": "미국에서 활동중인 전직 빅테크 프로덕트 총괄 현직 ai 관련 뉴스 레터 작가가 우리나라 모두의 ai에 대해 남긴 코멘트",
+            "url": "https://theqoo.net/hot/4437788843",
+            "score": 49.95
           }
         ],
-        "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-17T03:51:53.419999+09:00",
+        "first_seen": "2026-12-17T05:14:06.825330+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 2,
-        "change": 3
+        "rank": 4,
+        "change": "NEW"
       },
       {
         "id": "i23dc24e9",
         "title": "이코노미스트 “한일 고위 당국자들, 상호방위조약까지 구상”",
         "keywords": [
-          "상호방위조약까지",
-          "당국자들",
           "구상",
+          "고위",
           "이코노미스트",
-          "한일"
+          "상호방위조약까지",
+          "한일",
+          "당국자들"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 83.41,
-        "peak_score": 73.94,
-        "appearances": 1,
+        "score": 88.6,
+        "peak_score": 77.11,
+        "appearances": 2,
         "sources": [
           "인벤",
           "클리앙"
@@ -319,37 +474,156 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 25,
+            "rank": 14,
             "title": "이코노미스트 “한일 고위 당국자들, 상호방위조약까지 구상”",
             "url": "https://www.inven.co.kr/board/webzine/2097/2764493",
-            "score": 65.94
+            "score": 69.11
           },
           {
             "source": "클리앙",
-            "rank": 35,
+            "rank": 41,
             "title": "이코노미스트 “한일 고위 당국자들, 상호방위조약까지 구상”",
             "url": "https://www.clien.net/service/board/park/19309530?od=T31&po=0&category=0&groupCd=",
-            "score": 63.91
+            "score": 61.12
           }
         ],
         "first_seen": "2026-12-17T03:51:53.419999+09:00",
-        "last_seen": "2026-12-17T03:51:53.419999+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 3,
-        "change": "NEW"
+        "rank": 5,
+        "change": -2
       },
       {
         "id": "iaee704c4",
-        "title": "도깨비 플레이 영상, 이거 생각났우...webp",
+        "title": "도깨비 플레이 영상 올라왔었네!!?",
         "keywords": [
           "플레이",
           "도깨비"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 80.5,
-        "peak_score": 71.03,
+        "score": 84.66,
+        "peak_score": 73.17,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 25,
+            "title": "도깨비 플레이 영상 올라왔었네!!?",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764495",
+            "score": 65.17
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 70,
+            "title": "도깨비 플레이 영상, 이거 생각났우...webp",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489865&_dcbest=1&page=1",
+            "score": 55.19
+          }
+        ],
+        "first_seen": "2026-12-17T03:51:53.419999+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
+        "change": -2
+      },
+      {
+        "id": "i4424f79f",
+        "title": "모두의 ai 지린다",
+        "keywords": [
+          "ai"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 84.6,
+        "peak_score": 75.13,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 18,
+            "title": "모두의 ai 지린다",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489863&_dcbest=1&page=1",
+            "score": 67.13
+          },
+          {
+            "source": "더쿠",
+            "rank": 92,
+            "title": "미국에서 활동중인 전직 빅테크 프로덕트 총괄 현직 ai 관련 뉴스 레터 작가가 우리나라 모두의 ai에 대해 남긴 코멘트",
+            "url": "https://theqoo.net/hot/4437788843",
+            "score": 49.95
+          }
+        ],
+        "first_seen": "2026-11-16T15:12:02.074648+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 7,
+        "change": "NEW"
+      },
+      {
+        "id": "i54cc5255",
+        "title": "‘마지막’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "마지막"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 84.39,
+        "peak_score": 74.92,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 23,
+            "title": "싱글벙글 털바퀴의 마지막 작별 인사",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489885&_dcbest=1&page=1",
+            "score": 65.92
+          },
+          {
+            "source": "더쿠",
+            "rank": 95,
+            "title": "2026년 12월 16일 수요일 오후 10시 37분 아시아나항공 마지막 비행 종료",
+            "url": "https://theqoo.net/hot/4437893303",
+            "score": 49.89
+          }
+        ],
+        "first_seen": "2026-10-11T06:33:51.583403+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 8,
+        "change": "NEW"
+      },
+      {
+        "id": "ic3e0b1c1",
+        "title": "[단독] 장동혁, 18일 \"한동훈 복당 불가 넘어 법적 책임 물을 자료 공개\"",
+        "keywords": [
+          "자료",
+          "복당",
+          "한동훈",
+          "장동혁",
+          "법적",
+          "18일"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 83.64,
+        "peak_score": 74.17,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -358,24 +632,24 @@
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 40,
-            "title": "도깨비 플레이 영상, 이거 생각났우...webp",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489865&_dcbest=1&page=1",
-            "score": 63.03
+            "rank": 21,
+            "title": "[단독] 장동혁, 18일 \"한동훈 복당 불가 넘어 법적 책임 물을 자료 공개\"",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489873&_dcbest=1&page=1",
+            "score": 66.17
           },
           {
             "source": "인벤",
-            "rank": 55,
-            "title": "도깨비 플레이 영상 올라왔었네!!?",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764495",
-            "score": 60.4
+            "rank": 47,
+            "title": "단독] 장동혁, 18일 \"한동훈 복당 불가 넘어 법적 책임 물을 자료 공개\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764499",
+            "score": 59.98
           }
         ],
-        "first_seen": "2026-12-17T03:51:53.419999+09:00",
-        "last_seen": "2026-12-17T03:51:53.419999+09:00",
+        "first_seen": "2026-12-17T05:14:06.825330+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
+        "rank": 9,
         "change": "NEW"
       },
       {
@@ -413,8 +687,8 @@
         "last_seen": "2026-12-17T03:51:53.419999+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
-        "change": 7
+        "rank": 10,
+        "change": -5
       }
     ],
     "weekly": [
@@ -541,9 +815,9 @@
         ],
         "source_count": 3,
         "post_count": 6,
-        "score": 115.93,
+        "score": 116.7,
         "peak_score": 92.97,
-        "appearances": 5,
+        "appearances": 6,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -553,26 +827,26 @@
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 18,
-            "title": "이재명) 윤석열보다 낮은 지지율, 구조적 다수 '실패'",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10226952",
-            "score": 70.54
+            "source": "디시인사이드",
+            "rank": 6,
+            "title": "이재명 발언 못 했는데...트럼프, 돌연 회의 종료 선언",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489881&_dcbest=1&page=1",
+            "score": 77.43
           },
           {
             "source": "클리앙",
-            "rank": 49,
+            "rank": 60,
             "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
             "url": "https://www.clien.net/service/board/park/19309522?od=T31&po=0&category=0&groupCd=",
-            "score": 61.67
+            "score": 57.77
           }
         ],
         "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-17T03:51:53.419999+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 3,
-        "change": 2
+        "change": 0
       },
       {
         "id": "i834166e1",
@@ -612,7 +886,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 4,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ie6383082",
@@ -654,7 +928,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 5,
-        "change": -1
+        "change": 0
       },
       {
         "id": "id42b365d",
@@ -984,6 +1258,45 @@
         "change": 0
       },
       {
+        "id": "i46c87d19",
+        "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "대한항공",
+          "아시아나"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 97.47,
+        "peak_score": 88.0,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 5,
+            "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
+            "url": "https://theqoo.net/hot/4437979305",
+            "score": 79.0
+          },
+          {
+            "source": "인벤",
+            "rank": 55,
+            "title": "“아듀, 아시아나”…38년 역사 접고 ‘통합 대한항공’",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2764496",
+            "score": 58.61
+          }
+        ],
+        "first_seen": "2026-12-17T05:14:06.825330+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 14,
+        "change": "NEW"
+      },
+      {
         "id": "ib95c19bf",
         "title": "MS 사장의 섬뜩한 경고",
         "keywords": [
@@ -1021,8 +1334,8 @@
         "last_seen": "2026-12-16T01:53:12.672327+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": 0
+        "rank": 15,
+        "change": -1
       },
       {
         "id": "i5d6688ff",
@@ -1059,8 +1372,8 @@
         "last_seen": "2026-12-14T14:35:21.496805+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": 0
+        "rank": 16,
+        "change": -1
       },
       {
         "id": "i3af05d27",
@@ -1097,8 +1410,8 @@
         "last_seen": "2026-12-16T01:53:12.672327+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 16,
-        "change": 0
+        "rank": 17,
+        "change": -1
       },
       {
         "id": "i533b29bd",
@@ -1135,8 +1448,8 @@
         "last_seen": "2026-12-14T14:35:21.496805+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
-        "change": 0
+        "rank": 18,
+        "change": -1
       },
       {
         "id": "i63c8d19c",
@@ -1173,8 +1486,8 @@
         "last_seen": "2026-12-17T03:51:53.419999+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 18,
-        "change": "NEW"
+        "rank": 19,
+        "change": -1
       },
       {
         "id": "ia7821ac6",
@@ -1221,44 +1534,6 @@
         "last_seen": "2026-12-16T08:50:18.505271+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 19,
-        "change": -1
-      },
-      {
-        "id": "i7f48cc7a",
-        "title": "‘반도체’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "반도체"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 90.18,
-        "peak_score": 80.71,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 14,
-            "title": "긴급) 트럼프, 시진핑과 반도체 분야 협력 합의",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489589&_dcbest=1&page=1",
-            "score": 71.71
-          },
-          {
-            "source": "인벤",
-            "rank": 73,
-            "title": "광주 반도체 온다며 월세 30% 인상… 공실 넘치는 상권은 한숨",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2764278",
-            "score": 57.5
-          }
-        ],
-        "first_seen": "2026-09-27T18:31:46.541305+09:00",
-        "last_seen": "2026-12-16T16:58:56.435869+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
         "change": -1
       }
@@ -1419,6 +1694,47 @@
         "change": 0
       },
       {
+        "id": "i039fd79c",
+        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "이재명"
+        ],
+        "source_count": 3,
+        "post_count": 6,
+        "score": 128.2,
+        "peak_score": 101.0,
+        "appearances": 13,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 6,
+            "title": "이재명 발언 못 했는데...트럼프, 돌연 회의 종료 선언",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489881&_dcbest=1&page=1",
+            "score": 77.43
+          },
+          {
+            "source": "클리앙",
+            "rank": 60,
+            "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
+            "url": "https://www.clien.net/service/board/park/19309522?od=T31&po=0&category=0&groupCd=",
+            "score": 57.77
+          }
+        ],
+        "first_seen": "2026-09-27T13:38:37.715424+09:00",
+        "last_seen": "2026-12-17T05:14:06.825330+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 4,
+        "change": 1
+      },
+      {
         "id": "i6c8d8ce2",
         "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -1456,49 +1772,8 @@
         "last_seen": "2026-12-16T08:50:18.505271+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 4,
-        "change": 0
-      },
-      {
-        "id": "i039fd79c",
-        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "이재명"
-        ],
-        "source_count": 3,
-        "post_count": 6,
-        "score": 127.82,
-        "peak_score": 101.0,
-        "appearances": 12,
-        "sources": [
-          "더쿠",
-          "디시인사이드",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 18,
-            "title": "이재명) 윤석열보다 낮은 지지율, 구조적 다수 '실패'",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10226952",
-            "score": 70.54
-          },
-          {
-            "source": "클리앙",
-            "rank": 49,
-            "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
-            "url": "https://www.clien.net/service/board/park/19309522?od=T31&po=0&category=0&groupCd=",
-            "score": 61.67
-          }
-        ],
-        "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-17T03:51:53.419999+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 5,
-        "change": 0
+        "change": -1
       },
       {
         "id": "ia0fd1514",
