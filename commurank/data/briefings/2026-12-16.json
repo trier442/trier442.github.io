@@ -2,19 +2,19 @@
   "version": 1,
   "date": "2026-12-16",
   "label": "2026년 12월 16일",
-  "collected_at": "2026-12-16T16:58:56.435869+09:00",
+  "collected_at": "2026-12-16T19:59:16.195803+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘연세대 부정행위 사태 레전드’입니다. 실시간 키워드 상위: #댓글. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘연세대 부정행위 사태 레전드’입니다. 실시간 키워드 상위: #둠스데. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
-    "sources": 6,
-    "ok_sources": 6,
-    "cached_sources": 0,
+    "sources": 5,
+    "ok_sources": 4,
+    "cached_sources": 1,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 13,
-    "keywords": 12,
-    "top100_views": 856289,
-    "top100_comments": 8583
+    "daily_issues": 14,
+    "keywords": 18,
+    "top100_views": 726541,
+    "top100_comments": 7545
   },
   "highlights": [
     {
@@ -25,18 +25,36 @@
     },
     {
       "type": "post",
-      "title": "연세대 부정행위 사태 레전드",
+      "title": "쓰레드에서 좋아요 5000개 받은 댓글",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77750430?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77755760?m=humor"
     },
     {
       "type": "keyword",
-      "title": "#댓글",
-      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
-      "keyword": "댓글"
+      "title": "#둠스데",
+      "text": "3개 커뮤니티 · 5개 인기글에서 함께 등장했습니다.",
+      "keyword": "둠스데"
     }
   ],
   "top_posts": [
+    {
+      "title": "쓰레드에서 좋아요 5000개 받은 댓글",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77755760?m=humor",
+      "first_seen": "2026-12-16T16:58:56.435869+09:00",
+      "last_seen": "2026-12-16T19:59:16.195803+09:00",
+      "peak_score": 97.67,
+      "max_views": 14775,
+      "max_likes": 243,
+      "max_comments": 74,
+      "appearances": 2,
+      "score": 107.87,
+      "views": 14775,
+      "likes": 243,
+      "comments": 74,
+      "change": 1
+    },
     {
       "title": "연세대 부정행위 사태 레전드",
       "source": "루리웹",
@@ -49,29 +67,11 @@
       "max_likes": 205,
       "max_comments": 59,
       "appearances": 1,
-      "score": 107.88,
+      "score": 107.63,
       "views": 33480,
       "likes": 205,
       "comments": 59,
-      "change": 0
-    },
-    {
-      "title": "쓰레드에서 좋아요 5000개 받은 댓글",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77755760?m=humor",
-      "first_seen": "2026-12-16T16:58:56.435869+09:00",
-      "last_seen": "2026-12-16T16:58:56.435869+09:00",
-      "peak_score": 97.67,
-      "max_views": 14775,
-      "max_likes": 243,
-      "max_comments": 74,
-      "appearances": 1,
-      "score": 107.06,
-      "views": 14775,
-      "likes": 243,
-      "comments": 74,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "웹소설 출판사들이 새드엔딩을 기피하는 이유.jpg",
@@ -79,17 +79,17 @@
       "category": "이슈",
       "url": "https://bbs.ruliweb.com/best/board/300143/read/77752766?m=humor",
       "first_seen": "2026-12-16T16:58:56.435869+09:00",
-      "last_seen": "2026-12-16T16:58:56.435869+09:00",
+      "last_seen": "2026-12-16T19:59:16.195803+09:00",
       "peak_score": 96.18,
       "max_views": 19663,
       "max_likes": 89,
       "max_comments": 100,
-      "appearances": 1,
-      "score": 105.57,
+      "appearances": 2,
+      "score": 106.38,
       "views": 19663,
       "likes": 89,
       "comments": 100,
-      "change": "NEW"
+      "change": 0
     },
     {
       "title": "학폭 4호 처분을 받은 아이 생기부가 깨끗했던 이유",
@@ -103,11 +103,29 @@
       "max_likes": 195,
       "max_comments": 59,
       "appearances": 1,
-      "score": 105.11,
+      "score": 104.86,
       "views": 22440,
       "likes": 195,
       "comments": 59,
-      "change": -2
+      "change": 0
+    },
+    {
+      "title": "방어보다 더 개창렬된 생선.jpg",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77753435?m=humor",
+      "first_seen": "2026-12-16T16:58:56.435869+09:00",
+      "last_seen": "2026-12-16T19:59:16.195803+09:00",
+      "peak_score": 94.65,
+      "max_views": 35662,
+      "max_likes": 147,
+      "max_comments": 83,
+      "appearances": 2,
+      "score": 104.85,
+      "views": 35662,
+      "likes": 147,
+      "comments": 83,
+      "change": 2
     },
     {
       "title": "순혈 비만러의 마운자로 3개월 후기.jpg",
@@ -121,11 +139,11 @@
       "max_likes": 102,
       "max_comments": 96,
       "appearances": 1,
-      "score": 104.74,
+      "score": 104.49,
       "views": 20461,
       "likes": 102,
       "comments": 96,
-      "change": -2
+      "change": -1
     },
     {
       "title": "남녀가 포기하면 인생 난이도 쉬워지는 거",
@@ -139,29 +157,11 @@
       "max_likes": 90,
       "max_comments": 69,
       "appearances": 1,
-      "score": 104.59,
+      "score": 104.34,
       "views": 18708,
       "likes": 90,
       "comments": 69,
-      "change": -2
-    },
-    {
-      "title": "방어보다 더 개창렬된 생선.jpg",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77753435?m=humor",
-      "first_seen": "2026-12-16T16:58:56.435869+09:00",
-      "last_seen": "2026-12-16T16:58:56.435869+09:00",
-      "peak_score": 94.65,
-      "max_views": 35662,
-      "max_likes": 147,
-      "max_comments": 83,
-      "appearances": 1,
-      "score": 104.04,
-      "views": 35662,
-      "likes": 147,
-      "comments": 83,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "요새 일본사람들 사이에 괴식인데 먹고나면 맛있다고 하는거",
@@ -175,11 +175,11 @@
       "max_likes": 109,
       "max_comments": 85,
       "appearances": 1,
-      "score": 103.22,
+      "score": 102.97,
       "views": 27171,
       "likes": 109,
       "comments": 85,
-      "change": -3
+      "change": 0
     },
     {
       "title": "신형 기체 안주고 싶어서 억지 설정 붙인 로봇 애니",
@@ -193,11 +193,11 @@
       "max_likes": 64,
       "max_comments": 47,
       "appearances": 1,
-      "score": 99.42,
+      "score": 99.17,
       "views": 17574,
       "likes": 64,
       "comments": 47,
-      "change": -3
+      "change": 0
     },
     {
       "title": "1202 짧스포",
@@ -211,103 +211,43 @@
       "max_likes": 34,
       "max_comments": 103,
       "appearances": 1,
-      "score": 93.98,
+      "score": 93.73,
       "views": 9658,
       "likes": 34,
       "comments": 103,
-      "change": -3
+      "change": 0
     }
   ],
   "rising": [
     {
-      "source": "뽐뿌",
-      "title": "또 우회전 사망사고 났네요.",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10225996",
+      "source": "루리웹",
+      "title": "이 고양이의 이름은 \"양락이\" 입니다.",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77757137?m=humor_only&t=now",
       "category": "이슈",
-      "views": 28764,
-      "likes": 30,
-      "comments": 132,
-      "score": 55.75,
-      "change": 0,
-      "current_rank": 83,
+      "views": 4408,
+      "likes": 38,
+      "comments": 14,
+      "score": 55.6,
+      "change": 19,
+      "current_rank": 66,
       "new_entry": false,
-      "delta_views": 18844,
-      "delta_likes": 15,
-      "delta_comments": 83,
-      "rank_gain": 0,
-      "rising_score": 100.0,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 19,
+      "rising_score": 94.44,
       "rising_rank": 1,
-      "window_minutes": 489
+      "window_minutes": 180
     },
     {
-      "source": "루리웹",
-      "title": "쓰레드에서 좋아요 5000개 받은 댓글",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77755760?m=humor",
+      "source": "디시인사이드",
+      "title": "부모통제앱 너무 숨막힌다..",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489668&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 14775,
-      "likes": 243,
-      "comments": 74,
-      "score": 97.67,
-      "change": "NEW",
-      "current_rank": 1,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 83.02,
-      "rising_rank": 2,
-      "window_minutes": 489
-    },
-    {
-      "source": "루리웹",
-      "title": "웹소설 출판사들이 새드엔딩을 기피하는 이유.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77752766?m=humor",
-      "category": "이슈",
-      "views": 19663,
-      "likes": 89,
-      "comments": 100,
-      "score": 96.18,
-      "change": "NEW",
-      "current_rank": 2,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 82.4,
-      "rising_rank": 3,
-      "window_minutes": 489
-    },
-    {
-      "source": "루리웹",
-      "title": "방어보다 더 개창렬된 생선.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77753435?m=humor",
-      "category": "이슈",
-      "views": 35662,
-      "likes": 147,
-      "comments": 83,
-      "score": 94.65,
-      "change": "NEW",
-      "current_rank": 3,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 81.75,
-      "rising_rank": 4,
-      "window_minutes": 489
-    },
-    {
-      "source": "뽐뿌",
-      "title": "분위기가 심상치 않네요",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=984954",
-      "category": "이슈",
-      "views": 21607,
-      "likes": 15,
-      "comments": 64,
-      "score": 84.18,
+      "views": 10576,
+      "likes": 71,
+      "comments": 243,
+      "score": 83.06,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -315,39 +255,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 77.36,
-      "rising_rank": 5,
-      "window_minutes": 489
+      "rising_score": 76.89,
+      "rising_rank": 2,
+      "window_minutes": 180
     },
     {
-      "source": "뽐뿌",
-      "title": "조국혁신당, 민주당과 총선경쟁 돌입.jpg",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10226628",
+      "source": "클리앙",
+      "title": "시국선언 동일인물이 많긴 하네요..",
+      "url": "https://www.clien.net/service/board/park/19309381?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 6876,
-      "likes": 109,
-      "comments": 93,
-      "score": 83.96,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 77.26,
-      "rising_rank": 6,
-      "window_minutes": 489
-    },
-    {
-      "source": "뽐뿌",
-      "title": "부부가 싸웠을 때 여는 싸움상자",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=798630",
-      "category": "유머",
-      "views": 18432,
-      "likes": 11,
-      "comments": 35,
-      "score": 83.14,
+      "views": 1749,
+      "likes": 9,
+      "comments": 19,
+      "score": 80.17,
       "change": "NEW",
       "current_rank": 6,
       "new_entry": true,
@@ -355,19 +275,39 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.92,
-      "rising_rank": 7,
-      "window_minutes": 489
+      "rising_score": 75.67,
+      "rising_rank": 3,
+      "window_minutes": 180
     },
     {
-      "source": "루리웹",
-      "title": "[네이버페이] 15원",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/109919",
+      "source": "더쿠",
+      "title": "김혜경 착용 로이드 시계 품절",
+      "url": "https://theqoo.net/hot/4437613524",
       "category": "이슈",
-      "views": 10293,
-      "likes": 68,
-      "comments": 8,
-      "score": 81.4,
+      "views": 50032,
+      "likes": 0,
+      "comments": 481,
+      "score": 58.92,
+      "change": 0,
+      "current_rank": 51,
+      "new_entry": false,
+      "delta_views": 37888,
+      "delta_likes": 0,
+      "delta_comments": 295,
+      "rank_gain": 0,
+      "rising_score": 75.0,
+      "rising_rank": 4,
+      "window_minutes": 180
+    },
+    {
+      "source": "클리앙",
+      "title": "클리앙 분위기가 많이 달라진게 아니라...",
+      "url": "https://www.clien.net/service/board/park/19309389?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 490,
+      "likes": 6,
+      "comments": 6,
+      "score": 77.37,
       "change": "NEW",
       "current_rank": 7,
       "new_entry": true,
@@ -375,19 +315,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.19,
-      "rising_rank": 8,
-      "window_minutes": 489
+      "rising_score": 74.5,
+      "rising_rank": 5,
+      "window_minutes": 180
     },
     {
-      "source": "뽐뿌",
-      "title": "역대급 개망신 당한 헬마 임경빈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10226680",
+      "source": "디시인사이드",
+      "title": "[속보] 둠스데이 에그 지수 근황.jpg",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489670&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 14901,
-      "likes": 90,
-      "comments": 71,
-      "score": 78.27,
+      "views": 7321,
+      "likes": 69,
+      "comments": 73,
+      "score": 75.2,
       "change": "NEW",
       "current_rank": 8,
       "new_entry": true,
@@ -395,19 +335,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.87,
-      "rising_rank": 9,
-      "window_minutes": 489
+      "rising_score": 73.58,
+      "rising_rank": 6,
+      "window_minutes": 180
     },
     {
-      "source": "인벤",
-      "title": "방글라데시 기차라는데 징그럽네",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2764297",
+      "source": "디시인사이드",
+      "title": "와들와들 쓰레드에서 좋아요 5000개 받은 댓글",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489674&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 2162,
-      "likes": 0,
-      "comments": 11,
-      "score": 77.25,
+      "views": 3995,
+      "likes": 50,
+      "comments": 110,
+      "score": 73.48,
       "change": "NEW",
       "current_rank": 9,
       "new_entry": true,
@@ -415,9 +355,69 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.44,
+      "rising_score": 72.86,
+      "rising_rank": 7,
+      "window_minutes": 180
+    },
+    {
+      "source": "더쿠",
+      "title": "방정리 더럽게 못 하는 mbti순위",
+      "url": "https://theqoo.net/hot/4437669781",
+      "category": "이슈",
+      "views": 42593,
+      "likes": 0,
+      "comments": 568,
+      "score": 73.21,
+      "change": "NEW",
+      "current_rank": 10,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 72.75,
+      "rising_rank": 8,
+      "window_minutes": 180
+    },
+    {
+      "source": "디시인사이드",
+      "title": "의외로 사회에 나가보면 좁다고 느껴지는 것",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489652&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 10260,
+      "likes": 95,
+      "comments": 122,
+      "score": 72.52,
+      "change": "NEW",
+      "current_rank": 11,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 72.46,
+      "rising_rank": 9,
+      "window_minutes": 180
+    },
+    {
+      "source": "루리웹",
+      "title": "MCU) 이 시각 가장 싱글벙글중인 사람.jpg",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77751525?m=humor_only&t=now",
+      "category": "이슈",
+      "views": 512,
+      "likes": 7,
+      "comments": 6,
+      "score": 54.55,
+      "change": 17,
+      "current_rank": 75,
+      "new_entry": false,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 17,
+      "rising_score": 72.22,
       "rising_rank": 10,
-      "window_minutes": 489
+      "window_minutes": 180
     }
   ],
   "issues": [
@@ -478,6 +478,134 @@
       "change": 0
     },
     {
+      "id": "ie6383082",
+      "title": "쓰레드에서 좋아요 5000개 받은 댓글",
+      "keywords": [
+        "받은",
+        "댓글",
+        "5000개",
+        "쓰레드에서",
+        "좋아요"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 115.14,
+      "peak_score": 105.67,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 1,
+          "title": "쓰레드에서 좋아요 5000개 받은 댓글",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77755760?m=humor",
+          "score": 97.67
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 9,
+          "title": "와들와들 쓰레드에서 좋아요 5000개 받은 댓글",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489674&_dcbest=1&page=1",
+          "score": 73.48
+        }
+      ],
+      "first_seen": "2026-12-16T19:59:16.195803+09:00",
+      "last_seen": "2026-12-16T19:59:16.195803+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "id42b365d",
+      "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "둠스데이"
+      ],
+      "source_count": 3,
+      "post_count": 7,
+      "score": 114.69,
+      "peak_score": 94.2,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "루리웹",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 8,
+          "title": "[속보] 둠스데이 에그 지수 근황.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489670&_dcbest=1&page=1",
+          "score": 75.2
+        },
+        {
+          "source": "인벤",
+          "rank": 49,
+          "title": "둠스데이 추가 쿠킹 영상 1개조언",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764392",
+          "score": 59.98
+        },
+        {
+          "source": "클리앙",
+          "rank": 68,
+          "title": "노스포)둠스데이 보고 왔습니다",
+          "url": "https://www.clien.net/service/board/park/19309382?od=T31&po=0&category=0&groupCd=",
+          "score": 55.52
+        }
+      ],
+      "first_seen": "2026-12-16T08:50:18.505271+09:00",
+      "last_seen": "2026-12-16T19:59:16.195803+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 5,
+      "rank": 3,
+      "change": 1
+    },
+    {
+      "id": "i1adf40a5",
+      "title": "‘지지율’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "지지율"
+      ],
+      "source_count": 3,
+      "post_count": 5,
+      "score": 111.46,
+      "peak_score": 92.97,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 46,
+          "title": "지지율 첫 20%대'에 박성준 \"지금 폭발점…1월부턴 회복 단계\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764393",
+          "score": 60.4
+        },
+        {
+          "source": "클리앙",
+          "rank": 48,
+          "title": "김민석과 한준호가 만든 지지율 20%대ᆢ이제는 비대위를 고민해야 합니다!",
+          "url": "https://www.clien.net/service/board/park/19309385?od=T31&po=0&category=0&groupCd=",
+          "score": 60.24
+        }
+      ],
+      "first_seen": "2026-11-30T09:53:22.552079+09:00",
+      "last_seen": "2026-12-16T19:59:16.195803+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": -1
+    },
+    {
       "id": "i039fd79c",
       "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -520,100 +648,8 @@
       "last_seen": "2026-12-16T08:50:18.505271+09:00",
       "latest_source_count": 3,
       "latest_post_count": 6,
-      "rank": 2,
-      "change": 0
-    },
-    {
-      "id": "i1adf40a5",
-      "title": "‘지지율’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "지지율"
-      ],
-      "source_count": 3,
-      "post_count": 5,
-      "score": 109.44,
-      "peak_score": 92.97,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 15,
-          "title": "대통령 지지율 윤두창 : 38.8% / 이재명 : 29.4%",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764089",
-          "score": 73.97
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 16,
-          "title": "조원씨앤아이 대통령 지지율",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489366&_dcbest=1&page=1",
-          "score": 72.79
-        },
-        {
-          "source": "클리앙",
-          "rank": 18,
-          "title": "지지율 20% 대 진입의 원인",
-          "url": "https://www.clien.net/service/board/park/19308959?od=T31&po=0&category=0&groupCd=",
-          "score": 72.67
-        }
-      ],
-      "first_seen": "2026-11-30T09:53:22.552079+09:00",
-      "last_seen": "2026-12-16T08:50:18.505271+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 5,
-      "rank": 3,
-      "change": 0
-    },
-    {
-      "id": "id42b365d",
-      "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "둠스데이"
-      ],
-      "source_count": 3,
-      "post_count": 7,
-      "score": 107.95,
-      "peak_score": 89.48,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 25,
-          "title": "[어벤져스 : 둠스데이] 로튼, 메타 첫 반응",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764096",
-          "score": 70.48
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 53,
-          "title": "둠스데이 매점포 비닐뜯어봄",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489389&_dcbest=1&page=1",
-          "score": 62.56
-        },
-        {
-          "source": "루리웹",
-          "rank": 74,
-          "title": "MCU) 둠스데이 평점 체감하기",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77751406?m=humor_only&t=now",
-          "score": 57.37
-        }
-      ],
-      "first_seen": "2026-12-16T08:50:18.505271+09:00",
-      "last_seen": "2026-12-16T08:50:18.505271+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 7,
-      "rank": 4,
-      "change": 0
+      "rank": 5,
+      "change": -3
     },
     {
       "id": "ib95c19bf",
@@ -653,8 +689,8 @@
       "last_seen": "2026-12-16T01:53:12.672327+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": 0
+      "rank": 6,
+      "change": -1
     },
     {
       "id": "i3af05d27",
@@ -691,8 +727,8 @@
       "last_seen": "2026-12-16T01:53:12.672327+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 6,
-      "change": 0
+      "rank": 7,
+      "change": -1
     },
     {
       "id": "ia7821ac6",
@@ -739,8 +775,8 @@
       "last_seen": "2026-12-16T08:50:18.505271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 7,
-      "change": 0
+      "rank": 8,
+      "change": -1
     },
     {
       "id": "i7f48cc7a",
@@ -777,8 +813,8 @@
       "last_seen": "2026-12-16T16:58:56.435869+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": "NEW"
+      "rank": 9,
+      "change": -1
     },
     {
       "id": "i91f13db9",
@@ -815,19 +851,101 @@
       "last_seen": "2026-12-16T16:58:56.435869+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
+      "rank": 10,
+      "change": -1
+    }
+  ],
+  "realtime_issues": [
+    {
+      "id": "id42b365d",
+      "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "둠스데이"
+      ],
+      "source_count": 3,
+      "post_count": 5,
+      "score": 94.2,
+      "peak_score": 94.2,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 8,
+          "title": "[속보] 둠스데이 에그 지수 근황.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489670&_dcbest=1&page=1",
+          "score": 75.2
+        },
+        {
+          "source": "인벤",
+          "rank": 49,
+          "title": "둠스데이 추가 쿠킹 영상 1개조언",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764392",
+          "score": 59.98
+        },
+        {
+          "source": "클리앙",
+          "rank": 68,
+          "title": "노스포)둠스데이 보고 왔습니다",
+          "url": "https://www.clien.net/service/board/park/19309382?od=T31&po=0&category=0&groupCd=",
+          "score": 55.52
+        }
+      ],
+      "rank": 1,
       "change": "NEW"
     },
     {
-      "id": "i6c8d8ce2",
-      "title": "‘한준호’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ie6383082",
+      "title": "쓰레드에서 좋아요 5000개 받은 댓글",
       "keywords": [
-        "한준호"
+        "받은",
+        "댓글",
+        "5000개",
+        "쓰레드에서",
+        "좋아요"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 89.78,
-      "peak_score": 79.31,
+      "post_count": 2,
+      "score": 105.67,
+      "peak_score": 105.67,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 1,
+          "title": "쓰레드에서 좋아요 5000개 받은 댓글",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77755760?m=humor",
+          "score": 97.67
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 9,
+          "title": "와들와들 쓰레드에서 좋아요 5000개 받은 댓글",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489674&_dcbest=1&page=1",
+          "score": 73.48
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i1adf40a5",
+      "title": "‘지지율’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "지지율"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 69.4,
+      "peak_score": 69.4,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -835,127 +953,18 @@
       ],
       "posts": [
         {
+          "source": "인벤",
+          "rank": 46,
+          "title": "지지율 첫 20%대'에 박성준 \"지금 폭발점…1월부턴 회복 단계\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764393",
+          "score": 60.4
+        },
+        {
           "source": "클리앙",
-          "rank": 28,
-          "title": "행정안전부장관으로 최고의 적임자는 한준호 장관입니다",
-          "url": "https://www.clien.net/service/board/park/19308955?od=T31&po=0&category=0&groupCd=",
-          "score": 69.31
-        },
-        {
-          "source": "인벤",
-          "rank": 59,
-          "title": "한준호 감쌌던 박지원 “韓, 이름 빼곤 다 거짓말…신뢰성 회복 못하면 물러나야”",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764083",
-          "score": 61.56
-        }
-      ],
-      "first_seen": "2026-12-05T08:29:14.189067+09:00",
-      "last_seen": "2026-12-16T08:50:18.505271+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 10,
-      "change": -2
-    }
-  ],
-  "realtime_issues": [
-    {
-      "id": "i7f48cc7a",
-      "title": "‘반도체’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "반도체"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 80.71,
-      "peak_score": 80.71,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 14,
-          "title": "긴급) 트럼프, 시진핑과 반도체 분야 협력 합의",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489589&_dcbest=1&page=1",
-          "score": 71.71
-        },
-        {
-          "source": "인벤",
-          "rank": 73,
-          "title": "광주 반도체 온다며 월세 30% 인상… 공실 넘치는 상권은 한숨",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764278",
-          "score": 57.5
-        }
-      ],
-      "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "id": "i91f13db9",
-      "title": "‘gta6’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "gta6"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 80.38,
-      "peak_score": 80.38,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 15,
-          "title": "싱글벙글 gta6 진짜로 관심 하나도 안가는 이유",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489597&_dcbest=1&page=1",
-          "score": 71.38
-        },
-        {
-          "source": "인벤",
-          "rank": 35,
-          "title": "한국배경 GTA6",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764290",
-          "score": 62.42
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "i286a2ca3",
-      "title": "혈액암(다발성골수종) 거의 정복됨",
-      "keywords": [
-        "다발성골수종",
-        "혈액암"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 71.53,
-      "peak_score": 71.53,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 31,
-          "title": "혈액암(다발성골수종) 거의 정복됨",
-          "url": "https://theqoo.net/hot/4437567835",
-          "score": 63.53
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 90,
-          "title": "혈액암(다발성골수종) 고닉 희소식 떳다 ㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489572&_dcbest=1&page=1",
-          "score": 54.88
+          "rank": 48,
+          "title": "김민석과 한준호가 만든 지지율 20%대ᆢ이제는 비대위를 고민해야 합니다!",
+          "url": "https://www.clien.net/service/board/park/19309385?od=T31&po=0&category=0&groupCd=",
+          "score": 60.24
         }
       ],
       "rank": 3,
@@ -964,8 +973,38 @@
   ],
   "keywords": [
     {
-      "keyword": "댓글",
-      "score": 104.42,
+      "keyword": "둠스데",
+      "score": 135.18,
+      "post_count": 5,
+      "source_count": 3,
+      "best_rank": 8,
+      "sources": [
+        "디시인사이드",
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "keyword": "받은",
+      "score": 130.82,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "keyword": "5000개",
+      "score": 111.65,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 1,
@@ -973,60 +1012,36 @@
         "디시인사이드",
         "루리웹"
       ],
-      "aliases": [],
-      "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "keyword": "한국",
-      "score": 97.74,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 12,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
+      "aliases": [
+        "댓글",
+        "쓰레드",
+        "좋아요"
       ],
-      "aliases": [],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "keyword": "gta6",
-      "score": 96.72,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 15,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [],
       "rank": 3,
       "change": "NEW"
     },
     {
-      "keyword": "ai",
-      "score": 95.31,
-      "post_count": 3,
+      "keyword": "서양",
+      "score": 99.96,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 16,
+      "best_rank": 13,
       "sources": [
         "디시인사이드",
-        "루리웹"
+        "인벤"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "이미",
-      "score": 92.96,
-      "post_count": 2,
+      "keyword": "한준호",
+      "score": 98.92,
+      "post_count": 4,
       "source_count": 2,
-      "best_rank": 22,
+      "best_rank": 32,
       "sources": [
-        "디시인사이드",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
@@ -1034,11 +1049,11 @@
       "change": "NEW"
     },
     {
-      "keyword": "반도체",
-      "score": 91.99,
-      "post_count": 2,
+      "keyword": "스포",
+      "score": 97.94,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 14,
+      "best_rank": 16,
       "sources": [
         "디시인사이드",
         "인벤"
@@ -1048,71 +1063,69 @@
       "change": "NEW"
     },
     {
-      "keyword": "공식",
-      "score": 86.88,
+      "keyword": "시국선언",
+      "score": 94.28,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 33,
+      "best_rank": 6,
       "sources": [
-        "더쿠",
-        "루리웹"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "버스",
-      "score": 84.42,
+      "keyword": "ai",
+      "score": 90.52,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 24,
+      "best_rank": 21,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "더쿠",
+        "루리웹"
       ],
       "aliases": [],
       "rank": 8,
-      "change": "NEW"
+      "change": -4
     },
     {
-      "keyword": "다발성골수종",
-      "score": 84.3,
+      "keyword": "운동",
+      "score": 90.24,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 31,
+      "best_rank": 21,
       "sources": [
         "더쿠",
         "디시인사이드"
       ],
-      "aliases": [
-        "혈액암"
-      ],
+      "aliases": [],
       "rank": 9,
       "change": "NEW"
     },
     {
-      "keyword": "이재명",
-      "score": 77.7,
+      "keyword": "vs",
+      "score": 88.49,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 74,
+      "best_rank": 44,
       "sources": [
         "디시인사이드",
-        "클리앙"
+        "인벤"
       ],
       "aliases": [],
       "rank": 10,
-      "change": -8
+      "change": "NEW"
     },
     {
-      "keyword": "단독",
-      "score": 77.64,
+      "keyword": "의원",
+      "score": 88.47,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 71,
+      "best_rank": 32,
       "sources": [
-        "디시인사이드",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
@@ -1120,16 +1133,59 @@
       "change": "NEW"
     },
     {
-      "keyword": "제가",
-      "score": 71.0,
-      "post_count": 3,
-      "source_count": 1,
-      "best_rank": 37,
+      "keyword": "만든",
+      "score": 87.98,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 45,
       "sources": [
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 12,
+      "change": "NEW"
+    },
+    {
+      "keyword": "지지율",
+      "score": 87.85,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 46,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 13,
+      "change": "NEW"
+    },
+    {
+      "keyword": "미국",
+      "score": 87.52,
+      "post_count": 3,
+      "source_count": 2,
+      "best_rank": 54,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 14,
+      "change": "NEW"
+    },
+    {
+      "keyword": "추가",
+      "score": 84.09,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 49,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 15,
       "change": "NEW"
     }
   ],
@@ -1143,44 +1199,36 @@
       "comments": 74
     },
     {
-      "source": "뽐뿌",
-      "title": "분위기가 심상치 않네요",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=984954",
-      "score": 84.18,
-      "views": 21607,
-      "comments": 64
-    },
-    {
-      "source": "인벤",
-      "title": "방글라데시 기차라는데 징그럽네",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2764297",
-      "score": 77.25,
-      "views": 2162,
-      "comments": 11
-    },
-    {
-      "source": "더쿠",
-      "title": "중학생 연년생 아들들 키우는 엄마인데 까스레인지 앞에서 울었다고 ㅠㅠㅠㅠ",
-      "url": "https://theqoo.net/hot/4437525042",
-      "score": 77.05,
-      "views": 56705,
-      "comments": 875
-    },
-    {
       "source": "디시인사이드",
-      "title": "외국인 재방문율 낮다는 한국 관광",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489568&_dcbest=1&page=1",
-      "score": 73.33,
-      "views": 8776,
-      "comments": 414
+      "title": "부모통제앱 너무 숨막힌다..",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489668&_dcbest=1&page=1",
+      "score": 83.06,
+      "views": 10576,
+      "comments": 243
     },
     {
       "source": "클리앙",
-      "title": "끝까지 이대명 대통령을 지지하는 사람들의 특징",
-      "url": "https://www.clien.net/service/board/park/19309299?od=T31&po=0&category=0&groupCd=",
-      "score": 66.35,
-      "views": 315,
-      "comments": 8
+      "title": "시국선언 동일인물이 많긴 하네요..",
+      "url": "https://www.clien.net/service/board/park/19309381?od=T31&po=0&category=0&groupCd=",
+      "score": 80.17,
+      "views": 1749,
+      "comments": 19
+    },
+    {
+      "source": "더쿠",
+      "title": "방정리 더럽게 못 하는 mbti순위",
+      "url": "https://theqoo.net/hot/4437669781",
+      "score": 73.21,
+      "views": 42593,
+      "comments": 568
+    },
+    {
+      "source": "인벤",
+      "title": "비공개 靑 직원 21명… 3명은 대통령 부부 변호인 출신",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2764383",
+      "score": 67.1,
+      "views": 421,
+      "comments": 11
     }
   ]
 }
