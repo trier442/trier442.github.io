@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W51",
   "label": "2026.12.14 ~ 12.20",
-  "collected_at": "2026-12-17T22:50:42.526211+09:00",
+  "collected_at": "2026-12-17T23:37:42.623334+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -582,7 +582,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 13,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i46c87d19",
@@ -622,7 +622,45 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 14,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "i1d7537d6",
+      "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "크리스마스"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 100.31,
+      "peak_score": 90.84,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 5,
+          "title": "크리스마스 대목을 앞두고도 생크림과 딸기가 부족하지 않다고 함",
+          "url": "https://theqoo.net/hot/4438538856",
+          "score": 81.84
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 14,
+          "title": "[공홈] 홍현희X코코도르 크리스마스 고체탈취제190g 3개 선물세트 (14,900원/15,000원무배)",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757293",
+          "score": 72.28
+        }
+      ],
+      "first_seen": "2026-12-17T23:37:42.623334+09:00",
+      "last_seen": "2026-12-17T23:37:42.623334+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 15,
+      "change": "NEW"
     },
     {
       "id": "i58024816",
@@ -667,7 +705,7 @@
       "last_seen": "2026-12-15T12:39:08.642097+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 15,
+      "rank": 16,
       "change": -1
     },
     {
@@ -705,7 +743,7 @@
       "last_seen": "2026-12-14T14:35:21.496805+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
+      "rank": 17,
       "change": -1
     },
     {
@@ -743,7 +781,7 @@
       "last_seen": "2026-12-14T14:35:21.496805+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 17,
+      "rank": 18,
       "change": -1
     },
     {
@@ -784,7 +822,7 @@
       "last_seen": "2026-12-16T01:53:12.672327+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 18,
+      "rank": 19,
       "change": -1
     },
     {
@@ -823,46 +861,8 @@
       "last_seen": "2026-12-17T10:26:27.176414+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 19,
-      "change": -1
-    },
-    {
-      "id": "ie5a2c1ba",
-      "title": "‘아파트’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "아파트"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 93.15,
-      "peak_score": 83.68,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 10,
-          "title": "41억에 낙찰된 김포 아파트",
-          "url": "https://theqoo.net/hot/4438465983",
-          "score": 74.68
-        },
-        {
-          "source": "인벤",
-          "rank": 45,
-          "title": "하락세 이어지는 서울 아파트…토허제 연장 주목",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764879",
-          "score": 63.26
-        }
-      ],
-      "first_seen": "2026-10-06T17:53:04.817970+09:00",
-      "last_seen": "2026-12-17T22:50:42.526211+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
-      "change": "NEW"
+      "change": -1
     }
   ]
 }
