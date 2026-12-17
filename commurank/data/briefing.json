@@ -2,9 +2,9 @@
   "version": 1,
   "date": "2026-12-17",
   "label": "2026년 12월 17일",
-  "collected_at": "2026-12-17T16:39:18.253850+09:00",
+  "collected_at": "2026-12-17T22:50:42.526211+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘정부, 새벽 배송 본격 규제 나선다’입니다. 실시간 키워드 상위: #주가. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘정부, 새벽 배송 본격 규제 나선다’입니다. 실시간 키워드 상위: #이순채. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
@@ -12,9 +12,9 @@
     "realtime_posts": 100,
     "daily_posts": 100,
     "daily_issues": 20,
-    "keywords": 7,
-    "top100_views": 894508,
-    "top100_comments": 8929
+    "keywords": 8,
+    "top100_views": 1128369,
+    "top100_comments": 8608
   },
   "highlights": [
     {
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#주가",
-      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
-      "keyword": "주가"
+      "title": "#이순채",
+      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
+      "keyword": "이순채"
     }
   ],
   "top_posts": [
@@ -49,7 +49,7 @@
       "max_likes": 239,
       "max_comments": 175,
       "appearances": 2,
-      "score": 109.5,
+      "score": 108.98,
       "views": 28906,
       "likes": 239,
       "comments": 175,
@@ -67,11 +67,11 @@
       "max_likes": 187,
       "max_comments": 88,
       "appearances": 2,
-      "score": 108.53,
+      "score": 108.01,
       "views": 16152,
       "likes": 187,
       "comments": 88,
-      "change": 4
+      "change": 0
     },
     {
       "title": "빚2억 탕감 뉴스보고 현타 옴",
@@ -85,11 +85,29 @@
       "max_likes": 93,
       "max_comments": 59,
       "appearances": 3,
-      "score": 107.69,
+      "score": 107.17,
       "views": 10926,
       "likes": 93,
       "comments": 59,
-      "change": -1
+      "change": 0
+    },
+    {
+      "title": "그래픽카드 선택 꿀팁",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77769971?m=humor",
+      "first_seen": "2026-12-17T22:50:42.526211+09:00",
+      "last_seen": "2026-12-17T22:50:42.526211+09:00",
+      "peak_score": 96.84,
+      "max_views": 20800,
+      "max_likes": 96,
+      "max_comments": 77,
+      "appearances": 1,
+      "score": 106.23,
+      "views": 20800,
+      "likes": 96,
+      "comments": 77,
+      "change": "NEW"
     },
     {
       "title": "일본 명물 에키벤 먹을 때 가장 놀라는 거ㄹㅇ",
@@ -103,7 +121,7 @@
       "max_likes": 89,
       "max_comments": 60,
       "appearances": 3,
-      "score": 106.38,
+      "score": 105.86,
       "views": 15653,
       "likes": 89,
       "comments": 60,
@@ -121,7 +139,7 @@
       "max_likes": 105,
       "max_comments": 59,
       "appearances": 1,
-      "score": 105.33,
+      "score": 104.81,
       "views": 15572,
       "likes": 105,
       "comments": 59,
@@ -139,11 +157,29 @@
       "max_likes": 114,
       "max_comments": 59,
       "appearances": 3,
-      "score": 105.07,
+      "score": 104.55,
       "views": 19004,
       "likes": 114,
       "comments": 59,
       "change": -1
+    },
+    {
+      "title": "현재 ㅈ됐다는 수능냥이 6마리 근황",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77770145?m=humor",
+      "first_seen": "2026-12-17T22:50:42.526211+09:00",
+      "last_seen": "2026-12-17T22:50:42.526211+09:00",
+      "peak_score": 94.65,
+      "max_views": 29540,
+      "max_likes": 172,
+      "max_comments": 88,
+      "appearances": 1,
+      "score": 104.04,
+      "views": 29540,
+      "likes": 172,
+      "comments": 88,
+      "change": "NEW"
     },
     {
       "title": "안랩 주가 개미쳤네",
@@ -157,11 +193,11 @@
       "max_likes": 85,
       "max_comments": 81,
       "appearances": 1,
-      "score": 104.33,
+      "score": 103.81,
       "views": 26197,
       "likes": 85,
       "comments": 81,
-      "change": "NEW"
+      "change": -2
     },
     {
       "title": "배우 이혜영 40억 빚 대위변제 관련 추가입장문",
@@ -175,159 +211,43 @@
       "max_likes": 151,
       "max_comments": 88,
       "appearances": 1,
-      "score": 104.27,
+      "score": 103.75,
       "views": 30638,
       "likes": 151,
       "comments": 88,
-      "change": "NEW"
-    },
-    {
-      "title": "자기가 왜 승진에 떨어졌는지 모르는 사람",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77764678?m=humor",
-      "first_seen": "2026-12-17T10:26:27.176414+09:00",
-      "last_seen": "2026-12-17T10:26:27.176414+09:00",
-      "peak_score": 94.67,
-      "max_views": 26807,
-      "max_likes": 164,
-      "max_comments": 80,
-      "appearances": 1,
-      "score": 103.54,
-      "views": 26807,
-      "likes": 164,
-      "comments": 80,
-      "change": -2
-    },
-    {
-      "title": "클래식 둠은 과대평가되었다 VS 역사에 남을 걸작이다.",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77766739?m=humor",
-      "first_seen": "2026-12-17T15:41:56.572707+09:00",
-      "last_seen": "2026-12-17T15:41:56.572707+09:00",
-      "peak_score": 93.42,
-      "max_views": 15161,
-      "max_likes": 130,
-      "max_comments": 96,
-      "appearances": 1,
-      "score": 102.73,
-      "views": 15161,
-      "likes": 130,
-      "comments": 96,
       "change": -2
     }
   ],
   "rising": [
     {
       "source": "루리웹",
-      "title": "“아기예수 가족 미국왔다면 ICE에 붙잡혀”…탈라리코 발언 논란",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77765799?m=humor",
+      "title": "그래픽카드 선택 꿀팁",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77769971?m=humor",
       "category": "이슈",
-      "views": 16152,
-      "likes": 187,
-      "comments": 88,
-      "score": 98.33,
-      "change": 1,
+      "views": 20800,
+      "likes": 96,
+      "comments": 77,
+      "score": 96.84,
+      "change": "NEW",
       "current_rank": 1,
-      "new_entry": false,
-      "delta_views": 1097,
-      "delta_likes": 3,
-      "delta_comments": 2,
-      "rank_gain": 1,
-      "rising_score": 100.0,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 82.67,
       "rising_rank": 1,
-      "window_minutes": 57
-    },
-    {
-      "source": "더쿠",
-      "title": "국내 무슬림 36만 육박",
-      "url": "https://theqoo.net/hot/4438263478",
-      "category": "이슈",
-      "views": 23924,
-      "likes": 0,
-      "comments": 426,
-      "score": 68.84,
-      "change": 13,
-      "current_rank": 19,
-      "new_entry": false,
-      "delta_views": 13914,
-      "delta_likes": 0,
-      "delta_comments": 217,
-      "rank_gain": 13,
-      "rising_score": 95.67,
-      "rising_rank": 2,
-      "window_minutes": 57
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 옳은말을 한 퐁퐁의 최후",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490164&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 11948,
-      "likes": 104,
-      "comments": 146,
-      "score": 71.92,
-      "change": 0,
-      "current_rank": 14,
-      "new_entry": false,
-      "delta_views": 4797,
-      "delta_likes": 49,
-      "delta_comments": 51,
-      "rank_gain": 0,
-      "rising_score": 83.8,
-      "rising_rank": 3,
-      "window_minutes": 57
-    },
-    {
-      "source": "디시인사이드",
-      "title": "집팔아서 주식 하라더니 돈벌면 세금 뜯겠다 입갤 ㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490162&_dcbest=1&page=1",
-      "category": "생활",
-      "views": 8432,
-      "likes": 149,
-      "comments": 179,
-      "score": 70.67,
-      "change": 0,
-      "current_rank": 17,
-      "new_entry": false,
-      "delta_views": 3236,
-      "delta_likes": 52,
-      "delta_comments": 85,
-      "rank_gain": 0,
-      "rising_score": 83.33,
-      "rising_rank": 4,
-      "window_minutes": 57
-    },
-    {
-      "source": "더쿠",
-      "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱",
-      "url": "https://theqoo.net/hot/4438238436",
-      "category": "이슈",
-      "views": 35800,
-      "likes": 0,
-      "comments": 620,
-      "score": 78.68,
-      "change": 0,
-      "current_rank": 6,
-      "new_entry": false,
-      "delta_views": 11257,
-      "delta_likes": 0,
-      "delta_comments": 110,
-      "rank_gain": 0,
-      "rising_score": 81.92,
-      "rising_rank": 5,
-      "window_minutes": 57
+      "window_minutes": 371
     },
     {
       "source": "루리웹",
-      "title": "안랩 주가 개미쳤네",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77766113?m=humor",
+      "title": "현재 ㅈ됐다는 수능냥이 6마리 근황",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77770145?m=humor",
       "category": "이슈",
-      "views": 26197,
-      "likes": 85,
-      "comments": 81,
-      "score": 94.94,
+      "views": 29540,
+      "likes": 172,
+      "comments": 88,
+      "score": 94.65,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -335,19 +255,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.87,
-      "rising_rank": 6,
-      "window_minutes": 57
+      "rising_score": 81.75,
+      "rising_rank": 2,
+      "window_minutes": 371
     },
     {
       "source": "루리웹",
-      "title": "배우 이혜영 40억 빚 대위변제 관련 추가입장문",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77765765?m=humor",
-      "category": "연예",
-      "views": 30638,
-      "likes": 151,
-      "comments": 88,
-      "score": 94.88,
+      "title": "초등학교 4학년의 고민",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77770958?m=humor",
+      "category": "이슈",
+      "views": 11127,
+      "likes": 83,
+      "comments": 63,
+      "score": 93.43,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -355,39 +275,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.85,
-      "rising_rank": 7,
-      "window_minutes": 57
+      "rising_score": 81.24,
+      "rising_rank": 3,
+      "window_minutes": 371
     },
     {
-      "source": "더쿠",
-      "title": "투어스가 부르고 전 세계가 다시 들었다… 베스티 ‘연애의 조건’ 열풍",
-      "url": "https://theqoo.net/hot/4438201076",
+      "source": "뽐뿌",
+      "title": "현직 의사 \"요즘 피부과 곡소리 난다\"",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228068",
       "category": "이슈",
-      "views": 16716,
-      "likes": 0,
-      "comments": 337,
-      "score": 55.37,
-      "change": 0,
-      "current_rank": 75,
-      "new_entry": false,
-      "delta_views": 8051,
-      "delta_likes": 0,
-      "delta_comments": 113,
-      "rank_gain": 0,
-      "rising_score": 78.08,
-      "rising_rank": 8,
-      "window_minutes": 57
-    },
-    {
-      "source": "클리앙",
-      "title": "거짓인생 살아도 '대통령' 되는 나라",
-      "url": "https://www.clien.net/service/board/park/19309870?od=T31&po=0&category=0&groupCd=",
-      "category": "이슈",
-      "views": 2571,
-      "likes": 8,
-      "comments": 22,
-      "score": 82.71,
+      "views": 21638,
+      "likes": 9,
+      "comments": 63,
+      "score": 89.89,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -395,19 +295,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.74,
-      "rising_rank": 9,
-      "window_minutes": 57
+      "rising_score": 79.75,
+      "rising_rank": 4,
+      "window_minutes": 371
     },
     {
-      "source": "인벤",
-      "title": "후방)몸매좋은 스시국 누나",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2764731",
+      "source": "뽐뿌",
+      "title": "이혜영 : 이상민 빚 40억원 변제는 마음의 빚이었다.",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10227576",
       "category": "이슈",
-      "views": 865,
-      "likes": 0,
-      "comments": 13,
-      "score": 79.07,
+      "views": 22734,
+      "likes": 20,
+      "comments": 80,
+      "score": 88.73,
       "change": "NEW",
       "current_rank": 5,
       "new_entry": true,
@@ -415,9 +315,109 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.21,
+      "rising_score": 79.27,
+      "rising_rank": 5,
+      "window_minutes": 371
+    },
+    {
+      "source": "뽐뿌",
+      "title": "오피셜, FSD 국토부 공식 입장 발표",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985105",
+      "category": "이슈",
+      "views": 19543,
+      "likes": 13,
+      "comments": 71,
+      "score": 87.85,
+      "change": "NEW",
+      "current_rank": 6,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 78.9,
+      "rising_rank": 6,
+      "window_minutes": 371
+    },
+    {
+      "source": "루리웹",
+      "title": "[다이렉트게임즈] 랜덤박스 (19,800원)",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109949",
+      "category": "게임",
+      "views": 30637,
+      "likes": 17,
+      "comments": 224,
+      "score": 84.6,
+      "change": "NEW",
+      "current_rank": 7,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 77.53,
+      "rising_rank": 7,
+      "window_minutes": 371
+    },
+    {
+      "source": "클리앙",
+      "title": "[단독]한은, 국회에 '본점 지방 이전시 전국민 화폐 이용 비용 증가'",
+      "url": "https://www.clien.net/service/board/park/19310063?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1213,
+      "likes": 0,
+      "comments": 8,
+      "score": 78.95,
+      "change": "NEW",
+      "current_rank": 8,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 75.16,
+      "rising_rank": 8,
+      "window_minutes": 371
+    },
+    {
+      "source": "클리앙",
+      "title": "윤석렬 일당 복귀가 멀지 않았습니다.",
+      "url": "https://www.clien.net/service/board/park/19310064?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 985,
+      "likes": 3,
+      "comments": 6,
+      "score": 76.65,
+      "change": "NEW",
+      "current_rank": 9,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 74.19,
+      "rising_rank": 9,
+      "window_minutes": 371
+    },
+    {
+      "source": "더쿠",
+      "title": "41억에 낙찰된 김포 아파트",
+      "url": "https://theqoo.net/hot/4438465983",
+      "category": "이슈",
+      "views": 66658,
+      "likes": 0,
+      "comments": 333,
+      "score": 74.68,
+      "change": "NEW",
+      "current_rank": 10,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 73.37,
       "rising_rank": 10,
-      "window_minutes": 57
+      "window_minutes": 371
     }
   ],
   "issues": [
@@ -502,6 +502,52 @@
       "change": 0
     },
     {
+      "id": "ie4ebf903",
+      "title": "‘이순채’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이순채"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 106.14,
+      "peak_score": 91.67,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 11,
+          "title": "이순채 정말 말도 안 되게 성실하게 살아왔네요",
+          "url": "https://www.clien.net/service/board/park/19310068?od=T31&po=0&category=0&groupCd=",
+          "score": 74.67
+        },
+        {
+          "source": "루리웹",
+          "rank": 73,
+          "title": "이삭토스트 이순채 씨 의외인 점",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77773378?m=humor_only&t=now",
+          "score": 58.17
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 87,
+          "title": "이순채 3차 영상은 눈물 나네요ㅜㅜ",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228333",
+          "score": 54.09
+        }
+      ],
+      "first_seen": "2026-12-17T22:50:42.526211+09:00",
+      "last_seen": "2026-12-17T22:50:42.526211+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
       "id": "i46c87d19",
       "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -538,8 +584,8 @@
       "last_seen": "2026-12-17T16:39:18.253850+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": 0
+      "rank": 4,
+      "change": -1
     },
     {
       "id": "i039fd79c",
@@ -578,8 +624,8 @@
       "last_seen": "2026-12-17T15:41:56.572707+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": 0
+      "rank": 5,
+      "change": -1
     },
     {
       "id": "id42b365d",
@@ -632,8 +678,8 @@
       "last_seen": "2026-12-17T15:41:56.572707+09:00",
       "latest_source_count": 4,
       "latest_post_count": 4,
-      "rank": 5,
-      "change": 0
+      "rank": 6,
+      "change": -1
     },
     {
       "id": "i05c1ba01",
@@ -671,8 +717,46 @@
       "last_seen": "2026-12-17T10:26:27.176414+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": 0
+      "rank": 7,
+      "change": -1
+    },
+    {
+      "id": "ie5a2c1ba",
+      "title": "‘아파트’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "아파트"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 93.15,
+      "peak_score": 83.68,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 10,
+          "title": "41억에 낙찰된 김포 아파트",
+          "url": "https://theqoo.net/hot/4438465983",
+          "score": 74.68
+        },
+        {
+          "source": "인벤",
+          "rank": 45,
+          "title": "하락세 이어지는 서울 아파트…토허제 연장 주목",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764879",
+          "score": 63.26
+        }
+      ],
+      "first_seen": "2026-10-06T17:53:04.817970+09:00",
+      "last_seen": "2026-12-17T22:50:42.526211+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
     },
     {
       "id": "i63c8d19c",
@@ -709,8 +793,8 @@
       "last_seen": "2026-12-17T03:51:53.419999+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
-      "change": 0
+      "rank": 9,
+      "change": -2
     },
     {
       "id": "i8a9c441e",
@@ -747,156 +831,82 @@
       "last_seen": "2026-12-17T05:14:06.825330+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": 0
-    },
-    {
-      "id": "i23dc24e9",
-      "title": "이코노미스트 “한일 고위 당국자들, 상호방위조약까지 구상”",
-      "keywords": [
-        "구상",
-        "고위",
-        "이코노미스트",
-        "상호방위조약까지",
-        "한일",
-        "당국자들"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 88.6,
-      "peak_score": 77.11,
-      "appearances": 2,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 14,
-          "title": "이코노미스트 “한일 고위 당국자들, 상호방위조약까지 구상”",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764493",
-          "score": 69.11
-        },
-        {
-          "source": "클리앙",
-          "rank": 41,
-          "title": "이코노미스트 “한일 고위 당국자들, 상호방위조약까지 구상”",
-          "url": "https://www.clien.net/service/board/park/19309530?od=T31&po=0&category=0&groupCd=",
-          "score": 61.12
-        }
-      ],
-      "first_seen": "2026-12-17T03:51:53.419999+09:00",
-      "last_seen": "2026-12-17T05:14:06.825330+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 9,
-      "change": 0
-    },
-    {
-      "id": "i748792ae",
-      "title": "파친코 작가 남편의 고조 할아버지 가바야마 스케노리",
-      "keywords": [
-        "파친코",
-        "작가"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 86.68,
-      "peak_score": 77.21,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 22,
-          "title": "파친코 작가 남편의 고조 할아버지 가바야마 스케노리",
-          "url": "https://theqoo.net/hot/4438179959",
-          "score": 69.21
-        },
-        {
-          "source": "루리웹",
-          "rank": 27,
-          "title": "파친코 작가 발언이 충격적인 이유.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77768744?m=humor_only&t=now",
-          "score": 66.83
-        }
-      ],
-      "first_seen": "2026-12-17T15:41:56.572707+09:00",
-      "last_seen": "2026-12-17T15:41:56.572707+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 10,
-      "change": 0
+      "change": -2
     }
   ],
   "realtime_issues": [
     {
-      "id": "i46c87d19",
-      "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ie4ebf903",
+      "title": "‘이순채’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "대한항공"
+        "이순채"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 91.67,
+      "peak_score": 91.67,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 11,
+          "title": "이순채 정말 말도 안 되게 성실하게 살아왔네요",
+          "url": "https://www.clien.net/service/board/park/19310068?od=T31&po=0&category=0&groupCd=",
+          "score": 74.67
+        },
+        {
+          "source": "루리웹",
+          "rank": 73,
+          "title": "이삭토스트 이순채 씨 의외인 점",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77773378?m=humor_only&t=now",
+          "score": 58.17
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 87,
+          "title": "이순채 3차 영상은 눈물 나네요ㅜㅜ",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228333",
+          "score": 54.09
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "ie5a2c1ba",
+      "title": "‘아파트’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "아파트"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 87.68,
-      "peak_score": 87.68,
+      "score": 83.68,
+      "peak_score": 83.68,
       "appearances": 1,
       "sources": [
         "더쿠",
-        "클리앙"
+        "인벤"
       ],
       "posts": [
         {
           "source": "더쿠",
-          "rank": 6,
-          "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱",
-          "url": "https://theqoo.net/hot/4438238436",
-          "score": 78.68
+          "rank": 10,
+          "title": "41억에 낙찰된 김포 아파트",
+          "url": "https://theqoo.net/hot/4438465983",
+          "score": 74.68
         },
         {
-          "source": "클리앙",
-          "rank": 97,
-          "title": "세상이 점점 천박해지네요(대한항공)",
-          "url": "https://www.clien.net/service/board/park/19309841?od=T31&po=0&category=0&groupCd=",
-          "score": 51.44
-        }
-      ],
-      "rank": 1,
-      "change": 1
-    },
-    {
-      "id": "i9a28b4f4",
-      "title": "‘재판서’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "재판서"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 65.53,
-      "peak_score": 65.53,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 72,
-          "title": "'尹 체포 방해' 국힘 의원 4명 첫 재판서 혐의 부인… 특검 '尹 지지자들과 공모'",
-          "url": "https://www.clien.net/service/board/park/19309886?od=T31&po=0&category=0&groupCd=",
-          "score": 56.53
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 91,
-          "title": "이진우장군 재판서 추가폭로",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490155&_dcbest=1&page=1",
-          "score": 52.61
+          "source": "인벤",
+          "rank": 45,
+          "title": "하락세 이어지는 서울 아파트…토허제 연장 주목",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764879",
+          "score": 63.26
         }
       ],
       "rank": 2,
@@ -905,13 +915,14 @@
   ],
   "keywords": [
     {
-      "keyword": "주가",
-      "score": 106.33,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 2,
+      "keyword": "이순채",
+      "score": 118.16,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 11,
       "sources": [
         "루리웹",
+        "뽐뿌",
         "클리앙"
       ],
       "aliases": [],
@@ -919,138 +930,152 @@
       "change": "NEW"
     },
     {
-      "keyword": "안랩",
-      "score": 96.77,
-      "post_count": 2,
+      "keyword": "입장",
+      "score": 106.13,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 2,
+      "best_rank": 6,
       "sources": [
-        "루리웹",
-        "인벤"
+        "뽐뿌",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "keyword": "대한항공",
-      "score": 93.0,
+      "keyword": "공식",
+      "score": 101.85,
       "post_count": 2,
       "source_count": 2,
       "best_rank": 6,
       "sources": [
-        "더쿠",
+        "뽐뿌",
         "클리앙"
       ],
       "aliases": [],
       "rank": 3,
-      "change": 0
+      "change": "NEW"
     },
     {
-      "keyword": "게임",
-      "score": 92.92,
-      "post_count": 2,
+      "keyword": "탄핵",
+      "score": 99.57,
+      "post_count": 4,
       "source_count": 2,
-      "best_rank": 26,
+      "best_rank": 18,
       "sources": [
-        "디시인사이드",
-        "루리웹"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "직원들",
-      "score": 92.73,
+      "keyword": "아파트",
+      "score": 98.45,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 6,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "aliases": [],
-      "rank": 5,
-      "change": 0
-    },
-    {
-      "keyword": "많이",
-      "score": 89.41,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 39,
+      "best_rank": 10,
       "sources": [
         "더쿠",
         "인벤"
+      ],
+      "aliases": [],
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "keyword": "단독",
+      "score": 94.94,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 8,
+      "sources": [
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "재판서",
-      "score": 77.96,
+      "keyword": "일본",
+      "score": 88.32,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 72,
+      "best_rank": 28,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 7,
+      "change": "NEW"
+    },
+    {
+      "keyword": "수준",
+      "score": 82.44,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 39,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌"
+      ],
+      "aliases": [],
+      "rank": 8,
       "change": "NEW"
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "“아기예수 가족 미국왔다면 ICE에 붙잡혀”…탈라리코 발언 논란",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77765799?m=humor",
-      "score": 98.33,
-      "views": 16152,
-      "comments": 88
-    },
-    {
-      "source": "클리앙",
-      "title": "거짓인생 살아도 '대통령' 되는 나라",
-      "url": "https://www.clien.net/service/board/park/19309870?od=T31&po=0&category=0&groupCd=",
-      "score": 82.71,
-      "views": 2571,
-      "comments": 22
-    },
-    {
-      "source": "인벤",
-      "title": "후방)몸매좋은 스시국 누나",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2764731",
-      "score": 79.07,
-      "views": 865,
-      "comments": 13
-    },
-    {
-      "source": "더쿠",
-      "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱",
-      "url": "https://theqoo.net/hot/4438238436",
-      "score": 78.68,
-      "views": 35800,
-      "comments": 620
+      "title": "그래픽카드 선택 꿀팁",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77769971?m=humor",
+      "score": 96.84,
+      "views": 20800,
+      "comments": 77
     },
     {
       "source": "뽐뿌",
-      "title": "한준호 끝났네요",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10227889",
-      "score": 76.65,
-      "views": 9346,
-      "comments": 56
+      "title": "현직 의사 \"요즘 피부과 곡소리 난다\"",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228068",
+      "score": 89.89,
+      "views": 21638,
+      "comments": 63
+    },
+    {
+      "source": "클리앙",
+      "title": "[단독]한은, 국회에 '본점 지방 이전시 전국민 화폐 이용 비용 증가'",
+      "url": "https://www.clien.net/service/board/park/19310063?od=T31&po=0&category=0&groupCd=",
+      "score": 78.95,
+      "views": 1213,
+      "comments": 8
+    },
+    {
+      "source": "더쿠",
+      "title": "41억에 낙찰된 김포 아파트",
+      "url": "https://theqoo.net/hot/4438465983",
+      "score": 74.68,
+      "views": 66658,
+      "comments": 333
     },
     {
       "source": "디시인사이드",
-      "title": "얘 이제 윙도 안 튀김?",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490181&_dcbest=1&page=1",
-      "score": 72.94,
-      "views": 5616,
-      "comments": 68
+      "title": "둠스데이 ㅈㄴ 의외였던 점",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490318&_dcbest=1&page=1",
+      "score": 72.33,
+      "views": 10500,
+      "comments": 114
+    },
+    {
+      "source": "인벤",
+      "title": "8년차 여교사 실수령 공개",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2764868",
+      "score": 72.16,
+      "views": 2303,
+      "comments": 12
     }
   ]
 }
