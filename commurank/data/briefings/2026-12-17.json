@@ -2,26 +2,26 @@
   "version": 1,
   "date": "2026-12-17",
   "label": "2026년 12월 17일",
-  "collected_at": "2026-12-17T09:39:47.665796+09:00",
+  "collected_at": "2026-12-17T10:26:27.176414+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘통합 대한항공 출범 기념사’입니다. 실시간 키워드 상위: #대한항공. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘정부, 새벽 배송 본격 규제 나선다’입니다. 실시간 키워드 상위: #정부. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
-    "sources": 5,
-    "ok_sources": 4,
-    "cached_sources": 1,
+    "sources": 6,
+    "ok_sources": 6,
+    "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 14,
-    "keywords": 17,
-    "top100_views": 711293,
-    "top100_comments": 6711
+    "daily_issues": 17,
+    "keywords": 18,
+    "top100_views": 878366,
+    "top100_comments": 7211
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "통합 대한항공 출범 기념사",
-      "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i46c87d19"
+      "title": "정부, 새벽 배송 본격 규제 나선다",
+      "text": "2개 커뮤니티에서 3개 관련 인기글이 포착됐습니다.",
+      "issue_id": "id521c61e"
     },
     {
       "type": "post",
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#대한항공",
-      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
-      "keyword": "대한항공"
+      "title": "#정부",
+      "text": "3개 커뮤니티 · 6개 인기글에서 함께 등장했습니다.",
+      "keyword": "정부"
     }
   ],
   "top_posts": [
@@ -49,7 +49,7 @@
       "max_likes": 93,
       "max_comments": 59,
       "appearances": 3,
-      "score": 108.27,
+      "score": 108.21,
       "views": 10926,
       "likes": 93,
       "comments": 59,
@@ -67,11 +67,29 @@
       "max_likes": 89,
       "max_comments": 60,
       "appearances": 3,
-      "score": 106.96,
+      "score": 106.9,
       "views": 15653,
       "likes": 89,
       "comments": 60,
       "change": 0
+    },
+    {
+      "title": "애플스토어 직원 손에 박살난 아이폰 듀오",
+      "source": "루리웹",
+      "category": "게임",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77765160?m=humor",
+      "first_seen": "2026-12-17T10:26:27.176414+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
+      "peak_score": 96.46,
+      "max_views": 15572,
+      "max_likes": 105,
+      "max_comments": 59,
+      "appearances": 1,
+      "score": 105.85,
+      "views": 15572,
+      "likes": 105,
+      "comments": 59,
+      "change": "NEW"
     },
     {
       "title": "1400년만에 한국에서 발굴된 갑옷의 정체",
@@ -85,11 +103,83 @@
       "max_likes": 114,
       "max_comments": 59,
       "appearances": 3,
-      "score": 105.65,
+      "score": 105.59,
       "views": 19004,
       "likes": 114,
       "comments": 59,
-      "change": 0
+      "change": -1
+    },
+    {
+      "title": "전공의노조 \"전공의 시급 간호사보다 적다\"",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77765113?m=humor",
+      "first_seen": "2026-12-17T10:26:27.176414+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
+      "peak_score": 95.77,
+      "max_views": 12106,
+      "max_likes": 147,
+      "max_comments": 129,
+      "appearances": 1,
+      "score": 105.16,
+      "views": 12106,
+      "likes": 147,
+      "comments": 129,
+      "change": "NEW"
+    },
+    {
+      "title": "자기가 왜 승진에 떨어졌는지 모르는 사람",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77764678?m=humor",
+      "first_seen": "2026-12-17T10:26:27.176414+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
+      "peak_score": 94.67,
+      "max_views": 26807,
+      "max_likes": 164,
+      "max_comments": 80,
+      "appearances": 1,
+      "score": 104.06,
+      "views": 26807,
+      "likes": 164,
+      "comments": 80,
+      "change": "NEW"
+    },
+    {
+      "title": "[네이버페이] 일일적립, 클릭 28원, 라이브예고 12원",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109933",
+      "first_seen": "2026-12-17T10:26:27.176414+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
+      "peak_score": 89.19,
+      "max_views": 29699,
+      "max_likes": 146,
+      "max_comments": 23,
+      "appearances": 1,
+      "score": 98.58,
+      "views": 29699,
+      "likes": 146,
+      "comments": 23,
+      "change": "NEW"
+    },
+    {
+      "title": "정부, 새벽 배송 본격 규제 나선다",
+      "source": "클리앙",
+      "category": "이슈",
+      "url": "https://www.clien.net/service/board/park/19309667?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2026-12-17T10:26:27.176414+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
+      "peak_score": 88.73,
+      "max_views": 1028,
+      "max_likes": 0,
+      "max_comments": 22,
+      "appearances": 1,
+      "score": 98.12,
+      "views": 1028,
+      "likes": 0,
+      "comments": 22,
+      "change": "NEW"
     },
     {
       "title": "도매가 폭락한 방어 근황.jpg",
@@ -103,131 +193,181 @@
       "max_likes": 11,
       "max_comments": 46,
       "appearances": 1,
-      "score": 94.06,
+      "score": 94.0,
       "views": 23503,
       "likes": 11,
       "comments": 46,
-      "change": 0
+      "change": -5
     },
     {
-      "title": "요즘 세무 조사가 많아지고 있다네요.",
-      "source": "클리앙",
-      "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19309531?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2026-12-17T03:51:53.419999+09:00",
-      "last_seen": "2026-12-17T05:14:06.825330+09:00",
-      "peak_score": 82.05,
-      "max_views": 3707,
-      "max_likes": 0,
-      "max_comments": 17,
-      "appearances": 2,
-      "score": 91.88,
-      "views": 3707,
-      "likes": 0,
-      "comments": 17,
-      "change": 0
-    },
-    {
-      "title": "자영업자들이 돌아선게 의아하네요",
-      "source": "클리앙",
-      "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19309627?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2026-12-17T09:39:47.665796+09:00",
-      "last_seen": "2026-12-17T09:39:47.665796+09:00",
-      "peak_score": 82.1,
-      "max_views": 1078,
-      "max_likes": 0,
-      "max_comments": 16,
-      "appearances": 1,
-      "score": 91.49,
-      "views": 1078,
-      "likes": 0,
-      "comments": 16,
-      "change": "NEW"
-    },
-    {
-      "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4437979305",
-      "first_seen": "2026-12-17T03:51:53.419999+09:00",
-      "last_seen": "2026-12-17T09:39:47.665796+09:00",
-      "peak_score": 79.0,
-      "max_views": 76721,
-      "max_likes": 0,
-      "max_comments": 933,
-      "appearances": 3,
-      "score": 89.77,
-      "views": 76721,
-      "likes": 0,
-      "comments": 933,
-      "change": -1
-    },
-    {
-      "title": "테무에서 잘못 산 크리스마스 포장지",
-      "source": "뽐뿌",
-      "category": "유머",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=798627",
-      "first_seen": "2026-12-17T03:51:53.419999+09:00",
-      "last_seen": "2026-12-17T03:51:53.419999+09:00",
-      "peak_score": 79.59,
-      "max_views": 19118,
-      "max_likes": 7,
-      "max_comments": 19,
-      "appearances": 1,
-      "score": 88.49,
-      "views": 19118,
-      "likes": 7,
-      "comments": 19,
-      "change": -1
-    },
-    {
-      "title": "요샌 한번에 여러 대학 다니는 학생들이 많은가 보네요",
-      "source": "클리앙",
-      "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19309629?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2026-12-17T09:39:47.665796+09:00",
-      "last_seen": "2026-12-17T09:39:47.665796+09:00",
-      "peak_score": 78.53,
-      "max_views": 622,
-      "max_likes": 5,
-      "max_comments": 7,
-      "appearances": 1,
-      "score": 87.92,
-      "views": 622,
-      "likes": 5,
-      "comments": 7,
-      "change": "NEW"
-    },
-    {
-      "title": "이재명 발언 못 했는데...트럼프, 돌연 회의 종료 선언",
+      "title": "싱글벙글 생각보다 인상에서 엄청 중요하다는 \"입술 색\"",
       "source": "디시인사이드",
       "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489881&_dcbest=1&page=1",
-      "first_seen": "2026-12-17T05:14:06.825330+09:00",
-      "last_seen": "2026-12-17T05:14:06.825330+09:00",
-      "peak_score": 77.43,
-      "max_views": 3522,
-      "max_likes": 106,
-      "max_comments": 81,
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490027&_dcbest=1&page=1",
+      "first_seen": "2026-12-17T10:26:27.176414+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
+      "peak_score": 83.92,
+      "max_views": 11356,
+      "max_likes": 31,
+      "max_comments": 41,
       "appearances": 1,
-      "score": 86.45,
-      "views": 3522,
-      "likes": 106,
-      "comments": 81,
-      "change": -2
+      "score": 93.31,
+      "views": 11356,
+      "likes": 31,
+      "comments": 41,
+      "change": "NEW"
     }
   ],
   "rising": [
     {
+      "source": "더쿠",
+      "title": "이번 배달사태에서 플랫폼 차원의 대응도 필요한 이유",
+      "url": "https://theqoo.net/hot/4438040602",
+      "category": "이슈",
+      "views": 25758,
+      "likes": 0,
+      "comments": 193,
+      "score": 64.53,
+      "change": 0,
+      "current_rank": 41,
+      "new_entry": false,
+      "delta_views": 14717,
+      "delta_likes": 0,
+      "delta_comments": 80,
+      "rank_gain": 0,
+      "rising_score": 91.03,
+      "rising_rank": 1,
+      "window_minutes": 47
+    },
+    {
+      "source": "인벤",
+      "title": "남편한테 뭐라고 한소리 들을정도로 잘못한거야?",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2764542",
+      "category": "이슈",
+      "views": 1898,
+      "likes": 2,
+      "comments": 27,
+      "score": 66.13,
+      "change": 18,
+      "current_rank": 35,
+      "new_entry": false,
+      "delta_views": 1709,
+      "delta_likes": 2,
+      "delta_comments": 25,
+      "rank_gain": 18,
+      "rising_score": 85.17,
+      "rising_rank": 2,
+      "window_minutes": 47
+    },
+    {
+      "source": "디시인사이드",
+      "title": "mbc몽 결혼 ㄷㄷ",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490006&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 6204,
+      "likes": 17,
+      "comments": 112,
+      "score": 69.6,
+      "change": 14,
+      "current_rank": 22,
+      "new_entry": false,
+      "delta_views": 5432,
+      "delta_likes": 10,
+      "delta_comments": 97,
+      "rank_gain": 14,
+      "rising_score": 84.79,
+      "rising_rank": 3,
+      "window_minutes": 47
+    },
+    {
       "source": "클리앙",
       "title": "자영업자들이 돌아선게 의아하네요",
       "url": "https://www.clien.net/service/board/park/19309627?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 1078,
+      "views": 3465,
       "likes": 0,
-      "comments": 16,
-      "score": 82.1,
+      "comments": 50,
+      "score": 55.83,
+      "change": 0,
+      "current_rank": 80,
+      "new_entry": false,
+      "delta_views": 2387,
+      "delta_likes": 0,
+      "delta_comments": 34,
+      "rank_gain": 0,
+      "rising_score": 83.33,
+      "rising_rank": 4,
+      "window_minutes": 47
+    },
+    {
+      "source": "루리웹",
+      "title": "애플스토어 직원 손에 박살난 아이폰 듀오",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77765160?m=humor",
+      "category": "게임",
+      "views": 15572,
+      "likes": 105,
+      "comments": 59,
+      "score": 96.46,
+      "change": "NEW",
+      "current_rank": 1,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 82.51,
+      "rising_rank": 5,
+      "window_minutes": 47
+    },
+    {
+      "source": "루리웹",
+      "title": "전공의노조 \"전공의 시급 간호사보다 적다\"",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77765113?m=humor",
+      "category": "이슈",
+      "views": 12106,
+      "likes": 147,
+      "comments": 129,
+      "score": 95.77,
+      "change": "NEW",
+      "current_rank": 2,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 82.22,
+      "rising_rank": 6,
+      "window_minutes": 47
+    },
+    {
+      "source": "루리웹",
+      "title": "자기가 왜 승진에 떨어졌는지 모르는 사람",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77764678?m=humor",
+      "category": "이슈",
+      "views": 26807,
+      "likes": 164,
+      "comments": 80,
+      "score": 94.67,
+      "change": "NEW",
+      "current_rank": 3,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 81.76,
+      "rising_rank": 7,
+      "window_minutes": 47
+    },
+    {
+      "source": "루리웹",
+      "title": "[네이버페이] 일일적립, 클릭 28원, 라이브예고 12원",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/109933",
+      "category": "이슈",
+      "views": 29699,
+      "likes": 146,
+      "comments": 23,
+      "score": 89.19,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -235,19 +375,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.48,
-      "rising_rank": 1,
-      "window_minutes": 266
+      "rising_score": 79.46,
+      "rising_rank": 8,
+      "window_minutes": 47
     },
     {
       "source": "클리앙",
-      "title": "요샌 한번에 여러 대학 다니는 학생들이 많은가 보네요",
-      "url": "https://www.clien.net/service/board/park/19309629?od=T31&po=0&category=0&groupCd=",
+      "title": "정부, 새벽 배송 본격 규제 나선다",
+      "url": "https://www.clien.net/service/board/park/19309667?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 622,
-      "likes": 5,
-      "comments": 7,
-      "score": 78.53,
+      "views": 1028,
+      "likes": 0,
+      "comments": 22,
+      "score": 88.73,
       "change": "NEW",
       "current_rank": 5,
       "new_entry": true,
@@ -255,184 +395,123 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.98,
-      "rising_rank": 2,
-      "window_minutes": 266
-    },
-    {
-      "source": "디시인사이드",
-      "title": "닥터 둠 공략법.gif",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490000&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 4541,
-      "likes": 37,
-      "comments": 33,
-      "score": 76.52,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.14,
-      "rising_rank": 3,
-      "window_minutes": 266
+      "rising_score": 79.27,
+      "rising_rank": 9,
+      "window_minutes": 47
     },
     {
       "source": "디시인사이드",
       "title": "유선 이어폰 유행 시켰다는.. 카리나 ..jpg",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489985&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 6694,
-      "likes": 17,
-      "comments": 132,
-      "score": 76.34,
-      "change": "NEW",
-      "current_rank": 7,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.06,
-      "rising_rank": 4,
-      "window_minutes": 266
-    },
-    {
-      "source": "더쿠",
-      "title": "[단독] ‘청담르엘 배달 갈등’ 8개월 만에···정부, 플랫폼과 해법 찾는다",
-      "url": "https://theqoo.net/hot/4438037453",
-      "category": "이슈",
-      "views": 19443,
-      "likes": 0,
-      "comments": 380,
-      "score": 75.84,
-      "change": "NEW",
-      "current_rank": 8,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 73.85,
-      "rising_rank": 5,
-      "window_minutes": 266
-    },
-    {
-      "source": "디시인사이드",
-      "title": "국회, 주식양도소득세 논의 \"차익의 15.4%\"",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489989&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 4125,
-      "likes": 30,
-      "comments": 96,
-      "score": 74.9,
-      "change": "NEW",
-      "current_rank": 9,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 73.46,
-      "rising_rank": 6,
-      "window_minutes": 266
-    },
-    {
-      "source": "더쿠",
-      "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
-      "url": "https://theqoo.net/hot/4437979305",
-      "category": "이슈",
-      "views": 76721,
-      "likes": 0,
-      "comments": 933,
-      "score": 74.89,
+      "views": 9191,
+      "likes": 35,
+      "comments": 153,
+      "score": 64.58,
       "change": 0,
-      "current_rank": 10,
+      "current_rank": 40,
       "new_entry": false,
-      "delta_views": 44807,
-      "delta_likes": 0,
-      "delta_comments": 410,
+      "delta_views": 2497,
+      "delta_likes": 18,
+      "delta_comments": 21,
       "rank_gain": 0,
-      "rising_score": 73.08,
-      "rising_rank": 7,
-      "window_minutes": 266
-    },
-    {
-      "source": "디시인사이드",
-      "title": "[속보] 쿠팡, 무죄...검찰 폐지위한 거짓 선동이었다",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489971&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 5424,
-      "likes": 147,
-      "comments": 65,
-      "score": 72.36,
-      "change": "NEW",
-      "current_rank": 11,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 72.39,
-      "rising_rank": 8,
-      "window_minutes": 266
-    },
-    {
-      "source": "디시인사이드",
-      "title": "前선관위 총장 \"10억 뇌물수수\"포착",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489998&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 1432,
-      "likes": 38,
-      "comments": 41,
-      "score": 70.78,
-      "change": "NEW",
-      "current_rank": 14,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 71.73,
-      "rising_rank": 9,
-      "window_minutes": 266
-    },
-    {
-      "source": "인벤",
-      "title": "(ㅎㅂ) 다 준 눈나의 산타복",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2764526",
-      "category": "이슈",
-      "views": 2428,
-      "likes": 0,
-      "comments": 32,
-      "score": 70.35,
-      "change": "NEW",
-      "current_rank": 15,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 71.55,
+      "rising_score": 77.78,
       "rising_rank": 10,
-      "window_minutes": 266
+      "window_minutes": 47
     }
   ],
   "issues": [
     {
-      "id": "i46c87d19",
-      "title": "통합 대한항공 출범 기념사",
+      "id": "id521c61e",
+      "title": "정부, 새벽 배송 본격 규제 나선다",
       "keywords": [
-        "대한항공",
-        "통합"
+        "정부",
+        "나선다",
+        "새벽",
+        "배송",
+        "규제"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 108.2,
+      "peak_score": 97.73,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 5,
+          "title": "정부, 새벽 배송 본격 규제 나선다",
+          "url": "https://www.clien.net/service/board/park/19309667?od=T31&po=0&category=0&groupCd=",
+          "score": 88.73
+        },
+        {
+          "source": "인벤",
+          "rank": 31,
+          "title": "정부, 새벽 배송 본격 규제 나선다",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764545",
+          "score": 66.69
+        }
+      ],
+      "first_seen": "2026-12-17T10:26:27.176414+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "네이버페이"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 99.49,
+      "score": 107.66,
+      "peak_score": 98.19,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 4,
+          "title": "[네이버페이] 일일적립, 클릭 28원, 라이브예고 12원",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/109933",
+          "score": 89.19
+        },
+        {
+          "source": "클리앙",
+          "rank": 55,
+          "title": "네이버페이 해외 NFC결제 도입",
+          "url": "https://www.clien.net/service/board/park/19309651?od=T31&po=0&category=0&groupCd=",
+          "score": 61.01
+        }
+      ],
+      "first_seen": "2026-09-28T07:08:45.324597+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i46c87d19",
+      "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대한항공"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 100.93,
       "peak_score": 88.0,
-      "appearances": 2,
+      "appearances": 3,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -440,26 +519,26 @@
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 49,
-          "title": "통합 대한항공 출범 기념사",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490004&_dcbest=1&page=1",
-          "score": 61.34
+          "source": "더쿠",
+          "rank": 38,
+          "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
+          "url": "https://theqoo.net/hot/4437979305",
+          "score": 65.42
         },
         {
-          "source": "인벤",
-          "rank": 69,
-          "title": "대한항공 아시아나 통합 기념 특별도색기",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764532",
-          "score": 57.62
+          "source": "디시인사이드",
+          "rank": 90,
+          "title": "통합 대한항공 출범 기념사",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490004&_dcbest=1&page=1",
+          "score": 53.25
         }
       ],
       "first_seen": "2026-12-17T05:14:06.825330+09:00",
-      "last_seen": "2026-12-17T09:39:47.665796+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 1,
-      "change": 1
+      "rank": 3,
+      "change": -2
     },
     {
       "id": "i039fd79c",
@@ -498,8 +577,8 @@
       "last_seen": "2026-12-17T09:39:47.665796+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": -1
+      "rank": 4,
+      "change": -2
     },
     {
       "id": "i05c1ba01",
@@ -509,35 +588,36 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 93.36,
+      "score": 95.38,
       "peak_score": 83.89,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "posts": [
         {
-          "source": "더쿠",
-          "rank": 10,
-          "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
-          "url": "https://theqoo.net/hot/4437979305",
-          "score": 74.89
+          "source": "클리앙",
+          "rank": 28,
+          "title": "아시아나 출범 당시 탈락했던 기업이 삼성이네요",
+          "url": "https://www.clien.net/service/board/park/19309665?od=T31&po=0&category=0&groupCd=",
+          "score": 67.79
         },
         {
-          "source": "인벤",
-          "rank": 69,
-          "title": "대한항공 아시아나 통합 기념 특별도색기",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764532",
-          "score": 57.62
+          "source": "더쿠",
+          "rank": 38,
+          "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
+          "url": "https://theqoo.net/hot/4437979305",
+          "score": 65.42
         }
       ],
       "first_seen": "2026-12-17T09:39:47.665796+09:00",
-      "last_seen": "2026-12-17T09:39:47.665796+09:00",
+      "last_seen": "2026-12-17T10:26:27.176414+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": "NEW"
+      "rank": 5,
+      "change": -2
     },
     {
       "id": "i63c8d19c",
@@ -574,8 +654,8 @@
       "last_seen": "2026-12-17T03:51:53.419999+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": -1
+      "rank": 6,
+      "change": -2
     },
     {
       "id": "i8a9c441e",
@@ -612,8 +692,8 @@
       "last_seen": "2026-12-17T05:14:06.825330+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": -1
+      "rank": 7,
+      "change": -2
     },
     {
       "id": "i23dc24e9",
@@ -655,8 +735,8 @@
       "last_seen": "2026-12-17T05:14:06.825330+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": -1
+      "rank": 8,
+      "change": -2
     },
     {
       "id": "i0b9deffd",
@@ -693,8 +773,8 @@
       "last_seen": "2026-12-17T09:39:47.665796+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
-      "change": "NEW"
+      "rank": 9,
+      "change": -2
     },
     {
       "id": "iaee704c4",
@@ -732,87 +812,83 @@
       "last_seen": "2026-12-17T05:14:06.825330+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": -2
-    },
-    {
-      "id": "i4424f79f",
-      "title": "모두의 ai 지린다",
-      "keywords": [
-        "ai"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 84.6,
-      "peak_score": 75.13,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 18,
-          "title": "모두의 ai 지린다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489863&_dcbest=1&page=1",
-          "score": 67.13
-        },
-        {
-          "source": "더쿠",
-          "rank": 92,
-          "title": "미국에서 활동중인 전직 빅테크 프로덕트 총괄 현직 ai 관련 뉴스 레터 작가가 우리나라 모두의 ai에 대해 남긴 코멘트",
-          "url": "https://theqoo.net/hot/4437788843",
-          "score": 49.95
-        }
-      ],
-      "first_seen": "2026-11-16T15:12:02.074648+09:00",
-      "last_seen": "2026-12-17T05:14:06.825330+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 9,
-      "change": -2
-    },
-    {
-      "id": "i54cc5255",
-      "title": "‘마지막’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "마지막"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 84.39,
-      "peak_score": 74.92,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 23,
-          "title": "싱글벙글 털바퀴의 마지막 작별 인사",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489885&_dcbest=1&page=1",
-          "score": 65.92
-        },
-        {
-          "source": "더쿠",
-          "rank": 95,
-          "title": "2026년 12월 16일 수요일 오후 10시 37분 아시아나항공 마지막 비행 종료",
-          "url": "https://theqoo.net/hot/4437893303",
-          "score": 49.89
-        }
-      ],
-      "first_seen": "2026-10-11T06:33:51.583403+09:00",
-      "last_seen": "2026-12-17T05:14:06.825330+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 10,
       "change": -2
     }
   ],
   "realtime_issues": [
+    {
+      "id": "id521c61e",
+      "title": "정부, 새벽 배송 본격 규제 나선다",
+      "keywords": [
+        "정부",
+        "나선다",
+        "새벽",
+        "배송",
+        "규제"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 97.73,
+      "peak_score": 97.73,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 5,
+          "title": "정부, 새벽 배송 본격 규제 나선다",
+          "url": "https://www.clien.net/service/board/park/19309667?od=T31&po=0&category=0&groupCd=",
+          "score": 88.73
+        },
+        {
+          "source": "인벤",
+          "rank": 31,
+          "title": "정부, 새벽 배송 본격 규제 나선다",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764545",
+          "score": 66.69
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "네이버페이"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 98.19,
+      "peak_score": 98.19,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 4,
+          "title": "[네이버페이] 일일적립, 클릭 28원, 라이브예고 12원",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/109933",
+          "score": 89.19
+        },
+        {
+          "source": "클리앙",
+          "rank": 55,
+          "title": "네이버페이 해외 NFC결제 도입",
+          "url": "https://www.clien.net/service/board/park/19309651?od=T31&po=0&category=0&groupCd=",
+          "score": 61.01
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
     {
       "id": "i05c1ba01",
       "title": "‘아시아나’ 관련 글이 여러 커뮤니티에서 화제",
@@ -821,228 +897,127 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 83.89,
-      "peak_score": 83.89,
+      "score": 76.79,
+      "peak_score": 76.79,
       "appearances": 1,
       "sources": [
         "더쿠",
-        "인벤"
+        "클리앙"
       ],
       "posts": [
         {
+          "source": "클리앙",
+          "rank": 28,
+          "title": "아시아나 출범 당시 탈락했던 기업이 삼성이네요",
+          "url": "https://www.clien.net/service/board/park/19309665?od=T31&po=0&category=0&groupCd=",
+          "score": 67.79
+        },
+        {
           "source": "더쿠",
-          "rank": 10,
+          "rank": 38,
           "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
           "url": "https://theqoo.net/hot/4437979305",
-          "score": 74.89
-        },
-        {
-          "source": "인벤",
-          "rank": 69,
-          "title": "대한항공 아시아나 통합 기념 특별도색기",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764532",
-          "score": 57.62
-        }
-      ],
-      "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "id": "i0b9deffd",
-      "title": "‘필요한’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "필요한"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 77.0,
-      "peak_score": 77.0,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 18,
-          "title": "이번 배달사태에서 플랫폼 차원의 대응도 필요한 이유",
-          "url": "https://theqoo.net/hot/4438040602",
-          "score": 68.0
-        },
-        {
-          "source": "인벤",
-          "rank": 24,
-          "title": "애착 인형이 하나 쯤은 필요한 이유",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764537",
-          "score": 65.82
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "i46c87d19",
-      "title": "통합 대한항공 출범 기념사",
-      "keywords": [
-        "대한항공",
-        "통합"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 69.34,
-      "peak_score": 69.34,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 49,
-          "title": "통합 대한항공 출범 기념사",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490004&_dcbest=1&page=1",
-          "score": 61.34
-        },
-        {
-          "source": "인벤",
-          "rank": 69,
-          "title": "대한항공 아시아나 통합 기념 특별도색기",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764532",
-          "score": 57.62
+          "score": 65.42
         }
       ],
       "rank": 3,
       "change": -2
     },
     {
-      "id": "i1060e3b1",
-      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i46c87d19",
+      "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "조희대"
+        "대한항공"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 66.94,
-      "peak_score": 66.94,
+      "score": 74.42,
+      "peak_score": 74.42,
       "appearances": 1,
       "sources": [
-        "인벤",
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 38,
+          "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
+          "url": "https://theqoo.net/hot/4437979305",
+          "score": 65.42
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 90,
+          "title": "통합 대한항공 출범 기념사",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490004&_dcbest=1&page=1",
+          "score": 53.25
+        }
+      ],
+      "rank": 4,
+      "change": -1
+    },
+    {
+      "id": "ia7821ac6",
+      "title": "어벤져스 둠스데이 혹평이유",
+      "keywords": [
+        "둠스데이",
+        "어벤져스"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 62.93,
+      "peak_score": 62.93,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 67,
-          "title": "[속보] 서울중앙지법 전체판사회의 소집 요건 '충족'...'조희대 탄핵소추' 논의",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764539",
-          "score": 57.94
+          "source": "뽐뿌",
+          "rank": 85,
+          "title": "어벤져스 둠스데이 혹평이유",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10227356",
+          "score": 54.93
         },
         {
           "source": "클리앙",
-          "rank": 90,
-          "title": "헌재가 조희대 대법원장 탄핵 인용을 못하는 이유",
-          "url": "https://www.clien.net/service/board/park/19309612?od=T31&po=0&category=0&groupCd=",
-          "score": 52.21
-        }
-      ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i190cbb26",
-      "title": "‘생각하는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "생각하는"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 64.85,
-      "peak_score": 64.85,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 75,
-          "title": "솔직히 개짜친다고 생각하는 네이밍",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77763779?m=humor_only&t=now",
-          "score": 55.85
-        },
-        {
-          "source": "인벤",
-          "rank": 79,
-          "title": "개인적으로 생각하는 둠스데이 호불호가 많이 갈리는 이유..",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764525",
-          "score": 54.33
+          "rank": 97,
+          "title": "스포없음)어벤져스 둠스데이 볼만 합니다.",
+          "url": "https://www.clien.net/service/board/park/19309661?od=T31&po=0&category=0&groupCd=",
+          "score": 51.49
         }
       ],
       "rank": 5,
       "change": "NEW"
-    },
-    {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 63.14,
-      "peak_score": 63.14,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 80,
-          "title": "[토마토] 이재명 31%, 민주 30.1%, 국힘 44.1%",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=489951&_dcbest=1&page=1",
-          "score": 54.14
-        },
-        {
-          "source": "인벤",
-          "rank": 93,
-          "title": "3년 전 이재명 대통령의 경고 재조명…[국민 반대하는 임명 강행은 폭력적 지배] 결국 나와버린 쇼츠",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764521",
-          "score": 51.0
-        }
-      ],
-      "rank": 6,
-      "change": -4
     }
   ],
   "keywords": [
     {
-      "keyword": "대한항공",
-      "score": 122.59,
-      "post_count": 3,
+      "keyword": "정부",
+      "score": 147.49,
+      "post_count": 6,
       "source_count": 3,
-      "best_rank": 10,
+      "best_rank": 5,
       "sources": [
         "더쿠",
-        "디시인사이드",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "keyword": "일본",
-      "score": 102.22,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 2,
+      "keyword": "해외",
+      "score": 110.58,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 55,
       "sources": [
         "루리웹",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
@@ -1050,181 +1025,188 @@
       "change": "NEW"
     },
     {
-      "keyword": "단독",
-      "score": 99.43,
+      "keyword": "둠스데",
+      "score": 107.0,
       "post_count": 3,
-      "source_count": 2,
-      "best_rank": 8,
+      "source_count": 3,
+      "best_rank": 65,
       "sources": [
-        "더쿠",
+        "뽐뿌",
+        "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 3,
-      "change": 4
+      "change": "NEW"
     },
     {
-      "keyword": "필요한",
-      "score": 96.63,
-      "post_count": 2,
+      "keyword": "나선다",
+      "score": 106.76,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 18,
+      "best_rank": 5,
       "sources": [
-        "더쿠",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
-      "aliases": [],
+      "aliases": [
+        "규제",
+        "배송",
+        "본격",
+        "새벽"
+      ],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "논의",
-      "score": 95.57,
-      "post_count": 2,
+      "keyword": "일본",
+      "score": 102.58,
+      "post_count": 3,
       "source_count": 2,
       "best_rank": 9,
       "sources": [
         "디시인사이드",
-        "인벤"
+        "루리웹"
       ],
       "aliases": [],
       "rank": 5,
-      "change": "NEW"
+      "change": -3
     },
     {
-      "keyword": "아시아나",
-      "score": 94.81,
+      "keyword": "애플스토어",
+      "score": 102.05,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 1,
       "sources": [
-        "더쿠",
+        "루리웹",
         "인벤"
       ],
       "aliases": [],
       "rank": 6,
-      "change": -1
+      "change": "NEW"
     },
     {
-      "keyword": "배달",
-      "score": 93.53,
+      "keyword": "네이버페",
+      "score": 101.79,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 8,
+      "best_rank": 4,
       "sources": [
-        "더쿠",
-        "루리웹"
+        "루리웹",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "이용",
-      "score": 87.66,
+      "keyword": "엄청",
+      "score": 100.23,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 30,
+      "best_rank": 6,
       "sources": [
         "디시인사이드",
-        "클리앙"
+        "인벤"
       ],
       "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "ai",
-      "score": 86.92,
-      "post_count": 2,
+      "keyword": "단독",
+      "score": 98.39,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 35,
+      "best_rank": 18,
       "sources": [
-        "루리웹",
-        "클리앙"
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 9,
-      "change": -8
+      "change": -6
     },
     {
-      "keyword": "통합",
-      "score": 84.73,
+      "keyword": "직원",
+      "score": 98.27,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 49,
+      "best_rank": 1,
       "sources": [
         "디시인사이드",
-        "인벤"
+        "루리웹"
       ],
       "aliases": [],
       "rank": 10,
       "change": "NEW"
     },
     {
-      "keyword": "작가",
-      "score": 82.58,
+      "keyword": "사고",
+      "score": 95.74,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 43,
+      "best_rank": 12,
       "sources": [
-        "루리웹",
-        "인벤"
+        "디시인사이드",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 11,
-      "change": 8
-    },
-    {
-      "keyword": "생각하",
-      "score": 79.19,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 75,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 12,
       "change": "NEW"
     },
     {
-      "keyword": "조희대",
-      "score": 78.82,
+      "keyword": "아시아나",
+      "score": 92.97,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 67,
+      "best_rank": 28,
       "sources": [
-        "인벤",
+        "더쿠",
         "클리앙"
+      ],
+      "aliases": [],
+      "rank": 12,
+      "change": -6
+    },
+    {
+      "keyword": "아내",
+      "score": 92.82,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 21,
+      "sources": [
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 13,
       "change": "NEW"
     },
     {
-      "keyword": "이재명",
-      "score": 76.2,
-      "post_count": 2,
+      "keyword": "아저씨",
+      "score": 85.62,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 80,
+      "best_rank": 67,
       "sources": [
         "디시인사이드",
-        "인벤"
+        "루리웹"
       ],
       "aliases": [],
       "rank": 14,
-      "change": -8
+      "change": "NEW"
     },
     {
-      "keyword": "눈나",
-      "score": 74.84,
-      "post_count": 4,
-      "source_count": 1,
-      "best_rank": 15,
+      "keyword": "출범",
+      "score": 85.03,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 28,
       "sources": [
-        "인벤"
+        "디시인사이드",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 15,
@@ -1234,43 +1216,51 @@
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "빚2억 탕감 뉴스보고 현타 옴",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77763622?m=humor",
-      "score": 97.5,
-      "views": 10926,
+      "title": "애플스토어 직원 손에 박살난 아이폰 듀오",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77765160?m=humor",
+      "score": 96.46,
+      "views": 15572,
       "comments": 59
     },
     {
       "source": "클리앙",
-      "title": "자영업자들이 돌아선게 의아하네요",
-      "url": "https://www.clien.net/service/board/park/19309627?od=T31&po=0&category=0&groupCd=",
-      "score": 82.1,
-      "views": 1078,
-      "comments": 16
+      "title": "정부, 새벽 배송 본격 규제 나선다",
+      "url": "https://www.clien.net/service/board/park/19309667?od=T31&po=0&category=0&groupCd=",
+      "score": 88.73,
+      "views": 1028,
+      "comments": 22
     },
     {
       "source": "디시인사이드",
-      "title": "닥터 둠 공략법.gif",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490000&_dcbest=1&page=1",
-      "score": 76.52,
-      "views": 4541,
-      "comments": 33
+      "title": "싱글벙글 생각보다 인상에서 엄청 중요하다는 \"입술 색\"",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490027&_dcbest=1&page=1",
+      "score": 83.92,
+      "views": 11356,
+      "comments": 41
+    },
+    {
+      "source": "인벤",
+      "title": "전광훈 공직선거법 위반 징역6개월 집행유예1년 선고",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2764561",
+      "score": 80.0,
+      "views": 0,
+      "comments": 0
+    },
+    {
+      "source": "뽐뿌",
+      "title": "충격) 어제 영등포 버스 8중추돌 사망 사고 결과. jpg",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10227185",
+      "score": 75.53,
+      "views": 31148,
+      "comments": 93
     },
     {
       "source": "더쿠",
       "title": "[단독] ‘청담르엘 배달 갈등’ 8개월 만에···정부, 플랫폼과 해법 찾는다",
       "url": "https://theqoo.net/hot/4438037453",
-      "score": 75.84,
-      "views": 19443,
-      "comments": 380
-    },
-    {
-      "source": "인벤",
-      "title": "(ㅎㅂ) 다 준 눈나의 산타복",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2764526",
-      "score": 70.35,
-      "views": 2428,
-      "comments": 32
+      "score": 71.37,
+      "views": 28520,
+      "comments": 452
     }
   ]
 }
