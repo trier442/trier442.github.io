@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-19T04:45:06.488002+09:00",
+  "collected_at": "2026-12-19T07:41:57.747456+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,38 +11,117 @@
   "rankings": {
     "realtime": [
       {
-        "id": "ib3876eed",
-        "title": "‘하나는’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i2af08ac5",
+        "title": "‘역대급’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "하나는"
+          "역대급"
         ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 86.14,
-        "peak_score": 86.14,
+        "source_count": 3,
+        "post_count": 3,
+        "score": 91.44,
+        "peak_score": 91.44,
         "appearances": 1,
         "sources": [
-          "인벤",
-          "클리앙"
+          "루리웹",
+          "뽐뿌",
+          "인벤"
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 6,
-            "title": "이번 정권이 하나는 확실히 했군요",
-            "url": "https://www.clien.net/service/board/park/19310770?od=T31&po=0&category=0&groupCd=",
-            "score": 77.14
+            "source": "인벤",
+            "rank": 12,
+            "title": "역대급 '바람기억'",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765371",
+            "score": 74.44
           },
           {
-            "source": "인벤",
-            "rank": 86,
-            "title": "내로남불 하나는 진짜 차원이 다르네",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765348",
-            "score": 53.0
+            "source": "뽐뿌",
+            "rank": 51,
+            "title": "역대급 칼치기 초보 클라스",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985248",
+            "score": 59.78
+          },
+          {
+            "source": "루리웹",
+            "rank": 56,
+            "title": "전세계 역대급 장난전화로 모두 속았음",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77787138?m=humor_only&t=now",
+            "score": 58.44
           }
         ],
         "rank": 1,
-        "change": 1
+        "change": "NEW"
+      },
+      {
+        "id": "i55fe35ed",
+        "title": "[스팀] Vampire Party (무료)",
+        "keywords": [
+          "party",
+          "스팀",
+          "무료",
+          "vampire"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 85.94,
+        "peak_score": 85.94,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 8,
+            "title": "[스팀] Vampire Party (무료)",
+            "url": "https://bbs.ruliweb.com/market/board/1020/read/110022",
+            "score": 77.94
+          },
+          {
+            "source": "인벤",
+            "rank": 46,
+            "title": "스팀 무료 게임 - Vampire Party",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765374",
+            "score": 61.57
+          }
+        ],
+        "rank": 2,
+        "change": "NEW"
+      },
+      {
+        "id": "i43be2b0c",
+        "title": "‘병무청’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "병무청"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 78.31,
+        "peak_score": 78.31,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 25,
+            "title": "병무청 체신 근황 ㅋㅋㅋㅋㅋ",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77787167?m=humor_only&t=now",
+            "score": 69.31
+          },
+          {
+            "source": "인벤",
+            "rank": 85,
+            "title": "IQ 54 남성에 현역 판정' 병무청 \"진심으로 사과‥시스템 개선\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765349",
+            "score": 53.26
+          }
+        ],
+        "rank": 3,
+        "change": "NEW"
       },
       {
         "id": "ia3af0886",
@@ -52,8 +131,8 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 78.55,
-        "peak_score": 78.55,
+        "score": 71.19,
+        "peak_score": 71.19,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -61,135 +140,33 @@
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 13,
-            "title": "베스티 기어코 공중파1위 했네요",
-            "url": "https://www.clien.net/service/board/park/19310771?od=T31&po=0&category=0&groupCd=",
-            "score": 69.55
-          },
-          {
             "source": "인벤",
-            "rank": 27,
+            "rank": 41,
             "title": "배가 많이 들어간 베스티 다혜",
             "url": "https://www.inven.co.kr/board/webzine/2097/2765366",
-            "score": 65.12
-          }
-        ],
-        "rank": 2,
-        "change": 4
-      },
-      {
-        "id": "ia7821ac6",
-        "title": "‘어벤져스’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "어벤져스"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 76.05,
-        "peak_score": 76.05,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "디시인사이드"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 22,
-            "title": "스포) 현재까지 공개된 〈어벤져스: 둠스데이〉 삭제 장면들 모음",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491110&_dcbest=1&page=1",
-            "score": 67.05
+            "score": 62.19
           },
           {
-            "source": "더쿠",
-            "rank": 35,
-            "title": "아 어벤져스 6명밖에 없던 좆소시절 그립다",
-            "url": "https://theqoo.net/hot/4439173690",
-            "score": 63.74
-          }
-        ],
-        "rank": 3,
-        "change": 1
-      },
-      {
-        "id": "i6f050b86",
-        "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "학생총회"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 73.8,
-        "peak_score": 73.8,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 31,
-            "title": "고대 학생총회 이거 완전 우덜식 인민투표네 ㅋㅋ",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229079",
-            "score": 64.8
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 37,
-            "title": "속보 ) 연세대학교 학생총회 결정남 ㅋㅋㅋㅋ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491076&_dcbest=1&page=1",
-            "score": 63.62
+            "source": "클리앙",
+            "rank": 88,
+            "title": "베스티 기어코 공중파1위 했네요",
+            "url": "https://www.clien.net/service/board/park/19310771?od=T31&po=0&category=0&groupCd=",
+            "score": 52.31
           }
         ],
         "rank": 4,
-        "change": -1
+        "change": -2
       },
       {
-        "id": "i1b29a66d",
-        "title": "‘20년’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "20년"
+          "민주당"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 67.97,
-        "peak_score": 67.97,
-        "appearances": 1,
-        "sources": [
-          "루리웹",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 60,
-            "title": "한 20년 전쯤 시간이 지나면 여기도 온라인 탑골공원이 될거라며 회원들끼리 서로 놀렸",
-            "url": "https://www.clien.net/service/board/park/19310765?od=T31&po=0&category=0&groupCd=",
-            "score": 58.97
-          },
-          {
-            "source": "루리웹",
-            "rank": 79,
-            "title": "[약혐] 20년 전 플스 광고.jpg",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77786790?m=humor_only&t=now",
-            "score": 54.95
-          }
-        ],
-        "rank": 5,
-        "change": 0
-      },
-      {
-        "id": "i1adf40a5",
-        "title": "‘지지율’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "지지율"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 64.46,
-        "peak_score": 64.46,
+        "score": 70.87,
+        "peak_score": 70.87,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -198,21 +175,21 @@
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 72,
-            "title": "이재명 \"지지율? 알빠노\"",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491044&_dcbest=1&page=1",
-            "score": 55.46
+            "rank": 45,
+            "title": "민주당 시의원, 고려대 공개 조롱 논란",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491128&_dcbest=1&page=1",
+            "score": 61.87
           },
           {
             "source": "인벤",
-            "rank": 82,
-            "title": "'한준호 가결' 선포했던 김영진…\"장관 임명으로 대통령 지지율 하락\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765353",
-            "score": 53.87
+            "rank": 94,
+            "title": "대법원장 탄핵시키면서 결과에 책임은?_민주당 면전에 '매운 맛' 질문",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765357",
+            "score": 51.33
           }
         ],
-        "rank": 6,
-        "change": 1
+        "rank": 5,
+        "change": "NEW"
       }
     ],
     "daily": [
@@ -222,35 +199,43 @@
         "keywords": [
           "역대급"
         ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 103.2,
+        "source_count": 3,
+        "post_count": 3,
+        "score": 110.22,
         "peak_score": 93.73,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "루리웹",
+          "뽐뿌",
           "인벤"
         ],
         "posts": [
           {
             "source": "인벤",
-            "rank": 4,
+            "rank": 12,
             "title": "역대급 '바람기억'",
             "url": "https://www.inven.co.kr/board/webzine/2097/2765371",
-            "score": 84.73
+            "score": 74.44
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 51,
+            "title": "역대급 칼치기 초보 클라스",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985248",
+            "score": 59.78
           },
           {
             "source": "루리웹",
-            "rank": 32,
-            "title": "역대급 ㅁㅊ놈 등장",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77786763?m=humor_only&t=now",
-            "score": 65.85
+            "rank": 56,
+            "title": "전세계 역대급 장난전화로 모두 속았음",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77787138?m=humor_only&t=now",
+            "score": 58.44
           }
         ],
         "first_seen": "2026-10-04T11:44:43.352420+09:00",
-        "last_seen": "2026-12-19T04:01:26.766559+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
+        "last_seen": "2026-12-19T07:41:57.747456+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
         "rank": 1,
         "change": 0
       },
@@ -293,6 +278,47 @@
         "change": 0
       },
       {
+        "id": "i55fe35ed",
+        "title": "[스팀] Vampire Party (무료)",
+        "keywords": [
+          "party",
+          "스팀",
+          "무료",
+          "vampire"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.41,
+        "peak_score": 85.94,
+        "appearances": 1,
+        "sources": [
+          "루리웹",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 8,
+            "title": "[스팀] Vampire Party (무료)",
+            "url": "https://bbs.ruliweb.com/market/board/1020/read/110022",
+            "score": 77.94
+          },
+          {
+            "source": "인벤",
+            "rank": 46,
+            "title": "스팀 무료 게임 - Vampire Party",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765374",
+            "score": 61.57
+          }
+        ],
+        "first_seen": "2026-12-19T07:41:57.747456+09:00",
+        "last_seen": "2026-12-19T07:41:57.747456+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 3,
+        "change": "NEW"
+      },
+      {
         "id": "idb31281c",
         "title": "‘고려대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -327,8 +353,85 @@
         "last_seen": "2026-12-19T00:04:19.384423+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 3,
-        "change": 0
+        "rank": 4,
+        "change": -1
+      },
+      {
+        "id": "ia3af0886",
+        "title": "‘베스티’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "베스티"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 91.48,
+        "peak_score": 78.55,
+        "appearances": 3,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 41,
+            "title": "배가 많이 들어간 베스티 다혜",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765366",
+            "score": 62.19
+          },
+          {
+            "source": "클리앙",
+            "rank": 88,
+            "title": "베스티 기어코 공중파1위 했네요",
+            "url": "https://www.clien.net/service/board/park/19310771?od=T31&po=0&category=0&groupCd=",
+            "score": 52.31
+          }
+        ],
+        "first_seen": "2026-11-10T05:11:52.337844+09:00",
+        "last_seen": "2026-12-19T07:41:57.747456+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 5,
+        "change": 1
+      },
+      {
+        "id": "i43be2b0c",
+        "title": "‘병무청’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "병무청"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 91.24,
+        "peak_score": 78.31,
+        "appearances": 3,
+        "sources": [
+          "루리웹",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "루리웹",
+            "rank": 25,
+            "title": "병무청 체신 근황 ㅋㅋㅋㅋㅋ",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77787167?m=humor_only&t=now",
+            "score": 69.31
+          },
+          {
+            "source": "인벤",
+            "rank": 85,
+            "title": "IQ 54 남성에 현역 판정' 병무청 \"진심으로 사과‥시스템 개선\"",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765349",
+            "score": 53.26
+          }
+        ],
+        "first_seen": "2026-12-19T00:04:19.384423+09:00",
+        "last_seen": "2026-12-19T07:41:57.747456+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
+        "change": 2
       },
       {
         "id": "ia7821ac6",
@@ -366,8 +469,8 @@
         "last_seen": "2026-12-19T04:45:06.488002+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": 1
+        "rank": 7,
+        "change": -3
       },
       {
         "id": "i1b29a66d",
@@ -404,46 +507,8 @@
         "last_seen": "2026-12-19T04:45:06.488002+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
-        "change": 2
-      },
-      {
-        "id": "ia3af0886",
-        "title": "‘베스티’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "베스티"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 90.04,
-        "peak_score": 78.55,
-        "appearances": 2,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 13,
-            "title": "베스티 기어코 공중파1위 했네요",
-            "url": "https://www.clien.net/service/board/park/19310771?od=T31&po=0&category=0&groupCd=",
-            "score": 69.55
-          },
-          {
-            "source": "인벤",
-            "rank": 27,
-            "title": "배가 많이 들어간 베스티 다혜",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765366",
-            "score": 65.12
-          }
-        ],
-        "first_seen": "2026-11-10T05:11:52.337844+09:00",
-        "last_seen": "2026-12-19T04:45:06.488002+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 6,
-        "change": 4
+        "rank": 8,
+        "change": -3
       },
       {
         "id": "id42b365d",
@@ -480,51 +545,7 @@
         "last_seen": "2026-12-19T00:04:19.384423+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": -3
-      },
-      {
-        "id": "i43be2b0c",
-        "title": "IQ 54 남성에 현역 판정' 병무청 \"진심으로 사과‥시스템 개선\"",
-        "keywords": [
-          "개선",
-          "판정",
-          "iq",
-          "남성에",
-          "진심으로",
-          "병무청",
-          "시스템"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 88.65,
-        "peak_score": 77.16,
-        "appearances": 2,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 33,
-            "title": "IQ 54 남성에 현역 판정' 병무청 \"진심으로 사과‥시스템 개선\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765349",
-            "score": 65.62
-          },
-          {
-            "source": "클리앙",
-            "rank": 80,
-            "title": "IQ 54 남성에 현역 판정' 병무청 '진심으로 사과‥시스템 개선'",
-            "url": "https://www.clien.net/service/board/park/19310751?od=T31&po=0&category=0&groupCd=",
-            "score": 55.05
-          }
-        ],
-        "first_seen": "2026-12-19T00:04:19.384423+09:00",
-        "last_seen": "2026-12-19T04:01:26.766559+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 8,
+        "rank": 9,
         "change": -2
       },
       {
@@ -565,7 +586,7 @@
         "last_seen": "2026-12-19T00:04:19.384423+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
+        "rank": 10,
         "change": -1
       },
       {
@@ -603,7 +624,7 @@
         "last_seen": "2026-12-19T00:04:19.384423+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
+        "rank": 11,
         "change": -1
       },
       {
@@ -641,8 +662,46 @@
         "last_seen": "2026-12-19T04:45:06.488002+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": 0
+        "rank": 12,
+        "change": -1
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 80.34,
+        "peak_score": 70.87,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 45,
+            "title": "민주당 시의원, 고려대 공개 조롱 논란",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491128&_dcbest=1&page=1",
+            "score": 61.87
+          },
+          {
+            "source": "인벤",
+            "rank": 94,
+            "title": "대법원장 탄핵시키면서 결과에 책임은?_민주당 면전에 '매운 맛' 질문",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765357",
+            "score": 51.33
+          }
+        ],
+        "first_seen": "2026-09-30T08:46:44.153676+09:00",
+        "last_seen": "2026-12-19T07:41:57.747456+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 13,
+        "change": "NEW"
       },
       {
         "id": "ibb35f05f",
@@ -679,8 +738,8 @@
         "last_seen": "2026-12-19T00:04:19.384423+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": 0
+        "rank": 14,
+        "change": -2
       }
     ],
     "weekly": [
@@ -1099,7 +1158,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 9,
-        "change": 1
+        "change": 0
       },
       {
         "id": "i6c8d8ce2",
@@ -1140,7 +1199,7 @@
         "latest_source_count": 2,
         "latest_post_count": 3,
         "rank": 10,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i46c87d19",
@@ -1184,15 +1243,15 @@
       },
       {
         "id": "i36ddd5fd",
-        "title": "‘민주당이’ 관련 글이 여러 커뮤니티에서 화제",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "민주당이"
+          "민주당"
         ],
         "source_count": 3,
         "post_count": 3,
-        "score": 111.53,
+        "score": 112.2,
         "peak_score": 90.8,
-        "appearances": 6,
+        "appearances": 7,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1202,22 +1261,22 @@
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 65,
-            "title": "고대생 \"우리가 지키려 했던 건 민주당이 아니라 헌법이었다\"",
-            "url": "https://theqoo.net/hot/4438833362",
-            "score": 56.74
+            "source": "디시인사이드",
+            "rank": 45,
+            "title": "민주당 시의원, 고려대 공개 조롱 논란",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491128&_dcbest=1&page=1",
+            "score": 61.87
           },
           {
             "source": "인벤",
-            "rank": 88,
-            "title": "민주당이 꼽은 지지율 하락 원인 3가지…‘한준호’도 포함",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765134",
-            "score": 50.7
+            "rank": 94,
+            "title": "대법원장 탄핵시키면서 결과에 책임은?_민주당 면전에 '매운 맛' 질문",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765357",
+            "score": 51.33
           }
         ],
         "first_seen": "2026-09-30T08:46:44.153676+09:00",
-        "last_seen": "2026-12-18T16:21:30.454014+09:00",
+        "last_seen": "2026-12-19T07:41:57.747456+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 12,
@@ -1262,6 +1321,52 @@
         "change": 0
       },
       {
+        "id": "i2af08ac5",
+        "title": "‘역대급’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "역대급"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 110.22,
+        "peak_score": 93.73,
+        "appearances": 2,
+        "sources": [
+          "루리웹",
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 12,
+            "title": "역대급 '바람기억'",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2765371",
+            "score": 74.44
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 51,
+            "title": "역대급 칼치기 초보 클라스",
+            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985248",
+            "score": 59.78
+          },
+          {
+            "source": "루리웹",
+            "rank": 56,
+            "title": "전세계 역대급 장난전화로 모두 속았음",
+            "url": "https://bbs.ruliweb.com/best/board/300143/read/77787138?m=humor_only&t=now",
+            "score": 58.44
+          }
+        ],
+        "first_seen": "2026-10-04T11:44:43.352420+09:00",
+        "last_seen": "2026-12-19T07:41:57.747456+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 14,
+        "change": 4
+      },
+      {
         "id": "i5d6688ff",
         "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -1297,8 +1402,8 @@
         "last_seen": "2026-12-17T10:26:27.176414+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": 0
+        "rank": 15,
+        "change": -1
       },
       {
         "id": "ie4ebf903",
@@ -1338,8 +1443,8 @@
         "last_seen": "2026-12-19T00:04:19.384423+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": 0
+        "rank": 16,
+        "change": -1
       },
       {
         "id": "id521c61e",
@@ -1380,8 +1485,8 @@
         "last_seen": "2026-12-17T10:26:27.176414+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 16,
-        "change": 0
+        "rank": 17,
+        "change": -1
       },
       {
         "id": "i62cb2da0",
@@ -1419,46 +1524,8 @@
         "last_seen": "2026-12-18T16:21:30.454014+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
-        "change": 0
-      },
-      {
-        "id": "i2af08ac5",
-        "title": "‘역대급’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "역대급"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 103.2,
-        "peak_score": 93.73,
-        "appearances": 1,
-        "sources": [
-          "루리웹",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 4,
-            "title": "역대급 '바람기억'",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2765371",
-            "score": 84.73
-          },
-          {
-            "source": "루리웹",
-            "rank": 32,
-            "title": "역대급 ㅁㅊ놈 등장",
-            "url": "https://bbs.ruliweb.com/best/board/300143/read/77786763?m=humor_only&t=now",
-            "score": 65.85
-          }
-        ],
-        "first_seen": "2026-10-04T11:44:43.352420+09:00",
-        "last_seen": "2026-12-19T04:01:26.766559+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 18,
-        "change": 0
+        "change": -1
       },
       {
         "id": "ia7821ac6",
