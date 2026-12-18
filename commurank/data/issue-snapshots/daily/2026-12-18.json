@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-18",
   "label": "2026년 12월 18일",
-  "collected_at": "2026-12-18T16:21:30.454014+09:00",
+  "collected_at": "2026-12-18T17:13:41.247501+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -111,37 +111,45 @@
       "keywords": [
         "둠스데이"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "post_count": 3,
-      "score": 107.02,
+      "score": 113.04,
       "peak_score": 96.55,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "디시인사이드",
-        "루리웹"
+        "루리웹",
+        "클리앙"
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 3,
-          "title": "MCU)스포) 둠스데이 팝콘 지수 85%의 평가 일부",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77776330?m=humor",
-          "score": 86.55
-        },
-        {
           "source": "디시인사이드",
-          "rank": 36,
+          "rank": 78,
           "title": "둠스데이 말이 안되는 설정 구멍 7개",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490764&_dcbest=1&page=1",
-          "score": 62.89
+          "score": 55.56
+        },
+        {
+          "source": "클리앙",
+          "rank": 96,
+          "title": "[스포주의]둠스데이 및 시크릿워에 대한 고찰(1편만 나오는 이유)",
+          "url": "https://www.clien.net/service/board/park/19310551?od=T31&po=0&category=0&groupCd=",
+          "score": 52.39
+        },
+        {
+          "source": "루리웹",
+          "rank": 98,
+          "title": "mcu)뭔가 일어나고 있는 둠스데이 로튼 팝콘 근황.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77780626?m=humor_only&t=now",
+          "score": 51.48
         }
       ],
       "first_seen": "2026-12-16T08:50:18.505271+09:00",
-      "last_seen": "2026-12-18T16:21:30.454014+09:00",
-      "latest_source_count": 2,
+      "last_seen": "2026-12-18T17:13:41.247501+09:00",
+      "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 3,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i46c87d19",
@@ -179,7 +187,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i62cb2da0",
@@ -218,7 +226,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i99f3ab15",
@@ -256,7 +264,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 6,
-      "change": -2
+      "change": 0
     },
     {
       "id": "idb31281c",
@@ -295,7 +303,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 7,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i36ddd5fd",
@@ -334,7 +342,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 8,
-      "change": 2
+      "change": 0
     },
     {
       "id": "ib40eb21c",
@@ -372,7 +380,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 9,
-      "change": -3
+      "change": 0
     },
     {
       "id": "i6f050b86",
@@ -411,7 +419,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 10,
-      "change": -3
+      "change": 0
     },
     {
       "id": "i13b55d9d",
@@ -449,7 +457,46 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 11,
-      "change": -3
+      "change": 0
+    },
+    {
+      "id": "ie5a2c1ba",
+      "title": "‘아파트’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "아파트"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 95.61,
+      "peak_score": 84.12,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 11,
+          "title": "일반 직장인이 10억짜리 아파트 사는 과정",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228825",
+          "score": 75.12
+        },
+        {
+          "source": "인벤",
+          "rank": 63,
+          "title": "대구 어떤 아파트 나시남",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765180",
+          "score": 58.97
+        }
+      ],
+      "first_seen": "2026-10-06T17:53:04.817970+09:00",
+      "last_seen": "2026-12-18T17:13:41.247501+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 12,
+      "change": "NEW"
     },
     {
       "id": "i039fd79c",
@@ -486,8 +533,8 @@
       "last_seen": "2026-12-18T10:43:40.680933+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 12,
-      "change": -3
+      "rank": 13,
+      "change": -1
     },
     {
       "id": "i1060e3b1",
@@ -524,8 +571,8 @@
       "last_seen": "2026-12-18T10:43:40.680933+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 13,
-      "change": -2
+      "rank": 14,
+      "change": -1
     },
     {
       "id": "i3b88b5e1",
@@ -566,8 +613,46 @@
       "last_seen": "2026-12-18T07:57:00.546126+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
-      "change": -2
+      "rank": 15,
+      "change": -1
+    },
+    {
+      "id": "i23194f55",
+      "title": "‘전국민’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "전국민"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 91.75,
+      "peak_score": 82.28,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 16,
+          "title": "[단독] 전국민 현금지원 검토..\"매년 돈주자\" 주장까지",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490790&_dcbest=1&page=1",
+          "score": 73.28
+        },
+        {
+          "source": "클리앙",
+          "rank": 68,
+          "title": "전국민 '각자 600조' vs. '매일 짜장면 공짜' 밸런스게임?",
+          "url": "https://www.clien.net/service/board/park/19310532?od=T31&po=0&category=0&groupCd=",
+          "score": 58.41
+        }
+      ],
+      "first_seen": "2026-12-18T17:13:41.247501+09:00",
+      "last_seen": "2026-12-18T17:13:41.247501+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 16,
+      "change": "NEW"
     },
     {
       "id": "i6c2c2d02",
@@ -604,8 +689,8 @@
       "last_seen": "2026-12-18T16:21:30.454014+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 15,
-      "change": -1
+      "rank": 17,
+      "change": -2
     },
     {
       "id": "ia0fd1514",
@@ -642,8 +727,8 @@
       "last_seen": "2026-12-18T07:34:33.430778+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
-      "change": -3
+      "rank": 18,
+      "change": -2
     },
     {
       "id": "i748792ae",
@@ -680,7 +765,7 @@
       "last_seen": "2026-12-18T03:42:55.563680+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 17,
+      "rank": 19,
       "change": -2
     },
     {
@@ -716,86 +801,6 @@
       ],
       "first_seen": "2026-10-19T23:19:41.988954+09:00",
       "last_seen": "2026-12-18T03:42:55.563680+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 18,
-      "change": -2
-    },
-    {
-      "id": "ib503a9a9",
-      "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
-      "keywords": [
-        "티켓팅",
-        "가능해서",
-        "비서로",
-        "놀티켓",
-        "난리난"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 87.15,
-      "peak_score": 77.68,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 14,
-          "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
-          "url": "https://theqoo.net/hot/4438614739",
-          "score": 69.68
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 72,
-          "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490455&_dcbest=1&page=1",
-          "score": 55.69
-        }
-      ],
-      "first_seen": "2026-12-18T03:42:55.563680+09:00",
-      "last_seen": "2026-12-18T03:42:55.563680+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 19,
-      "change": -2
-    },
-    {
-      "id": "i1212c023",
-      "title": "‘영등포’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "영등포"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 86.78,
-      "peak_score": 75.29,
-      "appearances": 2,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 58,
-          "title": "단독)영등포 집결지 성매매 여성 모두 피의자 송치…보호 대책은 '빈칸'",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764928",
-          "score": 59.5
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 76,
-          "title": "영등포) 버스 8중추돌 사망사고 \"페달 블박\" 공개 ㄷㄷ..mp4",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228544",
-          "score": 55.66
-        }
-      ],
-      "first_seen": "2026-12-18T07:34:33.430778+09:00",
-      "last_seen": "2026-12-18T07:57:00.546126+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 20,
