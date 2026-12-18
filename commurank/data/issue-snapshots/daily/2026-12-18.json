@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-18",
   "label": "2026년 12월 18일",
-  "collected_at": "2026-12-18T07:57:00.546126+09:00",
+  "collected_at": "2026-12-18T10:43:40.680933+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -106,6 +106,44 @@
       "change": 0
     },
     {
+      "id": "i46c87d19",
+      "title": "‘대한항공’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대한항공"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 106.31,
+      "peak_score": 96.84,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 3,
+          "title": "대한항공 직원인데 지금 여론 분위기 속상하다",
+          "url": "https://theqoo.net/hot/4438721252",
+          "score": 87.84
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 64,
+          "title": "찐댄'과 '망시'로 갈린 대한항공, 통합 첫날부터 \"같이 일하기 역겹다\"",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490633&_dcbest=1&page=1",
+          "score": 59.01
+        }
+      ],
+      "first_seen": "2026-12-17T05:14:06.825330+09:00",
+      "last_seen": "2026-12-18T10:43:40.680933+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
       "id": "i99f3ab15",
       "title": "‘개빡친’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -140,8 +178,47 @@
       "last_seen": "2026-12-18T04:20:35.797128+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": 0
+      "rank": 4,
+      "change": -1
+    },
+    {
+      "id": "idb31281c",
+      "title": "‘고려대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "고려대"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 97.65,
+      "peak_score": 85.16,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 12,
+          "title": "고려대 조희대 탄핵 규탄 의결..새벽 3시에..",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228553",
+          "score": 76.16
+        },
+        {
+          "source": "더쿠",
+          "rank": 86,
+          "title": "[속보] 고려대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "url": "https://theqoo.net/hot/4438662728",
+          "score": 54.05
+        }
+      ],
+      "first_seen": "2026-12-18T03:42:55.563680+09:00",
+      "last_seen": "2026-12-18T10:43:40.680933+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": 1
     },
     {
       "id": "ib40eb21c",
@@ -178,8 +255,8 @@
       "last_seen": "2026-12-18T07:34:33.430778+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": 0
+      "rank": 6,
+      "change": -2
     },
     {
       "id": "i6f050b86",
@@ -217,46 +294,84 @@
       "last_seen": "2026-12-18T04:20:35.797128+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": 0
+      "rank": 7,
+      "change": -2
     },
     {
-      "id": "idb31281c",
-      "title": "‘고려대’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i13b55d9d",
+      "title": "‘멍청한’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "고려대"
+        "멍청한"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 95.19,
-      "peak_score": 84.72,
+      "post_count": 2,
+      "score": 95.65,
+      "peak_score": 86.18,
       "appearances": 1,
       "sources": [
-        "더쿠",
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 10,
+          "title": "얼탱얼탱 10대 흑인이 법정에서 너무 멍청한 소리해서 이슈",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490639&_dcbest=1&page=1",
+          "score": 77.18
+        },
+        {
+          "source": "인벤",
+          "rank": 84,
+          "title": "테란의 멍청한 기술력으로 만든 음식을 왜 사온 것이냐",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2764988",
+          "score": 55.0
+        }
+      ],
+      "first_seen": "2026-12-18T10:43:40.680933+09:00",
+      "last_seen": "2026-12-18T10:43:40.680933+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
+    },
+    {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 95.6,
+      "peak_score": 86.13,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 5,
-          "title": "고려대 학생총회 쭉 보고있는데요",
-          "url": "https://www.clien.net/service/board/park/19310137?od=T31&po=0&category=0&groupCd=",
-          "score": 74.72
+          "source": "뽐뿌",
+          "rank": 11,
+          "title": "ㅂㅅ) 친명 취재로 파악한 이재명 상태 ㅉㅉ",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228665",
+          "score": 77.13
         },
         {
-          "source": "더쿠",
-          "rank": 36,
-          "title": "[ 고려대 학생총회는 '고려대학교 비상대책위원장 독재체제'를 수립하고자 하는 반민주적인 결정입니다. ]",
-          "url": "https://theqoo.net/hot/4438641767",
-          "score": 62.84
+          "source": "클리앙",
+          "rank": 63,
+          "title": "이재명 정부 지지율이 빠진 최대 이유",
+          "url": "https://www.clien.net/service/board/park/19310295?od=T31&po=0&category=0&groupCd=",
+          "score": 59.25
         }
       ],
-      "first_seen": "2026-12-18T03:42:55.563680+09:00",
-      "last_seen": "2026-12-18T03:42:55.563680+09:00",
+      "first_seen": "2026-09-27T13:38:37.715424+09:00",
+      "last_seen": "2026-12-18T10:43:40.680933+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 6,
-      "change": 0
+      "latest_post_count": 2,
+      "rank": 9,
+      "change": "NEW"
     },
     {
       "id": "i36ddd5fd",
@@ -293,7 +408,45 @@
       "last_seen": "2026-12-18T07:57:00.546126+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 7,
+      "rank": 10,
+      "change": -3
+    },
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 94.63,
+      "peak_score": 85.16,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 12,
+          "title": "고려대 조희대 탄핵 규탄 의결..새벽 3시에..",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228553",
+          "score": 76.16
+        },
+        {
+          "source": "인벤",
+          "rank": 50,
+          "title": "조희대 대법원장 탄핵 찬성 32% 반대 54% 한국갤럽",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765012",
+          "score": 61.05
+        }
+      ],
+      "first_seen": "2026-10-03T17:31:33.747059+09:00",
+      "last_seen": "2026-12-18T10:43:40.680933+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 11,
       "change": "NEW"
     },
     {
@@ -335,8 +488,8 @@
       "last_seen": "2026-12-18T07:57:00.546126+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": 0
+      "rank": 12,
+      "change": -4
     },
     {
       "id": "ia0fd1514",
@@ -373,8 +526,46 @@
       "last_seen": "2026-12-18T07:34:33.430778+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
-      "change": -2
+      "rank": 13,
+      "change": -4
+    },
+    {
+      "id": "i6c2c2d02",
+      "title": "‘갑자기’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "갑자기"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 87.84,
+      "peak_score": 78.37,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 21,
+          "title": "와들와들 인도 양궁이 갑자기 강해진 이유",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490603&_dcbest=1&page=1",
+          "score": 69.37
+        },
+        {
+          "source": "루리웹",
+          "rank": 88,
+          "title": "외국인들은 한국 사람들이 싸우다 갑자기",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77776901?m=humor_only&t=now",
+          "score": 52.91
+        }
+      ],
+      "first_seen": "2026-12-18T10:43:40.680933+09:00",
+      "last_seen": "2026-12-18T10:43:40.680933+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 14,
+      "change": "NEW"
     },
     {
       "id": "i748792ae",
@@ -411,8 +602,8 @@
       "last_seen": "2026-12-18T03:42:55.563680+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 10,
-      "change": -1
+      "rank": 15,
+      "change": -5
     },
     {
       "id": "i567efd17",
@@ -449,8 +640,8 @@
       "last_seen": "2026-12-18T03:42:55.563680+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 11,
-      "change": -1
+      "rank": 16,
+      "change": -5
     },
     {
       "id": "ib503a9a9",
@@ -491,8 +682,8 @@
       "last_seen": "2026-12-18T03:42:55.563680+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 12,
-      "change": -1
+      "rank": 17,
+      "change": -5
     },
     {
       "id": "i1212c023",
@@ -529,8 +720,46 @@
       "last_seen": "2026-12-18T07:57:00.546126+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 13,
-      "change": 0
+      "rank": 18,
+      "change": -5
+    },
+    {
+      "id": "idcb81c06",
+      "title": "‘히든싱어’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "히든싱어"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 86.51,
+      "peak_score": 77.04,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 26,
+          "title": "히든싱어 전설의 방청객녀 본인 등판. mp4",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228711",
+          "score": 68.04
+        },
+        {
+          "source": "인벤",
+          "rank": 38,
+          "title": "히든싱어 초록색 가디건녀",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765009",
+          "score": 64.12
+        }
+      ],
+      "first_seen": "2026-12-18T10:43:40.680933+09:00",
+      "last_seen": "2026-12-18T10:43:40.680933+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 19,
+      "change": "NEW"
     },
     {
       "id": "i82484759",
@@ -569,236 +798,8 @@
       "last_seen": "2026-12-18T04:20:35.797128+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
-      "change": -2
-    },
-    {
-      "id": "i5a1ee9c8",
-      "title": "‘정청래’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "정청래"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 84.12,
-      "peak_score": 72.63,
-      "appearances": 2,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 48,
-          "title": "“조희대 탄핵, 내부단속용 스스로 인정” 정청래 발언 파문",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490551&_dcbest=1&page=1",
-          "score": 60.78
-        },
-        {
-          "source": "인벤",
-          "rank": 91,
-          "title": "조국혁신당 “정청래, 탄핵도 정당 연대도 집안 단속용 도구 될 수 없어”",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764927",
-          "score": 53.7
-        }
-      ],
-      "first_seen": "2026-11-25T12:10:13.932366+09:00",
-      "last_seen": "2026-12-18T07:57:00.546126+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 15,
-      "change": -1
-    },
-    {
-      "id": "ibc551034",
-      "title": "‘중국서’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "중국서"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 81.58,
-      "peak_score": 72.11,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 35,
-          "title": "한국 기술 유출\" 알렸다가…중국서 '반간첩법' 날벼락",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764889",
-          "score": 63.11
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 70,
-          "title": "반도체 기술 유출 알린 한국인... 중국서 징역 8년",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490415&_dcbest=1&page=1",
-          "score": 55.99
-        }
-      ],
-      "first_seen": "2026-12-18T03:42:55.563680+09:00",
-      "last_seen": "2026-12-18T03:42:55.563680+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 16,
-      "change": -1
-    },
-    {
-      "id": "i13cde8c0",
-      "title": "‘구매한’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "구매한"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 81.33,
-      "peak_score": 71.86,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 48,
-          "title": "579만 본채널 놔두고 4만명 구매한 이유",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490565&_dcbest=1&page=1",
-          "score": 62.86
-        },
-        {
-          "source": "루리웹",
-          "rank": 91,
-          "title": "테무/아마존에서 구매한 저가 낙하산 테스트",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77774172?m=humor_only&t=now",
-          "score": 52.96
-        }
-      ],
-      "first_seen": "2026-12-18T07:34:33.430778+09:00",
-      "last_seen": "2026-12-18T07:34:33.430778+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 17,
-      "change": -1
-    },
-    {
-      "id": "ie5a2c1ba",
-      "title": "‘아파트’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "아파트"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 81.01,
-      "peak_score": 71.54,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 36,
-          "title": "일반 직장인이 10억짜리 아파트 사는 루트",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2764914",
-          "score": 62.54
-        },
-        {
-          "source": "더쿠",
-          "rank": 96,
-          "title": "41억에 낙찰된 김포 아파트",
-          "url": "https://theqoo.net/hot/4438465983",
-          "score": 50.11
-        }
-      ],
-      "first_seen": "2026-10-06T17:53:04.817970+09:00",
-      "last_seen": "2026-12-18T04:20:35.797128+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 18,
-      "change": -1
-    },
-    {
-      "id": "i24ae49e9",
-      "title": "‘2026년’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "2026년"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 80.99,
-      "peak_score": 69.5,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 57,
-          "title": "2026년 유행 디저트(음식) 이중에서 몇개 먹어봤어?",
-          "url": "https://theqoo.net/hot/4438587007",
-          "score": 58.05
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 84,
-          "title": "겨울할인 대비 2026년 \"압긍\" 게임들 추천목록",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490427&_dcbest=1&page=1",
-          "score": 53.25
-        }
-      ],
-      "first_seen": "2026-10-31T23:50:52.976309+09:00",
-      "last_seen": "2026-12-18T04:20:35.797128+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 19,
-      "change": -1
-    },
-    {
-      "id": "i1a150d33",
-      "title": "‘민주주의’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "민주주의"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 78.4,
-      "peak_score": 68.93,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 53,
-          "title": "민주주의 교육을 초등학생때부터 의무적으로 해야합니다",
-          "url": "https://www.clien.net/service/board/park/19310189?od=T31&po=0&category=0&groupCd=",
-          "score": 59.93
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 81,
-          "title": "거수투표하는 진짜 민주주의 국가 찾았다!!!!!!!!!!",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490517&_dcbest=1&page=1",
-          "score": 55.31
-        }
-      ],
-      "first_seen": "2026-12-18T07:57:00.546126+09:00",
-      "last_seen": "2026-12-18T07:57:00.546126+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
-      "change": "NEW"
+      "change": -6
     }
   ]
 }
