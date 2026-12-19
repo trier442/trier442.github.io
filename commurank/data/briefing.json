@@ -2,26 +2,26 @@
   "version": 1,
   "date": "2026-12-20",
   "label": "2026년 12월 20일",
-  "collected_at": "2026-12-20T02:35:28.879087+09:00",
+  "collected_at": "2026-12-20T03:41:51.315134+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점’입니다. 실시간 키워드 상위: #보고난. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.’입니다. 실시간 키워드 상위: #한국. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 6,
-    "keywords": 10,
-    "top100_views": 840099,
-    "top100_comments": 7865
+    "daily_issues": 9,
+    "keywords": 12,
+    "top100_views": 851849,
+    "top100_comments": 7194
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
-      "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
-      "issue_id": "ia5afa151"
+      "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.",
+      "text": "3개 커뮤니티에서 3개 관련 인기글이 포착됐습니다.",
+      "issue_id": "i1915a474"
     },
     {
       "type": "post",
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#보고난",
-      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
-      "keyword": "보고난"
+      "title": "#한국",
+      "text": "4개 커뮤니티 · 5개 인기글에서 함께 등장했습니다.",
+      "keyword": "한국"
     }
   ],
   "top_posts": [
@@ -49,11 +49,29 @@
       "max_likes": 101,
       "max_comments": 173,
       "appearances": 2,
-      "score": 109.15,
+      "score": 109.06,
       "views": 20841,
       "likes": 101,
       "comments": 173,
-      "change": 4
+      "change": 0
+    },
+    {
+      "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796027?m=humor",
+      "first_seen": "2026-12-20T03:41:51.315134+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
+      "peak_score": 98.96,
+      "max_views": 16357,
+      "max_likes": 143,
+      "max_comments": 83,
+      "appearances": 1,
+      "score": 108.35,
+      "views": 16357,
+      "likes": 143,
+      "comments": 83,
+      "change": "NEW"
     },
     {
       "title": "한국해군 .. 잠수함 실제생활 모습",
@@ -67,11 +85,11 @@
       "max_likes": 115,
       "max_comments": 91,
       "appearances": 1,
-      "score": 105.98,
+      "score": 105.88,
       "views": 16205,
       "likes": 115,
       "comments": 91,
-      "change": "NEW"
+      "change": -1
     },
     {
       "title": "경북 구미 월세 3만원 원룸 수준",
@@ -79,17 +97,17 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230661",
       "first_seen": "2026-12-19T22:06:31.427509+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
       "peak_score": 93.96,
-      "max_views": 21525,
+      "max_views": 24128,
       "max_likes": 0,
-      "max_comments": 51,
-      "appearances": 2,
-      "score": 104.16,
-      "views": 21525,
+      "max_comments": 58,
+      "appearances": 3,
+      "score": 104.73,
+      "views": 24128,
       "likes": 0,
-      "comments": 51,
-      "change": "NEW"
+      "comments": 58,
+      "change": -1
     },
     {
       "title": "저격)불이 안 꺼지는 이유",
@@ -103,10 +121,46 @@
       "max_likes": 92,
       "max_comments": 63,
       "appearances": 1,
-      "score": 101.53,
+      "score": 101.43,
       "views": 7145,
       "likes": 92,
       "comments": 63,
+      "change": -1
+    },
+    {
+      "title": "스압)한국 마트에 일본산 식품을 찾아보는 일본 아재",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77798066?m=humor",
+      "first_seen": "2026-12-20T03:41:51.315134+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
+      "peak_score": 91.4,
+      "max_views": 7697,
+      "max_likes": 53,
+      "max_comments": 64,
+      "appearances": 1,
+      "score": 100.79,
+      "views": 7697,
+      "likes": 53,
+      "comments": 64,
+      "change": "NEW"
+    },
+    {
+      "title": "2000년도 십덕들의 주요논쟁거리",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796418?m=humor",
+      "first_seen": "2026-12-20T03:41:51.315134+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
+      "peak_score": 88.42,
+      "max_views": 9410,
+      "max_likes": 34,
+      "max_comments": 79,
+      "appearances": 1,
+      "score": 97.81,
+      "views": 9410,
+      "likes": 34,
+      "comments": 79,
       "change": "NEW"
     },
     {
@@ -115,16 +169,34 @@
       "category": "이슈",
       "url": "https://theqoo.net/hot/4439767425",
       "first_seen": "2026-12-19T23:27:27.058427+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
       "peak_score": 85.53,
-      "max_views": 65482,
+      "max_views": 70973,
       "max_likes": 0,
-      "max_comments": 691,
-      "appearances": 2,
-      "score": 95.73,
-      "views": 65482,
+      "max_comments": 721,
+      "appearances": 3,
+      "score": 96.3,
+      "views": 70973,
       "likes": 0,
-      "comments": 691,
+      "comments": 721,
+      "change": -3
+    },
+    {
+      "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\"",
+      "source": "뽐뿌",
+      "category": "이슈",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229976",
+      "first_seen": "2026-12-20T03:41:51.315134+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
+      "peak_score": 86.4,
+      "max_views": 21824,
+      "max_likes": 7,
+      "max_comments": 127,
+      "appearances": 1,
+      "score": 95.79,
+      "views": 21824,
+      "likes": 7,
+      "comments": 127,
       "change": "NEW"
     },
     {
@@ -133,161 +205,149 @@
       "category": "이슈",
       "url": "https://www.inven.co.kr/board/webzine/2097/2765664",
       "first_seen": "2026-12-19T23:27:27.058427+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
       "peak_score": 83.95,
-      "max_views": 7561,
+      "max_views": 8367,
       "max_likes": 14,
-      "max_comments": 79,
-      "appearances": 2,
-      "score": 94.15,
-      "views": 7561,
+      "max_comments": 83,
+      "appearances": 3,
+      "score": 94.72,
+      "views": 8367,
       "likes": 14,
-      "comments": 79,
-      "change": 30
-    },
-    {
-      "title": "싱글벙글 65세",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491556&_dcbest=1&page=1",
-      "first_seen": "2026-12-19T23:27:27.058427+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
-      "peak_score": 82.19,
-      "max_views": 21699,
-      "max_likes": 210,
-      "max_comments": 200,
-      "appearances": 2,
-      "score": 92.39,
-      "views": 21699,
-      "likes": 210,
-      "comments": 200,
-      "change": 35
-    },
-    {
-      "title": "병원 연 300회 넘으면 본인부담 90%",
-      "source": "인벤",
-      "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765665",
-      "first_seen": "2026-12-19T23:27:27.058427+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
-      "peak_score": 79.63,
-      "max_views": 3538,
-      "max_likes": 0,
-      "max_comments": 29,
-      "appearances": 2,
-      "score": 89.83,
-      "views": 3538,
-      "likes": 0,
-      "comments": 29,
-      "change": 46
-    },
-    {
-      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
-      "source": "인벤",
-      "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
-      "first_seen": "2026-12-20T02:35:28.879087+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
-      "peak_score": 79.02,
-      "max_views": 743,
-      "max_likes": 0,
-      "max_comments": 37,
-      "appearances": 1,
-      "score": 88.41,
-      "views": 743,
-      "likes": 0,
-      "comments": 37,
-      "change": "NEW"
-    },
-    {
-      "title": "한국은행이 지방 이전하면 안되는 이유라도 있나요?",
-      "source": "클리앙",
-      "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19311208?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2026-12-19T23:27:27.058427+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
-      "peak_score": 78.13,
-      "max_views": 3976,
-      "max_likes": 9,
-      "max_comments": 61,
-      "appearances": 2,
-      "score": 88.33,
-      "views": 3976,
-      "likes": 9,
-      "comments": 61,
-      "change": 54
+      "comments": 83,
+      "change": -4
     }
   ],
   "rising": [
     {
-      "source": "루리웹",
-      "title": "한국남자 절반이 전과자 팩트첵크",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77794993?m=humor",
+      "source": "더쿠",
+      "title": "아내가 차린 딸기 접시를 보고 실망한 남편",
+      "url": "https://theqoo.net/hot/4439767425",
       "category": "이슈",
-      "views": 20841,
-      "likes": 101,
-      "comments": 173,
-      "score": 98.95,
+      "views": 70973,
+      "likes": 0,
+      "comments": 721,
+      "score": 83.37,
       "change": 0,
-      "current_rank": 1,
+      "current_rank": 6,
       "new_entry": false,
-      "delta_views": 7874,
-      "delta_likes": 14,
-      "delta_comments": 51,
+      "delta_views": 5491,
+      "delta_likes": 0,
+      "delta_comments": 30,
       "rank_gain": 0,
-      "rising_score": 100.0,
+      "rising_score": 91.03,
       "rising_rank": 1,
-      "window_minutes": 188
+      "window_minutes": 66
+    },
+    {
+      "source": "뽐뿌",
+      "title": "경북 구미 월세 3만원 원룸 수준",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230661",
+      "category": "이슈",
+      "views": 24128,
+      "likes": 0,
+      "comments": 58,
+      "score": 84.91,
+      "change": 0,
+      "current_rank": 5,
+      "new_entry": false,
+      "delta_views": 2603,
+      "delta_likes": 0,
+      "delta_comments": 7,
+      "rank_gain": 0,
+      "rising_score": 87.36,
+      "rising_rank": 2,
+      "window_minutes": 66
+    },
+    {
+      "source": "루리웹",
+      "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796027?m=humor",
+      "category": "이슈",
+      "views": 16357,
+      "likes": 143,
+      "comments": 83,
+      "score": 98.96,
+      "change": "NEW",
+      "current_rank": 1,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 83.56,
+      "rising_rank": 3,
+      "window_minutes": 66
+    },
+    {
+      "source": "인벤",
+      "title": "괜히 꼈다 욕먹은 전현무",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765701",
+      "category": "이슈",
+      "views": 2016,
+      "likes": 1,
+      "comments": 19,
+      "score": 73.09,
+      "change": 5,
+      "current_rank": 11,
+      "new_entry": false,
+      "delta_views": 811,
+      "delta_likes": 0,
+      "delta_comments": 8,
+      "rank_gain": 5,
+      "rising_score": 82.39,
+      "rising_rank": 4,
+      "window_minutes": 66
+    },
+    {
+      "source": "디시인사이드",
+      "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 6957,
+      "likes": 56,
+      "comments": 76,
+      "score": 63.84,
+      "change": 0,
+      "current_rank": 34,
+      "new_entry": false,
+      "delta_views": 1600,
+      "delta_likes": 12,
+      "delta_comments": 20,
+      "rank_gain": 0,
+      "rising_score": 82.18,
+      "rising_rank": 5,
+      "window_minutes": 66
     },
     {
       "source": "클리앙",
-      "title": "답답해서 씁니다 진짜...",
-      "url": "https://www.clien.net/service/board/park/19311217?od=T31&po=0&category=0&groupCd=",
+      "title": "클리앙 글들을 읽어보니,,",
+      "url": "https://www.clien.net/service/board/park/19311253?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 3771,
-      "likes": 12,
-      "comments": 22,
-      "score": 56.01,
-      "change": 0,
-      "current_rank": 69,
+      "views": 984,
+      "likes": 1,
+      "comments": 14,
+      "score": 70.23,
+      "change": 20,
+      "current_rank": 15,
       "new_entry": false,
-      "delta_views": 3442,
-      "delta_likes": 8,
-      "delta_comments": 19,
-      "rank_gain": 0,
-      "rising_score": 100.0,
-      "rising_rank": 2,
-      "window_minutes": 188
-    },
-    {
-      "source": "더쿠",
-      "title": "팬끼리 육탄전 벌였다는 어느 배우 팬미팅",
-      "url": "https://theqoo.net/hot/4439761561",
-      "category": "연예",
-      "views": 61029,
-      "likes": 0,
-      "comments": 300,
-      "score": 67.37,
-      "change": 39,
-      "current_rank": 25,
-      "new_entry": false,
-      "delta_views": 50514,
-      "delta_likes": 0,
-      "delta_comments": 210,
-      "rank_gain": 39,
-      "rising_score": 82.86,
-      "rising_rank": 3,
-      "window_minutes": 188
+      "delta_views": 809,
+      "delta_likes": 1,
+      "delta_comments": 11,
+      "rank_gain": 20,
+      "rising_score": 81.95,
+      "rising_rank": 6,
+      "window_minutes": 66
     },
     {
       "source": "루리웹",
-      "title": "한국해군 .. 잠수함 실제생활 모습",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796891?m=humor",
+      "title": "스압)한국 마트에 일본산 식품을 찾아보는 일본 아재",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77798066?m=humor",
       "category": "이슈",
-      "views": 16205,
-      "likes": 115,
-      "comments": 91,
-      "score": 96.59,
+      "views": 7697,
+      "likes": 53,
+      "comments": 64,
+      "score": 91.4,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -295,19 +355,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 82.57,
-      "rising_rank": 4,
-      "window_minutes": 188
+      "rising_score": 80.39,
+      "rising_rank": 7,
+      "window_minutes": 66
     },
     {
-      "source": "뽐뿌",
-      "title": "경북 구미 월세 3만원 원룸 수준",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230661",
+      "source": "루리웹",
+      "title": "2000년도 십덕들의 주요논쟁거리",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796418?m=humor",
       "category": "이슈",
-      "views": 21525,
-      "likes": 0,
-      "comments": 51,
-      "score": 93.96,
+      "views": 9410,
+      "likes": 34,
+      "comments": 79,
+      "score": 88.42,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -315,128 +375,120 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.46,
-      "rising_rank": 5,
-      "window_minutes": 188
-    },
-    {
-      "source": "루리웹",
-      "title": "저격)불이 안 꺼지는 이유",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796760?m=humor",
-      "category": "이슈",
-      "views": 7145,
-      "likes": 92,
-      "comments": 63,
-      "score": 92.14,
-      "change": "NEW",
-      "current_rank": 4,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 80.7,
-      "rising_rank": 6,
-      "window_minutes": 188
+      "rising_score": 79.14,
+      "rising_rank": 8,
+      "window_minutes": 66
     },
     {
       "source": "인벤",
       "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
       "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
       "category": "이슈",
-      "views": 743,
+      "views": 1262,
       "likes": 0,
-      "comments": 37,
-      "score": 79.02,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 75.19,
-      "rising_rank": 7,
-      "window_minutes": 188
-    },
-    {
-      "source": "더쿠",
-      "title": "블라인드) 망한 아시아나 경력은 왜 적어 보내는 거예요? 안 궁금해요",
-      "url": "https://theqoo.net/hot/4439759132",
-      "category": "이슈",
-      "views": 46457,
-      "likes": 0,
-      "comments": 887,
-      "score": 70.21,
+      "comments": 59,
+      "score": 78.99,
       "change": 0,
-      "current_rank": 20,
-      "new_entry": false,
-      "delta_views": 27529,
-      "delta_likes": 0,
-      "delta_comments": 425,
-      "rank_gain": 0,
-      "rising_score": 73.08,
-      "rising_rank": 8,
-      "window_minutes": 188
-    },
-    {
-      "source": "더쿠",
-      "title": "27살인데 27~30부터 ㄹㅇ 느끼는점.jpg",
-      "url": "https://theqoo.net/hot/4439792974",
-      "category": "유머",
-      "views": 44116,
-      "likes": 0,
-      "comments": 466,
-      "score": 73.84,
-      "change": "NEW",
       "current_rank": 7,
-      "new_entry": true,
-      "delta_views": 0,
+      "new_entry": false,
+      "delta_views": 519,
       "delta_likes": 0,
-      "delta_comments": 0,
+      "delta_comments": 22,
       "rank_gain": 0,
-      "rising_score": 73.01,
+      "rising_score": 78.9,
       "rising_rank": 9,
-      "window_minutes": 188
+      "window_minutes": 66
     },
     {
-      "source": "뽐뿌",
-      "title": "갑자기 일베인증한 야구 선수..jpg",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230900",
-      "category": "스포츠",
-      "views": 5947,
-      "likes": 16,
-      "comments": 47,
-      "score": 73.73,
-      "change": "NEW",
-      "current_rank": 8,
-      "new_entry": true,
-      "delta_views": 0,
+      "source": "클리앙",
+      "title": "대학교 시국선언 현장마다 보였던 비니녀의 정체",
+      "url": "https://www.clien.net/service/board/park/19311251?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1103,
+      "likes": 0,
+      "comments": 2,
+      "score": 59.02,
+      "change": 0,
+      "current_rank": 59,
+      "new_entry": false,
+      "delta_views": 788,
       "delta_likes": 0,
-      "delta_comments": 0,
+      "delta_comments": 2,
       "rank_gain": 0,
-      "rising_score": 72.97,
+      "rising_score": 78.6,
       "rising_rank": 10,
-      "window_minutes": 188
+      "window_minutes": 66
     }
   ],
   "issues": [
     {
+      "id": "i1915a474",
+      "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.",
+      "keywords": [
+        "취급해",
+        "항의",
+        "아버지의",
+        "격한",
+        "아이를",
+        "도둑x"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 128.43,
+      "peak_score": 113.96,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 1,
+          "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796027?m=humor",
+          "score": 98.96
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 77,
+          "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491627&_dcbest=1&page=1",
+          "score": 55.12
+        },
+        {
+          "source": "인벤",
+          "rank": 91,
+          "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765689",
+          "score": 52.85
+        }
+      ],
+      "first_seen": "2026-12-20T03:41:51.315134+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
       "id": "ia5afa151",
       "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
       "keywords": [
-        "고대",
-        "보고난",
-        "시장이",
         "느낀",
+        "보고난",
         "현장을",
-        "김상욱"
+        "울산",
+        "고대",
+        "김상욱",
+        "시장이"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 96.49,
+      "score": 98.51,
       "peak_score": 87.02,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "인벤",
         "클리앙"
@@ -444,25 +496,25 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 6,
+          "rank": 7,
           "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
           "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
-          "score": 79.02
+          "score": 78.99
         },
         {
           "source": "클리앙",
-          "rank": 65,
+          "rank": 71,
           "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
           "url": "https://www.clien.net/service/board/park/19311249?od=T31&po=0&category=0&groupCd=",
-          "score": 57.95
+          "score": 56.43
         }
       ],
       "first_seen": "2026-12-20T02:35:28.879087+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 1,
-      "change": "NEW"
+      "rank": 2,
+      "change": -1
     },
     {
       "id": "i2af08ac5",
@@ -472,9 +524,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 89.2,
+      "score": 91.22,
       "peak_score": 79.73,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "디시인사이드",
         "인벤"
@@ -482,25 +534,25 @@
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 18,
+          "rank": 34,
           "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
-          "score": 70.73
+          "score": 63.84
         },
         {
           "source": "인벤",
-          "rank": 60,
+          "rank": 53,
           "title": "역대급 ㅁㅊ놈 등장",
           "url": "https://www.inven.co.kr/board/webzine/2097/2765695",
-          "score": 59.02
+          "score": 59.97
         }
       ],
       "first_seen": "2026-10-04T11:44:43.352420+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": 4
+      "rank": 3,
+      "change": -1
     },
     {
       "id": "i0a80db83",
@@ -538,7 +590,45 @@
       "last_seen": "2026-12-20T02:35:28.879087+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
+      "rank": 4,
+      "change": -1
+    },
+    {
+      "id": "i2272efa7",
+      "title": "‘리센느’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "리센느"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 85.12,
+      "peak_score": 74.65,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 30,
+          "title": "리센느 데뷔 1000일 기념 영상.",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765702",
+          "score": 64.65
+        },
+        {
+          "source": "클리앙",
+          "rank": 43,
+          "title": "[리센느] 안원잘부 달력이 왔습니다.",
+          "url": "https://www.clien.net/service/board/park/19311261?od=T31&po=0&category=0&groupCd=",
+          "score": 61.44
+        }
+      ],
+      "first_seen": "2026-09-27T12:58:49.050910+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 5,
       "change": "NEW"
     },
     {
@@ -580,7 +670,45 @@
       "last_seen": "2026-12-20T02:35:28.879087+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
+      "rank": 6,
+      "change": -2
+    },
+    {
+      "id": "icf9ca240",
+      "title": "‘오픈ai’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "오픈ai"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 82.31,
+      "peak_score": 72.84,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 34,
+          "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
+          "score": 63.84
+        },
+        {
+          "source": "클리앙",
+          "rank": 56,
+          "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
+          "url": "https://www.clien.net/service/board/park/19311259?od=T31&po=0&category=0&groupCd=",
+          "score": 59.93
+        }
+      ],
+      "first_seen": "2026-12-20T03:41:51.315134+09:00",
+      "last_seen": "2026-12-20T03:41:51.315134+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
       "change": "NEW"
     },
     {
@@ -620,8 +748,8 @@
       "last_seen": "2026-12-20T02:35:28.879087+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
+      "rank": 8,
+      "change": -3
     },
     {
       "id": "ibe185f25",
@@ -658,26 +786,68 @@
       "last_seen": "2026-12-20T02:35:28.879087+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": "NEW"
+      "rank": 9,
+      "change": -3
     }
   ],
   "realtime_issues": [
     {
-      "id": "ia5afa151",
-      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+      "id": "i1915a474",
+      "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.",
       "keywords": [
-        "고대",
-        "보고난",
-        "시장이",
-        "느낀",
-        "현장을",
-        "김상욱"
+        "취급해",
+        "항의",
+        "아버지의",
+        "격한",
+        "아이를",
+        "도둑x"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 113.96,
+      "peak_score": 113.96,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 1,
+          "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796027?m=humor",
+          "score": 98.96
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 77,
+          "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491627&_dcbest=1&page=1",
+          "score": 55.12
+        },
+        {
+          "source": "인벤",
+          "rank": 91,
+          "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765689",
+          "score": 52.85
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "i2272efa7",
+      "title": "‘리센느’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "리센느"
       ],
       "source_count": 2,
-      "post_count": 2,
-      "score": 87.02,
-      "peak_score": 87.02,
+      "post_count": 3,
+      "score": 74.65,
+      "peak_score": 74.65,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -686,21 +856,61 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 6,
-          "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
-          "score": 79.02
+          "rank": 30,
+          "title": "리센느 데뷔 1000일 기념 영상.",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765702",
+          "score": 64.65
         },
         {
           "source": "클리앙",
-          "rank": 65,
-          "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
-          "url": "https://www.clien.net/service/board/park/19311249?od=T31&po=0&category=0&groupCd=",
-          "score": 57.95
+          "rank": 43,
+          "title": "[리센느] 안원잘부 달력이 왔습니다.",
+          "url": "https://www.clien.net/service/board/park/19311261?od=T31&po=0&category=0&groupCd=",
+          "score": 61.44
         }
       ],
-      "rank": 1,
+      "rank": 2,
       "change": "NEW"
+    },
+    {
+      "id": "ia5afa151",
+      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+      "keywords": [
+        "느낀",
+        "보고난",
+        "현장을",
+        "울산",
+        "고대",
+        "김상욱",
+        "시장이"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 86.99,
+      "peak_score": 86.99,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 7,
+          "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
+          "score": 78.99
+        },
+        {
+          "source": "클리앙",
+          "rank": 71,
+          "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+          "url": "https://www.clien.net/service/board/park/19311249?od=T31&po=0&category=0&groupCd=",
+          "score": 56.43
+        }
+      ],
+      "rank": 3,
+      "change": -2
     },
     {
       "id": "i2af08ac5",
@@ -710,8 +920,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 79.73,
-      "peak_score": 79.73,
+      "score": 72.84,
+      "peak_score": 72.84,
       "appearances": 1,
       "sources": [
         "디시인사이드",
@@ -720,173 +930,173 @@
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 18,
+          "rank": 34,
           "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
-          "score": 70.73
+          "score": 63.84
         },
         {
           "source": "인벤",
-          "rank": 60,
+          "rank": 53,
           "title": "역대급 ㅁㅊ놈 등장",
           "url": "https://www.inven.co.kr/board/webzine/2097/2765695",
-          "score": 59.02
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "i0a80db83",
-      "title": "동학농민혁명 수당 120만원. 첫 지급 완료",
-      "keywords": [
-        "지급",
-        "120만원"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 79.23,
-      "peak_score": 79.23,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 17,
-          "title": "동학농민혁명 수당 120만원. 첫 지급 완료",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765700",
-          "score": 71.23
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 41,
-          "title": "동학농민수당 120만원...37명에게 지급",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491605&_dcbest=1&page=1",
-          "score": 62.95
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "id": "idf55914c",
-      "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
-      "keywords": [
-        "격한",
-        "아이를",
-        "아버지의",
-        "6살",
-        "취급해"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 74.09,
-      "peak_score": 74.09,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 29,
-          "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491627&_dcbest=1&page=1",
-          "score": 66.09
-        },
-        {
-          "source": "인벤",
-          "rank": 82,
-          "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765689",
-          "score": 54.29
+          "score": 59.97
         }
       ],
       "rank": 4,
-      "change": "NEW"
+      "change": -2
     },
     {
-      "id": "i8ceb7864",
-      "title": "34살 알바생 언니 호칭 논란",
+      "id": "icf9ca240",
+      "title": "‘오픈ai’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "알바생",
-        "34살",
-        "호칭"
+        "오픈ai"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 68.34,
-      "peak_score": 68.34,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 50,
-          "title": "34살 알바생 언니 호칭 논란",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765681",
-          "score": 60.34
-        },
-        {
-          "source": "더쿠",
-          "rank": 95,
-          "title": "34살 알바생 호칭 논란.jpg",
-          "url": "https://theqoo.net/hot/4439724349",
-          "score": 52.42
-        }
-      ],
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "ibe185f25",
-      "title": "‘스토리’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "스토리"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 62.84,
-      "peak_score": 62.84,
+      "score": 72.84,
+      "peak_score": 72.84,
       "appearances": 1,
       "sources": [
         "디시인사이드",
-        "루리웹"
+        "클리앙"
       ],
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 85,
-          "title": "쿠키런 소아성애 논란으로 스토리 수정햇우...",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491595&_dcbest=1&page=1",
-          "score": 53.84
+          "rank": 34,
+          "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
+          "score": 63.84
         },
         {
-          "source": "루리웹",
-          "rank": 98,
-          "title": "[트릭컬]숙련 교주 줘팸터 1등도 못본다는 스토리",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796669?m=humor_only&t=now",
-          "score": 52.22
+          "source": "클리앙",
+          "rank": 56,
+          "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
+          "url": "https://www.clien.net/service/board/park/19311259?od=T31&po=0&category=0&groupCd=",
+          "score": 59.93
         }
       ],
-      "rank": 6,
+      "rank": 5,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "보고난",
-      "score": 97.8,
+      "keyword": "한국",
+      "score": 162.87,
+      "post_count": 5,
+      "source_count": 4,
+      "best_rank": 2,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "루리웹",
+        "뽐뿌"
+      ],
+      "aliases": [],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "keyword": "일본",
+      "score": 156.67,
+      "post_count": 4,
+      "source_count": 4,
+      "best_rank": 2,
+      "sources": [
+        "더쿠",
+        "루리웹",
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 2,
+      "change": 2
+    },
+    {
+      "keyword": "취급해",
+      "score": 123.68,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹",
+        "인벤"
+      ],
+      "aliases": [
+        "6살",
+        "격한",
+        "아버지",
+        "아이",
+        "항의"
+      ],
+      "rank": 3,
+      "change": 4
+    },
+    {
+      "keyword": "미국",
+      "score": 102.28,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 6,
+      "best_rank": 8,
+      "sources": [
+        "디시인사이드",
+        "루리웹"
+      ],
+      "aliases": [],
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "keyword": "기념",
+      "score": 101.93,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 8,
+      "sources": [
+        "루리웹",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "keyword": "도둑x",
+      "score": 99.1,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 1,
+      "sources": [
+        "루리웹",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 6,
+      "change": "NEW"
+    },
+    {
+      "keyword": "리센느",
+      "score": 98.71,
+      "post_count": 3,
+      "source_count": 2,
+      "best_rank": 30,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 7,
+      "change": "NEW"
+    },
+    {
+      "keyword": "보고난",
+      "score": 96.39,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 7,
       "sources": [
         "인벤",
         "클리앙"
@@ -898,195 +1108,114 @@
         "시장",
         "울산"
       ],
-      "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "keyword": "120만원",
-      "score": 95.12,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 17,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [
-        "지급"
-      ],
-      "rank": 2,
-      "change": "NEW"
+      "rank": 8,
+      "change": -7
     },
     {
       "keyword": "역대급",
-      "score": 91.75,
+      "score": 89.13,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 18,
+      "best_rank": 34,
       "sources": [
         "디시인사이드",
         "인벤"
       ],
       "aliases": [],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "keyword": "일본",
-      "score": 90.67,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 15,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "keyword": "어느",
-      "score": 89.45,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 25,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "aliases": [],
-      "rank": 5,
-      "change": -2
-    },
-    {
-      "keyword": "시대",
-      "score": 87.39,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 36,
-      "sources": [
-        "루리웹",
-        "뽐뿌"
-      ],
-      "aliases": [],
-      "rank": 6,
-      "change": "NEW"
-    },
-    {
-      "keyword": "취급해",
-      "score": 85.77,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 29,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "aliases": [
-        "6살",
-        "격한",
-        "아버지",
-        "아이",
-        "항의"
-      ],
-      "rank": 7,
-      "change": "NEW"
-    },
-    {
-      "keyword": "외국인",
-      "score": 85.7,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 26,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 8,
-      "change": "NEW"
-    },
-    {
-      "keyword": "34살",
-      "score": 80.63,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 50,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [
-        "알바생",
-        "호칭"
-      ],
       "rank": 9,
-      "change": "NEW"
+      "change": -6
     },
     {
-      "keyword": "스토리",
-      "score": 75.13,
+      "keyword": "오픈ai",
+      "score": 88.77,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 85,
+      "best_rank": 34,
       "sources": [
         "디시인사이드",
-        "루리웹"
+        "클리앙"
       ],
       "aliases": [],
       "rank": 10,
+      "change": "NEW"
+    },
+    {
+      "keyword": "무죄",
+      "score": 85.11,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 42,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 11,
+      "change": "NEW"
+    },
+    {
+      "keyword": "ai",
+      "score": 83.02,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 56,
+      "sources": [
+        "루리웹",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 12,
       "change": "NEW"
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "한국남자 절반이 전과자 팩트첵크",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77794993?m=humor",
-      "score": 98.95,
-      "views": 20841,
-      "comments": 173
+      "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의 jpg.",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796027?m=humor",
+      "score": 98.96,
+      "views": 16357,
+      "comments": 83
     },
     {
       "source": "뽐뿌",
-      "title": "경북 구미 월세 3만원 원룸 수준",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230661",
-      "score": 93.96,
-      "views": 21525,
-      "comments": 51
+      "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\"",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229976",
+      "score": 86.4,
+      "views": 21824,
+      "comments": 127
     },
     {
       "source": "더쿠",
       "title": "아내가 차린 딸기 접시를 보고 실망한 남편",
       "url": "https://theqoo.net/hot/4439767425",
-      "score": 85.53,
-      "views": 65482,
-      "comments": 691
+      "score": 83.37,
+      "views": 70973,
+      "comments": 721
     },
     {
       "source": "인벤",
       "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
       "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
-      "score": 79.02,
-      "views": 743,
-      "comments": 37
+      "score": 78.99,
+      "views": 1262,
+      "comments": 59
     },
     {
       "source": "디시인사이드",
-      "title": "고딩 빋붕이 오늘 집회 참가했다",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491647&_dcbest=1&page=1",
-      "score": 72.87,
-      "views": 1729,
-      "comments": 33
+      "title": "푸는 그냥 엄마한테 잘 배운것뿐이라구요",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491677&_dcbest=1&page=1",
+      "score": 71.4,
+      "views": 1211,
+      "comments": 15
     },
     {
       "source": "클리앙",
-      "title": "너무나도 상식적이고 맞는말을 왜 MBC는 못하나",
-      "url": "https://www.clien.net/service/board/park/19311247?od=T31&po=0&category=0&groupCd=",
-      "score": 69.75,
-      "views": 1115,
-      "comments": 4
+      "title": "클리앙 글들을 읽어보니,,",
+      "url": "https://www.clien.net/service/board/park/19311253?od=T31&po=0&category=0&groupCd=",
+      "score": 70.23,
+      "views": 984,
+      "comments": 14
     }
   ]
 }
