@@ -1,293 +1,293 @@
 {
   "version": 1,
-  "date": "2026-12-19",
-  "label": "2026년 12월 19일",
-  "collected_at": "2026-12-19T23:27:27.058427+09:00",
+  "date": "2026-12-20",
+  "label": "2026년 12월 20일",
+  "collected_at": "2026-12-20T02:35:28.879087+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘토요일’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #스포. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점’입니다. 실시간 키워드 상위: #보고난. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 6,
     "ok_sources": 6,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 20,
-    "keywords": 14,
-    "top100_views": 722355,
-    "top100_comments": 6986
+    "daily_issues": 6,
+    "keywords": 10,
+    "top100_views": 840099,
+    "top100_comments": 7865
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘토요일’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "3개 커뮤니티에서 3개 관련 인기글이 포착됐습니다.",
-      "issue_id": "ia06d52e5"
+      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+      "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
+      "issue_id": "ia5afa151"
     },
     {
       "type": "post",
-      "title": "푸틴, 러시아군 병력 250만명 상향 명령",
+      "title": "한국남자 절반이 전과자 팩트첵크",
       "text": "루리웹에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77791453?m=humor"
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77794993?m=humor"
     },
     {
       "type": "keyword",
-      "title": "#스포",
-      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
-      "keyword": "스포"
+      "title": "#보고난",
+      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
+      "keyword": "보고난"
     }
   ],
   "top_posts": [
-    {
-      "title": "푸틴, 러시아군 병력 250만명 상향 명령",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77791453?m=humor",
-      "first_seen": "2026-12-19T17:23:00.416901+09:00",
-      "last_seen": "2026-12-19T22:06:31.427509+09:00",
-      "peak_score": 98.53,
-      "max_views": 28095,
-      "max_likes": 125,
-      "max_comments": 132,
-      "appearances": 2,
-      "score": 108.61,
-      "views": 28095,
-      "likes": 125,
-      "comments": 132,
-      "change": 0
-    },
-    {
-      "title": "병무청 체신 근황 ㅋㅋㅋㅋㅋ",
-      "source": "루리웹",
-      "category": "유머",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77787167?m=humor",
-      "first_seen": "2026-12-19T10:44:36.321242+09:00",
-      "last_seen": "2026-12-19T11:27:00.578509+09:00",
-      "peak_score": 98.54,
-      "max_views": 22290,
-      "max_likes": 100,
-      "max_comments": 48,
-      "appearances": 2,
-      "score": 107.74,
-      "views": 22290,
-      "likes": 100,
-      "comments": 48,
-      "change": 0
-    },
-    {
-      "title": "아무리 인간이 짐승보다 약해도 100명이면 이기겠지???",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77784409?m=humor",
-      "first_seen": "2026-12-19T04:01:26.766559+09:00",
-      "last_seen": "2026-12-19T04:45:06.488002+09:00",
-      "peak_score": 98.95,
-      "max_views": 11749,
-      "max_likes": 81,
-      "max_comments": 60,
-      "appearances": 2,
-      "score": 107.59,
-      "views": 11749,
-      "likes": 81,
-      "comments": 60,
-      "change": 0
-    },
-    {
-      "title": "사마리아인] \"착한 조선족이 어딨냐\"를 알아보자",
-      "source": "루리웹",
-      "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77788337?m=humor",
-      "first_seen": "2026-12-19T17:23:00.416901+09:00",
-      "last_seen": "2026-12-19T17:23:00.416901+09:00",
-      "peak_score": 98.54,
-      "max_views": 11364,
-      "max_likes": 117,
-      "max_comments": 90,
-      "appearances": 1,
-      "score": 107.42,
-      "views": 11364,
-      "likes": 117,
-      "comments": 90,
-      "change": 0
-    },
     {
       "title": "한국남자 절반이 전과자 팩트첵크",
       "source": "루리웹",
       "category": "이슈",
       "url": "https://bbs.ruliweb.com/best/board/300143/read/77794993?m=humor",
       "first_seen": "2026-12-19T23:27:27.058427+09:00",
-      "last_seen": "2026-12-19T23:27:27.058427+09:00",
-      "peak_score": 97.71,
-      "max_views": 12967,
-      "max_likes": 87,
-      "max_comments": 122,
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 98.95,
+      "max_views": 20841,
+      "max_likes": 101,
+      "max_comments": 173,
+      "appearances": 2,
+      "score": 109.15,
+      "views": 20841,
+      "likes": 101,
+      "comments": 173,
+      "change": 4
+    },
+    {
+      "title": "한국해군 .. 잠수함 실제생활 모습",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796891?m=humor",
+      "first_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 96.59,
+      "max_views": 16205,
+      "max_likes": 115,
+      "max_comments": 91,
       "appearances": 1,
-      "score": 107.1,
-      "views": 12967,
-      "likes": 87,
-      "comments": 122,
+      "score": 105.98,
+      "views": 16205,
+      "likes": 115,
+      "comments": 91,
       "change": "NEW"
     },
     {
-      "title": "100세 시대가 싫다는 배두나",
-      "source": "루리웹",
+      "title": "경북 구미 월세 3만원 원룸 수준",
+      "source": "뽐뿌",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77792979?m=humor",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230661",
       "first_seen": "2026-12-19T22:06:31.427509+09:00",
-      "last_seen": "2026-12-19T22:06:31.427509+09:00",
-      "peak_score": 96.17,
-      "max_views": 22553,
-      "max_likes": 296,
-      "max_comments": 67,
-      "appearances": 1,
-      "score": 105.44,
-      "views": 22553,
-      "likes": 296,
-      "comments": 67,
-      "change": -1
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 93.96,
+      "max_views": 21525,
+      "max_likes": 0,
+      "max_comments": 51,
+      "appearances": 2,
+      "score": 104.16,
+      "views": 21525,
+      "likes": 0,
+      "comments": 51,
+      "change": "NEW"
     },
     {
-      "title": "페미 게이머에 대한 따거의 일침.jpg",
+      "title": "저격)불이 안 꺼지는 이유",
       "source": "루리웹",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77788604?m=humor",
-      "first_seen": "2026-12-19T16:03:15.737126+09:00",
-      "last_seen": "2026-12-19T16:03:15.737126+09:00",
-      "peak_score": 95.77,
-      "max_views": 14028,
-      "max_likes": 143,
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796760?m=humor",
+      "first_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 92.14,
+      "max_views": 7145,
+      "max_likes": 92,
       "max_comments": 63,
       "appearances": 1,
-      "score": 104.54,
-      "views": 14028,
-      "likes": 143,
+      "score": 101.53,
+      "views": 7145,
+      "likes": 92,
       "comments": 63,
-      "change": -1
+      "change": "NEW"
     },
     {
-      "title": "사마리아인] \"ㅇㅂ/ㅁㄱ이 착한일을 한다고?\"를 알아보자",
-      "source": "루리웹",
+      "title": "아내가 차린 딸기 접시를 보고 실망한 남편",
+      "source": "더쿠",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77788445?m=humor",
-      "first_seen": "2026-12-19T16:03:15.737126+09:00",
-      "last_seen": "2026-12-19T16:03:15.737126+09:00",
-      "peak_score": 95.42,
-      "max_views": 8978,
-      "max_likes": 75,
-      "max_comments": 69,
-      "appearances": 1,
-      "score": 104.19,
-      "views": 8978,
-      "likes": 75,
-      "comments": 69,
-      "change": -1
+      "url": "https://theqoo.net/hot/4439767425",
+      "first_seen": "2026-12-19T23:27:27.058427+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 85.53,
+      "max_views": 65482,
+      "max_likes": 0,
+      "max_comments": 691,
+      "appearances": 2,
+      "score": 95.73,
+      "views": 65482,
+      "likes": 0,
+      "comments": 691,
+      "change": "NEW"
     },
     {
-      "title": "뭐만 하면 졸트라크 운운하는게 멸칭인 아닌 이유.jpg",
-      "source": "루리웹",
+      "title": "ㅇㅎ) 꽃빵 + 유용한 사이트 50개",
+      "source": "인벤",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77786623?m=humor",
-      "first_seen": "2026-12-19T08:20:15.827884+09:00",
-      "last_seen": "2026-12-19T08:20:15.827884+09:00",
-      "peak_score": 95.98,
-      "max_views": 10868,
-      "max_likes": 77,
-      "max_comments": 34,
-      "appearances": 1,
-      "score": 104.11,
-      "views": 10868,
-      "likes": 77,
-      "comments": 34,
-      "change": -1
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765664",
+      "first_seen": "2026-12-19T23:27:27.058427+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 83.95,
+      "max_views": 7561,
+      "max_likes": 14,
+      "max_comments": 79,
+      "appearances": 2,
+      "score": 94.15,
+      "views": 7561,
+      "likes": 14,
+      "comments": 79,
+      "change": 30
     },
     {
-      "title": "다들 공익 근무했던 곳에서 말해보자",
-      "source": "루리웹",
+      "title": "싱글벙글 65세",
+      "source": "디시인사이드",
       "category": "이슈",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77782136?m=humor",
-      "first_seen": "2026-12-19T00:04:19.384423+09:00",
-      "last_seen": "2026-12-19T00:04:19.384423+09:00",
-      "peak_score": 96.59,
-      "max_views": 18827,
-      "max_likes": 79,
-      "max_comments": 123,
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491556&_dcbest=1&page=1",
+      "first_seen": "2026-12-19T23:27:27.058427+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 82.19,
+      "max_views": 21699,
+      "max_likes": 210,
+      "max_comments": 200,
+      "appearances": 2,
+      "score": 92.39,
+      "views": 21699,
+      "likes": 210,
+      "comments": 200,
+      "change": 35
+    },
+    {
+      "title": "병원 연 300회 넘으면 본인부담 90%",
+      "source": "인벤",
+      "category": "이슈",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765665",
+      "first_seen": "2026-12-19T23:27:27.058427+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 79.63,
+      "max_views": 3538,
+      "max_likes": 0,
+      "max_comments": 29,
+      "appearances": 2,
+      "score": 89.83,
+      "views": 3538,
+      "likes": 0,
+      "comments": 29,
+      "change": 46
+    },
+    {
+      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+      "source": "인벤",
+      "category": "이슈",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
+      "first_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 79.02,
+      "max_views": 743,
+      "max_likes": 0,
+      "max_comments": 37,
       "appearances": 1,
-      "score": 104.03,
-      "views": 18827,
-      "likes": 79,
-      "comments": 123,
-      "change": -1
+      "score": 88.41,
+      "views": 743,
+      "likes": 0,
+      "comments": 37,
+      "change": "NEW"
+    },
+    {
+      "title": "한국은행이 지방 이전하면 안되는 이유라도 있나요?",
+      "source": "클리앙",
+      "category": "이슈",
+      "url": "https://www.clien.net/service/board/park/19311208?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2026-12-19T23:27:27.058427+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "peak_score": 78.13,
+      "max_views": 3976,
+      "max_likes": 9,
+      "max_comments": 61,
+      "appearances": 2,
+      "score": 88.33,
+      "views": 3976,
+      "likes": 9,
+      "comments": 61,
+      "change": 54
     }
   ],
   "rising": [
-    {
-      "source": "인벤",
-      "title": "ㅇㅎ) 비키니 입고 걷는 눈나",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765656",
-      "category": "이슈",
-      "views": 2826,
-      "likes": 0,
-      "comments": 11,
-      "score": 68.03,
-      "change": 38,
-      "current_rank": 22,
-      "new_entry": false,
-      "delta_views": 2265,
-      "delta_likes": 0,
-      "delta_comments": 10,
-      "rank_gain": 38,
-      "rising_score": 89.72,
-      "rising_rank": 1,
-      "window_minutes": 81
-    },
-    {
-      "source": "디시인사이드",
-      "title": "젊은 애들이 왜 일하기 싫어하는가? <- 질문이 이상함",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491526&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 10970,
-      "likes": 276,
-      "comments": 440,
-      "score": 65.08,
-      "change": 0,
-      "current_rank": 31,
-      "new_entry": false,
-      "delta_views": 3955,
-      "delta_likes": 82,
-      "delta_comments": 162,
-      "rank_gain": 0,
-      "rising_score": 85.0,
-      "rising_rank": 2,
-      "window_minutes": 81
-    },
     {
       "source": "루리웹",
       "title": "한국남자 절반이 전과자 팩트첵크",
       "url": "https://bbs.ruliweb.com/best/board/300143/read/77794993?m=humor",
       "category": "이슈",
-      "views": 12967,
-      "likes": 87,
-      "comments": 122,
-      "score": 97.71,
-      "change": "NEW",
+      "views": 20841,
+      "likes": 101,
+      "comments": 173,
+      "score": 98.95,
+      "change": 0,
       "current_rank": 1,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
+      "new_entry": false,
+      "delta_views": 7874,
+      "delta_likes": 14,
+      "delta_comments": 51,
       "rank_gain": 0,
-      "rising_score": 83.04,
+      "rising_score": 100.0,
+      "rising_rank": 1,
+      "window_minutes": 188
+    },
+    {
+      "source": "클리앙",
+      "title": "답답해서 씁니다 진짜...",
+      "url": "https://www.clien.net/service/board/park/19311217?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 3771,
+      "likes": 12,
+      "comments": 22,
+      "score": 56.01,
+      "change": 0,
+      "current_rank": 69,
+      "new_entry": false,
+      "delta_views": 3442,
+      "delta_likes": 8,
+      "delta_comments": 19,
+      "rank_gain": 0,
+      "rising_score": 100.0,
+      "rising_rank": 2,
+      "window_minutes": 188
+    },
+    {
+      "source": "더쿠",
+      "title": "팬끼리 육탄전 벌였다는 어느 배우 팬미팅",
+      "url": "https://theqoo.net/hot/4439761561",
+      "category": "연예",
+      "views": 61029,
+      "likes": 0,
+      "comments": 300,
+      "score": 67.37,
+      "change": 39,
+      "current_rank": 25,
+      "new_entry": false,
+      "delta_views": 50514,
+      "delta_likes": 0,
+      "delta_comments": 210,
+      "rank_gain": 39,
+      "rising_score": 82.86,
       "rising_rank": 3,
-      "window_minutes": 81
+      "window_minutes": 188
     },
     {
       "source": "루리웹",
-      "title": "MCU)둠스데이 재밌게 보고왔는데 정말 공감가는 평가",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77794963?m=humor",
+      "title": "한국해군 .. 잠수함 실제생활 모습",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796891?m=humor",
       "category": "이슈",
-      "views": 7128,
-      "likes": 56,
-      "comments": 67,
-      "score": 94.11,
+      "views": 16205,
+      "likes": 115,
+      "comments": 91,
+      "score": 96.59,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -295,19 +295,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.53,
+      "rising_score": 82.57,
       "rising_rank": 4,
-      "window_minutes": 81
+      "window_minutes": 188
     },
     {
-      "source": "루리웹",
-      "title": "냉장고를 부탁해는 초심을 잃었다",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77792339?m=humor",
+      "source": "뽐뿌",
+      "title": "경북 구미 월세 3만원 원룸 수준",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230661",
       "category": "이슈",
-      "views": 23113,
-      "likes": 108,
-      "comments": 48,
-      "score": 93.84,
+      "views": 21525,
+      "likes": 0,
+      "comments": 51,
+      "score": 93.96,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -315,19 +315,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 81.41,
+      "rising_score": 81.46,
       "rising_rank": 5,
-      "window_minutes": 81
+      "window_minutes": 188
     },
     {
       "source": "루리웹",
-      "title": "[에픽게임즈] 플레이트업! (무료)",
-      "url": "https://bbs.ruliweb.com/market/board/1020/read/110020",
-      "category": "게임",
-      "views": 32547,
-      "likes": 111,
-      "comments": 7,
-      "score": 85.65,
+      "title": "저격)불이 안 꺼지는 이유",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77796760?m=humor",
+      "category": "이슈",
+      "views": 7145,
+      "likes": 92,
+      "comments": 63,
+      "score": 92.14,
       "change": "NEW",
       "current_rank": 4,
       "new_entry": true,
@@ -335,59 +335,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 77.97,
+      "rising_score": 80.7,
       "rising_rank": 6,
-      "window_minutes": 81
+      "window_minutes": 188
     },
     {
       "source": "인벤",
-      "title": "서울대 의대 최연소 졸업한분 근황",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765655",
+      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
       "category": "이슈",
-      "views": 3193,
-      "likes": 2,
-      "comments": 14,
-      "score": 69.86,
-      "change": 2,
-      "current_rank": 20,
-      "new_entry": false,
-      "delta_views": 2247,
-      "delta_likes": 2,
-      "delta_comments": 11,
-      "rank_gain": 2,
-      "rising_score": 77.29,
-      "rising_rank": 7,
-      "window_minutes": 81
-    },
-    {
-      "source": "인벤",
-      "title": "ㅇㅎ) 꽃빵 + 유용한 사이트 50개",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765664",
-      "category": "이슈",
-      "views": 2399,
-      "likes": 6,
-      "comments": 38,
-      "score": 83.95,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 77.26,
-      "rising_rank": 8,
-      "window_minutes": 81
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 65세",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491556&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 17255,
-      "likes": 147,
-      "comments": 168,
-      "score": 82.19,
+      "views": 743,
+      "likes": 0,
+      "comments": 37,
+      "score": 79.02,
       "change": "NEW",
       "current_rank": 6,
       "new_entry": true,
@@ -395,19 +355,39 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.52,
-      "rising_rank": 9,
-      "window_minutes": 81
+      "rising_score": 75.19,
+      "rising_rank": 7,
+      "window_minutes": 188
     },
     {
-      "source": "인벤",
-      "title": "병원 연 300회 넘으면 본인부담 90%",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765665",
+      "source": "더쿠",
+      "title": "블라인드) 망한 아시아나 경력은 왜 적어 보내는 거예요? 안 궁금해요",
+      "url": "https://theqoo.net/hot/4439759132",
       "category": "이슈",
-      "views": 1535,
+      "views": 46457,
       "likes": 0,
-      "comments": 19,
-      "score": 79.63,
+      "comments": 887,
+      "score": 70.21,
+      "change": 0,
+      "current_rank": 20,
+      "new_entry": false,
+      "delta_views": 27529,
+      "delta_likes": 0,
+      "delta_comments": 425,
+      "rank_gain": 0,
+      "rising_score": 73.08,
+      "rising_rank": 8,
+      "window_minutes": 188
+    },
+    {
+      "source": "더쿠",
+      "title": "27살인데 27~30부터 ㄹㅇ 느끼는점.jpg",
+      "url": "https://theqoo.net/hot/4439792974",
+      "category": "유머",
+      "views": 44116,
+      "likes": 0,
+      "comments": 466,
+      "score": 73.84,
       "change": "NEW",
       "current_rank": 7,
       "new_entry": true,
@@ -415,230 +395,74 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.44,
+      "rising_score": 73.01,
+      "rising_rank": 9,
+      "window_minutes": 188
+    },
+    {
+      "source": "뽐뿌",
+      "title": "갑자기 일베인증한 야구 선수..jpg",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230900",
+      "category": "스포츠",
+      "views": 5947,
+      "likes": 16,
+      "comments": 47,
+      "score": 73.73,
+      "change": "NEW",
+      "current_rank": 8,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 72.97,
       "rising_rank": 10,
-      "window_minutes": 81
+      "window_minutes": 188
     }
   ],
   "issues": [
     {
-      "id": "ia06d52e5",
-      "title": "‘토요일’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ia5afa151",
+      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
       "keywords": [
-        "토요일"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 128.62,
-      "peak_score": 110.69,
-      "appearances": 3,
-      "sources": [
-        "루리웹",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 2,
-          "title": "토요일 출근의 장점 ㄹㅇ ㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77787247?m=humor",
-          "score": 93.69
-        },
-        {
-          "source": "클리앙",
-          "rank": 36,
-          "title": "토요일 휴일 아침 ㅠ_ㅠ 지방흡입했습니다...하....",
-          "url": "https://www.clien.net/service/board/park/19310890?od=T31&po=0&category=0&groupCd=",
-          "score": 63.45
-        },
-        {
-          "source": "인벤",
-          "rank": 85,
-          "title": "2026년 12월 19일 토요일 간추린 뉴스",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765422",
-          "score": 51.48
-        }
-      ],
-      "first_seen": "2026-12-19T08:20:15.827884+09:00",
-      "last_seen": "2026-12-19T11:27:00.578509+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 3,
-      "rank": 1,
-      "change": 0
-    },
-    {
-      "id": "if553a5cf",
-      "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "트럼프"
-      ],
-      "source_count": 4,
-      "post_count": 7,
-      "score": 126.83,
-      "peak_score": 100.9,
-      "appearances": 3,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "루리웹",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 50,
-          "title": "[속보]트럼프 '주한미군 철수' 가능성 거론…\"공짜 군사지원 비용받아야\"",
-          "url": "https://theqoo.net/hot/4439341745",
-          "score": 60.05
-        },
-        {
-          "source": "클리앙",
-          "rank": 58,
-          "title": "트럼프,윤석열보다 낮은 지지율ᆢ김민석,한준호등 뉴재명들이 큰일했네요!",
-          "url": "https://www.clien.net/service/board/park/19310885?od=T31&po=0&category=0&groupCd=",
-          "score": 57.86
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 62,
-          "title": "트럼프 : 한국이 미국에 막대한 적자 안기고있다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491214&_dcbest=1&page=1",
-          "score": 56.22
-        }
-      ],
-      "first_seen": "2026-10-02T11:10:36.587418+09:00",
-      "last_seen": "2026-12-19T11:27:00.578509+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 4,
-      "rank": 2,
-      "change": 0
-    },
-    {
-      "id": "id42b365d",
-      "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "둠스데이"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 118.04,
-      "peak_score": 104.11,
-      "appearances": 3,
-      "sources": [
-        "디시인사이드",
-        "루리웹",
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 2,
-          "title": "MCU)둠스데이 재밌게 보고왔는데 정말 공감가는 평가",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77794963?m=humor",
-          "score": 94.11
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 49,
-          "title": "싱글벙글 둠스데이 컵라면론",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491562&_dcbest=1&page=1",
-          "score": 62.54
-        }
-      ],
-      "first_seen": "2026-12-16T08:50:18.505271+09:00",
-      "last_seen": "2026-12-19T23:27:27.058427+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 3,
-      "change": 11
-    },
-    {
-      "id": "ifdbb3592",
-      "title": "‘한다고’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "한다고"
+        "고대",
+        "보고난",
+        "시장이",
+        "느낀",
+        "현장을",
+        "김상욱"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 113.89,
-      "peak_score": 104.42,
+      "score": 96.49,
+      "peak_score": 87.02,
       "appearances": 1,
       "sources": [
-        "루리웹",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 2,
-          "title": "사마리아인] \"ㅇㅂ/ㅁㄱ이 착한일을 한다고?\"를 알아보자",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77788445?m=humor",
-          "score": 95.42
-        },
-        {
-          "source": "클리앙",
-          "rank": 49,
-          "title": "이대남들이 시국선언을 한다고 하는데 가소롭군요",
-          "url": "https://www.clien.net/service/board/park/19311000?od=T31&po=0&category=0&groupCd=",
-          "score": 61.03
-        }
-      ],
-      "first_seen": "2026-12-19T16:03:15.737126+09:00",
-      "last_seen": "2026-12-19T16:03:15.737126+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 4,
-      "change": -1
-    },
-    {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명",
-        "지지율"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 111.33,
-      "peak_score": 94.84,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
         "인벤",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "더쿠",
-          "rank": 7,
-          "title": "이명박 \"지금은 싸울 때…이재명 정부 맞서 총공격 나서달라\"",
-          "url": "https://theqoo.net/hot/4439380174",
-          "score": 77.84
-        },
-        {
           "source": "인벤",
-          "rank": 14,
-          "title": "이재명 숨만쉬어도 지지율 오르던 시절",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765430",
-          "score": 73.19
+          "rank": 6,
+          "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
+          "score": 79.02
         },
         {
           "source": "클리앙",
-          "rank": 28,
-          "title": "박근혜 이재명 지지율 추이 비교",
-          "url": "https://www.clien.net/service/board/park/19310879?od=T31&po=0&category=0&groupCd=",
-          "score": 67.12
+          "rank": 65,
+          "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+          "url": "https://www.clien.net/service/board/park/19311249?od=T31&po=0&category=0&groupCd=",
+          "score": 57.95
         }
       ],
-      "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-12-19T11:27:00.578509+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 3,
-      "rank": 5,
-      "change": -1
+      "first_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 1,
+      "change": "NEW"
     },
     {
       "id": "i2af08ac5",
@@ -646,210 +470,391 @@
       "keywords": [
         "역대급"
       ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 110.22,
-      "peak_score": 93.73,
-      "appearances": 2,
+      "source_count": 2,
+      "post_count": 2,
+      "score": 89.2,
+      "peak_score": 79.73,
+      "appearances": 1,
       "sources": [
-        "루리웹",
-        "뽐뿌",
+        "디시인사이드",
         "인벤"
       ],
       "posts": [
         {
+          "source": "디시인사이드",
+          "rank": 18,
+          "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
+          "score": 70.73
+        },
+        {
           "source": "인벤",
-          "rank": 12,
-          "title": "역대급 '바람기억'",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765371",
-          "score": 74.44
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 51,
-          "title": "역대급 칼치기 초보 클라스",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985248",
-          "score": 59.78
-        },
-        {
-          "source": "루리웹",
-          "rank": 56,
-          "title": "전세계 역대급 장난전화로 모두 속았음",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77787138?m=humor_only&t=now",
-          "score": 58.44
+          "rank": 60,
+          "title": "역대급 ㅁㅊ놈 등장",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765695",
+          "score": 59.02
         }
       ],
       "first_seen": "2026-10-04T11:44:43.352420+09:00",
-      "last_seen": "2026-12-19T07:41:57.747456+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 3,
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": 4
+    },
+    {
+      "id": "i0a80db83",
+      "title": "동학농민혁명 수당 120만원. 첫 지급 완료",
+      "keywords": [
+        "지급",
+        "120만원"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 88.7,
+      "peak_score": 79.23,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 17,
+          "title": "동학농민혁명 수당 120만원. 첫 지급 완료",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765700",
+          "score": 71.23
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 41,
+          "title": "동학농민수당 120만원...37명에게 지급",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491605&_dcbest=1&page=1",
+          "score": 62.95
+        }
+      ],
+      "first_seen": "2026-11-30T09:53:22.552079+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "idf55914c",
+      "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
+      "keywords": [
+        "격한",
+        "아이를",
+        "아버지의",
+        "6살",
+        "취급해"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 83.56,
+      "peak_score": 74.09,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 29,
+          "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491627&_dcbest=1&page=1",
+          "score": 66.09
+        },
+        {
+          "source": "인벤",
+          "rank": 82,
+          "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765689",
+          "score": 54.29
+        }
+      ],
+      "first_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "i8ceb7864",
+      "title": "34살 알바생 언니 호칭 논란",
+      "keywords": [
+        "알바생",
+        "34살",
+        "호칭"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 77.81,
+      "peak_score": 68.34,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 50,
+          "title": "34살 알바생 언니 호칭 논란",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765681",
+          "score": 60.34
+        },
+        {
+          "source": "더쿠",
+          "rank": 95,
+          "title": "34살 알바생 호칭 논란.jpg",
+          "url": "https://theqoo.net/hot/4439724349",
+          "score": 52.42
+        }
+      ],
+      "first_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "id": "ibe185f25",
+      "title": "‘스토리’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "스토리"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 72.31,
+      "peak_score": 62.84,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "루리웹"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 85,
+          "title": "쿠키런 소아성애 논란으로 스토리 수정햇우...",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491595&_dcbest=1&page=1",
+          "score": 53.84
+        },
+        {
+          "source": "루리웹",
+          "rank": 98,
+          "title": "[트릭컬]숙련 교주 줘팸터 1등도 못본다는 스토리",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796669?m=humor_only&t=now",
+          "score": 52.22
+        }
+      ],
+      "first_seen": "2026-12-20T02:35:28.879087+09:00",
+      "last_seen": "2026-12-20T02:35:28.879087+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
       "rank": 6,
-      "change": -1
-    },
-    {
-      "id": "icbcc6f0d",
-      "title": "‘12월’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "12월"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 107.41,
-      "peak_score": 97.94,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 4,
-          "title": "네이버 멤버십 데이 12월 21일 20만원 이상 단일 상품 구매 시 혜택",
-          "url": "https://bbs.ruliweb.com/market/board/1020/read/110037",
-          "score": 88.94
-        },
-        {
-          "source": "인벤",
-          "rank": 64,
-          "title": "로또 제1255회차 당첨번호 (2026년 12월 19일 추첨)",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765646",
-          "score": 60.52
-        }
-      ],
-      "first_seen": "2026-10-14T15:47:19.348544+09:00",
-      "last_seen": "2026-12-19T22:06:31.427509+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 7,
-      "change": -1
-    },
-    {
-      "id": "i5781c296",
-      "title": "‘네이버’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "네이버"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 107.41,
-      "peak_score": 97.94,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 4,
-          "title": "네이버 멤버십 데이 12월 21일 20만원 이상 단일 상품 구매 시 혜택",
-          "url": "https://bbs.ruliweb.com/market/board/1020/read/110037",
-          "score": 88.94
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 57,
-          "title": "[네이버] 포틀랜드 기어 케스케이드 백팩 Standard 블랙 (146,000원/무료)",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757608",
-          "score": 61.06
-        }
-      ],
-      "first_seen": "2026-09-27T20:23:34.525151+09:00",
-      "last_seen": "2026-12-19T22:06:31.427509+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 8,
-      "change": -1
-    },
-    {
-      "id": "i01009091",
-      "title": "‘김민석’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "김민석"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 102.02,
-      "peak_score": 92.55,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 4,
-          "title": "김민석 표정 떴다....ㅠ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491383&_dcbest=1&page=1",
-          "score": 83.55
-        },
-        {
-          "source": "인벤",
-          "rank": 42,
-          "title": "호남서도 與 공개 질타…김민석 책임론 고조",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765528",
-          "score": 62.45
-        }
-      ],
-      "first_seen": "2026-10-07T09:11:43.132658+09:00",
-      "last_seen": "2026-12-19T16:03:15.737126+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 9,
-      "change": -1
-    },
-    {
-      "id": "ibd7a1014",
-      "title": "‘65세’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "65세"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 100.66,
-      "peak_score": 91.19,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 6,
-          "title": "싱글벙글 65세",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491556&_dcbest=1&page=1",
-          "score": 82.19
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 36,
-          "title": "65세 이상 복지 혜택 정리.jpg",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230745",
-          "score": 64.38
-        }
-      ],
-      "first_seen": "2026-12-19T23:27:27.058427+09:00",
-      "last_seen": "2026-12-19T23:27:27.058427+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 10,
       "change": "NEW"
     }
   ],
   "realtime_issues": [
     {
-      "id": "id42b365d",
-      "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ia5afa151",
+      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
       "keywords": [
-        "둠스데이"
+        "고대",
+        "보고난",
+        "시장이",
+        "느낀",
+        "현장을",
+        "김상욱"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 104.11,
-      "peak_score": 104.11,
+      "post_count": 2,
+      "score": 87.02,
+      "peak_score": 87.02,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 6,
+          "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
+          "score": 79.02
+        },
+        {
+          "source": "클리앙",
+          "rank": 65,
+          "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+          "url": "https://www.clien.net/service/board/park/19311249?od=T31&po=0&category=0&groupCd=",
+          "score": 57.95
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "i2af08ac5",
+      "title": "‘역대급’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "역대급"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 79.73,
+      "peak_score": 79.73,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 18,
+          "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
+          "score": 70.73
+        },
+        {
+          "source": "인벤",
+          "rank": 60,
+          "title": "역대급 ㅁㅊ놈 등장",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765695",
+          "score": 59.02
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i0a80db83",
+      "title": "동학농민혁명 수당 120만원. 첫 지급 완료",
+      "keywords": [
+        "지급",
+        "120만원"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 79.23,
+      "peak_score": 79.23,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 17,
+          "title": "동학농민혁명 수당 120만원. 첫 지급 완료",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765700",
+          "score": 71.23
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 41,
+          "title": "동학농민수당 120만원...37명에게 지급",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491605&_dcbest=1&page=1",
+          "score": 62.95
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "idf55914c",
+      "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
+      "keywords": [
+        "격한",
+        "아이를",
+        "아버지의",
+        "6살",
+        "취급해"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 74.09,
+      "peak_score": 74.09,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 29,
+          "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491627&_dcbest=1&page=1",
+          "score": 66.09
+        },
+        {
+          "source": "인벤",
+          "rank": 82,
+          "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765689",
+          "score": 54.29
+        }
+      ],
+      "rank": 4,
+      "change": "NEW"
+    },
+    {
+      "id": "i8ceb7864",
+      "title": "34살 알바생 언니 호칭 논란",
+      "keywords": [
+        "알바생",
+        "34살",
+        "호칭"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 68.34,
+      "peak_score": 68.34,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 50,
+          "title": "34살 알바생 언니 호칭 논란",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765681",
+          "score": 60.34
+        },
+        {
+          "source": "더쿠",
+          "rank": 95,
+          "title": "34살 알바생 호칭 논란.jpg",
+          "url": "https://theqoo.net/hot/4439724349",
+          "score": 52.42
+        }
+      ],
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "id": "ibe185f25",
+      "title": "‘스토리’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "스토리"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 62.84,
+      "peak_score": 62.84,
       "appearances": 1,
       "sources": [
         "디시인사이드",
@@ -857,306 +862,69 @@
       ],
       "posts": [
         {
-          "source": "루리웹",
-          "rank": 2,
-          "title": "MCU)둠스데이 재밌게 보고왔는데 정말 공감가는 평가",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77794963?m=humor",
-          "score": 94.11
-        },
-        {
           "source": "디시인사이드",
-          "rank": 49,
-          "title": "싱글벙글 둠스데이 컵라면론",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491562&_dcbest=1&page=1",
-          "score": 62.54
-        }
-      ],
-      "rank": 1,
-      "change": 0
-    },
-    {
-      "id": "ibd7a1014",
-      "title": "‘65세’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "65세"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 91.19,
-      "peak_score": 91.19,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 6,
-          "title": "싱글벙글 65세",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491556&_dcbest=1&page=1",
-          "score": 82.19
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 36,
-          "title": "65세 이상 복지 혜택 정리.jpg",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230745",
-          "score": 64.38
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "i75c9fac0",
-      "title": "와사비 뺀 스시 챙겨온 남편",
-      "keywords": [
-        "와사비",
-        "남편",
-        "스시"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 85.55,
-      "peak_score": 85.55,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 10,
-          "title": "와사비 뺀 스시 챙겨온 남편",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765670",
-          "score": 77.55
-        },
-        {
-          "source": "더쿠",
-          "rank": 27,
-          "title": "와사비 없이 스시 챙겨오는 남편",
-          "url": "https://theqoo.net/hot/4439740895",
-          "score": 66.53
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "id": "i8bcd73b9",
-      "title": "‘라이브’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "라이브"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 79.0,
-      "peak_score": 79.0,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 19,
-          "title": "[네이버페이] 제주항공, HD현대, 모두투어 등 (& 라이브, 운세, 보험, 랜덤, 마이펫)",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122113",
-          "score": 70.0
-        },
-        {
-          "source": "인벤",
-          "rank": 37,
-          "title": "박용하의 처음 그날처럼 라이브 동영상",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765668",
-          "score": 64.31
-        }
-      ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i36a25170",
-      "title": "‘모르는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "모르는"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 78.32,
-      "peak_score": 78.32,
-      "appearances": 1,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 21,
-          "title": "이삭토스트 이순채님 사람들이 잘 모르는 점",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765661",
-          "score": 69.32
+          "rank": 85,
+          "title": "쿠키런 소아성애 논란으로 스토리 수정햇우...",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491595&_dcbest=1&page=1",
+          "score": 53.84
         },
         {
           "source": "루리웹",
-          "rank": 83,
-          "title": "암것도 모르는 검머외보다 걍 양덕이 한국문화에 더 열정적인 증거",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77773051?m=humor_only&t=now",
-          "score": 54.72
-        }
-      ],
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "i1060e3b1",
-      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "조희대"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 73.71,
-      "peak_score": 73.71,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 34,
-          "title": "'고려대 법대 출신' 김상욱, 조희대 탄핵 규탄 학생총회에 '후배들 자랑스럽다'",
-          "url": "https://www.clien.net/service/board/park/19311213?od=T31&po=0&category=0&groupCd=",
-          "score": 64.71
-        },
-        {
-          "source": "인벤",
-          "rank": 55,
-          "title": "조희대 탄핵 국면에서 왜 연예인들은 침묵하냐고 묻는 병신들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765652",
-          "score": 61.65
+          "rank": 98,
+          "title": "[트릭컬]숙련 교주 줘팸터 1등도 못본다는 스토리",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77796669?m=humor_only&t=now",
+          "score": 52.22
         }
       ],
       "rank": 6,
-      "change": "NEW"
-    },
-    {
-      "id": "i127a79c5",
-      "title": "스포)문무에 첫 등장한 측천무후",
-      "keywords": [
-        "측천무후",
-        "문무에",
-        "등장한",
-        "스포"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 72.79,
-      "peak_score": 72.79,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 33,
-          "title": "스포)문무에 첫 등장한 측천무후",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765671",
-          "score": 64.79
-        },
-        {
-          "source": "클리앙",
-          "rank": 59,
-          "title": "스포)문무에 첫 등장한 측천무후",
-          "url": "https://www.clien.net/service/board/park/19311214?od=T31&po=0&category=0&groupCd=",
-          "score": 60.71
-        }
-      ],
-      "rank": 7,
-      "change": "NEW"
-    },
-    {
-      "id": "i498f9636",
-      "title": "‘팬미팅’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "팬미팅"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 68.84,
-      "peak_score": 68.84,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 64,
-          "title": "팬끼리 육탄전 벌였다는 어느 배우 팬미팅",
-          "url": "https://theqoo.net/hot/4439761561",
-          "score": 59.84
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 93,
-          "title": "(후기) 갤주 팬미팅 갔다 왔다",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491550&_dcbest=1&page=1",
-          "score": 52.32
-        }
-      ],
-      "rank": 8,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "스포",
-      "score": 114.17,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 33,
+      "keyword": "보고난",
+      "score": 97.8,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 6,
       "sources": [
-        "루리웹",
         "인벤",
         "클리앙"
       ],
-      "aliases": [],
+      "aliases": [
+        "고대",
+        "김상욱",
+        "느낀",
+        "시장",
+        "울산"
+      ],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "keyword": "남편",
-      "score": 108.57,
-      "post_count": 3,
+      "keyword": "120만원",
+      "score": 95.12,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 17,
       "sources": [
-        "더쿠",
+        "디시인사이드",
         "인벤"
       ],
-      "aliases": [],
+      "aliases": [
+        "지급"
+      ],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "keyword": "어느",
-      "score": 105.87,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 64,
+      "keyword": "역대급",
+      "score": 91.75,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 18,
       "sources": [
-        "더쿠",
-        "루리웹",
+        "디시인사이드",
         "인벤"
       ],
       "aliases": [],
@@ -1164,71 +932,75 @@
       "change": "NEW"
     },
     {
-      "keyword": "둠스데",
-      "score": 104.2,
-      "post_count": 3,
+      "keyword": "일본",
+      "score": 90.67,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 2,
+      "best_rank": 15,
       "sources": [
-        "디시인사이드",
-        "루리웹"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 4,
-      "change": 2
-    },
-    {
-      "keyword": "65세",
-      "score": 102.62,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 6,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "aliases": [],
-      "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "한국은행",
-      "score": 102.24,
+      "keyword": "어느",
+      "score": 89.45,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 8,
+      "best_rank": 25,
       "sources": [
-        "뽐뿌",
-        "클리앙"
+        "더쿠",
+        "디시인사이드"
+      ],
+      "aliases": [],
+      "rank": 5,
+      "change": -2
+    },
+    {
+      "keyword": "시대",
+      "score": 87.39,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 36,
+      "sources": [
+        "루리웹",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "와사비",
-      "score": 101.47,
+      "keyword": "취급해",
+      "score": 85.77,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 29,
       "sources": [
-        "더쿠",
+        "디시인사이드",
         "인벤"
       ],
       "aliases": [
-        "스시"
+        "6살",
+        "격한",
+        "아버지",
+        "아이",
+        "항의"
       ],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "라이브",
-      "score": 94.67,
+      "keyword": "외국인",
+      "score": 85.7,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 19,
+      "best_rank": 26,
       "sources": [
-        "뽐뿌",
+        "루리웹",
         "인벤"
       ],
       "aliases": [],
@@ -1236,92 +1008,34 @@
       "change": "NEW"
     },
     {
-      "keyword": "처음",
-      "score": 90.83,
+      "keyword": "34살",
+      "score": 80.63,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 37,
+      "best_rank": 50,
       "sources": [
-        "디시인사이드",
+        "더쿠",
         "인벤"
       ],
-      "aliases": [],
+      "aliases": [
+        "알바생",
+        "호칭"
+      ],
       "rank": 9,
       "change": "NEW"
     },
     {
-      "keyword": "조희대",
-      "score": 89.25,
+      "keyword": "스토리",
+      "score": 75.13,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 34,
+      "best_rank": 85,
       "sources": [
-        "인벤",
-        "클리앙"
+        "디시인사이드",
+        "루리웹"
       ],
-      "aliases": [
-        "탄핵"
-      ],
+      "aliases": [],
       "rank": 10,
-      "change": 1
-    },
-    {
-      "keyword": "측천무후",
-      "score": 88.77,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 33,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [
-        "등장한",
-        "문무"
-      ],
-      "rank": 11,
-      "change": "NEW"
-    },
-    {
-      "keyword": "모르",
-      "score": 87.13,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 21,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 12,
-      "change": "NEW"
-    },
-    {
-      "keyword": "팬미팅",
-      "score": 79.1,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 64,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "aliases": [],
-      "rank": 13,
-      "change": "NEW"
-    },
-    {
-      "keyword": "문제점",
-      "score": 77.91,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 68,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 14,
       "change": "NEW"
     }
   ],
@@ -1330,49 +1044,49 @@
       "source": "루리웹",
       "title": "한국남자 절반이 전과자 팩트첵크",
       "url": "https://bbs.ruliweb.com/best/board/300143/read/77794993?m=humor",
-      "score": 97.71,
-      "views": 12967,
-      "comments": 122
-    },
-    {
-      "source": "인벤",
-      "title": "ㅇㅎ) 꽃빵 + 유용한 사이트 50개",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2765664",
-      "score": 83.95,
-      "views": 2399,
-      "comments": 38
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 65세",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491556&_dcbest=1&page=1",
-      "score": 82.19,
-      "views": 17255,
-      "comments": 168
-    },
-    {
-      "source": "클리앙",
-      "title": "한국은행이 지방 이전하면 안되는 이유라도 있나요?",
-      "url": "https://www.clien.net/service/board/park/19311208?od=T31&po=0&category=0&groupCd=",
-      "score": 78.13,
-      "views": 1476,
-      "comments": 39
+      "score": 98.95,
+      "views": 20841,
+      "comments": 173
     },
     {
       "source": "뽐뿌",
-      "title": "[KB스타뱅킹] 스타퀴즈 12/19일자 정답",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122117",
-      "score": 76.83,
-      "views": 4570,
-      "comments": 16
+      "title": "경북 구미 월세 3만원 원룸 수준",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230661",
+      "score": 93.96,
+      "views": 21525,
+      "comments": 51
     },
     {
       "source": "더쿠",
-      "title": "블라인드) 망한 아시아나 경력은 왜 적어 보내는 거예요? 안 궁금해요",
-      "url": "https://theqoo.net/hot/4439759132",
-      "score": 73.68,
-      "views": 18928,
-      "comments": 462
+      "title": "아내가 차린 딸기 접시를 보고 실망한 남편",
+      "url": "https://theqoo.net/hot/4439767425",
+      "score": 85.53,
+      "views": 65482,
+      "comments": 691
+    },
+    {
+      "source": "인벤",
+      "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2765704",
+      "score": 79.02,
+      "views": 743,
+      "comments": 37
+    },
+    {
+      "source": "디시인사이드",
+      "title": "고딩 빋붕이 오늘 집회 참가했다",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491647&_dcbest=1&page=1",
+      "score": 72.87,
+      "views": 1729,
+      "comments": 33
+    },
+    {
+      "source": "클리앙",
+      "title": "너무나도 상식적이고 맞는말을 왜 MBC는 못하나",
+      "url": "https://www.clien.net/service/board/park/19311247?od=T31&po=0&category=0&groupCd=",
+      "score": 69.75,
+      "views": 1115,
+      "comments": 4
     }
   ]
 }
