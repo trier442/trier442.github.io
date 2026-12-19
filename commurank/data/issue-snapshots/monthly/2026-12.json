@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-20T05:30:03.254900+09:00",
+  "collected_at": "2026-12-20T06:43:15.634527+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -299,6 +299,48 @@
       "change": 0
     },
     {
+      "id": "if553a5cf",
+      "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "트럼프"
+      ],
+      "source_count": 4,
+      "post_count": 7,
+      "score": 128.86,
+      "peak_score": 100.9,
+      "appearances": 5,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "루리웹",
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 26,
+          "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\"",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229976",
+          "score": 68.65
+        },
+        {
+          "source": "인벤",
+          "rank": 42,
+          "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
+          "score": 64.32
+        }
+      ],
+      "first_seen": "2026-10-02T11:10:36.587418+09:00",
+      "last_seen": "2026-12-20T06:43:15.634527+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
+      "change": 3
+    },
+    {
       "id": "ia06d52e5",
       "title": "‘토요일’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -341,8 +383,8 @@
       "last_seen": "2026-12-19T11:27:00.578509+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 7,
-      "change": 0
+      "rank": 8,
+      "change": -1
     },
     {
       "id": "i1915a474",
@@ -392,8 +434,8 @@
       "last_seen": "2026-12-20T03:41:51.315134+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 8,
-      "change": 0
+      "rank": 9,
+      "change": -1
     },
     {
       "id": "i6c8d8ce2",
@@ -433,50 +475,8 @@
       "last_seen": "2026-12-16T08:50:18.505271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 9,
-      "change": 0
-    },
-    {
-      "id": "if553a5cf",
-      "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "트럼프"
-      ],
-      "source_count": 4,
-      "post_count": 7,
-      "score": 127.95,
-      "peak_score": 100.9,
-      "appearances": 4,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "루리웹",
-        "뽐뿌",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 7,
-          "title": "트럼프 \"대한민국, 사실상 공짜로 안보 누려\"",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229976",
-          "score": 80.64
-        },
-        {
-          "source": "인벤",
-          "rank": 60,
-          "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
-          "score": 60.28
-        }
-      ],
-      "first_seen": "2026-10-02T11:10:36.587418+09:00",
-      "last_seen": "2026-12-20T05:30:03.254900+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 10,
-      "change": 1
+      "change": -1
     },
     {
       "id": "ia0fd1514",
@@ -515,7 +515,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 11,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i9f5e1ed4",
