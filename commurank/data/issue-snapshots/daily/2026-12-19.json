@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-19",
   "label": "2026년 12월 19일",
-  "collected_at": "2026-12-19T16:03:15.737126+09:00",
+  "collected_at": "2026-12-19T17:23:00.416901+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -136,7 +136,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i039fd79c",
@@ -183,7 +183,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 4,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i2af08ac5",
@@ -229,7 +229,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 5,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i01009091",
@@ -267,7 +267,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 6,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i6f050b86",
@@ -305,7 +305,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 7,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i55fe35ed",
@@ -346,7 +346,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 8,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i5c3b062a",
@@ -388,7 +388,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 9,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i1adf40a5",
@@ -427,7 +427,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 10,
-      "change": -2
+      "change": 0
     },
     {
       "id": "idb31281c",
@@ -465,7 +465,83 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 11,
-      "change": -2
+      "change": 0
+    },
+    {
+      "id": "id8548f1c",
+      "title": "‘이세돌’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이세돌"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 92.4,
+      "peak_score": 79.91,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 67,
+          "title": "은퇴 후 AI랑 바둑 다시 붙어봤다는 이세돌",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765555",
+          "score": 58.86
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 74,
+          "title": "한달반동안 바둑해서 ai 한번더 이긴 이세돌 ㄷㄷ (손석희)ㄷㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491381&_dcbest=1&page=1",
+          "score": 56.77
+        }
+      ],
+      "first_seen": "2026-12-19T16:03:15.737126+09:00",
+      "last_seen": "2026-12-19T17:23:00.416901+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 12,
+      "change": 5
+    },
+    {
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "네이버페이"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 92.25,
+      "peak_score": 82.78,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 16,
+          "title": "[네이버페이] 라방 랜덤 5원",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/110027",
+          "score": 73.78
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 69,
+          "title": "[네이버페이] 아우디 10원 받으세요",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=coupon&no=122124",
+          "score": 58.08
+        }
+      ],
+      "first_seen": "2026-09-28T07:08:45.324597+09:00",
+      "last_seen": "2026-12-19T17:23:00.416901+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 13,
+      "change": "NEW"
     },
     {
       "id": "ia3af0886",
@@ -502,7 +578,7 @@
       "last_seen": "2026-12-19T07:41:57.747456+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 12,
+      "rank": 14,
       "change": -2
     },
     {
@@ -542,7 +618,7 @@
       "last_seen": "2026-12-19T11:27:00.578509+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 13,
+      "rank": 15,
       "change": -2
     },
     {
@@ -581,7 +657,7 @@
       "last_seen": "2026-12-19T07:41:57.747456+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
+      "rank": 16,
       "change": -2
     },
     {
@@ -620,7 +696,7 @@
       "last_seen": "2026-12-19T04:45:06.488002+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 15,
+      "rank": 17,
       "change": -2
     },
     {
@@ -658,46 +734,8 @@
       "last_seen": "2026-12-19T04:45:06.488002+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
+      "rank": 18,
       "change": -2
-    },
-    {
-      "id": "id8548f1c",
-      "title": "‘이세돌’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이세돌"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 90.38,
-      "peak_score": 79.91,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 18,
-          "title": "한달반동안 바둑해서 ai 한번더 이긴 이세돌 ㄷㄷ (손석희)ㄷㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491381&_dcbest=1&page=1",
-          "score": 69.91
-        },
-        {
-          "source": "인벤",
-          "rank": 26,
-          "title": "은퇴 후 AI랑 바둑 다시 뒀다는 이세돌",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765537",
-          "score": 67.21
-        }
-      ],
-      "first_seen": "2026-12-19T16:03:15.737126+09:00",
-      "last_seen": "2026-12-19T16:03:15.737126+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 17,
-      "change": "NEW"
     },
     {
       "id": "id42b365d",
@@ -734,8 +772,8 @@
       "last_seen": "2026-12-19T00:04:19.384423+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 18,
-      "change": -3
+      "rank": 19,
+      "change": -1
     },
     {
       "id": "i041bfaad",
@@ -775,46 +813,8 @@
       "last_seen": "2026-12-19T00:04:19.384423+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 19,
-      "change": -3
-    },
-    {
-      "id": "i36ddd5fd",
-      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "민주당"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 87.42,
-      "peak_score": 75.93,
-      "appearances": 2,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 25,
-          "title": "정청래 쳐내면 민주당 지지율 10% 오른다?…‘뉴이재명’의 딜레마",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765383",
-          "score": 66.93
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 80,
-          "title": "민주당 시의원, 고려대 공개 조롱 논란",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491128&_dcbest=1&page=1",
-          "score": 53.94
-        }
-      ],
-      "first_seen": "2026-09-30T08:46:44.153676+09:00",
-      "last_seen": "2026-12-19T08:20:15.827884+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
-      "change": -3
+      "change": -1
     }
   ]
 }
