@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-20",
   "label": "2026년 12월 20일",
-  "collected_at": "2026-12-20T08:26:19.571659+09:00",
+  "collected_at": "2026-12-20T09:05:58.233110+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -58,6 +58,44 @@
       "change": 0
     },
     {
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "네이버페이"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 106.0,
+      "peak_score": 96.53,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "루리웹",
+          "rank": 4,
+          "title": "[네이버페이] 일일적립, 클릭 23원, 라이브예고 6원",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/110046",
+          "score": 87.53
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 66,
+          "title": "12/20일자 네이버페이 87원(67원) + 랜덤포인트 모음",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550787",
+          "score": 58.55
+        }
+      ],
+      "first_seen": "2026-09-28T07:08:45.324597+09:00",
+      "last_seen": "2026-12-20T09:05:58.233110+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
       "id": "if553a5cf",
       "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -65,9 +103,9 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 103.57,
+      "score": 104.69,
       "peak_score": 89.64,
-      "appearances": 3,
+      "appearances": 4,
       "sources": [
         "디시인사이드",
         "뽐뿌",
@@ -76,25 +114,25 @@
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 8,
+          "rank": 37,
           "title": "트럼프 \"한국 지도부 900억 달러 무역적자 해소하고, 군비 스스로 부담해라\"",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491761&_dcbest=1&page=1",
-          "score": 73.93
+          "score": 64.77
         },
         {
           "source": "인벤",
-          "rank": 29,
+          "rank": 79,
           "title": "\"한국, 공짜 지원 받고 적자 안겨\"…트럼프, 주한미군 철수 거론",
           "url": "https://www.inven.co.kr/board/webzine/2097/2765713",
-          "score": 64.32
+          "score": 56.0
         }
       ],
       "first_seen": "2026-10-02T11:10:36.587418+09:00",
-      "last_seen": "2026-12-20T08:26:19.571659+09:00",
+      "last_seen": "2026-12-20T09:05:58.233110+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 2,
-      "change": 0
+      "rank": 3,
+      "change": -1
     },
     {
       "id": "ia5afa151",
@@ -136,8 +174,46 @@
       "last_seen": "2026-12-20T06:43:15.634527+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": 0
+      "rank": 4,
+      "change": -1
+    },
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 93.43,
+      "peak_score": 80.94,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 18,
+          "title": "조희대 탄핵이 시끄러운 이유가",
+          "url": "https://www.clien.net/service/board/park/19311289?od=T31&po=0&category=0&groupCd=",
+          "score": 70.94
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 96,
+          "title": "‘계엄때는 침묵’ MBC 아나운서들 집단 행동···조희대 탄핵 반대 샤라웃",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491749&_dcbest=1&page=1",
+          "score": 52.2
+        }
+      ],
+      "first_seen": "2026-10-03T17:31:33.747059+09:00",
+      "last_seen": "2026-12-20T09:05:58.233110+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 5,
+      "change": 6
     },
     {
       "id": "i7c7bb495",
@@ -176,8 +252,8 @@
       "last_seen": "2026-12-20T06:43:15.634527+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": 0
+      "rank": 6,
+      "change": -2
     },
     {
       "id": "iecf53c3f",
@@ -214,8 +290,8 @@
       "last_seen": "2026-12-20T06:43:15.634527+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": 0
+      "rank": 7,
+      "change": -2
     },
     {
       "id": "i2272efa7",
@@ -253,8 +329,8 @@
       "last_seen": "2026-12-20T08:26:19.571659+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 6,
-      "change": 1
+      "rank": 8,
+      "change": -2
     },
     {
       "id": "i2af08ac5",
@@ -291,8 +367,8 @@
       "last_seen": "2026-12-20T03:41:51.315134+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
-      "change": -1
+      "rank": 9,
+      "change": -2
     },
     {
       "id": "i0a80db83",
@@ -330,8 +406,8 @@
       "last_seen": "2026-12-20T02:35:28.879087+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": 0
+      "rank": 10,
+      "change": -2
     },
     {
       "id": "i7dd0ac47",
@@ -369,8 +445,8 @@
       "last_seen": "2026-12-20T06:43:15.634527+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
-      "change": 0
+      "rank": 11,
+      "change": -2
     },
     {
       "id": "idf55914c",
@@ -411,54 +487,8 @@
       "last_seen": "2026-12-20T02:35:28.879087+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 10,
-      "change": 0
-    },
-    {
-      "id": "i1060e3b1",
-      "title": "‘계엄때는 침묵’ MBC 아나운서들 집단 행동···조희대 탄핵 반대 샤라웃",
-      "keywords": [
-        "조희대",
-        "탄핵"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 82.87,
-      "peak_score": 72.4,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 48,
-          "title": "조희대 탄핵에 시끄러운 이유가",
-          "url": "https://www.clien.net/service/board/park/19311289?od=T31&po=0&category=0&groupCd=",
-          "score": 61.4
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 54,
-          "title": "‘계엄때는 침묵’ MBC 아나운서들 집단 행동···조희대 탄핵 반대 샤라웃",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491749&_dcbest=1&page=1",
-          "score": 59.99
-        },
-        {
-          "source": "클리앙",
-          "rank": 70,
-          "title": "조희대 탄핵 기각후 벌어질 일",
-          "url": "https://www.clien.net/service/board/park/19311274?od=T31&po=0&category=0&groupCd=",
-          "score": 56.6
-        }
-      ],
-      "first_seen": "2026-10-03T17:31:33.747059+09:00",
-      "last_seen": "2026-12-20T08:26:19.571659+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 11,
-      "change": "NEW"
+      "rank": 12,
+      "change": -2
     },
     {
       "id": "i7a05fcc0",
@@ -495,7 +525,7 @@
       "last_seen": "2026-12-20T05:30:03.254900+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 12,
+      "rank": 13,
       "change": -1
     },
     {
@@ -533,7 +563,7 @@
       "last_seen": "2026-12-20T03:41:51.315134+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 13,
+      "rank": 14,
       "change": -1
     },
     {
@@ -571,7 +601,7 @@
       "last_seen": "2026-12-20T05:30:03.254900+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
+      "rank": 15,
       "change": -1
     },
     {
@@ -611,7 +641,7 @@
       "last_seen": "2026-12-20T02:35:28.879087+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 15,
+      "rank": 16,
       "change": -1
     },
     {
@@ -649,7 +679,7 @@
       "last_seen": "2026-12-20T02:35:28.879087+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
+      "rank": 17,
       "change": -1
     },
     {
@@ -687,7 +717,7 @@
       "last_seen": "2026-12-20T06:43:15.634527+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 17,
+      "rank": 18,
       "change": -1
     }
   ]
