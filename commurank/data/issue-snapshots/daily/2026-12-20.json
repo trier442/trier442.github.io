@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-20",
   "label": "2026년 12월 20일",
-  "collected_at": "2026-12-20T11:17:54.545014+09:00",
+  "collected_at": "2026-12-20T13:57:33.159903+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -135,6 +135,45 @@
       "change": 0
     },
     {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 102.07,
+      "peak_score": 90.58,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 4,
+          "title": "조희대 이재명 사건 파기환송 9만페이지도 선동이라고 생각합니다",
+          "url": "https://www.clien.net/service/board/park/19311420?od=T31&po=0&category=0&groupCd=",
+          "score": 79.59
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 16,
+          "title": "이재명 맞말 떴다 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491905&_dcbest=1&page=1",
+          "score": 74.74
+        }
+      ],
+      "first_seen": "2026-09-27T13:38:37.715424+09:00",
+      "last_seen": "2026-12-20T13:57:33.159903+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": 1
+    },
+    {
       "id": "ia5afa151",
       "title": "고대 현장을 보고난 후 김상욱 울산 시장이 느낀 점",
       "keywords": [
@@ -174,46 +213,8 @@
       "last_seen": "2026-12-20T06:43:15.634527+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": 0
-    },
-    {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 100.05,
-      "peak_score": 90.58,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 5,
-          "title": "이재명 페루법 위반함 ㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491861&_dcbest=1&page=1",
-          "score": 81.58
-        },
-        {
-          "source": "인벤",
-          "rank": 36,
-          "title": "[속보] 이재명 대통령, 미국·페루 순방 마치고 귀국길",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765757",
-          "score": 65.47
-        }
-      ],
-      "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-12-20T11:17:54.545014+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 5,
-      "change": "NEW"
+      "change": -1
     },
     {
       "id": "i1060e3b1",
@@ -251,7 +252,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 6,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i7c7bb495",
@@ -291,7 +292,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 7,
-      "change": -1
+      "change": 0
     },
     {
       "id": "iecf53c3f",
@@ -329,7 +330,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 8,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i2272efa7",
@@ -368,7 +369,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 9,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i2af08ac5",
@@ -406,7 +407,83 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 10,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "iaeb2a3d9",
+      "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대학생"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 89.35,
+      "peak_score": 79.88,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 20,
+          "title": "대학생 여론 흉흉하군요",
+          "url": "https://www.clien.net/service/board/park/19311419?od=T31&po=0&category=0&groupCd=",
+          "score": 70.88
+        },
+        {
+          "source": "인벤",
+          "rank": 84,
+          "title": "[속보] 김민석 \"曺 탄핵은 K-민주주의 성장통…대학생 의견은 무겁게 경청\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765783",
+          "score": 54.66
+        }
+      ],
+      "first_seen": "2026-12-20T13:57:33.159903+09:00",
+      "last_seen": "2026-12-20T13:57:33.159903+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 11,
+      "change": "NEW"
+    },
+    {
+      "id": "i9b1a5a6e",
+      "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대법원장"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 88.89,
+      "peak_score": 78.42,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 26,
+          "title": "[속보] 오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765795",
+          "score": 68.42
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 91,
+          "title": "대법원장 탄핵이 뭐 별건가",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230665",
+          "score": 53.26
+        }
+      ],
+      "first_seen": "2026-11-19T21:56:23.822682+09:00",
+      "last_seen": "2026-12-20T13:57:33.159903+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 12,
+      "change": "NEW"
     },
     {
       "id": "i0a80db83",
@@ -444,8 +521,8 @@
       "last_seen": "2026-12-20T02:35:28.879087+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 11,
-      "change": -1
+      "rank": 13,
+      "change": -2
     },
     {
       "id": "icbcc6f0d",
@@ -483,8 +560,8 @@
       "last_seen": "2026-12-20T11:17:54.545014+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 12,
-      "change": "NEW"
+      "rank": 14,
+      "change": -2
     },
     {
       "id": "ic6ee7349",
@@ -521,8 +598,8 @@
       "last_seen": "2026-12-20T11:17:54.545014+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 13,
-      "change": "NEW"
+      "rank": 15,
+      "change": -2
     },
     {
       "id": "i268dadd0",
@@ -559,7 +636,45 @@
       "last_seen": "2026-12-20T11:17:54.545014+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
+      "rank": 16,
+      "change": -2
+    },
+    {
+      "id": "i1b672c00",
+      "title": "‘치이카와’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "치이카와"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 84.68,
+      "peak_score": 75.21,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 34,
+          "title": "치이카와 한국 일본 인기순위래",
+          "url": "https://theqoo.net/hot/4439986343",
+          "score": 66.21
+        },
+        {
+          "source": "인벤",
+          "rank": 45,
+          "title": "치이카와 쓰고 퇴근하는 이주은",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765796",
+          "score": 62.92
+        }
+      ],
+      "first_seen": "2026-12-06T12:40:58.454128+09:00",
+      "last_seen": "2026-12-20T13:57:33.159903+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 17,
       "change": "NEW"
     },
     {
@@ -598,8 +713,8 @@
       "last_seen": "2026-12-20T06:43:15.634527+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 15,
-      "change": -4
+      "rank": 18,
+      "change": -3
     },
     {
       "id": "i1b2c488f",
@@ -636,61 +751,19 @@
       "last_seen": "2026-12-20T11:17:54.545014+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
-      "change": "NEW"
+      "rank": 19,
+      "change": -3
     },
     {
-      "id": "idf55914c",
-      "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
+      "id": "i4424f79f",
+      "title": "\"우리도 한국처럼\"…해외서 호평받는 '모두의 AI'",
       "keywords": [
-        "격한",
-        "아이를",
-        "아버지의",
-        "6살",
-        "취급해"
+        "ai"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 83.56,
-      "peak_score": 74.09,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 29,
-          "title": "얼탱얼탱 \"6살 아이를 도둑 X 취급해\"...아버지의 격한 항의",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491627&_dcbest=1&page=1",
-          "score": 66.09
-        },
-        {
-          "source": "인벤",
-          "rank": 82,
-          "title": "\"6살 아이를 도둑X 취급해\"...아버지의 격한 항의",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765689",
-          "score": 54.29
-        }
-      ],
-      "first_seen": "2026-12-20T02:35:28.879087+09:00",
-      "last_seen": "2026-12-20T02:35:28.879087+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 17,
-      "change": -5
-    },
-    {
-      "id": "i7a05fcc0",
-      "title": "‘하는데’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "하는데"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 82.47,
-      "peak_score": 73.0,
+      "score": 84.31,
+      "peak_score": 74.84,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -699,101 +772,21 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 39,
-          "title": "이 사진 지금 다섯명째 동치미 같다고 하는데...",
-          "url": "https://theqoo.net/hot/4439855514",
-          "score": 64.0
+          "rank": 30,
+          "title": "\"우리도 한국처럼\"…해외서 호평받는 '모두의 AI'",
+          "url": "https://theqoo.net/hot/4440020948",
+          "score": 66.84
         },
         {
           "source": "디시인사이드",
-          "rank": 86,
-          "title": "렉서스 흑인암내가 어쩌고 하는데 사실 원조는",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491691&_dcbest=1&page=1",
-          "score": 53.77
-        }
-      ],
-      "first_seen": "2026-11-18T16:12:11.417903+09:00",
-      "last_seen": "2026-12-20T05:30:03.254900+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 18,
-      "change": -5
-    },
-    {
-      "id": "icf9ca240",
-      "title": "‘오픈ai’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "오픈ai"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 82.31,
-      "peak_score": 72.84,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 34,
-          "title": "끄덕끄덕 역대급 행보 중이라는 오픈AI",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491639&_dcbest=1&page=1",
-          "score": 63.84
-        },
-        {
-          "source": "클리앙",
           "rank": 56,
-          "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
-          "url": "https://www.clien.net/service/board/park/19311259?od=T31&po=0&category=0&groupCd=",
-          "score": 59.93
+          "title": "싱글벙글 해외에서 칭찬받는 모두의 AI",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491883&_dcbest=1&page=1",
+          "score": 61.27
         }
       ],
-      "first_seen": "2026-12-20T03:41:51.315134+09:00",
-      "last_seen": "2026-12-20T03:41:51.315134+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 19,
-      "change": -5
-    },
-    {
-      "id": "i5497a71f",
-      "title": "[KBO] 키움, 김호령과 4년 총액 55억원(보장 35억원, 옵션 20억원)에 FA 계약",
-      "keywords": [
-        "55억원",
-        "4년",
-        "fa",
-        "kbo",
-        "계약"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 81.81,
-      "peak_score": 72.34,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 39,
-          "title": "[KBO] 키움, 김호령과 4년 총액 55억원(보장 35억원, 옵션 20억원)에 FA 계약",
-          "url": "https://theqoo.net/hot/4439942047",
-          "score": 64.34
-        },
-        {
-          "source": "인벤",
-          "rank": 64,
-          "title": "KBO) FA 중견수 김호령, 키움과 4년 최대 55억원 계약...구단 최대 계약",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765750",
-          "score": 58.93
-        }
-      ],
-      "first_seen": "2026-12-20T11:17:54.545014+09:00",
-      "last_seen": "2026-12-20T11:17:54.545014+09:00",
+      "first_seen": "2026-11-16T15:12:02.074648+09:00",
+      "last_seen": "2026-12-20T13:57:33.159903+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 20,
