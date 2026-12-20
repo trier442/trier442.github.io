@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-21T00:51:26.123894+09:00",
+  "collected_at": "2026-12-21T03:55:03.251333+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -333,6 +333,46 @@
       "change": 0
     },
     {
+      "id": "i9f5e1ed4",
+      "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "인스타"
+      ],
+      "source_count": 2,
+      "post_count": 8,
+      "score": 129.18,
+      "peak_score": 106.78,
+      "appearances": 7,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 22,
+          "title": "언금황 영어 인스타 게시 ㄷㄷ...jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492267&_dcbest=1&page=1",
+          "score": 67.93
+        },
+        {
+          "source": "인벤",
+          "rank": 36,
+          "title": "후방 ㅡ nyao 인스타",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2765974",
+          "score": 64.14
+        }
+      ],
+      "first_seen": "2026-09-29T08:23:09.958029+09:00",
+      "last_seen": "2026-12-21T03:55:03.251333+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 5,
+      "rank": 8,
+      "change": 1
+    },
+    {
       "id": "ia06d52e5",
       "title": "‘토요일’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -375,48 +415,8 @@
       "last_seen": "2026-12-19T11:27:00.578509+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 8,
-      "change": 0
-    },
-    {
-      "id": "i9f5e1ed4",
-      "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "인스타"
-      ],
-      "source_count": 2,
-      "post_count": 8,
-      "score": 128.51,
-      "peak_score": 106.78,
-      "appearances": 6,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 29,
-          "title": "후방 ㅡ 오은담 인스타",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765970",
-          "score": 66.28
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 88,
-          "title": "공승연 인스타 -어제 TVN 행사",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492164&_dcbest=1&page=1",
-          "score": 54.11
-        }
-      ],
-      "first_seen": "2026-09-29T08:23:09.958029+09:00",
-      "last_seen": "2026-12-20T23:46:56.186911+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 8,
       "rank": 9,
-      "change": 0
+      "change": -1
     },
     {
       "id": "i1915a474",
