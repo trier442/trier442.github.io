@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-21T04:46:39.063034+09:00",
+  "collected_at": "2026-12-21T07:15:58.759129+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -191,7 +191,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 4,
-      "change": 1
+      "change": 0
     },
     {
       "id": "i039fd79c",
@@ -232,7 +232,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 5,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i533b29bd",
@@ -311,7 +311,7 @@
       "latest_source_count": 2,
       "latest_post_count": 6,
       "rank": 7,
-      "change": 1
+      "change": 0
     },
     {
       "id": "i1b78f408",
@@ -370,7 +370,7 @@
       "latest_source_count": 4,
       "latest_post_count": 9,
       "rank": 8,
-      "change": -1
+      "change": 0
     },
     {
       "id": "ia06d52e5",
@@ -557,9 +557,9 @@
       ],
       "source_count": 4,
       "post_count": 4,
-      "score": 121.3,
+      "score": 121.89,
       "peak_score": 94.9,
-      "appearances": 7,
+      "appearances": 8,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -569,24 +569,24 @@
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 26,
-          "title": "[속보] 오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2765795",
-          "score": 68.42
+          "source": "클리앙",
+          "rank": 17,
+          "title": "대법원장 탄핵을 정치보복이라고?",
+          "url": "https://www.clien.net/service/board/park/19311781?od=T31&po=0&category=0&groupCd=",
+          "score": 73.18
         },
         {
           "source": "뽐뿌",
-          "rank": 91,
-          "title": "대법원장 탄핵이 뭐 별건가",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230665",
-          "score": 53.26
+          "rank": 40,
+          "title": "정의로운 청년들이 모른척하는 어떤 대법원장",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231891",
+          "score": 63.6
         }
       ],
       "first_seen": "2026-11-19T21:56:23.822682+09:00",
-      "last_seen": "2026-12-20T13:57:33.159903+09:00",
+      "last_seen": "2026-12-21T07:15:58.759129+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
+      "latest_post_count": 2,
       "rank": 13,
       "change": 0
     },
@@ -758,6 +758,46 @@
       "change": 0
     },
     {
+      "id": "ie6fdf8f4",
+      "title": "[안원잘부] 리센느 원이와의 대화 (스압)",
+      "keywords": [
+        "안원잘부",
+        "리센느"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 118.05,
+      "peak_score": 98.0,
+      "appearances": 4,
+      "sources": [
+        "더쿠",
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 5,
+          "title": "[안원잘부] 리센느 원이와의 대화 (스압)",
+          "url": "https://theqoo.net/hot/4440454663",
+          "score": 85.68
+        },
+        {
+          "source": "클리앙",
+          "rank": 84,
+          "title": "리센느-안원잘부 영상을 봤습니다.",
+          "url": "https://www.clien.net/service/board/park/19311770?od=T31&po=0&category=0&groupCd=",
+          "score": 52.96
+        }
+      ],
+      "first_seen": "2026-12-21T00:51:26.123894+09:00",
+      "last_seen": "2026-12-21T07:15:58.759129+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 18,
+      "change": 2
+    },
+    {
       "id": "i153ac4c4",
       "title": "‘젠슨황’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -792,8 +832,8 @@
       "last_seen": "2026-12-05T22:51:40.839328+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 18,
-      "change": 0
+      "rank": 19,
+      "change": -1
     },
     {
       "id": "i5f36ce55",
@@ -830,63 +870,8 @@
       "last_seen": "2026-12-08T10:15:23.768730+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 19,
-      "change": 0
-    },
-    {
-      "id": "ie6fdf8f4",
-      "title": "[안원잘부] 리센느 원이와의 대화 (스압)",
-      "keywords": [
-        "안원잘부",
-        "리센느",
-        "장기휴방"
-      ],
-      "source_count": 3,
-      "post_count": 4,
-      "score": 116.93,
-      "peak_score": 98.0,
-      "appearances": 3,
-      "sources": [
-        "더쿠",
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 4,
-          "title": "[안원잘부] 리센느 원이와의 대화 (스압)",
-          "url": "https://theqoo.net/hot/4440454663",
-          "score": 90.0
-        },
-        {
-          "source": "클리앙",
-          "rank": 38,
-          "title": "리센느-안원잘부 영상을 봤습니다.",
-          "url": "https://www.clien.net/service/board/park/19311770?od=T31&po=0&category=0&groupCd=",
-          "score": 63.8
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 15,
-          "title": "리센느 안원잘부 장기휴방, 하아 복을 걷어차는군요 소속사 바보멍청이들이",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10231831",
-          "score": 71.99
-        },
-        {
-          "source": "더쿠",
-          "rank": 45,
-          "title": "장기휴방 공지에 리센느 안원잘부 채널 댓글 현황",
-          "url": "https://theqoo.net/hot/4440408485",
-          "score": 62.42
-        }
-      ],
-      "first_seen": "2026-12-21T00:51:26.123894+09:00",
-      "last_seen": "2026-12-21T04:46:39.063034+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 4,
       "rank": 20,
-      "change": "NEW"
+      "change": -1
     }
   ]
 }
