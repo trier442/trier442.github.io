@@ -2,26 +2,26 @@
   "version": 1,
   "date": "2026-12-22",
   "label": "2026년 12월 22일",
-  "collected_at": "2026-12-22T03:37:24.799163+09:00",
+  "collected_at": "2026-12-22T08:39:49.687976+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘중앙대’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #미국. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘연세대’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #학생총회. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
-    "sources": 5,
-    "ok_sources": 3,
-    "cached_sources": 2,
+    "sources": 6,
+    "ok_sources": 6,
+    "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 8,
+    "daily_issues": 15,
     "keywords": 20,
-    "top100_views": 582410,
-    "top100_comments": 6705
+    "top100_views": 723910,
+    "top100_comments": 6608
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘중앙대’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "3개 커뮤니티에서 3개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i4290b417"
+      "title": "‘연세대’ 관련 글이 여러 커뮤니티에서 화제",
+      "text": "3개 커뮤니티에서 4개 관련 인기글이 포착됐습니다.",
+      "issue_id": "ic03699c1"
     },
     {
       "type": "post",
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#미국",
-      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
-      "keyword": "미국"
+      "title": "#학생총회",
+      "text": "3개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
+      "keyword": "학생총회"
     }
   ],
   "top_posts": [
@@ -49,11 +49,29 @@
       "max_likes": 174,
       "max_comments": 85,
       "appearances": 2,
-      "score": 107.91,
+      "score": 107.49,
       "views": 28930,
       "likes": 174,
       "comments": 85,
       "change": 0
+    },
+    {
+      "title": "90년대 왕따만화 레전드.JPG",
+      "source": "루리웹",
+      "category": "유머",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77819442?m=humor",
+      "first_seen": "2026-12-22T08:39:49.687976+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "peak_score": 95.83,
+      "max_views": 18271,
+      "max_likes": 57,
+      "max_comments": 41,
+      "appearances": 1,
+      "score": 105.22,
+      "views": 18271,
+      "likes": 57,
+      "comments": 41,
+      "change": "NEW"
     },
     {
       "title": "상속포기해도 내야하는 돈.",
@@ -67,11 +85,29 @@
       "max_likes": 159,
       "max_comments": 91,
       "appearances": 2,
-      "score": 105.56,
+      "score": 105.14,
       "views": 27026,
       "likes": 159,
       "comments": 91,
-      "change": 0
+      "change": -1
+    },
+    {
+      "title": "운동화 끈 이쁘게 묶는 방법",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77819278?m=humor",
+      "first_seen": "2026-12-22T08:39:49.687976+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "peak_score": 93.69,
+      "max_views": 14554,
+      "max_likes": 44,
+      "max_comments": 54,
+      "appearances": 1,
+      "score": 103.08,
+      "views": 14554,
+      "likes": 44,
+      "comments": 54,
+      "change": "NEW"
     },
     {
       "title": "[네이버페이] 일일적립, 클릭 23원, 라이브예고 6원",
@@ -85,11 +121,11 @@
       "max_likes": 183,
       "max_comments": 22,
       "appearances": 5,
-      "score": 103.07,
+      "score": 102.65,
       "views": 52116,
       "likes": 183,
       "comments": 22,
-      "change": 0
+      "change": -2
     },
     {
       "title": "초코파이 vs 몽쉘 vs 오예스.jpg",
@@ -103,11 +139,65 @@
       "max_likes": 67,
       "max_comments": 102,
       "appearances": 2,
-      "score": 102.79,
+      "score": 102.37,
       "views": 19038,
       "likes": 67,
       "comments": 102,
-      "change": 0
+      "change": -2
+    },
+    {
+      "title": "[네이버페이] 일일적립, 클릭 8원, 라이브예고 24원",
+      "source": "루리웹",
+      "category": "이슈",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110092",
+      "first_seen": "2026-12-22T08:39:49.687976+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "peak_score": 88.57,
+      "max_views": 19063,
+      "max_likes": 121,
+      "max_comments": 18,
+      "appearances": 1,
+      "score": 97.96,
+      "views": 19063,
+      "likes": 121,
+      "comments": 18,
+      "change": "NEW"
+    },
+    {
+      "title": "운전 아무나 하는구나 생각나는 짤...",
+      "source": "루리웹",
+      "category": "유머",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77819409?m=humor",
+      "first_seen": "2026-12-22T08:39:49.687976+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "peak_score": 88.0,
+      "max_views": 13850,
+      "max_likes": 27,
+      "max_comments": 46,
+      "appearances": 1,
+      "score": 97.39,
+      "views": 13850,
+      "likes": 27,
+      "comments": 46,
+      "change": "NEW"
+    },
+    {
+      "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+      "source": "더쿠",
+      "category": "이슈",
+      "url": "https://theqoo.net/hot/4441210557",
+      "first_seen": "2026-12-22T08:39:49.687976+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "peak_score": 82.84,
+      "max_views": 24623,
+      "max_likes": 0,
+      "max_comments": 560,
+      "appearances": 1,
+      "score": 92.23,
+      "views": 24623,
+      "likes": 0,
+      "comments": 560,
+      "change": "NEW"
     },
     {
       "title": "해외 유학생 시국선언 SNS계정 줄줄이 정지",
@@ -121,306 +211,255 @@
       "max_likes": 116,
       "max_comments": 65,
       "appearances": 1,
-      "score": 92.34,
+      "score": 91.92,
       "views": 6766,
       "likes": 116,
       "comments": 65,
-      "change": "NEW"
-    },
-    {
-      "title": "젤렌스키, 네탄냐후 보니 계몽령 못할꺼도 읍따",
-      "source": "클리앙",
-      "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19312453?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2026-12-22T02:08:48.873560+09:00",
-      "last_seen": "2026-12-22T03:37:24.799163+09:00",
-      "peak_score": 80.0,
-      "max_views": 466,
-      "max_likes": 0,
-      "max_comments": 0,
-      "appearances": 2,
-      "score": 90.2,
-      "views": 466,
-      "likes": 0,
-      "comments": 0,
-      "change": -1
-    },
-    {
-      "title": "지금 이 시각 부산대 상황 ㄷㄷㄷ",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4441145050",
-      "first_seen": "2026-12-22T02:08:48.873560+09:00",
-      "last_seen": "2026-12-22T03:37:24.799163+09:00",
-      "peak_score": 79.21,
-      "max_views": 40939,
-      "max_likes": 0,
-      "max_comments": 657,
-      "appearances": 2,
-      "score": 89.41,
-      "views": 40939,
-      "likes": 0,
-      "comments": 657,
-      "change": 1
-    },
-    {
-      "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
-      "source": "클리앙",
-      "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19312457?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2026-12-22T03:37:24.799163+09:00",
-      "last_seen": "2026-12-22T03:37:24.799163+09:00",
-      "peak_score": 78.65,
-      "max_views": 2349,
-      "max_likes": 9,
-      "max_comments": 11,
-      "appearances": 1,
-      "score": 88.04,
-      "views": 2349,
-      "likes": 9,
-      "comments": 11,
-      "change": "NEW"
-    },
-    {
-      "title": "이렇게 한 시대가 저무는구나...jpg",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492844&_dcbest=1&page=1",
-      "first_seen": "2026-12-22T03:37:24.799163+09:00",
-      "last_seen": "2026-12-22T03:37:24.799163+09:00",
-      "peak_score": 78.39,
-      "max_views": 15303,
-      "max_likes": 359,
-      "max_comments": 107,
-      "appearances": 1,
-      "score": 87.78,
-      "views": 15303,
-      "likes": 359,
-      "comments": 107,
-      "change": "NEW"
-    },
-    {
-      "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "source": "디시인사이드",
-      "category": "유머",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
-      "first_seen": "2026-12-22T03:37:24.799163+09:00",
-      "last_seen": "2026-12-22T03:37:24.799163+09:00",
-      "peak_score": 77.24,
-      "max_views": 4374,
-      "max_likes": 153,
-      "max_comments": 149,
-      "appearances": 1,
-      "score": 86.63,
-      "views": 4374,
-      "likes": 153,
-      "comments": 149,
-      "change": "NEW"
+      "change": -5
     }
   ],
   "rising": [
-    {
-      "source": "루리웹",
-      "title": "어벤져스: 둠스데이가 망해버린 진짜 이유.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77819217?m=humor_only&t=now",
-      "category": "이슈",
-      "views": 2419,
-      "likes": 22,
-      "comments": 6,
-      "score": 56.48,
-      "change": 15,
-      "current_rank": 63,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 15,
-      "rising_score": 92.31,
-      "rising_rank": 1,
-      "window_minutes": 89
-    },
-    {
-      "source": "루리웹",
-      "title": "MCU) 스포) \"매그니토의 팬이라면 같이 울었을 장면\"",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77816461?m=humor_only&t=now",
-      "category": "이슈",
-      "views": 900,
-      "likes": 10,
-      "comments": 14,
-      "score": 56.12,
-      "change": 15,
-      "current_rank": 65,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 15,
-      "rising_score": 92.31,
-      "rising_rank": 2,
-      "window_minutes": 89
-    },
-    {
-      "source": "인벤",
-      "title": "전소미 빨간 끈 민소매 드레스",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2766373",
-      "category": "연예",
-      "views": 674,
-      "likes": 1,
-      "comments": 3,
-      "score": 56.94,
-      "change": 13,
-      "current_rank": 62,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 13,
-      "rising_score": 90.0,
-      "rising_rank": 3,
-      "window_minutes": 89
-    },
-    {
-      "source": "인벤",
-      "title": "청바지 뒤태 트리플에스 공유빈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2766374",
-      "category": "연예",
-      "views": 621,
-      "likes": 0,
-      "comments": 0,
-      "score": 54.98,
-      "change": 13,
-      "current_rank": 69,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 13,
-      "rising_score": 90.0,
-      "rising_rank": 4,
-      "window_minutes": 89
-    },
-    {
-      "source": "인벤",
-      "title": "털 오프숄더 검스 권은비",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2766372",
-      "category": "연예",
-      "views": 693,
-      "likes": 0,
-      "comments": 0,
-      "score": 54.93,
-      "change": 13,
-      "current_rank": 70,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 13,
-      "rising_score": 90.0,
-      "rising_rank": 5,
-      "window_minutes": 89
-    },
-    {
-      "source": "인벤",
-      "title": "시선이 가는 유아유 지유",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2766375",
-      "category": "연예",
-      "views": 608,
-      "likes": 0,
-      "comments": 0,
-      "score": 54.6,
-      "change": 13,
-      "current_rank": 71,
-      "new_entry": false,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 13,
-      "rising_score": 90.0,
-      "rising_rank": 6,
-      "window_minutes": 89
-    },
     {
       "source": "더쿠",
       "title": "나 펜팔친구랑 거의 10년동안 연락했었는데",
       "url": "https://theqoo.net/hot/4441148974",
       "category": "이슈",
-      "views": 29719,
+      "views": 67604,
       "likes": 0,
-      "comments": 491,
-      "score": 72.37,
-      "change": 25,
-      "current_rank": 14,
+      "comments": 707,
+      "score": 64.42,
+      "change": 0,
+      "current_rank": 40,
       "new_entry": false,
-      "delta_views": 7643,
+      "delta_views": 37885,
       "delta_likes": 0,
-      "delta_comments": 111,
-      "rank_gain": 25,
-      "rising_score": 84.23,
-      "rising_rank": 7,
-      "window_minutes": 89
-    },
-    {
-      "source": "디시인사이드",
-      "title": "오싹오싹 대구 경제 근황",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492824&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 5372,
-      "likes": 75,
-      "comments": 269,
-      "score": 61.97,
-      "change": 0,
-      "current_rank": 36,
-      "new_entry": false,
-      "delta_views": 1907,
-      "delta_likes": 23,
-      "delta_comments": 96,
+      "delta_comments": 216,
       "rank_gain": 0,
-      "rising_score": 82.22,
-      "rising_rank": 8,
-      "window_minutes": 89
-    },
-    {
-      "source": "클리앙",
-      "title": "중앙대 총회서 터진 '폭탄 발언' 의장, 급히 마이크 막더니..",
-      "url": "https://www.clien.net/service/board/park/19312452?od=T31&po=0&category=0&groupCd=",
-      "category": "이슈",
-      "views": 1894,
-      "likes": 4,
-      "comments": 5,
-      "score": 54.38,
-      "change": 0,
-      "current_rank": 74,
-      "new_entry": false,
-      "delta_views": 1882,
-      "delta_likes": 4,
-      "delta_comments": 5,
-      "rank_gain": 0,
-      "rising_score": 80.09,
-      "rising_rank": 9,
-      "window_minutes": 89
+      "rising_score": 86.54,
+      "rising_rank": 1,
+      "window_minutes": 302
     },
     {
       "source": "루리웹",
-      "title": "미스터 비스트가 이 영상에 댓글을 달 때까지 숨도 쉬지 않을거임",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77819156?m=humor_only&t=now",
-      "category": "이슈",
-      "views": 7462,
-      "likes": 96,
-      "comments": 13,
-      "score": 54.48,
-      "change": 13,
-      "current_rank": 72,
-      "new_entry": false,
+      "title": "90년대 왕따만화 레전드.JPG",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77819442?m=humor",
+      "category": "유머",
+      "views": 18271,
+      "likes": 57,
+      "comments": 41,
+      "score": 95.83,
+      "change": "NEW",
+      "current_rank": 1,
+      "new_entry": true,
       "delta_views": 0,
       "delta_likes": 0,
       "delta_comments": 0,
-      "rank_gain": 13,
-      "rising_score": 76.92,
+      "rank_gain": 0,
+      "rising_score": 82.25,
+      "rising_rank": 2,
+      "window_minutes": 302
+    },
+    {
+      "source": "루리웹",
+      "title": "운동화 끈 이쁘게 묶는 방법",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77819278?m=humor",
+      "category": "이슈",
+      "views": 14554,
+      "likes": 44,
+      "comments": 54,
+      "score": 93.69,
+      "change": "NEW",
+      "current_rank": 2,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 81.35,
+      "rising_rank": 3,
+      "window_minutes": 302
+    },
+    {
+      "source": "루리웹",
+      "title": "[네이버페이] 일일적립, 클릭 8원, 라이브예고 24원",
+      "url": "https://bbs.ruliweb.com/market/board/1020/read/110092",
+      "category": "이슈",
+      "views": 19063,
+      "likes": 121,
+      "comments": 18,
+      "score": 88.57,
+      "change": "NEW",
+      "current_rank": 3,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 79.2,
+      "rising_rank": 4,
+      "window_minutes": 302
+    },
+    {
+      "source": "루리웹",
+      "title": "운전 아무나 하는구나 생각나는 짤...",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77819409?m=humor",
+      "category": "유머",
+      "views": 13850,
+      "likes": 27,
+      "comments": 46,
+      "score": 88.0,
+      "change": "NEW",
+      "current_rank": 4,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 78.96,
+      "rising_rank": 5,
+      "window_minutes": 302
+    },
+    {
+      "source": "더쿠",
+      "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+      "url": "https://theqoo.net/hot/4441210557",
+      "category": "이슈",
+      "views": 24623,
+      "likes": 0,
+      "comments": 560,
+      "score": 82.84,
+      "change": "NEW",
+      "current_rank": 5,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 76.79,
+      "rising_rank": 6,
+      "window_minutes": 302
+    },
+    {
+      "source": "인벤",
+      "title": "그들이 키우려 노력하던 악의 씨앗이 만개해버렸네요.",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766413",
+      "category": "이슈",
+      "views": 2149,
+      "likes": 14,
+      "comments": 23,
+      "score": 82.15,
+      "change": "NEW",
+      "current_rank": 6,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 76.5,
+      "rising_rank": 7,
+      "window_minutes": 302
+    },
+    {
+      "source": "인벤",
+      "title": "지방사람들은 못믿는다는 서울 웨이팅수준",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766416",
+      "category": "이슈",
+      "views": 2450,
+      "likes": 3,
+      "comments": 13,
+      "score": 82.07,
+      "change": "NEW",
+      "current_rank": 7,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 76.47,
+      "rising_rank": 8,
+      "window_minutes": 302
+    },
+    {
+      "source": "인벤",
+      "title": "현재 니뽄에서 핫한 17만원짜리 생선구이집",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766414",
+      "category": "생활",
+      "views": 2825,
+      "likes": 0,
+      "comments": 16,
+      "score": 81.78,
+      "change": "NEW",
+      "current_rank": 8,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 76.35,
+      "rising_rank": 9,
+      "window_minutes": 302
+    },
+    {
+      "source": "인벤",
+      "title": "강남 텐프로 업소녀의 2주 수입.jpg",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766408",
+      "category": "이슈",
+      "views": 5325,
+      "likes": 0,
+      "comments": 21,
+      "score": 81.62,
+      "change": "NEW",
+      "current_rank": 9,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 76.28,
       "rising_rank": 10,
-      "window_minutes": 89
+      "window_minutes": 302
     }
   ],
   "issues": [
+    {
+      "id": "ic03699c1",
+      "title": "‘연세대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "연세대"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 112.77,
+      "peak_score": 93.84,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 5,
+          "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+          "url": "https://theqoo.net/hot/4441210557",
+          "score": 82.84
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 12,
+          "title": "연세대 의장 클로징멘트",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492972&_dcbest=1&page=1",
+          "score": 79.31
+        }
+      ],
+      "first_seen": "2026-12-21T16:26:54.169065+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 4,
+      "rank": 1,
+      "change": 1
+    },
     {
       "id": "i4290b417",
       "title": "‘중앙대’ 관련 글이 여러 커뮤니티에서 화제",
@@ -458,47 +497,89 @@
       "last_seen": "2026-12-22T03:37:24.799163+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 1,
-      "change": 0
+      "rank": 2,
+      "change": -1
     },
     {
-      "id": "ic03699c1",
-      "title": "‘연세대’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "연세대"
+        "네이버페이"
       ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 103.73,
-      "peak_score": 87.24,
-      "appearances": 2,
+      "source_count": 2,
+      "post_count": 2,
+      "score": 107.04,
+      "peak_score": 97.57,
+      "appearances": 1,
       "sources": [
-        "더쿠",
-        "디시인사이드",
-        "클리앙"
+        "루리웹",
+        "뽐뿌"
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 9,
-          "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
-          "score": 77.24
+          "source": "루리웹",
+          "rank": 3,
+          "title": "[네이버페이] 일일적립, 클릭 8원, 라이브예고 24원",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/110092",
+          "score": 88.57
         },
         {
-          "source": "더쿠",
-          "rank": 13,
-          "title": "[속보] 연세대 학생총회, 자정 소집하자마자 1천566명…정족수 절반 훌쩍",
-          "url": "https://theqoo.net/hot/4441152558",
-          "score": 73.68
+          "source": "뽐뿌",
+          "rank": 20,
+          "title": "[란123] 네이버페이 89원 + 랜덤 포인트 받으세요 (+기타 533원)",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233182",
+          "score": 72.38
         }
       ],
-      "first_seen": "2026-12-21T16:26:54.169065+09:00",
-      "last_seen": "2026-12-22T03:37:24.799163+09:00",
+      "first_seen": "2026-09-28T07:08:45.324597+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "i9b1a5a6e",
+      "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+      "keywords": [
+        "가결",
+        "대법원장",
+        "규탄",
+        "탄핵소추",
+        "결의안",
+        "학생총회"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 102.31,
+      "peak_score": 91.84,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 5,
+          "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+          "url": "https://theqoo.net/hot/4441210557",
+          "score": 82.84
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 43,
+          "title": "연세대 학생총회 대법원장 탄핵 규탄안 가결",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492952&_dcbest=1&page=1",
+          "score": 63.55
+        }
+      ],
+      "first_seen": "2026-11-19T21:56:23.822682+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 2,
-      "change": 0
+      "rank": 4,
+      "change": "NEW"
     },
     {
       "id": "i66d9afec",
@@ -541,8 +622,8 @@
       "last_seen": "2026-12-22T03:37:24.799163+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": "NEW"
+      "rank": 5,
+      "change": -2
     },
     {
       "id": "i6f050b86",
@@ -579,7 +660,45 @@
       "last_seen": "2026-12-22T03:37:24.799163+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
+      "rank": 6,
+      "change": -2
+    },
+    {
+      "id": "i617b0344",
+      "title": "‘이지혜’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이지혜"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 88.23,
+      "peak_score": 78.76,
+      "appearances": 1,
+      "sources": [
+        "루리웹",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 27,
+          "title": "이지혜 결국 .jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233348",
+          "score": 69.76
+        },
+        {
+          "source": "루리웹",
+          "rank": 84,
+          "title": "SBS 연예대상 이지혜 딸 리센느 합동무대 취소.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77820244?m=humor_only&t=now",
+          "score": 53.53
+        }
+      ],
+      "first_seen": "2026-12-22T08:39:49.687976+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
       "change": "NEW"
     },
     {
@@ -617,8 +736,46 @@
       "last_seen": "2026-12-22T02:08:48.873560+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 5,
-      "change": -2
+      "rank": 8,
+      "change": -3
+    },
+    {
+      "id": "ibd9040e3",
+      "title": "‘의무화’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "의무화"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 81.19,
+      "peak_score": 71.72,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 49,
+          "title": "다음달부터 시행되는 우유팩 분리배출 의무화",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766404",
+          "score": 62.72
+        },
+        {
+          "source": "클리앙",
+          "rank": 86,
+          "title": "'버스 돌진' 벌써 몇번째…오조작 방지장치 의무화 대상서 빠져",
+          "url": "https://www.clien.net/service/board/park/19312531?od=T31&po=0&category=0&groupCd=",
+          "score": 52.99
+        }
+      ],
+      "first_seen": "2026-12-22T08:39:49.687976+09:00",
+      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
+      "change": "NEW"
     },
     {
       "id": "id42b365d",
@@ -655,83 +812,7 @@
       "last_seen": "2026-12-22T03:37:24.799163+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 6,
-      "change": "NEW"
-    },
-    {
-      "id": "icf9ca240",
-      "title": "‘오픈ai’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "오픈ai"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 79.72,
-      "peak_score": 69.25,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 47,
-          "title": "오픈ai,gpt-ada보다 좋은 내부모델 이미 안전테스트 진행중",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492858&_dcbest=1&page=1",
-          "score": 59.25
-        },
-        {
-          "source": "루리웹",
-          "rank": 73,
-          "title": "뭔가 sf 도입부 같은 오픈ai 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819149?m=humor_only&t=now",
-          "score": 54.39
-        }
-      ],
-      "first_seen": "2026-12-20T03:41:51.315134+09:00",
-      "last_seen": "2026-12-22T03:37:24.799163+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 7,
-      "change": "NEW"
-    },
-    {
-      "id": "id146d6fc",
-      "title": "‘미스터’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "미스터"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 77.59,
-      "peak_score": 66.1,
-      "appearances": 2,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 61,
-          "title": "박지원 미스터 커버 (프로미스나인)",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766379",
-          "score": 57.1
-        },
-        {
-          "source": "루리웹",
-          "rank": 72,
-          "title": "미스터 비스트가 이 영상에 댓글을 달 때까지 숨도 쉬지 않을거임",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819156?m=humor_only&t=now",
-          "score": 54.48
-        }
-      ],
-      "first_seen": "2026-12-22T02:08:48.873560+09:00",
-      "last_seen": "2026-12-22T03:37:24.799163+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 8,
+      "rank": 10,
       "change": -4
     }
   ],
@@ -743,9 +824,9 @@
         "연세대"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 87.24,
-      "peak_score": 87.24,
+      "post_count": 4,
+      "score": 93.84,
+      "peak_score": 93.84,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -753,175 +834,208 @@
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 9,
-          "title": "연세대 커피차 근황 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492850&_dcbest=1&page=1",
-          "score": 77.24
+          "source": "더쿠",
+          "rank": 5,
+          "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+          "url": "https://theqoo.net/hot/4441210557",
+          "score": 82.84
         },
         {
-          "source": "더쿠",
-          "rank": 13,
-          "title": "[속보] 연세대 학생총회, 자정 소집하자마자 1천566명…정족수 절반 훌쩍",
-          "url": "https://theqoo.net/hot/4441152558",
-          "score": 73.68
+          "source": "디시인사이드",
+          "rank": 12,
+          "title": "연세대 의장 클로징멘트",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492972&_dcbest=1&page=1",
+          "score": 79.31
         }
       ],
       "rank": 1,
-      "change": 1
+      "change": 0
     },
     {
-      "id": "i4290b417",
-      "title": "‘중앙대’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i9b1a5a6e",
+      "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
       "keywords": [
-        "중앙대"
+        "가결",
+        "대법원장",
+        "규탄",
+        "탄핵소추",
+        "결의안",
+        "학생총회"
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 86.69,
-      "peak_score": 86.69,
+      "score": 91.84,
+      "peak_score": 91.84,
       "appearances": 1,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "더쿠",
+        "디시인사이드"
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 10,
-          "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
-          "url": "https://www.clien.net/service/board/park/19312461?od=T31&po=0&category=0&groupCd=",
-          "score": 76.69
+          "source": "더쿠",
+          "rank": 5,
+          "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+          "url": "https://theqoo.net/hot/4441210557",
+          "score": 82.84
         },
         {
           "source": "디시인사이드",
-          "rank": 21,
-          "title": "[속보] 중앙대 \"대통령은 우리 손으로 치운다\"",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492872&_dcbest=1&page=1",
-          "score": 68.55
+          "rank": 43,
+          "title": "연세대 학생총회 대법원장 탄핵 규탄안 가결",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492952&_dcbest=1&page=1",
+          "score": 63.55
         }
       ],
       "rank": 2,
-      "change": -1
+      "change": "NEW"
     },
     {
-      "id": "id42b365d",
-      "title": "‘둠스데이’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i5d6688ff",
+      "title": "‘네이버페이’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "둠스데이"
+        "네이버페이"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 70.63,
-      "peak_score": 70.63,
+      "post_count": 2,
+      "score": 97.57,
+      "peak_score": 97.57,
       "appearances": 1,
       "sources": [
-        "디시인사이드",
-        "인벤"
+        "루리웹",
+        "뽐뿌"
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 40,
-          "title": "ㅈ망한 둠스데이 관객수 추이 근황.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492838&_dcbest=1&page=1",
-          "score": 60.63
+          "source": "루리웹",
+          "rank": 3,
+          "title": "[네이버페이] 일일적립, 클릭 8원, 라이브예고 24원",
+          "url": "https://bbs.ruliweb.com/market/board/1020/read/110092",
+          "score": 88.57
         },
         {
-          "source": "인벤",
-          "rank": 97,
-          "title": "둠스데이 스포) 없는 게 없는 무도",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766359",
-          "score": 49.53
+          "source": "뽐뿌",
+          "rank": 20,
+          "title": "[란123] 네이버페이 89원 + 랜덤 포인트 받으세요 (+기타 533원)",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233182",
+          "score": 72.38
         }
       ],
       "rank": 3,
       "change": "NEW"
     },
     {
-      "id": "icf9ca240",
-      "title": "‘오픈ai’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i617b0344",
+      "title": "‘이지혜’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "오픈ai"
+        "이지혜"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 69.25,
-      "peak_score": 69.25,
+      "post_count": 2,
+      "score": 78.76,
+      "peak_score": 78.76,
       "appearances": 1,
       "sources": [
-        "디시인사이드",
-        "루리웹"
+        "루리웹",
+        "뽐뿌"
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 47,
-          "title": "오픈ai,gpt-ada보다 좋은 내부모델 이미 안전테스트 진행중",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492858&_dcbest=1&page=1",
-          "score": 59.25
+          "source": "뽐뿌",
+          "rank": 27,
+          "title": "이지혜 결국 .jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233348",
+          "score": 69.76
         },
         {
           "source": "루리웹",
-          "rank": 73,
-          "title": "뭔가 sf 도입부 같은 오픈ai 근황.jpg",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819149?m=humor_only&t=now",
-          "score": 54.39
+          "rank": 84,
+          "title": "SBS 연예대상 이지혜 딸 리센느 합동무대 취소.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77820244?m=humor_only&t=now",
+          "score": 53.53
         }
       ],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "id": "i66d9afec",
-      "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
+      "id": "ibd9040e3",
+      "title": "‘의무화’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "연서명",
-        "구성원",
-        "촉구하는",
-        "파면을",
-        "이화여대",
-        "119인의",
-        "조희대"
+        "의무화"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 86.65,
-      "peak_score": 86.65,
+      "score": 71.72,
+      "peak_score": 71.72,
       "appearances": 1,
       "sources": [
-        "더쿠",
+        "인벤",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 7,
-          "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
-          "url": "https://www.clien.net/service/board/park/19312457?od=T31&po=0&category=0&groupCd=",
-          "score": 78.65
+          "source": "인벤",
+          "rank": 49,
+          "title": "다음달부터 시행되는 우유팩 분리배출 의무화",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766404",
+          "score": 62.72
         },
         {
-          "source": "더쿠",
-          "rank": 90,
-          "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
-          "url": "https://theqoo.net/hot/4441125484",
-          "score": 51.58
+          "source": "클리앙",
+          "rank": 86,
+          "title": "'버스 돌진' 벌써 몇번째…오조작 방지장치 의무화 대상서 빠져",
+          "url": "https://www.clien.net/service/board/park/19312531?od=T31&po=0&category=0&groupCd=",
+          "score": 52.99
         }
       ],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "id": "i6f050b86",
-      "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ic315b929",
+      "title": "‘sbs’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "학생총회"
+        "sbs"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 85.69,
-      "peak_score": 85.69,
+      "score": 69.53,
+      "peak_score": 69.53,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "루리웹"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 59,
+          "title": "현재까지 공개된 힌트로 추측한 SBS 가요대전 커버 무대",
+          "url": "https://theqoo.net/hot/4441202819",
+          "score": 60.53
+        },
+        {
+          "source": "루리웹",
+          "rank": 84,
+          "title": "SBS 연예대상 이지혜 딸 리센느 합동무대 취소.jpg",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77820244?m=humor_only&t=now",
+          "score": 53.53
+        }
+      ],
+      "rank": 6,
+      "change": "NEW"
+    },
+    {
+      "id": "i3c3f4b7e",
+      "title": "‘대규모’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대규모"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 68.89,
+      "peak_score": 68.89,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -929,67 +1043,33 @@
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 10,
-          "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
-          "url": "https://www.clien.net/service/board/park/19312461?od=T31&po=0&category=0&groupCd=",
-          "score": 76.69
-        },
-        {
           "source": "더쿠",
-          "rank": 13,
-          "title": "[속보] 연세대 학생총회, 자정 소집하자마자 1천566명…정족수 절반 훌쩍",
-          "url": "https://theqoo.net/hot/4441152558",
-          "score": 73.68
-        }
-      ],
-      "rank": 6,
-      "change": "NEW"
-    },
-    {
-      "id": "ib3876eed",
-      "title": "‘이유가’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이유가"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 83.91,
-      "peak_score": 83.91,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 11,
-          "title": "김진일 사임한 이유가 있었네, 따로 임무 받았노",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492870&_dcbest=1&page=1",
-          "score": 74.91
+          "rank": 62,
+          "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
+          "url": "https://theqoo.net/hot/4441166596",
+          "score": 59.89
         },
         {
-          "source": "인벤",
-          "rank": 15,
-          "title": "[겸공영상] 법원행정처를 긴급소집한건 이유가 있을것.",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766364",
-          "score": 71.8
+          "source": "클리앙",
+          "rank": 66,
+          "title": "고려대 AI 부정행위 대규모 적발 ㄷㄷㄷ",
+          "url": "https://www.clien.net/service/board/park/19312521?od=T31&po=0&category=0&groupCd=",
+          "score": 58.33
         }
       ],
       "rank": 7,
       "change": "NEW"
     },
     {
-      "id": "id146d6fc",
-      "title": "‘미스터’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i463bef82",
+      "title": "‘gpt’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "미스터"
+        "gpt"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 66.1,
-      "peak_score": 66.1,
+      "score": 63.86,
+      "peak_score": 63.86,
       "appearances": 1,
       "sources": [
         "루리웹",
@@ -998,58 +1078,60 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 61,
-          "title": "박지원 미스터 커버 (프로미스나인)",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766379",
-          "score": 57.1
+          "rank": 82,
+          "title": "2시간 전에 나온 GPT-ADA로 만든 게임",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766394",
+          "score": 54.86
         },
         {
           "source": "루리웹",
-          "rank": 72,
-          "title": "미스터 비스트가 이 영상에 댓글을 달 때까지 숨도 쉬지 않을거임",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77819156?m=humor_only&t=now",
-          "score": 54.48
+          "rank": 98,
+          "title": "OpenAI, 보이저 프로그램으로 접근가능한 모델 GPT-Ada 공개",
+          "url": "https://bbs.ruliweb.com/best/board/300143/read/77818539?m=humor_only&t=now",
+          "score": 50.26
         }
       ],
       "rank": 8,
-      "change": -4
+      "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "미국",
-      "score": 110.5,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 1,
+      "keyword": "학생총회",
+      "score": 137.3,
+      "post_count": 4,
+      "source_count": 3,
+      "best_rank": 5,
       "sources": [
+        "더쿠",
         "디시인사이드",
-        "루리웹"
+        "클리앙"
       ],
       "aliases": [],
       "rank": 1,
       "change": 3
     },
     {
-      "keyword": "조희대",
-      "score": 104.71,
-      "post_count": 4,
-      "source_count": 2,
-      "best_rank": 7,
+      "keyword": "탄핵",
+      "score": 124.65,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 10,
       "sources": [
         "더쿠",
-        "클리앙"
+        "디시인사이드",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 2,
-      "change": 4
+      "change": 13
     },
     {
       "keyword": "연세대",
-      "score": 104.29,
-      "post_count": 3,
+      "score": 115.2,
+      "post_count": 4,
       "source_count": 2,
-      "best_rank": 9,
+      "best_rank": 5,
       "sources": [
         "더쿠",
         "디시인사이드"
@@ -1059,220 +1141,224 @@
       "change": 0
     },
     {
-      "keyword": "학생총회",
-      "score": 104.03,
+      "keyword": "네이버페",
+      "score": 107.96,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 3,
       "sources": [
-        "더쿠",
-        "클리앙"
+        "루리웹",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "중앙대",
-      "score": 102.97,
-      "post_count": 3,
+      "keyword": "방법",
+      "score": 101.28,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 2,
       "sources": [
         "디시인사이드",
-        "클리앙"
+        "루리웹"
       ],
       "aliases": [],
       "rank": 5,
-      "change": -3
+      "change": "NEW"
     },
     {
-      "keyword": "지갑",
-      "score": 94.91,
-      "post_count": 2,
+      "keyword": "대법원장",
+      "score": 101.08,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 20,
-      "sources": [
-        "루리웹",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 6,
-      "change": -1
-    },
-    {
-      "keyword": "상황",
-      "score": 94.66,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 6,
+      "best_rank": 5,
       "sources": [
         "더쿠",
+        "디시인사이드"
+      ],
+      "aliases": [
+        "가결"
+      ],
+      "rank": 6,
+      "change": "NEW"
+    },
+    {
+      "keyword": "올해",
+      "score": 94.78,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 23,
+      "sources": [
+        "디시인사이드",
         "인벤"
       ],
       "aliases": [],
       "rank": 7,
-      "change": -6
+      "change": "NEW"
     },
     {
-      "keyword": "119인의",
-      "score": 93.38,
+      "keyword": "생긴",
+      "score": 94.74,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 7,
+      "best_rank": 15,
       "sources": [
-        "더쿠",
-        "클리앙"
+        "디시인사이드",
+        "인벤"
       ],
-      "aliases": [
-        "구성원",
-        "연서명",
-        "이화여대",
-        "촉구하",
-        "파면"
-      ],
+      "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "한국",
-      "score": 92.49,
-      "post_count": 2,
+      "keyword": "ai",
+      "score": 93.11,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 16,
+      "best_rank": 24,
       "sources": [
         "디시인사이드",
-        "인벤"
+        "클리앙"
       ],
       "aliases": [],
       "rank": 9,
       "change": "NEW"
     },
     {
-      "keyword": "이슈",
-      "score": 92.35,
+      "keyword": "한준호",
+      "score": 89.89,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 23,
+      "best_rank": 28,
       "sources": [
-        "더쿠",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 10,
-      "change": -2
+      "change": "NEW"
     },
     {
-      "keyword": "배추",
-      "score": 90.72,
+      "keyword": "날씨",
+      "score": 89.55,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 25,
+      "best_rank": 32,
       "sources": [
         "더쿠",
-        "클리앙"
+        "인벤"
       ],
       "aliases": [],
       "rank": 11,
       "change": "NEW"
     },
     {
-      "keyword": "발언",
-      "score": 90.42,
+      "keyword": "후기",
+      "score": 87.31,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 16,
+      "best_rank": 30,
       "sources": [
         "디시인사이드",
-        "클리앙"
+        "인벤"
       ],
       "aliases": [],
       "rank": 12,
       "change": "NEW"
     },
     {
-      "keyword": "둠스데",
-      "score": 89.66,
-      "post_count": 3,
+      "keyword": "고려대",
+      "score": 86.56,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 40,
+      "best_rank": 41,
       "sources": [
-        "디시인사이드",
-        "인벤"
+        "뽐뿌",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 13,
-      "change": 3
+      "change": "NEW"
     },
     {
-      "keyword": "오픈ai",
-      "score": 88.75,
-      "post_count": 3,
+      "keyword": "총학",
+      "score": 86.46,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 47,
+      "best_rank": 46,
       "sources": [
-        "디시인사이드",
-        "루리웹"
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 14,
       "change": "NEW"
     },
     {
-      "keyword": "탄핵",
-      "score": 88.05,
+      "keyword": "이지혜",
+      "score": 86.18,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 26,
+      "best_rank": 27,
       "sources": [
-        "더쿠",
-        "클리앙"
+        "루리웹",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 15,
-      "change": -8
+      "change": "NEW"
     }
   ],
   "community_leaders": [
     {
       "source": "루리웹",
-      "title": "올해 미국이 변경한 식단 지침 2가지.jpg",
-      "url": "https://bbs.ruliweb.com/best/board/300143/read/77816506?m=humor",
-      "score": 97.71,
-      "views": 28930,
-      "comments": 85
-    },
-    {
-      "source": "디시인사이드",
-      "title": "해외 유학생 시국선언 SNS계정 줄줄이 정지",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492860&_dcbest=1&page=1",
-      "score": 82.95,
-      "views": 6766,
-      "comments": 65
+      "title": "90년대 왕따만화 레전드.JPG",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77819442?m=humor",
+      "score": 95.83,
+      "views": 18271,
+      "comments": 41
     },
     {
       "source": "더쿠",
-      "title": "지금 이 시각 부산대 상황 ㄷㄷㄷ",
-      "url": "https://theqoo.net/hot/4441145050",
-      "score": 79.21,
-      "views": 40939,
-      "comments": 657
-    },
-    {
-      "source": "클리앙",
-      "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
-      "url": "https://www.clien.net/service/board/park/19312457?od=T31&po=0&category=0&groupCd=",
-      "score": 78.65,
-      "views": 2349,
-      "comments": 11
+      "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+      "url": "https://theqoo.net/hot/4441210557",
+      "score": 82.84,
+      "views": 24623,
+      "comments": 560
     },
     {
       "source": "인벤",
-      "title": "[겸공영상] 법원행정처를 긴급소집한건 이유가 있을것.",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2766364",
-      "score": 71.8,
-      "views": 1429,
-      "comments": 52
+      "title": "그들이 키우려 노력하던 악의 씨앗이 만개해버렸네요.",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2766413",
+      "score": 82.15,
+      "views": 2149,
+      "comments": 23
+    },
+    {
+      "source": "뽐뿌",
+      "title": "탄핵 반대하는 대학생들 이 사진 보여주면 끝",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233169",
+      "score": 81.33,
+      "views": 7180,
+      "comments": 33
+    },
+    {
+      "source": "클리앙",
+      "title": "학생총회를 폄하하고 조롱하는 분들 부끄럽습니다",
+      "url": "https://www.clien.net/service/board/park/19312530?od=T31&po=0&category=0&groupCd=",
+      "score": 79.86,
+      "views": 1028,
+      "comments": 18
+    },
+    {
+      "source": "디시인사이드",
+      "title": "연세대 의장 클로징멘트",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492972&_dcbest=1&page=1",
+      "score": 79.31,
+      "views": 5383,
+      "comments": 57
     }
   ]
 }
