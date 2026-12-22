@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W52",
   "label": "2026.12.21 ~ 12.27",
-  "collected_at": "2026-12-23T04:10:43.860243+09:00",
+  "collected_at": "2026-12-23T05:57:14.278670+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -52,7 +52,7 @@
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 1,
-      "change": 2
+      "change": 0
     },
     {
       "id": "ie6fdf8f4",
@@ -93,7 +93,7 @@
       "latest_source_count": 2,
       "latest_post_count": 4,
       "rank": 2,
-      "change": -1
+      "change": 0
     },
     {
       "id": "ife021da2",
@@ -131,7 +131,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 3,
-      "change": -1
+      "change": 0
     },
     {
       "id": "ie5a2c1ba",
@@ -260,6 +260,53 @@
       "change": 0
     },
     {
+      "id": "i0f001078",
+      "title": "‘서울대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "서울대"
+      ],
+      "source_count": 3,
+      "post_count": 6,
+      "score": 109.59,
+      "peak_score": 88.66,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 19,
+          "title": "윤석만 페북) 용기있게 발언한 서울대 학생을 응원합니다. 민주공화정을 지키기 위해 끝까지 함께 할 것입니다",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493537&_dcbest=1&page=1",
+          "score": 69.66
+        },
+        {
+          "source": "더쿠",
+          "rank": 50,
+          "title": "서울대 총학생회 투표 결과",
+          "url": "https://theqoo.net/hot/4441815987",
+          "score": 61.21
+        },
+        {
+          "source": "인벤",
+          "rank": 69,
+          "title": "‘임을 위한 행진곡‘ 부르는 서울대 학생들",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766752",
+          "score": 57.89
+        }
+      ],
+      "first_seen": "2026-11-19T21:56:23.822682+09:00",
+      "last_seen": "2026-12-23T05:57:14.278670+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 5,
+      "rank": 7,
+      "change": 4
+    },
+    {
       "id": "i4290b417",
       "title": "‘중앙대’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -296,8 +343,8 @@
       "last_seen": "2026-12-22T03:37:24.799163+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 7,
-      "change": 0
+      "rank": 8,
+      "change": -1
     },
     {
       "id": "i2519b51a",
@@ -348,8 +395,8 @@
       "last_seen": "2026-12-22T10:00:37.289482+09:00",
       "latest_source_count": 3,
       "latest_post_count": 4,
-      "rank": 8,
-      "change": 0
+      "rank": 9,
+      "change": -1
     },
     {
       "id": "i5d6688ff",
@@ -386,8 +433,8 @@
       "last_seen": "2026-12-23T00:17:59.547322+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
-      "change": 0
+      "rank": 10,
+      "change": -1
     },
     {
       "id": "i2272efa7",
@@ -432,72 +479,20 @@
       "last_seen": "2026-12-21T00:51:26.123894+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 10,
-      "change": 0
-    },
-    {
-      "id": "i0f001078",
-      "title": "‘서울대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "서울대"
-      ],
-      "source_count": 3,
-      "post_count": 6,
-      "score": 108.12,
-      "peak_score": 88.63,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 24,
-          "title": "서울대 총학생회 투표 결과",
-          "url": "https://theqoo.net/hot/4441815987",
-          "score": 66.68
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 33,
-          "title": "서울대 학생총회 상황.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493443&_dcbest=1&page=1",
-          "score": 63.61
-        },
-        {
-          "source": "인벤",
-          "rank": 44,
-          "title": "‘임을 위한 행진곡‘ 부르는 서울대 학생들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2766752",
-          "score": 61.23
-        }
-      ],
-      "first_seen": "2026-11-19T21:56:23.822682+09:00",
-      "last_seen": "2026-12-23T04:10:43.860243+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 6,
       "rank": 11,
-      "change": 6
+      "change": -1
     },
     {
       "id": "i9b1a5a6e",
-      "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+      "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "가결",
-        "대법원장",
-        "규탄",
-        "탄핵소추",
-        "결의안",
-        "학생총회"
+        "대법원장"
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 105.77,
+      "score": 106.89,
       "peak_score": 91.84,
-      "appearances": 3,
+      "appearances": 4,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -507,26 +502,26 @@
       ],
       "posts": [
         {
-          "source": "더쿠",
-          "rank": 5,
-          "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
-          "url": "https://theqoo.net/hot/4441210557",
-          "score": 82.84
+          "source": "클리앙",
+          "rank": 22,
+          "title": "대법원장 탄핵, 중수청, 특검 다 좋죠",
+          "url": "https://www.clien.net/service/board/park/19313243?od=T31&po=0&category=0&groupCd=",
+          "score": 68.19
         },
         {
-          "source": "디시인사이드",
-          "rank": 43,
-          "title": "연세대 학생총회 대법원장 탄핵 규탄안 가결",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492952&_dcbest=1&page=1",
-          "score": 63.55
+          "source": "더쿠",
+          "rank": 63,
+          "title": "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "url": "https://theqoo.net/hot/4441807257",
+          "score": 59.05
         }
       ],
       "first_seen": "2026-11-19T21:56:23.822682+09:00",
-      "last_seen": "2026-12-22T08:39:49.687976+09:00",
+      "last_seen": "2026-12-23T05:57:14.278670+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
+      "latest_post_count": 2,
       "rank": 12,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i6f050b86",
@@ -576,7 +571,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 13,
-      "change": 1
+      "change": 0
     },
     {
       "id": "i5f325069",
@@ -627,7 +622,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 14,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i74f4ccf8",
@@ -673,7 +668,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 15,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i93540248",
@@ -721,7 +716,7 @@
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 16,
-      "change": -1
+      "change": 0
     },
     {
       "id": "iead2b930",
@@ -759,7 +754,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 17,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i9f5e1ed4",
