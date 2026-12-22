@@ -3,9 +3,57 @@
   "period": "weekly",
   "key": "2026-W52",
   "label": "2026.12.21 ~ 12.27",
-  "collected_at": "2026-12-23T00:17:59.547322+09:00",
+  "collected_at": "2026-12-23T04:10:43.860243+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 126.37,
+      "peak_score": 103.97,
+      "appearances": 7,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 4,
+          "title": "조희대 탄핵 반대 대학생들을 처음엔 이해하려고 했음.",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766776",
+          "score": 85.97
+        },
+        {
+          "source": "클리앙",
+          "rank": 66,
+          "title": "(속보)경희대 학생총회 조희대 탄핵 규탄 결의안 가결",
+          "url": "https://www.clien.net/service/board/park/19313215?od=T31&po=0&category=0&groupCd=",
+          "score": 57.99
+        },
+        {
+          "source": "더쿠",
+          "rank": 99,
+          "title": "서울대 이시헌 학생의 조희대 탄핵 찬성 발언",
+          "url": "https://theqoo.net/hot/4441793371",
+          "score": 50.74
+        }
+      ],
+      "first_seen": "2026-10-03T17:31:33.747059+09:00",
+      "last_seen": "2026-12-23T04:10:43.860243+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 4,
+      "rank": 1,
+      "change": 2
+    },
     {
       "id": "ie6fdf8f4",
       "title": "‘안원잘부’ 관련 글이 여러 커뮤니티에서 화제",
@@ -44,8 +92,8 @@
       "last_seen": "2026-12-21T16:26:54.169065+09:00",
       "latest_source_count": 2,
       "latest_post_count": 4,
-      "rank": 1,
-      "change": 0
+      "rank": 2,
+      "change": -1
     },
     {
       "id": "ife021da2",
@@ -82,49 +130,8 @@
       "last_seen": "2026-12-22T16:31:47.429072+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 2,
-      "change": 0
-    },
-    {
-      "id": "i1060e3b1",
-      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "조희대"
-      ],
-      "source_count": 3,
-      "post_count": 3,
-      "score": 116.31,
-      "peak_score": 95.58,
-      "appearances": 6,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "뽐뿌",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 10,
-          "title": "조희대 탄핵이 이리 시끄러울 일인지",
-          "url": "https://www.clien.net/service/board/park/19313053?od=T31&po=0&category=0&groupCd=",
-          "score": 77.95
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 37,
-          "title": "조희대 탄핵은 옳은 일 아닌가?",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233742",
-          "score": 64.01
-        }
-      ],
-      "first_seen": "2026-10-03T17:31:33.747059+09:00",
-      "last_seen": "2026-12-22T21:00:07.517819+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 3,
-      "change": 0
+      "change": -1
     },
     {
       "id": "ie5a2c1ba",
@@ -380,7 +387,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 9,
-      "change": 1
+      "change": 0
     },
     {
       "id": "i2272efa7",
@@ -426,7 +433,54 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 10,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "i0f001078",
+      "title": "‘서울대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "서울대"
+      ],
+      "source_count": 3,
+      "post_count": 6,
+      "score": 108.12,
+      "peak_score": 88.63,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 24,
+          "title": "서울대 총학생회 투표 결과",
+          "url": "https://theqoo.net/hot/4441815987",
+          "score": 66.68
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 33,
+          "title": "서울대 학생총회 상황.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493443&_dcbest=1&page=1",
+          "score": 63.61
+        },
+        {
+          "source": "인벤",
+          "rank": 44,
+          "title": "‘임을 위한 행진곡‘ 부르는 서울대 학생들",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2766752",
+          "score": 61.23
+        }
+      ],
+      "first_seen": "2026-11-19T21:56:23.822682+09:00",
+      "last_seen": "2026-12-23T04:10:43.860243+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 6,
+      "rank": 11,
+      "change": 6
     },
     {
       "id": "i9b1a5a6e",
@@ -471,8 +525,58 @@
       "last_seen": "2026-12-22T08:39:49.687976+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 11,
-      "change": 0
+      "rank": 12,
+      "change": -1
+    },
+    {
+      "id": "i6f050b86",
+      "title": "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+      "keywords": [
+        "학생총회",
+        "결의안",
+        "가결",
+        "규탄",
+        "탄핵"
+      ],
+      "source_count": 3,
+      "post_count": 3,
+      "score": 105.67,
+      "peak_score": 86.62,
+      "appearances": 4,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 33,
+          "title": "서울대 학생총회 상황.jpg",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493443&_dcbest=1&page=1",
+          "score": 63.61
+        },
+        {
+          "source": "클리앙",
+          "rank": 66,
+          "title": "(속보)경희대 학생총회 조희대 탄핵 규탄 결의안 가결",
+          "url": "https://www.clien.net/service/board/park/19313215?od=T31&po=0&category=0&groupCd=",
+          "score": 57.99
+        },
+        {
+          "source": "더쿠",
+          "rank": 30,
+          "title": "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+          "url": "https://theqoo.net/hot/4441807257",
+          "score": 64.53
+        }
+      ],
+      "first_seen": "2026-12-18T03:42:55.563680+09:00",
+      "last_seen": "2026-12-23T04:10:43.860243+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 3,
+      "rank": 13,
+      "change": 1
     },
     {
       "id": "i5f325069",
@@ -522,8 +626,8 @@
       "last_seen": "2026-12-23T00:17:59.547322+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 12,
-      "change": "NEW"
+      "rank": 14,
+      "change": -2
     },
     {
       "id": "i74f4ccf8",
@@ -568,47 +672,8 @@
       "last_seen": "2026-12-21T16:26:54.169065+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 13,
-      "change": -1
-    },
-    {
-      "id": "i6f050b86",
-      "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "학생총회"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 100.55,
-      "peak_score": 86.62,
-      "appearances": 3,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 16,
-          "title": "서울대 학생총회 임을 위한 행진곡 부르고 시작했군요",
-          "url": "https://www.clien.net/service/board/park/19313058?od=T31&po=0&category=0&groupCd=",
-          "score": 72.67
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 31,
-          "title": "실시간 주요 대학 일제히 학생총회 라이브중",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493310&_dcbest=1&page=1",
-          "score": 68.28
-        }
-      ],
-      "first_seen": "2026-12-18T03:42:55.563680+09:00",
-      "last_seen": "2026-12-22T21:00:07.517819+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 14,
-      "change": -1
+      "rank": 15,
+      "change": -2
     },
     {
       "id": "i93540248",
@@ -655,7 +720,7 @@
       "last_seen": "2026-12-21T11:01:23.923993+09:00",
       "latest_source_count": 3,
       "latest_post_count": 4,
-      "rank": 15,
+      "rank": 16,
       "change": -1
     },
     {
@@ -693,48 +758,8 @@
       "last_seen": "2026-12-22T16:31:47.429072+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 16,
-      "change": -1
-    },
-    {
-      "id": "i0f001078",
-      "title": "(속보)서울대 학생총회 조희대 탄핵 규탄 결의안 가결",
-      "keywords": [
-        "조희대",
-        "서울대",
-        "탄핵"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 98.1,
-      "peak_score": 88.63,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 8,
-          "title": "(속보)서울대 학생총회 조희대 탄핵 규탄 결의안 가결",
-          "url": "https://www.clien.net/service/board/park/19313173?od=T31&po=0&category=0&groupCd=",
-          "score": 80.63
-        },
-        {
-          "source": "더쿠",
-          "rank": 62,
-          "title": "서울대 이시헌 학생의 조희대 탄핵 찬성 발언",
-          "url": "https://theqoo.net/hot/4441793371",
-          "score": 59.68
-        }
-      ],
-      "first_seen": "2026-11-19T21:56:23.822682+09:00",
-      "last_seen": "2026-12-23T00:17:59.547322+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 17,
-      "change": "NEW"
+      "change": -1
     },
     {
       "id": "i9f5e1ed4",
@@ -773,7 +798,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 18,
-      "change": -2
+      "change": 0
     },
     {
       "id": "idb31281c",
@@ -812,7 +837,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 19,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i66d9afec",
@@ -856,7 +881,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 20,
-      "change": -2
+      "change": 0
     }
   ]
 }
