@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W52",
   "label": "2026.12.21 ~ 12.27",
-  "collected_at": "2026-12-24T04:21:30.208376+09:00",
+  "collected_at": "2026-12-24T05:40:31.757505+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -346,7 +346,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 8,
-      "change": 6
+      "change": 0
     },
     {
       "id": "i0f001078",
@@ -393,7 +393,7 @@
       "latest_source_count": 3,
       "latest_post_count": 5,
       "rank": 9,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i4290b417",
@@ -433,7 +433,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 10,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i2519b51a",
@@ -485,7 +485,7 @@
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 11,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i5d6688ff",
@@ -523,7 +523,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 12,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i2272efa7",
@@ -569,7 +569,7 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 13,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i9b1a5a6e",
@@ -610,7 +610,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 14,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i8a5b95ce",
@@ -803,6 +803,45 @@
       "change": 0
     },
     {
+      "id": "iae6b0123",
+      "title": "‘실시간’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "실시간"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 103.51,
+      "peak_score": 84.58,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 30,
+          "title": "실시간 좌표찍혔다는 \"서강대교 릴스 댓글창\" ㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494129&_dcbest=1&page=1",
+          "score": 66.27
+        },
+        {
+          "source": "더쿠",
+          "rank": 41,
+          "title": "실시간 난리 난 제주대 학생총회",
+          "url": "https://theqoo.net/hot/4442908573",
+          "score": 63.89
+        }
+      ],
+      "first_seen": "2026-10-06T11:19:29.813850+09:00",
+      "last_seen": "2026-12-24T05:40:31.757505+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 19,
+      "change": 1
+    },
+    {
       "id": "i74f4ccf8",
       "title": "허경환 인스타 업뎃 (결혼·임신 소식)",
       "keywords": [
@@ -845,47 +884,8 @@
       "last_seen": "2026-12-21T16:26:54.169065+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 19,
-      "change": 0
-    },
-    {
-      "id": "iae6b0123",
-      "title": "‘실시간’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "실시간"
-      ],
-      "source_count": 3,
-      "post_count": 4,
-      "score": 102.07,
-      "peak_score": 84.58,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 39,
-          "title": "실시간 난리 난 제주대 학생총회",
-          "url": "https://theqoo.net/hot/4442908573",
-          "score": 64.89
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 98,
-          "title": "좆벤 실시간 경화수월 깨지는중.jpg",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494063&_dcbest=1&page=1",
-          "score": 51.93
-        }
-      ],
-      "first_seen": "2026-10-06T11:19:29.813850+09:00",
-      "last_seen": "2026-12-24T04:21:30.208376+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
-      "change": "NEW"
+      "change": -1
     }
   ]
 }
