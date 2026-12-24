@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-25T05:27:29.342533+09:00",
+  "collected_at": "2026-12-25T07:13:37.371416+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,107 +11,90 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i9f5e1ed4",
-        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "인스타"
-        ],
-        "source_count": 2,
-        "post_count": 7,
-        "score": 90.5,
-        "peak_score": 90.5,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 9,
-            "title": "방금 올라온 보아 인스타 스토리",
-            "url": "https://theqoo.net/hot/4443802693",
-            "score": 78.5
-          },
-          {
-            "source": "인벤",
-            "rank": 15,
-            "title": "후방 ㅡ 맥심 달력 인스타",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767560",
-            "score": 74.86
-          }
-        ],
-        "rank": 1,
-        "change": 0
-      },
-      {
-        "id": "ibe185f25",
-        "title": "방금 올라온 보아 인스타 스토리",
-        "keywords": [
-          "스토리",
-          "인스타"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 87.5,
-        "peak_score": 87.5,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 9,
-            "title": "방금 올라온 보아 인스타 스토리",
-            "url": "https://theqoo.net/hot/4443802693",
-            "score": 78.5
-          },
-          {
-            "source": "인벤",
-            "rank": 67,
-            "title": "QWER 시요밍 인스타 스토리 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767553",
-            "score": 58.2
-          }
-        ],
-        "rank": 2,
-        "change": 0
-      },
-      {
         "id": "i1060e3b1",
         "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
           "조희대"
         ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 89.62,
-        "peak_score": 89.62,
+        "source_count": 3,
+        "post_count": 5,
+        "score": 84.7,
+        "peak_score": 84.7,
         "appearances": 1,
         "sources": [
           "디시인사이드",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 43,
+            "title": "윤석열 계엄을 지지하고 서부지법 폭동을 옹호하는 사람들이 조희대 탄핵을 반대하네요",
+            "url": "https://www.clien.net/service/board/park/19314733?od=T31&po=0&category=0&groupCd=",
+            "score": 65.7
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 52,
+            "title": "조희대 인사권 박탈··· 2억 대 뇌물 혐의 文 전 대통령 ‘초긴장’",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494771&_dcbest=1&page=1",
+            "score": 62.29
+          },
+          {
+            "source": "인벤",
+            "rank": 58,
+            "title": "민주당) 조희대 관련 팩트체크",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767547",
+            "score": 60.57
+          }
+        ],
+        "rank": 1,
+        "change": 2
+      },
+      {
+        "id": "ibe185f25",
+        "title": "방금 올라온 보아 인스타 스토리",
+        "keywords": [
+          "인스타",
+          "스토리",
+          "최시원"
+        ],
+        "source_count": 3,
+        "post_count": 4,
+        "score": 96.0,
+        "peak_score": 96.0,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "뽐뿌",
           "인벤"
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 6,
-            "title": "조희대 탄핵 찬성 단체 의견 나왔음",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494717&_dcbest=1&page=1",
-            "score": 80.62
+            "source": "더쿠",
+            "rank": 10,
+            "title": "방금 올라온 보아 인스타 스토리",
+            "url": "https://theqoo.net/hot/4443802693",
+            "score": 80.0
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 72,
+            "title": "최시원 인스타 업로드 ㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237881",
+            "score": 57.96
           },
           {
             "source": "인벤",
-            "rank": 49,
-            "title": "민주당) 조희대 관련 팩트체크",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767547",
-            "score": 64.23
+            "rank": 82,
+            "title": "QWER 시요밍 인스타 스토리 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767553",
+            "score": 56.14
           }
         ],
-        "rank": 3,
-        "change": "NEW"
+        "rank": 2,
+        "change": 0
       },
       {
         "id": "ia5f70101",
@@ -119,104 +102,354 @@
         "keywords": [
           "대학생들"
         ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 75.52,
-        "peak_score": 75.52,
+        "source_count": 3,
+        "post_count": 3,
+        "score": 94.98,
+        "peak_score": 94.98,
         "appearances": 1,
         "sources": [
           "뽐뿌",
+          "인벤",
           "클리앙"
         ],
         "posts": [
           {
             "source": "뽐뿌",
-            "rank": 37,
+            "rank": 15,
             "title": "시위하는 대학생들 이걸 보고도 시위하는건가 ??",
             "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237583",
-            "score": 66.52
+            "score": 77.98
+          },
+          {
+            "source": "인벤",
+            "rank": 61,
+            "title": "김현숙, ‘조희대 탄핵 규탄’ 대학생들 공개 지지…“좌우 문제 아냐”윤석열 계엄땐 금방 끝날줄 알아서\"ㅋㅋㅋ",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767566",
+            "score": 60.28
           },
           {
             "source": "클리앙",
-            "rank": 73,
+            "rank": 76,
             "title": "잡담) 대학생들 시위를 보는 어떤 쓰레드..",
             "url": "https://www.clien.net/service/board/park/19314726?od=T31&po=0&category=0&groupCd=",
-            "score": 57.39
+            "score": 57.27
+          }
+        ],
+        "rank": 3,
+        "change": 1
+      },
+      {
+        "id": "i36ddd5fd",
+        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "민주당"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 78.32,
+        "peak_score": 78.32,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 31,
+            "title": "대학생 집회 휘젓는 유튜버들/암울한 민주당 상황/대학생들의 논리에 대하여.",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767549",
+            "score": 68.32
+          },
+          {
+            "source": "클리앙",
+            "rank": 41,
+            "title": "잠이 안오는데 대학생들과 민주당 세력을 갈라치면",
+            "url": "https://www.clien.net/service/board/park/19314743?od=T31&po=0&category=0&groupCd=",
+            "score": 65.9
           }
         ],
         "rank": 4,
-        "change": 3
+        "change": "NEW"
       },
       {
-        "id": "i8456a439",
-        "title": "‘황현필’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1d7537d6",
+        "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "황현필"
+          "크리스마스"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 73.58,
-        "peak_score": 73.58,
+        "score": 87.42,
+        "peak_score": 87.42,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 13,
+            "title": "크리스마스 이브 홍대,신촌 모텔 현황",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494763&_dcbest=1&page=1",
+            "score": 78.42
+          },
+          {
+            "source": "인벤",
+            "rank": 62,
+            "title": "전설이 되어버린 크리스마스 궤소리",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767565",
+            "score": 59.86
+          }
+        ],
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "id8f1a158",
+        "title": "‘최시원’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "최시원"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 86.21,
+        "peak_score": 86.21,
         "appearances": 1,
         "sources": [
           "더쿠",
-          "클리앙"
+          "뽐뿌"
         ],
         "posts": [
           {
             "source": "더쿠",
-            "rank": 46,
-            "title": "한국사 황현필 : 삼권분립이 훼손되었다는 거짓말은 해서는 안된다",
-            "url": "https://theqoo.net/hot/4443734098",
-            "score": 64.58
+            "rank": 17,
+            "title": "최시원 인스타 스토리 업뎃",
+            "url": "https://theqoo.net/hot/4443771379",
+            "score": 77.21
           },
           {
-            "source": "클리앙",
-            "rank": 70,
-            "title": "황현필 선생님 일침하셨네요",
-            "url": "https://www.clien.net/service/board/park/19314727?od=T31&po=0&category=0&groupCd=",
-            "score": 57.88
+            "source": "뽐뿌",
+            "rank": 72,
+            "title": "최시원 인스타 업로드 ㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237881",
+            "score": 57.96
           }
         ],
-        "rank": 5,
-        "change": 0
+        "rank": 6,
+        "change": "NEW"
       },
       {
-        "id": "i6559d270",
-        "title": "‘성탄절’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i40e4a933",
+        "title": "‘메리크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "성탄절"
+          "메리크리스마스"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 68.64,
-        "peak_score": 68.64,
+        "score": 75.45,
+        "peak_score": 75.45,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
+          "인벤",
           "클리앙"
         ],
         "posts": [
           {
             "source": "클리앙",
-            "rank": 61,
-            "title": "성탄절 명동 인파 ㄷㄷㄷ",
-            "url": "https://www.clien.net/service/board/park/19314718?od=T31&po=0&category=0&groupCd=",
-            "score": 59.64
+            "rank": 38,
+            "title": "친명 반명 난 모르겠고 모두 메리크리스마스",
+            "url": "https://www.clien.net/service/board/park/19314741?od=T31&po=0&category=0&groupCd=",
+            "score": 66.45
           },
           {
-            "source": "디시인사이드",
-            "rank": 77,
-            "title": "변준형이 성탄절 축하한대~",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494731&_dcbest=1&page=1",
-            "score": 56.04
+            "source": "인벤",
+            "rank": 65,
+            "title": "메리크리스마스",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767550",
+            "score": 59.26
           }
         ],
-        "rank": 6,
+        "rank": 7,
+        "change": "NEW"
+      },
+      {
+        "id": "i77bec7b9",
+        "title": "‘윤석열’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "윤석열"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 74.7,
+        "peak_score": 74.7,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 43,
+            "title": "윤석열 계엄을 지지하고 서부지법 폭동을 옹호하는 사람들이 조희대 탄핵을 반대하네요",
+            "url": "https://www.clien.net/service/board/park/19314733?od=T31&po=0&category=0&groupCd=",
+            "score": 65.7
+          },
+          {
+            "source": "인벤",
+            "rank": 61,
+            "title": "김현숙, ‘조희대 탄핵 규탄’ 대학생들 공개 지지…“좌우 문제 아냐”윤석열 계엄땐 금방 끝날줄 알아서\"ㅋㅋㅋ",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767566",
+            "score": 60.28
+          }
+        ],
+        "rank": 8,
         "change": "NEW"
       }
     ],
     "daily": [
+      {
+        "id": "ibe185f25",
+        "title": "방금 올라온 보아 인스타 스토리",
+        "keywords": [
+          "인스타",
+          "스토리",
+          "최시원"
+        ],
+        "source_count": 3,
+        "post_count": 4,
+        "score": 114.93,
+        "peak_score": 96.0,
+        "appearances": 3,
+        "sources": [
+          "더쿠",
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 10,
+            "title": "방금 올라온 보아 인스타 스토리",
+            "url": "https://theqoo.net/hot/4443802693",
+            "score": 80.0
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 72,
+            "title": "최시원 인스타 업로드 ㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237881",
+            "score": 57.96
+          },
+          {
+            "source": "인벤",
+            "rank": 82,
+            "title": "QWER 시요밍 인스타 스토리 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767553",
+            "score": 56.14
+          }
+        ],
+        "first_seen": "2026-12-20T02:35:28.879087+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 4,
+        "rank": 1,
+        "change": 1
+      },
+      {
+        "id": "ia5f70101",
+        "title": "‘대학생들’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "대학생들"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 112.91,
+        "peak_score": 94.98,
+        "appearances": 3,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 15,
+            "title": "시위하는 대학생들 이걸 보고도 시위하는건가 ??",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237583",
+            "score": 77.98
+          },
+          {
+            "source": "인벤",
+            "rank": 61,
+            "title": "김현숙, ‘조희대 탄핵 규탄’ 대학생들 공개 지지…“좌우 문제 아냐”윤석열 계엄땐 금방 끝날줄 알아서\"ㅋㅋㅋ",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767566",
+            "score": 60.28
+          },
+          {
+            "source": "클리앙",
+            "rank": 76,
+            "title": "잡담) 대학생들 시위를 보는 어떤 쓰레드..",
+            "url": "https://www.clien.net/service/board/park/19314726?od=T31&po=0&category=0&groupCd=",
+            "score": 57.27
+          }
+        ],
+        "first_seen": "2026-12-20T23:46:56.186911+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 2,
+        "change": 5
+      },
+      {
+        "id": "i1060e3b1",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "조희대"
+        ],
+        "source_count": 3,
+        "post_count": 5,
+        "score": 108.11,
+        "peak_score": 89.62,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 43,
+            "title": "윤석열 계엄을 지지하고 서부지법 폭동을 옹호하는 사람들이 조희대 탄핵을 반대하네요",
+            "url": "https://www.clien.net/service/board/park/19314733?od=T31&po=0&category=0&groupCd=",
+            "score": 65.7
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 52,
+            "title": "조희대 인사권 박탈··· 2억 대 뇌물 혐의 文 전 대통령 ‘초긴장’",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494771&_dcbest=1&page=1",
+            "score": 62.29
+          },
+          {
+            "source": "인벤",
+            "rank": 58,
+            "title": "민주당) 조희대 관련 팩트체크",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767547",
+            "score": 60.57
+          }
+        ],
+        "first_seen": "2026-10-03T17:31:33.747059+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 5,
+        "rank": 3,
+        "change": 0
+      },
       {
         "id": "i9f5e1ed4",
         "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
@@ -252,58 +485,19 @@
         "last_seen": "2026-12-25T05:27:29.342533+09:00",
         "latest_source_count": 2,
         "latest_post_count": 7,
-        "rank": 1,
-        "change": 0
+        "rank": 4,
+        "change": -3
       },
       {
-        "id": "ibe185f25",
-        "title": "방금 올라온 보아 인스타 스토리",
+        "id": "i1d7537d6",
+        "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "스토리",
-          "인스타"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 100.86,
-        "peak_score": 88.37,
-        "appearances": 2,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 9,
-            "title": "방금 올라온 보아 인스타 스토리",
-            "url": "https://theqoo.net/hot/4443802693",
-            "score": 78.5
-          },
-          {
-            "source": "인벤",
-            "rank": 67,
-            "title": "QWER 시요밍 인스타 스토리 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767553",
-            "score": 58.2
-          }
-        ],
-        "first_seen": "2026-12-20T02:35:28.879087+09:00",
-        "last_seen": "2026-12-25T05:27:29.342533+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 2,
-        "change": 0
-      },
-      {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "조희대"
+          "크리스마스"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 99.09,
-        "peak_score": 89.62,
+        "score": 96.89,
+        "peak_score": 87.42,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -312,24 +506,24 @@
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 6,
-            "title": "조희대 탄핵 찬성 단체 의견 나왔음",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494717&_dcbest=1&page=1",
-            "score": 80.62
+            "rank": 13,
+            "title": "크리스마스 이브 홍대,신촌 모텔 현황",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494763&_dcbest=1&page=1",
+            "score": 78.42
           },
           {
             "source": "인벤",
-            "rank": 49,
-            "title": "민주당) 조희대 관련 팩트체크",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767547",
-            "score": 64.23
+            "rank": 62,
+            "title": "전설이 되어버린 크리스마스 궤소리",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767565",
+            "score": 59.86
           }
         ],
-        "first_seen": "2026-10-03T17:31:33.747059+09:00",
-        "last_seen": "2026-12-25T05:27:29.342533+09:00",
+        "first_seen": "2026-12-17T23:37:42.623334+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 3,
+        "rank": 5,
         "change": "NEW"
       },
       {
@@ -340,35 +534,74 @@
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 93.85,
+        "score": 95.87,
         "peak_score": 83.38,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "뽐뿌",
-          "인벤"
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
             "source": "인벤",
-            "rank": 12,
+            "rank": 31,
             "title": "대학생 집회 휘젓는 유튜버들/암울한 민주당 상황/대학생들의 논리에 대하여.",
             "url": "https://www.inven.co.kr/board/webzine/2097/2767549",
-            "score": 73.38
+            "score": 68.32
           },
           {
-            "source": "뽐뿌",
-            "rank": 20,
-            "title": "빅초이) 민주당 의원들아",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10236705",
-            "score": 70.51
+            "source": "클리앙",
+            "rank": 41,
+            "title": "잠이 안오는데 대학생들과 민주당 세력을 갈라치면",
+            "url": "https://www.clien.net/service/board/park/19314743?od=T31&po=0&category=0&groupCd=",
+            "score": 65.9
           }
         ],
         "first_seen": "2026-09-30T08:46:44.153676+09:00",
-        "last_seen": "2026-12-25T02:39:27.098161+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 4,
-        "change": -1
+        "rank": 6,
+        "change": -2
+      },
+      {
+        "id": "id8f1a158",
+        "title": "‘최시원’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "최시원"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.68,
+        "peak_score": 86.21,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 17,
+            "title": "최시원 인스타 스토리 업뎃",
+            "url": "https://theqoo.net/hot/4443771379",
+            "score": 77.21
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 72,
+            "title": "최시원 인스타 업로드 ㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237881",
+            "score": 57.96
+          }
+        ],
+        "first_seen": "2026-12-25T07:13:37.371416+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 7,
+        "change": "NEW"
       },
       {
         "id": "iaeb2a3d9",
@@ -406,8 +639,8 @@
         "last_seen": "2026-12-25T02:39:27.098161+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
-        "change": -1
+        "rank": 8,
+        "change": -3
       },
       {
         "id": "i8456a439",
@@ -445,46 +678,84 @@
         "last_seen": "2026-12-25T05:27:29.342533+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
-        "change": -1
+        "rank": 9,
+        "change": -3
       },
       {
-        "id": "ia5f70101",
-        "title": "‘대학생들’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i40e4a933",
+        "title": "‘메리크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "대학생들"
+          "메리크리스마스"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 87.01,
-        "peak_score": 75.52,
-        "appearances": 2,
+        "score": 84.92,
+        "peak_score": 75.45,
+        "appearances": 1,
         "sources": [
-          "뽐뿌",
+          "인벤",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 37,
-            "title": "시위하는 대학생들 이걸 보고도 시위하는건가 ??",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237583",
-            "score": 66.52
+            "source": "클리앙",
+            "rank": 38,
+            "title": "친명 반명 난 모르겠고 모두 메리크리스마스",
+            "url": "https://www.clien.net/service/board/park/19314741?od=T31&po=0&category=0&groupCd=",
+            "score": 66.45
           },
           {
-            "source": "클리앙",
-            "rank": 73,
-            "title": "잡담) 대학생들 시위를 보는 어떤 쓰레드..",
-            "url": "https://www.clien.net/service/board/park/19314726?od=T31&po=0&category=0&groupCd=",
-            "score": 57.39
+            "source": "인벤",
+            "rank": 65,
+            "title": "메리크리스마스",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767550",
+            "score": 59.26
           }
         ],
-        "first_seen": "2026-12-20T23:46:56.186911+09:00",
-        "last_seen": "2026-12-25T05:27:29.342533+09:00",
+        "first_seen": "2026-12-25T07:13:37.371416+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": 0
+        "rank": 10,
+        "change": "NEW"
+      },
+      {
+        "id": "i77bec7b9",
+        "title": "‘윤석열’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "윤석열"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 84.17,
+        "peak_score": 74.7,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 43,
+            "title": "윤석열 계엄을 지지하고 서부지법 폭동을 옹호하는 사람들이 조희대 탄핵을 반대하네요",
+            "url": "https://www.clien.net/service/board/park/19314733?od=T31&po=0&category=0&groupCd=",
+            "score": 65.7
+          },
+          {
+            "source": "인벤",
+            "rank": 61,
+            "title": "김현숙, ‘조희대 탄핵 규탄’ 대학생들 공개 지지…“좌우 문제 아냐”윤석열 계엄땐 금방 끝날줄 알아서\"ㅋㅋㅋ",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767566",
+            "score": 60.28
+          }
+        ],
+        "first_seen": "2026-09-27T18:45:04.136110+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 11,
+        "change": "NEW"
       },
       {
         "id": "i6559d270",
@@ -521,8 +792,8 @@
         "last_seen": "2026-12-25T05:27:29.342533+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": "NEW"
+        "rank": 12,
+        "change": -4
       },
       {
         "id": "ie861fdd4",
@@ -559,11 +830,59 @@
         "last_seen": "2026-12-25T02:39:27.098161+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": -3
+        "rank": 13,
+        "change": -4
       }
     ],
     "weekly": [
+      {
+        "id": "i1060e3b1",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "조희대"
+        ],
+        "source_count": 4,
+        "post_count": 7,
+        "score": 145.0,
+        "peak_score": 111.28,
+        "appearances": 18,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 43,
+            "title": "윤석열 계엄을 지지하고 서부지법 폭동을 옹호하는 사람들이 조희대 탄핵을 반대하네요",
+            "url": "https://www.clien.net/service/board/park/19314733?od=T31&po=0&category=0&groupCd=",
+            "score": 65.7
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 52,
+            "title": "조희대 인사권 박탈··· 2억 대 뇌물 혐의 文 전 대통령 ‘초긴장’",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494771&_dcbest=1&page=1",
+            "score": 62.29
+          },
+          {
+            "source": "인벤",
+            "rank": 58,
+            "title": "민주당) 조희대 관련 팩트체크",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767547",
+            "score": 60.57
+          }
+        ],
+        "first_seen": "2026-10-03T17:31:33.747059+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 5,
+        "rank": 1,
+        "change": 1
+      },
       {
         "id": "iaeb2a3d9",
         "title": "대학생 집회 휘젓는 유튜버들/암울한 민주당 상황/대학생들의 논리에 대하여.",
@@ -603,49 +922,8 @@
         "last_seen": "2026-12-25T02:39:27.098161+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 1,
-        "change": 0
-      },
-      {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "조희대"
-        ],
-        "source_count": 4,
-        "post_count": 7,
-        "score": 144.73,
-        "peak_score": 111.28,
-        "appearances": 17,
-        "sources": [
-          "더쿠",
-          "디시인사이드",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 6,
-            "title": "조희대 탄핵 찬성 단체 의견 나왔음",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494717&_dcbest=1&page=1",
-            "score": 80.62
-          },
-          {
-            "source": "인벤",
-            "rank": 49,
-            "title": "민주당) 조희대 관련 팩트체크",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2767547",
-            "score": 64.23
-          }
-        ],
-        "first_seen": "2026-10-03T17:31:33.747059+09:00",
-        "last_seen": "2026-12-25T05:27:29.342533+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 2,
-        "change": 0
+        "change": -1
       },
       {
         "id": "ife021da2",
@@ -736,9 +1014,9 @@
         ],
         "source_count": 3,
         "post_count": 3,
-        "score": 116.02,
+        "score": 117.46,
         "peak_score": 99.53,
-        "appearances": 2,
+        "appearances": 3,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -748,31 +1026,24 @@
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 5,
-            "title": "스레드 난리난 조선 팰리스 10만원짜리 크리스마스 타르트 실사.jpg (+교환했다고 함)",
-            "url": "https://theqoo.net/hot/4443536294",
-            "score": 82.53
-          },
-          {
             "source": "디시인사이드",
-            "rank": 16,
-            "title": "싱붕이들 크리스마스 이브 특징.txt",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494494&_dcbest=1&page=1",
-            "score": 74.28
+            "rank": 13,
+            "title": "크리스마스 이브 홍대,신촌 모텔 현황",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494763&_dcbest=1&page=1",
+            "score": 78.42
           },
           {
-            "source": "클리앙",
-            "rank": 80,
-            "title": "잡담) 메리ㅡㅡ 크리스마스 ㅡㅡㅡ",
-            "url": "https://www.clien.net/service/board/park/19314562?od=T31&po=0&category=0&groupCd=",
-            "score": 54.48
+            "source": "인벤",
+            "rank": 62,
+            "title": "전설이 되어버린 크리스마스 궤소리",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767565",
+            "score": 59.86
           }
         ],
         "first_seen": "2026-12-17T23:37:42.623334+09:00",
-        "last_seen": "2026-12-24T19:58:20.231564+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
         "rank": 5,
         "change": 0
       },
@@ -816,6 +1087,100 @@
         "change": 0
       },
       {
+        "id": "ia5f70101",
+        "title": "‘대학생들’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "대학생들"
+        ],
+        "source_count": 3,
+        "post_count": 3,
+        "score": 114.94,
+        "peak_score": 94.98,
+        "appearances": 5,
+        "sources": [
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 15,
+            "title": "시위하는 대학생들 이걸 보고도 시위하는건가 ??",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237583",
+            "score": 77.98
+          },
+          {
+            "source": "인벤",
+            "rank": 61,
+            "title": "김현숙, ‘조희대 탄핵 규탄’ 대학생들 공개 지지…“좌우 문제 아냐”윤석열 계엄땐 금방 끝날줄 알아서\"ㅋㅋㅋ",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767566",
+            "score": 60.28
+          },
+          {
+            "source": "클리앙",
+            "rank": 76,
+            "title": "잡담) 대학생들 시위를 보는 어떤 쓰레드..",
+            "url": "https://www.clien.net/service/board/park/19314726?od=T31&po=0&category=0&groupCd=",
+            "score": 57.27
+          }
+        ],
+        "first_seen": "2026-12-20T23:46:56.186911+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 3,
+        "rank": 7,
+        "change": "NEW"
+      },
+      {
+        "id": "ibe185f25",
+        "title": "방금 올라온 보아 인스타 스토리",
+        "keywords": [
+          "인스타",
+          "스토리",
+          "최시원"
+        ],
+        "source_count": 3,
+        "post_count": 4,
+        "score": 114.93,
+        "peak_score": 96.0,
+        "appearances": 3,
+        "sources": [
+          "더쿠",
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 10,
+            "title": "방금 올라온 보아 인스타 스토리",
+            "url": "https://theqoo.net/hot/4443802693",
+            "score": 80.0
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 72,
+            "title": "최시원 인스타 업로드 ㄷ..jpg",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237881",
+            "score": 57.96
+          },
+          {
+            "source": "인벤",
+            "rank": 82,
+            "title": "QWER 시요밍 인스타 스토리 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2767553",
+            "score": 56.14
+          }
+        ],
+        "first_seen": "2026-12-20T02:35:28.879087+09:00",
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 4,
+        "rank": 8,
+        "change": "NEW"
+      },
+      {
         "id": "ic03699c1",
         "title": "‘연세대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -852,8 +1217,8 @@
         "last_seen": "2026-12-23T21:44:57.906843+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": 0
+        "rank": 9,
+        "change": -2
       },
       {
         "id": "i8a5b95ce",
@@ -892,8 +1257,8 @@
         "last_seen": "2026-12-24T09:51:57.992400+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": 0
+        "rank": 10,
+        "change": -2
       },
       {
         "id": "i9f5e1ed4",
@@ -932,8 +1297,8 @@
         "last_seen": "2026-12-25T05:27:29.342533+09:00",
         "latest_source_count": 2,
         "latest_post_count": 7,
-        "rank": 9,
-        "change": 0
+        "rank": 11,
+        "change": -2
       },
       {
         "id": "i1adf40a5",
@@ -972,8 +1337,8 @@
         "last_seen": "2026-12-24T00:02:53.532637+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": 0
+        "rank": 12,
+        "change": -2
       },
       {
         "id": "i4290b417",
@@ -1012,8 +1377,8 @@
         "last_seen": "2026-12-24T19:58:20.231564+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": 0
+        "rank": 13,
+        "change": -2
       },
       {
         "id": "i6f050b86",
@@ -1051,8 +1416,8 @@
         "last_seen": "2026-12-24T04:21:30.208376+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 12,
-        "change": 0
+        "rank": 14,
+        "change": -2
       },
       {
         "id": "i0f001078",
@@ -1098,8 +1463,8 @@
         "last_seen": "2026-12-23T05:57:14.278670+09:00",
         "latest_source_count": 3,
         "latest_post_count": 5,
-        "rank": 13,
-        "change": 0
+        "rank": 15,
+        "change": -2
       },
       {
         "id": "i2519b51a",
@@ -1150,8 +1515,8 @@
         "last_seen": "2026-12-22T10:00:37.289482+09:00",
         "latest_source_count": 3,
         "latest_post_count": 4,
-        "rank": 14,
-        "change": 0
+        "rank": 16,
+        "change": -2
       },
       {
         "id": "i5d6688ff",
@@ -1188,8 +1553,8 @@
         "last_seen": "2026-12-23T00:17:59.547322+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": 0
+        "rank": 17,
+        "change": -2
       },
       {
         "id": "i9b1a5a6e",
@@ -1230,8 +1595,8 @@
         "last_seen": "2026-12-24T09:51:57.992400+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": 0
+        "rank": 18,
+        "change": -2
       },
       {
         "id": "i2272efa7",
@@ -1276,8 +1641,8 @@
         "last_seen": "2026-12-21T00:51:26.123894+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 17,
-        "change": 0
+        "rank": 19,
+        "change": -2
       },
       {
         "id": "i5f325069",
@@ -1327,108 +1692,8 @@
         "last_seen": "2026-12-23T00:17:59.547322+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 18,
-        "change": 0
-      },
-      {
-        "id": "i734d0065",
-        "title": "[속보] 헌재, 재판소원 첫 인용…'대법 확정 판결 취소'",
-        "keywords": [
-          "판결",
-          "재판소원",
-          "헌재",
-          "인용",
-          "취소"
-        ],
-        "source_count": 3,
-        "post_count": 4,
-        "score": 105.12,
-        "peak_score": 89.65,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 18,
-            "title": "[속보] 헌재, 재판소원 첫 인용…'대법 확정 판결 취소'",
-            "url": "https://www.clien.net/service/board/park/19313639?od=T31&po=0&category=0&groupCd=",
-            "score": 73.65
-          },
-          {
-            "source": "인벤",
-            "rank": 40,
-            "title": "[속보] 헌재, 재판소원 첫 인용…\"대법 확정 판결 취소\"",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766982",
-            "score": 64.92
-          },
-          {
-            "source": "더쿠",
-            "rank": 44,
-            "title": "[속보] 헌재, 재판소원 첫 인용…\"대법 확정 판결 취소\"",
-            "url": "https://theqoo.net/hot/4442510347",
-            "score": 64.0
-          }
-        ],
-        "first_seen": "2026-12-23T16:15:33.166849+09:00",
-        "last_seen": "2026-12-23T16:15:33.166849+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 4,
-        "rank": 19,
-        "change": 0
-      },
-      {
-        "id": "ie40b6ad0",
-        "title": "전국 교수연구자 500여명 조희대 파면 촉구 성명",
-        "keywords": [
-          "파면",
-          "교수연구자",
-          "조희대",
-          "전국",
-          "촉구"
-        ],
-        "source_count": 3,
-        "post_count": 3,
-        "score": 104.88,
-        "peak_score": 90.41,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 12,
-            "title": "전국 교수연구자 500여명 조희대 파면 촉구 성명",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2766975",
-            "score": 75.41
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 21,
-            "title": "전국 교수연구자 453명: 조희대 파면 촉구.jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10235042",
-            "score": 70.72
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 47,
-            "title": "전국 교수연구자 조희대 파면 촉구성명서 400여명 ㄷㄷㄷㄷ",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493775&_dcbest=1&page=1",
-            "score": 62.4
-          }
-        ],
-        "first_seen": "2026-12-23T16:15:33.166849+09:00",
-        "last_seen": "2026-12-23T16:15:33.166849+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 3,
         "rank": 20,
-        "change": 0
+        "change": -2
       }
     ],
     "monthly": [
@@ -1440,9 +1705,9 @@
         ],
         "source_count": 4,
         "post_count": 7,
-        "score": 147.12,
+        "score": 147.29,
         "peak_score": 111.28,
-        "appearances": 28,
+        "appearances": 29,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1452,24 +1717,31 @@
         ],
         "posts": [
           {
+            "source": "클리앙",
+            "rank": 43,
+            "title": "윤석열 계엄을 지지하고 서부지법 폭동을 옹호하는 사람들이 조희대 탄핵을 반대하네요",
+            "url": "https://www.clien.net/service/board/park/19314733?od=T31&po=0&category=0&groupCd=",
+            "score": 65.7
+          },
+          {
             "source": "디시인사이드",
-            "rank": 6,
-            "title": "조희대 탄핵 찬성 단체 의견 나왔음",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494717&_dcbest=1&page=1",
-            "score": 80.62
+            "rank": 52,
+            "title": "조희대 인사권 박탈··· 2억 대 뇌물 혐의 文 전 대통령 ‘초긴장’",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494771&_dcbest=1&page=1",
+            "score": 62.29
           },
           {
             "source": "인벤",
-            "rank": 49,
+            "rank": 58,
             "title": "민주당) 조희대 관련 팩트체크",
             "url": "https://www.inven.co.kr/board/webzine/2097/2767547",
-            "score": 64.23
+            "score": 60.57
           }
         ],
         "first_seen": "2026-10-03T17:31:33.747059+09:00",
-        "last_seen": "2026-12-25T05:27:29.342533+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
+        "last_seen": "2026-12-25T07:13:37.371416+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 5,
         "rank": 1,
         "change": 0
       },
