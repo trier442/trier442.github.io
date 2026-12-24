@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W52",
   "label": "2026.12.21 ~ 12.27",
-  "collected_at": "2026-12-24T12:44:40.864557+09:00",
+  "collected_at": "2026-12-24T16:01:12.084957+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -55,9 +55,9 @@
       ],
       "source_count": 5,
       "post_count": 5,
-      "score": 142.61,
+      "score": 143.52,
       "peak_score": 113.56,
-      "appearances": 4,
+      "appearances": 5,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -67,33 +67,66 @@
       ],
       "posts": [
         {
-          "source": "디시인사이드",
-          "rank": 13,
-          "title": "신촌 대학생 시국선언 푸드트럭 ㄷㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494316&_dcbest=1&page=1",
-          "score": 74.73
+          "source": "인벤",
+          "rank": 18,
+          "title": "펌] 삼권분립 외치는 대학생 집회의 실체",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767363",
+          "score": 72.17
         },
         {
           "source": "클리앙",
-          "rank": 15,
-          "title": "조희대 탄핵 반대 대학생 근황.jpg",
-          "url": "https://www.clien.net/service/board/park/19314310?od=T31&po=0&category=0&groupCd=",
-          "score": 73.67
-        },
-        {
-          "source": "인벤",
-          "rank": 92,
-          "title": "오스트리아 사람이 촬영한 어제 한국 대학생 시위",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767248",
-          "score": 52.97
+          "rank": 30,
+          "title": "김어준씨가 대학생 시위 정확히 파악했네요",
+          "url": "https://www.clien.net/service/board/park/19314420?od=T31&po=0&category=0&groupCd=",
+          "score": 68.13
         }
       ],
       "first_seen": "2026-12-20T13:57:33.159903+09:00",
-      "last_seen": "2026-12-24T12:44:40.864557+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 3,
+      "last_seen": "2026-12-24T16:01:12.084957+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
       "rank": 2,
       "change": 0
+    },
+    {
+      "id": "ife021da2",
+      "title": "‘난리난’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "난리난"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 121.45,
+      "peak_score": 108.96,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "루리웹",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 4,
+          "title": "현재 난리난 한국은행 노조위원장 발언",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10235648",
+          "score": 87.07
+        },
+        {
+          "source": "인벤",
+          "rank": 78,
+          "title": "알뜰폰 갤러리 난리난 요금제",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767336",
+          "score": 57.19
+        }
+      ],
+      "first_seen": "2026-09-29T11:40:38.000414+09:00",
+      "last_seen": "2026-12-24T16:01:12.084957+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 3,
+      "change": 1
     },
     {
       "id": "ie6fdf8f4",
@@ -133,46 +166,8 @@
       "last_seen": "2026-12-21T16:26:54.169065+09:00",
       "latest_source_count": 2,
       "latest_post_count": 4,
-      "rank": 3,
-      "change": 0
-    },
-    {
-      "id": "ife021da2",
-      "title": "‘난리난’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "난리난"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 119.43,
-      "peak_score": 108.96,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "루리웹"
-      ],
-      "posts": [
-        {
-          "source": "루리웹",
-          "rank": 1,
-          "title": "밤 사이에 진짜로 난리난 게임 업계",
-          "url": "https://bbs.ruliweb.com/best/board/300143/read/77821972?m=humor",
-          "score": 98.96
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 14,
-          "title": "와들와들 댓글창 난리난 여성 강사의 수업.JPG",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493173&_dcbest=1&page=1",
-          "score": 72.22
-        }
-      ],
-      "first_seen": "2026-09-29T11:40:38.000414+09:00",
-      "last_seen": "2026-12-22T16:31:47.429072+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
       "rank": 4,
-      "change": 0
+      "change": -1
     },
     {
       "id": "ie5a2c1ba",
@@ -334,6 +329,47 @@
       "change": 0
     },
     {
+      "id": "i9f5e1ed4",
+      "title": "큰별쌤 최태성 인스타 업뎃",
+      "keywords": [
+        "최태성",
+        "인스타"
+      ],
+      "source_count": 2,
+      "post_count": 6,
+      "score": 110.33,
+      "peak_score": 91.37,
+      "appearances": 5,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 6,
+          "title": "큰별쌤 최태성 인스타 업뎃",
+          "url": "https://theqoo.net/hot/4443360681",
+          "score": 83.37
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 25,
+          "title": "최태성 선생님 인스타 댓글 근황 극우 전남대 ㄷㄷㄷ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494406&_dcbest=1&page=1",
+          "score": 70.13
+        }
+      ],
+      "first_seen": "2026-09-29T08:23:09.958029+09:00",
+      "last_seen": "2026-12-24T16:01:12.084957+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
+      "change": "NEW"
+    },
+    {
       "id": "i6f050b86",
       "title": "‘학생총회’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -369,8 +405,8 @@
       "last_seen": "2026-12-24T04:21:30.208376+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 9,
-      "change": 0
+      "rank": 10,
+      "change": -1
     },
     {
       "id": "i0f001078",
@@ -416,8 +452,8 @@
       "last_seen": "2026-12-23T05:57:14.278670+09:00",
       "latest_source_count": 3,
       "latest_post_count": 5,
-      "rank": 10,
-      "change": 0
+      "rank": 11,
+      "change": -1
     },
     {
       "id": "i4290b417",
@@ -456,8 +492,8 @@
       "last_seen": "2026-12-22T03:37:24.799163+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 11,
-      "change": 0
+      "rank": 12,
+      "change": -1
     },
     {
       "id": "i2519b51a",
@@ -508,8 +544,8 @@
       "last_seen": "2026-12-22T10:00:37.289482+09:00",
       "latest_source_count": 3,
       "latest_post_count": 4,
-      "rank": 12,
-      "change": 0
+      "rank": 13,
+      "change": -1
     },
     {
       "id": "i5d6688ff",
@@ -546,8 +582,8 @@
       "last_seen": "2026-12-23T00:17:59.547322+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 13,
-      "change": 0
+      "rank": 14,
+      "change": -1
     },
     {
       "id": "i9b1a5a6e",
@@ -588,8 +624,8 @@
       "last_seen": "2026-12-24T09:51:57.992400+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
-      "change": 0
+      "rank": 15,
+      "change": -1
     },
     {
       "id": "i2272efa7",
@@ -634,8 +670,8 @@
       "last_seen": "2026-12-21T00:51:26.123894+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 15,
-      "change": 0
+      "rank": 16,
+      "change": -1
     },
     {
       "id": "i5f325069",
@@ -685,8 +721,8 @@
       "last_seen": "2026-12-23T00:17:59.547322+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 16,
-      "change": 0
+      "rank": 17,
+      "change": -1
     },
     {
       "id": "i734d0065",
@@ -735,8 +771,8 @@
       "last_seen": "2026-12-23T16:15:33.166849+09:00",
       "latest_source_count": 3,
       "latest_post_count": 4,
-      "rank": 17,
-      "change": 0
+      "rank": 18,
+      "change": -1
     },
     {
       "id": "ie40b6ad0",
@@ -785,8 +821,8 @@
       "last_seen": "2026-12-23T16:15:33.166849+09:00",
       "latest_source_count": 3,
       "latest_post_count": 3,
-      "rank": 18,
-      "change": 0
+      "rank": 19,
+      "change": -1
     },
     {
       "id": "i6b59169e",
@@ -835,45 +871,6 @@
       "last_seen": "2026-12-24T12:44:40.864557+09:00",
       "latest_source_count": 3,
       "latest_post_count": 4,
-      "rank": 19,
-      "change": "NEW"
-    },
-    {
-      "id": "iae6b0123",
-      "title": "‘실시간’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "실시간"
-      ],
-      "source_count": 3,
-      "post_count": 4,
-      "score": 103.51,
-      "peak_score": 84.58,
-      "appearances": 3,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 30,
-          "title": "실시간 좌표찍혔다는 \"서강대교 릴스 댓글창\" ㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494129&_dcbest=1&page=1",
-          "score": 66.27
-        },
-        {
-          "source": "더쿠",
-          "rank": 41,
-          "title": "실시간 난리 난 제주대 학생총회",
-          "url": "https://theqoo.net/hot/4442908573",
-          "score": 63.89
-        }
-      ],
-      "first_seen": "2026-10-06T11:19:29.813850+09:00",
-      "last_seen": "2026-12-24T05:40:31.757505+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
       "change": -1
     }
