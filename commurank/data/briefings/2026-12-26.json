@@ -2,26 +2,26 @@
   "version": 1,
   "date": "2026-12-26",
   "label": "2026년 12월 26일",
-  "collected_at": "2026-12-26T01:49:22.537271+09:00",
+  "collected_at": "2026-12-26T05:09:49.596177+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘가요대전’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #ai. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘한국은행’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #한국은행. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 5,
     "ok_sources": 5,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 6,
-    "keywords": 15,
-    "top100_views": 887220,
-    "top100_comments": 8077
+    "daily_issues": 10,
+    "keywords": 16,
+    "top100_views": 921148,
+    "top100_comments": 7304
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘가요대전’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "2개 커뮤니티에서 3개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i37896fca"
+      "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
+      "text": "3개 커뮤니티에서 4개 관련 인기글이 포착됐습니다.",
+      "issue_id": "i8a5b95ce"
     },
     {
       "type": "post",
@@ -31,9 +31,9 @@
     },
     {
       "type": "keyword",
-      "title": "#ai",
-      "text": "2개 커뮤니티 · 2개 인기글에서 함께 등장했습니다.",
-      "keyword": "ai"
+      "title": "#한국은행",
+      "text": "3개 커뮤니티 · 5개 인기글에서 함께 등장했습니다.",
+      "keyword": "한국은행"
     }
   ],
   "top_posts": [
@@ -43,16 +43,70 @@
       "category": "이슈",
       "url": "https://theqoo.net/hot/4444300646",
       "first_seen": "2026-12-25T23:39:14.611520+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
       "peak_score": 85.0,
-      "max_views": 41456,
+      "max_views": 50732,
       "max_likes": 0,
-      "max_comments": 583,
-      "appearances": 2,
-      "score": 95.2,
-      "views": 41456,
+      "max_comments": 640,
+      "appearances": 3,
+      "score": 95.77,
+      "views": 50732,
       "likes": 0,
-      "comments": 583,
+      "comments": 640,
+      "change": 0
+    },
+    {
+      "title": "내란 직후 이대남들이 김문수를 지지한 건 사실인데",
+      "source": "클리앙",
+      "category": "이슈",
+      "url": "https://www.clien.net/service/board/park/19315222?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2026-12-26T05:09:49.596177+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "peak_score": 84.23,
+      "max_views": 1436,
+      "max_likes": 4,
+      "max_comments": 30,
+      "appearances": 1,
+      "score": 93.62,
+      "views": 1436,
+      "likes": 4,
+      "comments": 30,
+      "change": "NEW"
+    },
+    {
+      "title": "충격) 대법원장 탄핵시도는 국힘이 먼저 했었네요 ㄷ..mp4",
+      "source": "뽐뿌",
+      "category": "이슈",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239046",
+      "first_seen": "2026-12-26T05:09:49.596177+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "peak_score": 84.05,
+      "max_views": 6416,
+      "max_likes": 73,
+      "max_comments": 23,
+      "appearances": 1,
+      "score": 93.44,
+      "views": 6416,
+      "likes": 73,
+      "comments": 23,
+      "change": "NEW"
+    },
+    {
+      "title": "내란 직후 대선도 김문수 지지해 놓고",
+      "source": "클리앙",
+      "category": "이슈",
+      "url": "https://www.clien.net/service/board/park/19315216?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2026-12-26T05:09:49.596177+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "peak_score": 82.16,
+      "max_views": 1937,
+      "max_likes": 12,
+      "max_comments": 63,
+      "appearances": 1,
+      "score": 91.55,
+      "views": 1937,
+      "likes": 12,
+      "comments": 63,
       "change": "NEW"
     },
     {
@@ -61,17 +115,17 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10238739",
       "first_seen": "2026-12-26T01:49:22.537271+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
       "peak_score": 81.24,
-      "max_views": 23110,
+      "max_views": 28157,
       "max_likes": 6,
-      "max_comments": 86,
-      "appearances": 1,
-      "score": 90.63,
-      "views": 23110,
+      "max_comments": 94,
+      "appearances": 2,
+      "score": 91.44,
+      "views": 28157,
       "likes": 6,
-      "comments": 86,
-      "change": "NEW"
+      "comments": 94,
+      "change": -3
     },
     {
       "title": "[KB스타뱅킹] 스타퀴즈 12/25일자 정답",
@@ -85,11 +139,29 @@
       "max_likes": 50,
       "max_comments": 15,
       "appearances": 2,
-      "score": 90.43,
+      "score": 90.15,
       "views": 5121,
       "likes": 50,
       "comments": 15,
-      "change": 18
+      "change": -3
+    },
+    {
+      "title": "압구정 55억 -> 32억 개박살",
+      "source": "디시인사이드",
+      "category": "이슈",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495303&_dcbest=1&page=1",
+      "first_seen": "2026-12-26T05:09:49.596177+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "peak_score": 80.45,
+      "max_views": 5391,
+      "max_likes": 107,
+      "max_comments": 68,
+      "appearances": 1,
+      "score": 89.84,
+      "views": 5391,
+      "likes": 107,
+      "comments": 68,
+      "change": "NEW"
     },
     {
       "title": "신박한 자동차 성에 제거 방법.gif",
@@ -97,17 +169,17 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985846",
       "first_seen": "2026-12-26T01:49:22.537271+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
       "peak_score": 79.53,
-      "max_views": 19527,
+      "max_views": 24378,
       "max_likes": 1,
-      "max_comments": 76,
-      "appearances": 1,
-      "score": 88.92,
-      "views": 19527,
+      "max_comments": 84,
+      "appearances": 2,
+      "score": 89.73,
+      "views": 24378,
       "likes": 1,
-      "comments": 76,
-      "change": "NEW"
+      "comments": 84,
+      "change": -4
     },
     {
       "title": "극우들은 아이유 외모만 보고 유약하다 생각하는듯",
@@ -115,219 +187,207 @@
       "category": "이슈",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495231&_dcbest=1&page=1",
       "first_seen": "2026-12-26T01:49:22.537271+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
       "peak_score": 79.46,
-      "max_views": 4095,
-      "max_likes": 74,
-      "max_comments": 164,
+      "max_views": 8213,
+      "max_likes": 98,
+      "max_comments": 269,
+      "appearances": 2,
+      "score": 89.66,
+      "views": 8213,
+      "likes": 98,
+      "comments": 269,
+      "change": -4
+    },
+    {
+      "title": "일베는 악마입니다. 악마를 악마라 부르는걸 악마화라고 하지 않습니다.",
+      "source": "클리앙",
+      "category": "이슈",
+      "url": "https://www.clien.net/service/board/park/19315224?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2026-12-26T05:09:49.596177+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "peak_score": 79.94,
+      "max_views": 534,
+      "max_likes": 5,
+      "max_comments": 16,
       "appearances": 1,
-      "score": 88.85,
-      "views": 4095,
-      "likes": 74,
-      "comments": 164,
+      "score": 89.33,
+      "views": 534,
+      "likes": 5,
+      "comments": 16,
       "change": "NEW"
-    },
-    {
-      "title": "야무치 근황.AI",
-      "source": "인벤",
-      "category": "유머",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2767841",
-      "first_seen": "2026-12-26T01:49:22.537271+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
-      "peak_score": 77.68,
-      "max_views": 3056,
-      "max_likes": 0,
-      "max_comments": 18,
-      "appearances": 1,
-      "score": 87.07,
-      "views": 3056,
-      "likes": 0,
-      "comments": 18,
-      "change": "NEW"
-    },
-    {
-      "title": "해리포터에 처음 등장한 아기 헤드위그",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4444280609",
-      "first_seen": "2026-12-25T23:39:14.611520+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
-      "peak_score": 76.84,
-      "max_views": 57938,
-      "max_likes": 0,
-      "max_comments": 313,
-      "appearances": 2,
-      "score": 87.04,
-      "views": 57938,
-      "likes": 0,
-      "comments": 313,
-      "change": "NEW"
-    },
-    {
-      "title": "한양대 로스쿨 학생이 이틀밤을 새운 대자보 -조희대 파면 촉구-",
-      "source": "인벤",
-      "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2767834",
-      "first_seen": "2026-12-25T23:39:14.611520+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
-      "peak_score": 75.54,
-      "max_views": 2611,
-      "max_likes": 22,
-      "max_comments": 51,
-      "appearances": 2,
-      "score": 85.74,
-      "views": 2611,
-      "likes": 22,
-      "comments": 51,
-      "change": 51
-    },
-    {
-      "title": "이때 시국선언 안한게 ㅈㄴ 의문점ㅋㅋㅋ",
-      "source": "더쿠",
-      "category": "유머",
-      "url": "https://theqoo.net/hot/4444276355",
-      "first_seen": "2026-12-25T23:39:14.611520+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
-      "peak_score": 75.53,
-      "max_views": 55381,
-      "max_likes": 0,
-      "max_comments": 453,
-      "appearances": 2,
-      "score": 85.73,
-      "views": 55381,
-      "likes": 0,
-      "comments": 453,
-      "change": "NEW"
-    },
-    {
-      "title": "민주당 설득 당할 준비해라 ㄷㄷㄷ",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495156&_dcbest=1&page=1",
-      "first_seen": "2026-12-25T23:39:14.611520+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
-      "peak_score": 75.51,
-      "max_views": 10890,
-      "max_likes": 153,
-      "max_comments": 322,
-      "appearances": 2,
-      "score": 85.71,
-      "views": 10890,
-      "likes": 153,
-      "comments": 322,
-      "change": 51
     }
   ],
   "rising": [
     {
-      "source": "더쿠",
-      "title": "해리포터를 바라보는 스네이프의 눈빛 2001 vs 2026",
-      "url": "https://theqoo.net/hot/4444300646",
+      "source": "디시인사이드",
+      "title": "홍콩반점 탕수육 소짜 양",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495239&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 41456,
-      "likes": 0,
-      "comments": 583,
-      "score": 85.0,
-      "change": 29,
-      "current_rank": 1,
+      "views": 8165,
+      "likes": 148,
+      "comments": 103,
+      "score": 47.82,
+      "change": 0,
+      "current_rank": 90,
       "new_entry": false,
-      "delta_views": 28175,
-      "delta_likes": 0,
-      "delta_comments": 373,
-      "rank_gain": 29,
-      "rising_score": 93.85,
+      "delta_views": 6285,
+      "delta_likes": 89,
+      "delta_comments": 70,
+      "rank_gain": 0,
+      "rising_score": 100.0,
       "rising_rank": 1,
-      "window_minutes": 130
+      "window_minutes": 200
     },
     {
       "source": "인벤",
-      "title": "한양대 로스쿨 학생이 이틀밤을 새운 대자보 -조희대 파면 촉구-",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2767834",
+      "title": "ㅇㅎ) 뭉친데 풀어줄사람",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2767840",
       "category": "이슈",
-      "views": 2611,
-      "likes": 22,
-      "comments": 51,
-      "score": 71.26,
+      "views": 6563,
+      "likes": 2,
+      "comments": 8,
+      "score": 57.98,
       "change": 0,
-      "current_rank": 14,
+      "current_rank": 66,
       "new_entry": false,
-      "delta_views": 2043,
-      "delta_likes": 14,
-      "delta_comments": 45,
+      "delta_views": 2639,
+      "delta_likes": 0,
+      "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 89.65,
+      "rising_score": 97.62,
       "rising_rank": 2,
-      "window_minutes": 130
+      "window_minutes": 200
+    },
+    {
+      "source": "더쿠",
+      "title": "이왕 조작하는거 통 크게 해",
+      "url": "https://theqoo.net/hot/4444279964",
+      "category": "유머",
+      "views": 35004,
+      "likes": 0,
+      "comments": 225,
+      "score": 57.37,
+      "change": 0,
+      "current_rank": 70,
+      "new_entry": false,
+      "delta_views": 12661,
+      "delta_likes": 0,
+      "delta_comments": 56,
+      "rank_gain": 0,
+      "rising_score": 91.03,
+      "rising_rank": 3,
+      "window_minutes": 200
+    },
+    {
+      "source": "클리앙",
+      "title": "총학이 왔다_김주대",
+      "url": "https://www.clien.net/service/board/park/19315213?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1771,
+      "likes": 15,
+      "comments": 18,
+      "score": 75.75,
+      "change": 38,
+      "current_rank": 9,
+      "new_entry": false,
+      "delta_views": 1737,
+      "delta_likes": 15,
+      "delta_comments": 18,
+      "rank_gain": 38,
+      "rising_score": 86.27,
+      "rising_rank": 4,
+      "window_minutes": 200
+    },
+    {
+      "source": "인벤",
+      "title": "야무치 근황.AI",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2767841",
+      "category": "유머",
+      "views": 4769,
+      "likes": 0,
+      "comments": 18,
+      "score": 68.1,
+      "change": 0,
+      "current_rank": 27,
+      "new_entry": false,
+      "delta_views": 1713,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 83.33,
+      "rising_rank": 5,
+      "window_minutes": 200
     },
     {
       "source": "인벤",
       "title": "ㅇㅎ) 루돌프 한마리 탈주",
       "url": "https://www.inven.co.kr/board/webzine/2097/2767835",
       "category": "유머",
-      "views": 5031,
+      "views": 7505,
       "likes": 1,
-      "comments": 9,
-      "score": 60.49,
+      "comments": 12,
+      "score": 50.8,
       "change": 0,
-      "current_rank": 48,
+      "current_rank": 82,
       "new_entry": false,
-      "delta_views": 4120,
+      "delta_views": 2474,
       "delta_likes": 0,
-      "delta_comments": 6,
+      "delta_comments": 3,
       "rank_gain": 0,
-      "rising_score": 89.64,
-      "rising_rank": 3,
-      "window_minutes": 130
+      "rising_score": 83.22,
+      "rising_rank": 6,
+      "window_minutes": 200
     },
     {
       "source": "더쿠",
-      "title": "해리포터에 처음 등장한 아기 헤드위그",
-      "url": "https://theqoo.net/hot/4444280609",
+      "title": "해리포터를 바라보는 스네이프의 눈빛 2001 vs 2026",
+      "url": "https://theqoo.net/hot/4444300646",
       "category": "이슈",
-      "views": 57938,
+      "views": 50732,
       "likes": 0,
-      "comments": 313,
-      "score": 76.84,
-      "change": 26,
-      "current_rank": 6,
+      "comments": 640,
+      "score": 81.68,
+      "change": 0,
+      "current_rank": 4,
       "new_entry": false,
-      "delta_views": 24403,
+      "delta_views": 9276,
       "delta_likes": 0,
-      "delta_comments": 89,
-      "rank_gain": 26,
-      "rising_score": 78.59,
-      "rising_rank": 4,
-      "window_minutes": 130
+      "delta_comments": 57,
+      "rank_gain": 0,
+      "rising_score": 79.06,
+      "rising_rank": 7,
+      "window_minutes": 200
     },
     {
-      "source": "인벤",
-      "title": "삭발 투쟁 나선 한국은행 노조",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2767824",
+      "source": "클리앙",
+      "title": "내란 직후 이대남들이 김문수를 지지한 건 사실인데",
+      "url": "https://www.clien.net/service/board/park/19315222?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 2877,
-      "likes": 0,
-      "comments": 36,
-      "score": 59.23,
-      "change": 0,
-      "current_rank": 56,
-      "new_entry": false,
-      "delta_views": 1324,
+      "views": 1436,
+      "likes": 4,
+      "comments": 30,
+      "score": 84.23,
+      "change": "NEW",
+      "current_rank": 1,
+      "new_entry": true,
+      "delta_views": 0,
       "delta_likes": 0,
-      "delta_comments": 17,
+      "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.75,
-      "rising_rank": 5,
-      "window_minutes": 130
+      "rising_score": 77.38,
+      "rising_rank": 8,
+      "window_minutes": 200
     },
     {
       "source": "뽐뿌",
-      "title": "의외로 성공한 사람이 없다는 미션",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10238739",
+      "title": "충격) 대법원장 탄핵시도는 국힘이 먼저 했었네요 ㄷ..mp4",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239046",
       "category": "이슈",
-      "views": 23110,
-      "likes": 6,
-      "comments": 86,
-      "score": 81.24,
+      "views": 6416,
+      "likes": 73,
+      "comments": 23,
+      "score": 84.05,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -335,19 +395,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 76.12,
-      "rising_rank": 6,
-      "window_minutes": 130
+      "rising_score": 77.3,
+      "rising_rank": 9,
+      "window_minutes": 200
     },
     {
-      "source": "뽐뿌",
-      "title": "신박한 자동차 성에 제거 방법.gif",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985846",
+      "source": "클리앙",
+      "title": "내란 직후 대선도 김문수 지지해 놓고",
+      "url": "https://www.clien.net/service/board/park/19315216?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 19527,
-      "likes": 1,
-      "comments": 76,
-      "score": 79.53,
+      "views": 1937,
+      "likes": 12,
+      "comments": 63,
+      "score": 82.16,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -355,72 +415,96 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.4,
-      "rising_rank": 7,
-      "window_minutes": 130
-    },
-    {
-      "source": "디시인사이드",
-      "title": "극우들은 아이유 외모만 보고 유약하다 생각하는듯",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495231&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 4095,
-      "likes": 74,
-      "comments": 164,
-      "score": 79.46,
-      "change": "NEW",
-      "current_rank": 4,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 75.37,
-      "rising_rank": 8,
-      "window_minutes": 130
-    },
-    {
-      "source": "인벤",
-      "title": "야무치 근황.AI",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2767841",
-      "category": "유머",
-      "views": 3056,
-      "likes": 0,
-      "comments": 18,
-      "score": 77.68,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.63,
-      "rising_rank": 9,
-      "window_minutes": 130
-    },
-    {
-      "source": "디시인사이드",
-      "title": "마블 히어로들이 한국에 살았다면?",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495223&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 10560,
-      "likes": 47,
-      "comments": 88,
-      "score": 75.82,
-      "change": "NEW",
-      "current_rank": 7,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 73.84,
+      "rising_score": 76.51,
       "rising_rank": 10,
-      "window_minutes": 130
+      "window_minutes": 200
     }
   ],
   "issues": [
+    {
+      "id": "i8a5b95ce",
+      "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "한국은행"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 110.92,
+      "peak_score": 93.43,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 11,
+          "title": "한국은행 지방이전은 안될 일이라 봅니다",
+          "url": "https://www.clien.net/service/board/park/19315214?od=T31&po=0&category=0&groupCd=",
+          "score": 75.43
+        },
+        {
+          "source": "더쿠",
+          "rank": 25,
+          "title": "더쿠에 들어가겠다는 사람이 넘쳐나는 한국은행 문제를 알아보자",
+          "url": "https://theqoo.net/hot/4444380056",
+          "score": 69.0
+        },
+        {
+          "source": "인벤",
+          "rank": 91,
+          "title": "삭발 투쟁 나선 한국은행 노조",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767824",
+          "score": 47.38
+        }
+      ],
+      "first_seen": "2026-12-20T17:25:11.958698+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 4,
+      "rank": 1,
+      "change": 3
+    },
+    {
+      "id": "iaeb2a3d9",
+      "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대학생"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 96.77,
+      "peak_score": 86.3,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 8,
+          "title": "근데 극우쪽 연예인들은 대학생 밥 사줬나요?",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10238601",
+          "score": 76.3
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 53,
+          "title": "[속보] 이재명 지지자, 총회 참석자 대학생. 신상털이",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495275&_dcbest=1&page=1",
+          "score": 61.59
+        }
+      ],
+      "first_seen": "2026-12-20T13:57:33.159903+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 2,
+      "change": "NEW"
+    },
     {
       "id": "i37896fca",
       "title": "‘가요대전’ 관련 글이 여러 커뮤니티에서 화제",
@@ -429,9 +513,9 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 90.33,
-      "peak_score": 79.86,
-      "appearances": 1,
+      "score": 93.6,
+      "peak_score": 81.11,
+      "appearances": 2,
       "sources": [
         "더쿠",
         "인벤"
@@ -439,25 +523,25 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 17,
+          "rank": 15,
           "title": "가요대전 MC 보는 안유진에게 레이저 테러하는 어느 사람",
           "url": "https://www.inven.co.kr/board/webzine/2097/2767850",
-          "score": 69.86
+          "score": 72.11
         },
         {
           "source": "더쿠",
-          "rank": 61,
+          "rank": 79,
           "title": "실시간 케톸 다 뒤집어졌던 가요대전 샤이니 무대",
           "url": "https://theqoo.net/hot/4444229081",
-          "score": 57.89
+          "score": 54.58
         }
       ],
       "first_seen": "2026-12-26T01:49:22.537271+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 1,
-      "change": "NEW"
+      "latest_post_count": 2,
+      "rank": 3,
+      "change": -2
     },
     {
       "id": "i567efd17",
@@ -467,9 +551,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 88.64,
+      "score": 90.66,
       "peak_score": 79.17,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
         "인벤"
@@ -477,24 +561,62 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 16,
+          "rank": 63,
           "title": "요즘에는 안보인다는 드라마",
           "url": "https://www.inven.co.kr/board/webzine/2097/2767844",
-          "score": 70.17
+          "score": 58.66
         },
         {
           "source": "더쿠",
-          "rank": 75,
+          "rank": 86,
           "title": "난리난 해리포터 드라마 새 스네이프 연기",
           "url": "https://theqoo.net/hot/4444177636",
-          "score": 54.79
+          "score": 48.47
         }
       ],
       "first_seen": "2026-10-19T23:19:41.988954+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
+      "rank": 4,
+      "change": -2
+    },
+    {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 88.23,
+      "peak_score": 77.76,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 31,
+          "title": "이재명 군부대 방문 영상 웃기네 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495289&_dcbest=1&page=1",
+          "score": 67.76
+        },
+        {
+          "source": "인벤",
+          "rank": 60,
+          "title": "이재명 대통령의 청와대 - 보안이 이 정도 수준이면 이거 정말 문제있네요.",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767846",
+          "score": 59.84
+        }
+      ],
+      "first_seen": "2026-09-27T13:38:37.715424+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 5,
       "change": "NEW"
     },
     {
@@ -541,46 +663,8 @@
       "last_seen": "2026-12-26T01:49:22.537271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "id": "i8a5b95ce",
-      "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "한국은행"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 84.84,
-      "peak_score": 75.37,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 26,
-          "title": "한국은행 지방 이전 여론 조사결과",
-          "url": "https://www.clien.net/service/board/park/19315209?od=T31&po=0&category=0&groupCd=",
-          "score": 66.37
-        },
-        {
-          "source": "인벤",
-          "rank": 56,
-          "title": "삭발 투쟁 나선 한국은행 노조",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767824",
-          "score": 59.23
-        }
-      ],
-      "first_seen": "2026-12-20T17:25:11.958698+09:00",
-      "last_seen": "2026-12-26T01:49:22.537271+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 4,
-      "change": -1
+      "rank": 6,
+      "change": -3
     },
     {
       "id": "id408d22b",
@@ -621,8 +705,8 @@
       "last_seen": "2026-12-26T01:49:22.537271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
+      "rank": 7,
+      "change": -2
     },
     {
       "id": "ie8c5de02",
@@ -659,11 +743,201 @@
       "last_seen": "2026-12-26T01:49:22.537271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
+      "rank": 8,
+      "change": -2
+    },
+    {
+      "id": "icfb7b12b",
+      "title": "‘해리포터’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "해리포터"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 76.91,
+      "peak_score": 67.44,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 64,
+          "title": "와들와들 해리포터 드라마랑 영화 비교",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495273&_dcbest=1&page=1",
+          "score": 58.44
+        },
+        {
+          "source": "더쿠",
+          "rank": 86,
+          "title": "난리난 해리포터 드라마 새 스네이프 연기",
+          "url": "https://theqoo.net/hot/4444177636",
+          "score": 48.47
+        }
+      ],
+      "first_seen": "2026-12-26T05:09:49.596177+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
+      "change": "NEW"
+    },
+    {
+      "id": "ida1f9dbd",
+      "title": "더러운 공공기물 청소해줬더니 처벌해달라는 민원신고당함",
+      "keywords": [
+        "더러운",
+        "처벌해달라는",
+        "공공기물",
+        "민원신고당함",
+        "청소해줬더니"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 73.73,
+      "peak_score": 64.26,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 74,
+          "title": "더러운 공공기물 청소해줬더니 처벌해달라는 민원신고당함",
+          "url": "https://theqoo.net/hot/4444213290",
+          "score": 56.26
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 88,
+          "title": "싱글벙글 더러운 공공기물 청소해줬더니 처벌해달라는 민원신고당함",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495251&_dcbest=1&page=1",
+          "score": 48.22
+        }
+      ],
+      "first_seen": "2026-12-26T05:09:49.596177+09:00",
+      "last_seen": "2026-12-26T05:09:49.596177+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 10,
       "change": "NEW"
     }
   ],
   "realtime_issues": [
+    {
+      "id": "i8a5b95ce",
+      "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "한국은행"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 93.43,
+      "peak_score": 93.43,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 11,
+          "title": "한국은행 지방이전은 안될 일이라 봅니다",
+          "url": "https://www.clien.net/service/board/park/19315214?od=T31&po=0&category=0&groupCd=",
+          "score": 75.43
+        },
+        {
+          "source": "더쿠",
+          "rank": 25,
+          "title": "더쿠에 들어가겠다는 사람이 넘쳐나는 한국은행 문제를 알아보자",
+          "url": "https://theqoo.net/hot/4444380056",
+          "score": 69.0
+        },
+        {
+          "source": "인벤",
+          "rank": 91,
+          "title": "삭발 투쟁 나선 한국은행 노조",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767824",
+          "score": 47.38
+        }
+      ],
+      "rank": 1,
+      "change": 3
+    },
+    {
+      "id": "iaeb2a3d9",
+      "title": "‘대학생’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대학생"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 86.3,
+      "peak_score": 86.3,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 8,
+          "title": "근데 극우쪽 연예인들은 대학생 밥 사줬나요?",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10238601",
+          "score": 76.3
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 53,
+          "title": "[속보] 이재명 지지자, 총회 참석자 대학생. 신상털이",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495275&_dcbest=1&page=1",
+          "score": 61.59
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 77.76,
+      "peak_score": 77.76,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 31,
+          "title": "이재명 군부대 방문 영상 웃기네 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495289&_dcbest=1&page=1",
+          "score": 67.76
+        },
+        {
+          "source": "인벤",
+          "rank": 60,
+          "title": "이재명 대통령의 청와대 - 보안이 이 정도 수준이면 이거 정말 문제있네요.",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767846",
+          "score": 59.84
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
     {
       "id": "i37896fca",
       "title": "‘가요대전’ 관련 글이 여러 커뮤니티에서 화제",
@@ -671,9 +945,9 @@
         "가요대전"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 79.86,
-      "peak_score": 79.86,
+      "post_count": 2,
+      "score": 81.11,
+      "peak_score": 81.11,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -682,20 +956,54 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 17,
+          "rank": 15,
           "title": "가요대전 MC 보는 안유진에게 레이저 테러하는 어느 사람",
           "url": "https://www.inven.co.kr/board/webzine/2097/2767850",
-          "score": 69.86
+          "score": 72.11
         },
         {
           "source": "더쿠",
-          "rank": 61,
+          "rank": 79,
           "title": "실시간 케톸 다 뒤집어졌던 가요대전 샤이니 무대",
           "url": "https://theqoo.net/hot/4444229081",
-          "score": 57.89
+          "score": 54.58
         }
       ],
-      "rank": 1,
+      "rank": 4,
+      "change": -3
+    },
+    {
+      "id": "ib3876eed",
+      "title": "‘이유가’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이유가"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 80.62,
+      "peak_score": 80.62,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 16,
+          "title": "그나마 아직도 일본 빠는 이유가 만화 게임이었는데",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495293&_dcbest=1&page=1",
+          "score": 71.62
+        },
+        {
+          "source": "인벤",
+          "rank": 99,
+          "title": "내란세력들이 조희대건 언론전, 세력전 하는 이유가",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767827",
+          "score": 44.45
+        }
+      ],
+      "rank": 5,
       "change": "NEW"
     },
     {
@@ -706,8 +1014,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 79.17,
-      "peak_score": 79.17,
+      "score": 67.66,
+      "peak_score": 67.66,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -716,265 +1024,190 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 16,
+          "rank": 63,
           "title": "요즘에는 안보인다는 드라마",
           "url": "https://www.inven.co.kr/board/webzine/2097/2767844",
-          "score": 70.17
+          "score": 58.66
         },
         {
           "source": "더쿠",
-          "rank": 75,
+          "rank": 86,
           "title": "난리난 해리포터 드라마 새 스네이프 연기",
           "url": "https://theqoo.net/hot/4444177636",
-          "score": 54.79
+          "score": 48.47
         }
       ],
-      "rank": 2,
-      "change": "NEW"
+      "rank": 6,
+      "change": -4
     },
     {
-      "id": "i4bd2f982",
-      "title": "한국인 되고 싶다\" 디아즈 SNS 공개 표명에 야구계 술렁… 특별귀화·국가대표 길 열리나",
+      "id": "icfb7b12b",
+      "title": "‘해리포터’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "sns",
-        "되고",
-        "특별귀화",
-        "술렁",
-        "싶다",
-        "열리나",
-        "국가대표",
-        "야구계",
-        "디아즈",
-        "표명에"
+        "해리포터"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 77.2,
-      "peak_score": 77.2,
+      "score": 67.44,
+      "peak_score": 67.44,
       "appearances": 1,
       "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 20,
-          "title": "한국인 되고 싶다\" 디아즈 SNS 공개 표명에 야구계 술렁… 특별귀화·국가대표 길 열리나",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767848",
-          "score": 69.2
-        },
-        {
-          "source": "클리앙",
-          "rank": 60,
-          "title": "한국인 되고 싶다' 디아즈 SNS 공개 표명에 야구계 술렁… 특별귀화·국가대표 길 열리나",
-          "url": "https://www.clien.net/service/board/park/19315196?od=T31&po=0&category=0&groupCd=",
-          "score": 58.03
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "id": "i8a5b95ce",
-      "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "한국은행"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 75.37,
-      "peak_score": 75.37,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 26,
-          "title": "한국은행 지방 이전 여론 조사결과",
-          "url": "https://www.clien.net/service/board/park/19315209?od=T31&po=0&category=0&groupCd=",
-          "score": 66.37
-        },
-        {
-          "source": "인벤",
-          "rank": 56,
-          "title": "삭발 투쟁 나선 한국은행 노조",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767824",
-          "score": 59.23
-        }
-      ],
-      "rank": 4,
-      "change": 1
-    },
-    {
-      "id": "id408d22b",
-      "title": "강릉 재보선으로 당원들에게 재신임 묻겠다던 김민석",
-      "keywords": [
-        "재보선으로",
-        "당원들에게",
-        "묻겠다던",
-        "재신임",
-        "김민석"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 73.57,
-      "peak_score": 73.57,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 27,
-          "title": "강릉 재보선으로 당원들에게 재신임 묻겠다던 김민석",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767851",
-          "score": 65.57
-        },
-        {
-          "source": "클리앙",
-          "rank": 57,
-          "title": "강릉 재보선으로 당원들에게 재신임 묻겠다던 김민석",
-          "url": "https://www.clien.net/service/board/park/19315211?od=T31&po=0&category=0&groupCd=",
-          "score": 59.2
-        }
-      ],
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "ie8c5de02",
-      "title": "‘ai는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "ai는"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 71.0,
-      "peak_score": 71.0,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "클리앙"
+        "더쿠",
+        "디시인사이드"
       ],
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 42,
-          "title": "AI가 반란을 일으키면 내 AI는 날 어떻게 관리할까",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495227&_dcbest=1&page=1",
-          "score": 62.0
+          "rank": 64,
+          "title": "와들와들 해리포터 드라마랑 영화 비교",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495273&_dcbest=1&page=1",
+          "score": 58.44
         },
         {
-          "source": "클리앙",
-          "rank": 46,
-          "title": "ai는 빈부격차,자산격차를 심화시킬까요 완화시킬까요",
-          "url": "https://www.clien.net/service/board/park/19315202?od=T31&po=0&category=0&groupCd=",
-          "score": 61.34
+          "source": "더쿠",
+          "rank": 86,
+          "title": "난리난 해리포터 드라마 새 스네이프 연기",
+          "url": "https://theqoo.net/hot/4444177636",
+          "score": 48.47
         }
       ],
-      "rank": 6,
+      "rank": 7,
+      "change": "NEW"
+    },
+    {
+      "id": "ida1f9dbd",
+      "title": "더러운 공공기물 청소해줬더니 처벌해달라는 민원신고당함",
+      "keywords": [
+        "더러운",
+        "처벌해달라는",
+        "공공기물",
+        "민원신고당함",
+        "청소해줬더니"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 64.26,
+      "peak_score": 64.26,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 74,
+          "title": "더러운 공공기물 청소해줬더니 처벌해달라는 민원신고당함",
+          "url": "https://theqoo.net/hot/4444213290",
+          "score": 56.26
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 88,
+          "title": "싱글벙글 더러운 공공기물 청소해줬더니 처벌해달라는 민원신고당함",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495251&_dcbest=1&page=1",
+          "score": 48.22
+        }
+      ],
+      "rank": 8,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "ai",
-      "score": 105.19,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 5,
+      "keyword": "한국은행",
+      "score": 135.17,
+      "post_count": 5,
+      "source_count": 3,
+      "best_rank": 11,
       "sources": [
+        "더쿠",
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 1,
+      "change": 9
+    },
+    {
+      "keyword": "vs",
+      "score": 134.27,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 4,
+      "sources": [
+        "더쿠",
         "디시인사이드",
         "인벤"
       ],
       "aliases": [],
-      "rank": 1,
-      "change": "NEW"
+      "rank": 2,
+      "change": 0
     },
     {
-      "keyword": "vs",
-      "score": 103.88,
-      "post_count": 2,
+      "keyword": "해리포터",
+      "score": 110.24,
+      "post_count": 4,
       "source_count": 2,
-      "best_rank": 1,
+      "best_rank": 4,
       "sources": [
         "더쿠",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "keyword": "한국",
-      "score": 99.77,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 7,
-      "sources": [
-        "디시인사이드",
-        "클리앙"
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 3,
-      "change": "NEW"
+      "change": 10
     },
     {
-      "keyword": "국민",
-      "score": 99.44,
+      "keyword": "대학생",
+      "score": 102.68,
       "post_count": 3,
       "source_count": 2,
-      "best_rank": 11,
+      "best_rank": 8,
       "sources": [
-        "인벤",
-        "클리앙"
+        "디시인사이드",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "최시원",
-      "score": 97.55,
-      "post_count": 2,
+      "keyword": "만화",
+      "score": 101.21,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 9,
+      "best_rank": 16,
       "sources": [
-        "더쿠",
-        "디시인사이드"
+        "디시인사이드",
+        "인벤"
       ],
       "aliases": [],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "연봉",
-      "score": 95.06,
+      "keyword": "전남대",
+      "score": 96.3,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 19,
+      "best_rank": 22,
       "sources": [
-        "디시인사이드",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "가요대전",
-      "score": 92.67,
+      "keyword": "이재명",
+      "score": 95.38,
       "post_count": 3,
       "source_count": 2,
-      "best_rank": 17,
+      "best_rank": 31,
       "sources": [
-        "더쿠",
+        "디시인사이드",
         "인벤"
       ],
       "aliases": [],
@@ -982,168 +1215,162 @@
       "change": "NEW"
     },
     {
-      "keyword": "특별귀화",
-      "score": 90.45,
-      "post_count": 2,
+      "keyword": "국민",
+      "score": 91.01,
+      "post_count": 3,
       "source_count": 2,
-      "best_rank": 20,
+      "best_rank": 43,
       "sources": [
         "인벤",
         "클리앙"
       ],
-      "aliases": [
-        "sns",
-        "국가대표",
-        "되고",
-        "디아즈",
-        "술렁"
-      ],
+      "aliases": [],
       "rank": 8,
-      "change": "NEW"
+      "change": -4
     },
     {
-      "keyword": "드라마",
-      "score": 90.21,
+      "keyword": "가요대전",
+      "score": 90.45,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 16,
+      "best_rank": 15,
       "sources": [
         "더쿠",
         "인벤"
       ],
       "aliases": [],
       "rank": 9,
-      "change": "NEW"
+      "change": -2
     },
     {
-      "keyword": "한국은행",
-      "score": 89.98,
+      "keyword": "하고",
+      "score": 90.39,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 26,
+      "best_rank": 35,
       "sources": [
-        "인벤",
-        "클리앙"
+        "디시인사이드",
+        "뽐뿌"
       ],
       "aliases": [],
       "rank": 10,
-      "change": -9
+      "change": "NEW"
     },
     {
-      "keyword": "묻겠다던",
-      "score": 89.63,
+      "keyword": "학생총회",
+      "score": 90.01,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 27,
+      "best_rank": 37,
       "sources": [
-        "인벤",
+        "디시인사이드",
         "클리앙"
       ],
-      "aliases": [
-        "강릉",
-        "김민석",
-        "당원들",
-        "재보선",
-        "재신임"
-      ],
+      "aliases": [],
       "rank": 11,
       "change": "NEW"
     },
     {
-      "keyword": "ai는",
-      "score": 88.95,
+      "keyword": "쿠바",
+      "score": 89.96,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 42,
+      "best_rank": 18,
       "sources": [
         "디시인사이드",
-        "클리앙"
+        "인벤"
       ],
       "aliases": [],
       "rank": 12,
       "change": "NEW"
     },
     {
-      "keyword": "해리포터",
-      "score": 87.55,
-      "post_count": 3,
-      "source_count": 1,
-      "best_rank": 1,
+      "keyword": "드라마",
+      "score": 79.36,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 63,
       "sources": [
-        "더쿠"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 13,
-      "change": 1
+      "change": -4
     },
     {
-      "keyword": "상황",
-      "score": 74.26,
+      "keyword": "ai",
+      "score": 77.94,
+      "post_count": 3,
+      "source_count": 1,
+      "best_rank": 21,
+      "sources": [
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 14,
+      "change": -13
+    },
+    {
+      "keyword": "청소해줬더니",
+      "score": 77.43,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 89,
+      "best_rank": 74,
       "sources": [
         "더쿠",
         "디시인사이드"
       ],
-      "aliases": [],
-      "rank": 14,
-      "change": -3
-    },
-    {
-      "keyword": "무료",
-      "score": 65.63,
-      "post_count": 3,
-      "source_count": 1,
-      "best_rank": 63,
-      "sources": [
-        "뽐뿌"
+      "aliases": [
+        "공공기물",
+        "더러운",
+        "민원신고당함",
+        "처벌해달라"
       ],
-      "aliases": [],
       "rank": 15,
       "change": "NEW"
     }
   ],
   "community_leaders": [
     {
-      "source": "더쿠",
-      "title": "해리포터를 바라보는 스네이프의 눈빛 2001 vs 2026",
-      "url": "https://theqoo.net/hot/4444300646",
-      "score": 85.0,
-      "views": 41456,
-      "comments": 583
+      "source": "클리앙",
+      "title": "내란 직후 이대남들이 김문수를 지지한 건 사실인데",
+      "url": "https://www.clien.net/service/board/park/19315222?od=T31&po=0&category=0&groupCd=",
+      "score": 84.23,
+      "views": 1436,
+      "comments": 30
     },
     {
       "source": "뽐뿌",
-      "title": "의외로 성공한 사람이 없다는 미션",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10238739",
-      "score": 81.24,
-      "views": 23110,
-      "comments": 86
+      "title": "충격) 대법원장 탄핵시도는 국힘이 먼저 했었네요 ㄷ..mp4",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239046",
+      "score": 84.05,
+      "views": 6416,
+      "comments": 23
+    },
+    {
+      "source": "더쿠",
+      "title": "해리포터를 바라보는 스네이프의 눈빛 2001 vs 2026",
+      "url": "https://theqoo.net/hot/4444300646",
+      "score": 81.68,
+      "views": 50732,
+      "comments": 640
     },
     {
       "source": "디시인사이드",
-      "title": "극우들은 아이유 외모만 보고 유약하다 생각하는듯",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495231&_dcbest=1&page=1",
-      "score": 79.46,
-      "views": 4095,
-      "comments": 164
+      "title": "압구정 55억 -> 32억 개박살",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495303&_dcbest=1&page=1",
+      "score": 80.45,
+      "views": 5391,
+      "comments": 68
     },
     {
       "source": "인벤",
-      "title": "야무치 근황.AI",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2767841",
-      "score": 77.68,
-      "views": 3056,
-      "comments": 18
-    },
-    {
-      "source": "클리앙",
-      "title": "이번 조희대탄핵 관련해서 당황한사람들 많이보이네요",
-      "url": "https://www.clien.net/service/board/park/19315203?od=T31&po=0&category=0&groupCd=",
-      "score": 73.1,
-      "views": 1289,
-      "comments": 12
+      "title": "가요대전 MC 보는 안유진에게 레이저 테러하는 어느 사람",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2767850",
+      "score": 72.11,
+      "views": 2701,
+      "comments": 11
     }
   ]
 }
