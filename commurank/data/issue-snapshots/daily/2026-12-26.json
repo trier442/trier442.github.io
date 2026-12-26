@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-26",
   "label": "2026년 12월 26일",
-  "collected_at": "2026-12-26T08:58:54.978911+09:00",
+  "collected_at": "2026-12-26T10:51:23.468492+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -53,9 +53,9 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 102.66,
+      "score": 104.1,
       "peak_score": 90.17,
-      "appearances": 2,
+      "appearances": 3,
       "sources": [
         "뽐뿌",
         "인벤",
@@ -64,25 +64,25 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 3,
-          "title": "크리스마스 당근 알바 근황",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767892",
-          "score": 80.17
+          "rank": 76,
+          "title": "(ㅎㅂ) 크리스마스 지나고 보는 크리스마스용 속옷 광고들",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767909",
+          "score": 54.42
         },
         {
-          "source": "뽐뿌",
-          "rank": 89,
-          "title": "크리스마스 케이크 가격 근황.jpg",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10238984",
-          "score": 46.81
+          "source": "클리앙",
+          "rank": 100,
+          "title": "요즘은 시위도 크리스마스 쉬어가며 하네요",
+          "url": "https://www.clien.net/service/board/park/19315278?od=T31&po=0&category=0&groupCd=",
+          "score": 45.07
         }
       ],
       "first_seen": "2026-12-17T23:37:42.623334+09:00",
-      "last_seen": "2026-12-26T08:58:54.978911+09:00",
+      "last_seen": "2026-12-26T10:51:23.468492+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
+      "latest_post_count": 2,
       "rank": 2,
-      "change": 10
+      "change": 0
     },
     {
       "id": "iaeb2a3d9",
@@ -120,7 +120,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 3,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i1579cbbc",
@@ -158,7 +158,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i2ac13537",
@@ -196,7 +196,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i37896fca",
@@ -234,7 +234,85 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 6,
-      "change": -3
+      "change": 0
+    },
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 2,
+      "post_count": 4,
+      "score": 93.92,
+      "peak_score": 80.43,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 32,
+          "title": "조희대 탄핵 대학생 찬반 토론회 근황ㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767920",
+          "score": 64.32
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 93,
+          "title": "조희대 미스테리",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239104",
+          "score": 48.02
+        }
+      ],
+      "first_seen": "2026-10-03T17:31:33.747059+09:00",
+      "last_seen": "2026-12-26T10:51:23.468492+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 4,
+      "rank": 7,
+      "change": 5
+    },
+    {
+      "id": "ia5f70101",
+      "title": "‘대학생들’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "대학생들"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 92.23,
+      "peak_score": 80.74,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 23,
+          "title": "최시원 인스타 스레드로 촉발된 사진 ai 왜곡을 오해하고 있는 덬들을 위해 자료 가져 옴 뉴스원 '대법원장 탄핵 반대 대학생들, 서강대교 건너 국회로'",
+          "url": "https://theqoo.net/hot/4444439963",
+          "score": 67.84
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 95,
+          "title": "SBS가 대학생들 자유발언 분석했는데 학생들 진짜 대단하네",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495377&_dcbest=1&page=1",
+          "score": 46.62
+        }
+      ],
+      "first_seen": "2026-12-20T23:46:56.186911+09:00",
+      "last_seen": "2026-12-26T10:51:23.468492+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": 3
     },
     {
       "id": "icbcc6f0d",
@@ -271,8 +349,8 @@
       "last_seen": "2026-12-26T08:58:54.978911+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
-      "change": "NEW"
+      "rank": 9,
+      "change": -2
     },
     {
       "id": "ia06d52e5",
@@ -309,8 +387,8 @@
       "last_seen": "2026-12-26T08:58:54.978911+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": "NEW"
+      "rank": 10,
+      "change": -2
     },
     {
       "id": "i567efd17",
@@ -347,8 +425,8 @@
       "last_seen": "2026-12-26T05:09:49.596177+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
-      "change": -5
+      "rank": 11,
+      "change": -2
     },
     {
       "id": "i039fd79c",
@@ -385,19 +463,21 @@
       "last_seen": "2026-12-26T06:41:00.829903+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 10,
-      "change": -5
+      "rank": 12,
+      "change": -2
     },
     {
-      "id": "ia5f70101",
-      "title": "‘대학생들’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "id1e04ed2",
+      "title": "싱글벙글 해리포터 드라마 스네이프 진짜문제",
       "keywords": [
-        "대학생들"
+        "드라마",
+        "해리포터",
+        "스네이프"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 90.21,
-      "peak_score": 80.74,
+      "score": 88.33,
+      "peak_score": 78.86,
       "appearances": 1,
       "sources": [
         "디시인사이드",
@@ -406,62 +486,24 @@
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 19,
-          "title": "SBS가 대학생들 자유발언 분석했는데 학생들 진짜 대단하네",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495377&_dcbest=1&page=1",
-          "score": 71.74
+          "rank": 14,
+          "title": "싱글벙글 해리포터 드라마 스네이프 진짜문제",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495423&_dcbest=1&page=1",
+          "score": 70.86
         },
         {
           "source": "인벤",
-          "rank": 96,
-          "title": "김민석 친형, 대학생들 향해 “반지성의 극치, 미국 뒷배 공작 의심”",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2767876",
-          "score": 44.29
+          "rank": 61,
+          "title": "스네이프 때문에 현재 민심 나락간 해리포터 드라마",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767902",
+          "score": 57.62
         }
       ],
-      "first_seen": "2026-12-20T23:46:56.186911+09:00",
-      "last_seen": "2026-12-26T08:58:54.978911+09:00",
+      "first_seen": "2026-12-26T10:51:23.468492+09:00",
+      "last_seen": "2026-12-26T10:51:23.468492+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 11,
-      "change": "NEW"
-    },
-    {
-      "id": "i1060e3b1",
-      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "조희대"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 89.9,
-      "peak_score": 80.43,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 21,
-          "title": "한양대 법학대학원 대자보 \"조희대 파면 촉구\"",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239133",
-          "score": 71.43
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 51,
-          "title": "헌법 학자들. 조희대 탄핵은 정당하다 ㅎㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495359&_dcbest=1&page=1",
-          "score": 61.23
-        }
-      ],
-      "first_seen": "2026-10-03T17:31:33.747059+09:00",
-      "last_seen": "2026-12-26T08:58:54.978911+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 12,
+      "rank": 13,
       "change": "NEW"
     },
     {
@@ -508,8 +550,46 @@
       "last_seen": "2026-12-26T01:49:22.537271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 13,
-      "change": -7
+      "rank": 14,
+      "change": -1
+    },
+    {
+      "id": "i5781c296",
+      "title": "‘네이버’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "네이버"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 85.34,
+      "peak_score": 75.87,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 25,
+          "title": "속보) 네이버 클라우드 해킹공격 공공기관 정보 유출발생",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495444&_dcbest=1&page=1",
+          "score": 66.87
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 50,
+          "title": "[네이버] 초록매실 제로 1.5Lx12개(슈퍼적립 16,900원/무배)",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758956",
+          "score": 60.2
+        }
+      ],
+      "first_seen": "2026-09-27T20:23:34.525151+09:00",
+      "last_seen": "2026-12-26T10:51:23.468492+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 15,
+      "change": "NEW"
     },
     {
       "id": "id408d22b",
@@ -550,8 +630,8 @@
       "last_seen": "2026-12-26T01:49:22.537271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 14,
-      "change": -7
+      "rank": 16,
+      "change": -2
     },
     {
       "id": "i36ddd5fd",
@@ -588,8 +668,8 @@
       "last_seen": "2026-12-26T06:41:00.829903+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 15,
-      "change": -7
+      "rank": 17,
+      "change": -2
     },
     {
       "id": "i01009091",
@@ -626,8 +706,8 @@
       "last_seen": "2026-12-26T06:41:00.829903+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 16,
-      "change": -7
+      "rank": 18,
+      "change": -2
     },
     {
       "id": "ie8c5de02",
@@ -664,8 +744,8 @@
       "last_seen": "2026-12-26T01:49:22.537271+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 17,
-      "change": -7
+      "rank": 19,
+      "change": -2
     },
     {
       "id": "idadd500c",
@@ -702,89 +782,8 @@
       "last_seen": "2026-12-26T06:41:00.829903+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 18,
-      "change": -7
-    },
-    {
-      "id": "i0fac5a02",
-      "title": "대법원 계엄 해제 의결 이후에야 \"거절\"",
-      "keywords": [
-        "계엄",
-        "거절",
-        "의결",
-        "해제",
-        "대법원",
-        "이후에야"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 79.42,
-      "peak_score": 69.95,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 47,
-          "title": "대법원 계엄 해제 의결 이후에야 \"거절\"",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10238849",
-          "score": 61.95
-        },
-        {
-          "source": "클리앙",
-          "rank": 76,
-          "title": "대법원, 계엄 해제 의결 이후에야 '거절'",
-          "url": "https://www.clien.net/service/board/park/19315243?od=T31&po=0&category=0&groupCd=",
-          "score": 51.56
-        }
-      ],
-      "first_seen": "2026-12-26T08:58:54.978911+09:00",
-      "last_seen": "2026-12-26T08:58:54.978911+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 19,
-      "change": "NEW"
-    },
-    {
-      "id": "icfb7b12b",
-      "title": "‘해리포터’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "해리포터"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 76.91,
-      "peak_score": 67.44,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "디시인사이드"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 64,
-          "title": "와들와들 해리포터 드라마랑 영화 비교",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495273&_dcbest=1&page=1",
-          "score": 58.44
-        },
-        {
-          "source": "더쿠",
-          "rank": 86,
-          "title": "난리난 해리포터 드라마 새 스네이프 연기",
-          "url": "https://theqoo.net/hot/4444177636",
-          "score": 48.47
-        }
-      ],
-      "first_seen": "2026-12-26T05:09:49.596177+09:00",
-      "last_seen": "2026-12-26T05:09:49.596177+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
-      "change": -7
+      "change": -2
     }
   ]
 }
