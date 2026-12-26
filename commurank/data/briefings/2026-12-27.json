@@ -2,19 +2,19 @@
   "version": 1,
   "date": "2026-12-27",
   "label": "2026년 12월 27일",
-  "collected_at": "2026-12-27T06:04:42.957576+09:00",
+  "collected_at": "2026-12-27T07:51:26.340145+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘40주년 KBS 연예대상의 대상은 개그우먼 김영희!’입니다. 실시간 키워드 상위: #연예대상. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘40주년 KBS 연예대상의 대상은 개그우먼 김영희!’입니다. 실시간 키워드 상위: #상황. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 5,
     "ok_sources": 5,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 12,
-    "keywords": 16,
-    "top100_views": 923262,
-    "top100_comments": 7459
+    "daily_issues": 15,
+    "keywords": 20,
+    "top100_views": 933174,
+    "top100_comments": 6898
   },
   "highlights": [
     {
@@ -25,18 +25,36 @@
     },
     {
       "type": "post",
-      "title": "이대통령, 핵잠 이미 건조 시작..",
-      "text": "뽐뿌에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240104"
+      "title": "모욕죄 레전드",
+      "text": "디시인사이드에서 현재 상위권에 오른 인기글입니다.",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495969&_dcbest=1&page=1"
     },
     {
       "type": "keyword",
-      "title": "#연예대상",
-      "text": "5개 커뮤니티 · 6개 인기글에서 함께 등장했습니다.",
-      "keyword": "연예대상"
+      "title": "#상황",
+      "text": "4개 커뮤니티 · 4개 인기글에서 함께 등장했습니다.",
+      "keyword": "상황"
     }
   ],
   "top_posts": [
+    {
+      "title": "모욕죄 레전드",
+      "source": "디시인사이드",
+      "category": "유머",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495969&_dcbest=1&page=1",
+      "first_seen": "2026-12-27T07:51:26.340145+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
+      "peak_score": 92.98,
+      "max_views": 13103,
+      "max_likes": 63,
+      "max_comments": 60,
+      "appearances": 1,
+      "score": 102.37,
+      "views": 13103,
+      "likes": 63,
+      "comments": 60,
+      "change": "NEW"
+    },
     {
       "title": "이대통령, 핵잠 이미 건조 시작..",
       "source": "뽐뿌",
@@ -49,11 +67,11 @@
       "max_likes": 55,
       "max_comments": 68,
       "appearances": 3,
-      "score": 96.48,
+      "score": 96.33,
       "views": 15540,
       "likes": 55,
       "comments": 68,
-      "change": 0
+      "change": -1
     },
     {
       "title": "이전해도 절대 그 지역에서 돈 안 써야지",
@@ -61,17 +79,17 @@
       "category": "유머",
       "url": "https://theqoo.net/hot/4444738415",
       "first_seen": "2026-12-26T23:50:51.771905+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
       "peak_score": 84.68,
-      "max_views": 74321,
+      "max_views": 76666,
       "max_likes": 0,
-      "max_comments": 661,
-      "appearances": 4,
-      "score": 95.9,
-      "views": 74321,
+      "max_comments": 666,
+      "appearances": 5,
+      "score": 96.26,
+      "views": 76666,
       "likes": 0,
-      "comments": 661,
-      "change": 0
+      "comments": 666,
+      "change": -1
     },
     {
       "title": "아이쇼스피드 이강인 손흥민 반응 차이",
@@ -79,17 +97,17 @@
       "category": "이슈",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495879&_dcbest=1&page=1",
       "first_seen": "2026-12-27T04:08:48.623607+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
       "peak_score": 84.85,
-      "max_views": 4436,
-      "max_likes": 190,
-      "max_comments": 55,
-      "appearances": 2,
-      "score": 95.05,
-      "views": 4436,
-      "likes": 190,
-      "comments": 55,
-      "change": 0
+      "max_views": 5171,
+      "max_likes": 203,
+      "max_comments": 58,
+      "appearances": 3,
+      "score": 95.62,
+      "views": 5171,
+      "likes": 203,
+      "comments": 58,
+      "change": -1
     },
     {
       "title": "(정보글) Bitter Lesson으로 예측하는 2027년 AI 혁신.",
@@ -97,17 +115,17 @@
       "category": "이슈",
       "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495923&_dcbest=1&page=1",
       "first_seen": "2026-12-27T06:04:42.957576+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
       "peak_score": 84.41,
-      "max_views": 4894,
+      "max_views": 5375,
       "max_likes": 41,
-      "max_comments": 30,
-      "appearances": 1,
-      "score": 93.8,
-      "views": 4894,
+      "max_comments": 31,
+      "appearances": 2,
+      "score": 94.61,
+      "views": 5375,
       "likes": 41,
-      "comments": 30,
-      "change": "NEW"
+      "comments": 31,
+      "change": -1
     },
     {
       "title": "주민 사망하게 한 택배기사",
@@ -115,17 +133,17 @@
       "category": "이슈",
       "url": "https://www.inven.co.kr/board/webzine/2097/2768164",
       "first_seen": "2026-12-27T02:30:10.195623+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
       "peak_score": 82.76,
-      "max_views": 3454,
+      "max_views": 4663,
       "max_likes": 0,
-      "max_comments": 17,
-      "appearances": 3,
-      "score": 93.53,
-      "views": 3454,
+      "max_comments": 32,
+      "appearances": 4,
+      "score": 93.98,
+      "views": 4663,
       "likes": 0,
-      "comments": 17,
-      "change": 2
+      "comments": 32,
+      "change": -1
     },
     {
       "title": "어제자 크리스마스+연휴 전국 상황.jpg",
@@ -133,17 +151,35 @@
       "category": "이슈",
       "url": "https://theqoo.net/hot/4444713312",
       "first_seen": "2026-12-26T23:50:51.771905+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
       "peak_score": 81.37,
-      "max_views": 101260,
+      "max_views": 104144,
       "max_likes": 0,
-      "max_comments": 497,
-      "appearances": 4,
-      "score": 92.59,
-      "views": 101260,
+      "max_comments": 501,
+      "appearances": 5,
+      "score": 92.95,
+      "views": 104144,
       "likes": 0,
-      "comments": 497,
-      "change": -2
+      "comments": 501,
+      "change": -1
+    },
+    {
+      "title": "일본 청개구리 세균 단 한 번 투여로 생쥐 암 100% 완치·재발 차단… 놀라운 항암 연구 결과",
+      "source": "디시인사이드",
+      "category": "이슈",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495971&_dcbest=1&page=1",
+      "first_seen": "2026-12-27T07:51:26.340145+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
+      "peak_score": 82.65,
+      "max_views": 3077,
+      "max_likes": 53,
+      "max_comments": 20,
+      "appearances": 1,
+      "score": 92.04,
+      "views": 3077,
+      "likes": 53,
+      "comments": 20,
+      "change": "NEW"
     },
     {
       "title": "존잘남이 탄 붕어빵 줄때",
@@ -157,237 +193,121 @@
       "max_likes": 5,
       "max_comments": 23,
       "appearances": 4,
-      "score": 90.23,
+      "score": 90.08,
       "views": 5230,
       "likes": 5,
       "comments": 23,
       "change": -2
     },
     {
-      "title": "연기력 논란 해리포터 스네이프 배역 근황",
-      "source": "뽐뿌",
-      "category": "연예",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92963",
-      "first_seen": "2026-12-27T02:30:10.195623+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
-      "peak_score": 78.51,
-      "max_views": 21985,
-      "max_likes": 0,
-      "max_comments": 57,
-      "appearances": 3,
-      "score": 89.28,
-      "views": 21985,
-      "likes": 0,
-      "comments": 57,
-      "change": -2
-    },
-    {
       "title": "박시영TV라는 채널에서 시국에 대해 논하는 걸 들었는데 참 한심하네요",
       "source": "클리앙",
       "category": "이슈",
       "url": "https://www.clien.net/service/board/park/19315655?od=T31&po=0&category=0&groupCd=",
       "first_seen": "2026-12-27T02:30:10.195623+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
       "peak_score": 78.49,
-      "max_views": 2034,
-      "max_likes": 5,
-      "max_comments": 31,
-      "appearances": 3,
-      "score": 89.26,
-      "views": 2034,
-      "likes": 5,
-      "comments": 31,
-      "change": 8
-    },
-    {
-      "title": "7개월 만에 유튜브 찍은 안성재 근황",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239922",
-      "first_seen": "2026-12-27T04:08:48.623607+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
-      "peak_score": 78.29,
-      "max_views": 27437,
-      "max_likes": 0,
-      "max_comments": 60,
-      "appearances": 2,
-      "score": 88.49,
-      "views": 27437,
-      "likes": 0,
-      "comments": 60,
+      "max_views": 3078,
+      "max_likes": 6,
+      "max_comments": 44,
+      "appearances": 4,
+      "score": 89.71,
+      "views": 3078,
+      "likes": 6,
+      "comments": 44,
       "change": -1
     }
   ],
   "rising": [
     {
-      "source": "인벤",
-      "title": "주민 사망하게 한 택배기사",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2768164",
-      "category": "이슈",
-      "views": 3454,
+      "source": "더쿠",
+      "title": "강아지 산책한다니까 개 얼겠다라고 한 남자 어때",
+      "url": "https://theqoo.net/hot/4444898192",
+      "category": "유머",
+      "views": 31757,
       "likes": 0,
-      "comments": 17,
-      "score": 82.76,
-      "change": 0,
-      "current_rank": 2,
+      "comments": 389,
+      "score": 72.84,
+      "change": 11,
+      "current_rank": 9,
       "new_entry": false,
-      "delta_views": 1425,
+      "delta_views": 11010,
       "delta_likes": 0,
-      "delta_comments": 8,
-      "rank_gain": 0,
-      "rising_score": 96.75,
+      "delta_comments": 86,
+      "rank_gain": 11,
+      "rising_score": 94.17,
       "rising_rank": 1,
-      "window_minutes": 116
+      "window_minutes": 107
     },
     {
       "source": "클리앙",
       "title": "40주년 KBS 연예대상의 대상은 개그우먼 김영희!",
       "url": "https://www.clien.net/service/board/park/19315651?od=T31&po=0&category=0&groupCd=",
       "category": "연예",
-      "views": 2710,
+      "views": 4118,
       "likes": 0,
       "comments": 6,
-      "score": 72.52,
+      "score": 63.8,
       "change": 0,
-      "current_rank": 10,
+      "current_rank": 34,
       "new_entry": false,
-      "delta_views": 970,
+      "delta_views": 1408,
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 96.43,
+      "rising_score": 88.46,
       "rising_rank": 2,
-      "window_minutes": 116
+      "window_minutes": 107
     },
     {
-      "source": "더쿠",
-      "title": "강아지 산책한다니까 개 얼겠다라고 한 남자 어때",
-      "url": "https://theqoo.net/hot/4444898192",
-      "category": "유머",
-      "views": 20747,
+      "source": "인벤",
+      "title": "주민 사망하게 한 택배기사",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2768164",
+      "category": "이슈",
+      "views": 4663,
       "likes": 0,
-      "comments": 303,
-      "score": 69.0,
-      "change": 12,
-      "current_rank": 20,
+      "comments": 32,
+      "score": 73.77,
+      "change": 0,
+      "current_rank": 8,
       "new_entry": false,
-      "delta_views": 10112,
+      "delta_views": 1209,
       "delta_likes": 0,
-      "delta_comments": 100,
-      "rank_gain": 12,
-      "rising_score": 94.72,
+      "delta_comments": 15,
+      "rank_gain": 0,
+      "rising_score": 81.73,
       "rising_rank": 3,
-      "window_minutes": 116
+      "window_minutes": 107
     },
     {
-      "source": "뽐뿌",
-      "title": "kbs 연예대상 대상 김영희 수상",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240160",
-      "category": "연예",
-      "views": 9364,
-      "likes": 1,
-      "comments": 47,
-      "score": 54.39,
-      "change": 0,
-      "current_rank": 70,
-      "new_entry": false,
-      "delta_views": 4948,
-      "delta_likes": 0,
-      "delta_comments": 17,
-      "rank_gain": 0,
-      "rising_score": 92.86,
-      "rising_rank": 4,
-      "window_minutes": 116
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 잠자면 죽는이유…TXT",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495877&_dcbest=1&page=1",
+      "source": "인벤",
+      "title": "제니 크리스마스 트리 근황",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2768173",
       "category": "이슈",
-      "views": 4976,
-      "likes": 35,
-      "comments": 91,
-      "score": 60.29,
-      "change": 0,
-      "current_rank": 47,
-      "new_entry": false,
-      "delta_views": 2764,
-      "delta_likes": 16,
-      "delta_comments": 40,
-      "rank_gain": 0,
-      "rising_score": 88.89,
-      "rising_rank": 5,
-      "window_minutes": 116
-    },
-    {
-      "source": "디시인사이드",
-      "title": "아이쇼스피드 이강인 손흥민 반응 차이",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495879&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 4436,
-      "likes": 190,
-      "comments": 55,
-      "score": 64.53,
-      "change": 0,
-      "current_rank": 32,
-      "new_entry": false,
-      "delta_views": 1543,
-      "delta_likes": 25,
-      "delta_comments": 13,
-      "rank_gain": 0,
-      "rising_score": 80.95,
-      "rising_rank": 6,
-      "window_minutes": 116
-    },
-    {
-      "source": "더쿠",
-      "title": "와 그릭요거트 17종에서 2종만 합격함;",
-      "url": "https://theqoo.net/hot/4444864796",
-      "category": "이슈",
-      "views": 42244,
+      "views": 2802,
       "likes": 0,
-      "comments": 376,
-      "score": 65.37,
-      "change": 0,
-      "current_rank": 30,
+      "comments": 4,
+      "score": 67.37,
+      "change": 16,
+      "current_rank": 23,
       "new_entry": false,
-      "delta_views": 5710,
+      "delta_views": 1944,
       "delta_likes": 0,
-      "delta_comments": 28,
-      "rank_gain": 0,
-      "rising_score": 80.45,
-      "rising_rank": 7,
-      "window_minutes": 116
-    },
-    {
-      "source": "클리앙",
-      "title": "박시영TV라는 채널에서 시국에 대해 논하는 걸 들었는데 참 한심하네요",
-      "url": "https://www.clien.net/service/board/park/19315655?od=T31&po=0&category=0&groupCd=",
-      "category": "이슈",
-      "views": 2034,
-      "likes": 5,
-      "comments": 31,
-      "score": 78.49,
-      "change": 5,
-      "current_rank": 3,
-      "new_entry": false,
-      "delta_views": 855,
-      "delta_likes": 3,
-      "delta_comments": 10,
-      "rank_gain": 5,
-      "rising_score": 80.18,
-      "rising_rank": 8,
-      "window_minutes": 116
+      "delta_comments": 2,
+      "rank_gain": 16,
+      "rising_score": 81.11,
+      "rising_rank": 4,
+      "window_minutes": 107
     },
     {
       "source": "디시인사이드",
-      "title": "(정보글) Bitter Lesson으로 예측하는 2027년 AI 혁신.",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495923&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 4894,
-      "likes": 41,
-      "comments": 30,
-      "score": 84.41,
+      "title": "모욕죄 레전드",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495969&_dcbest=1&page=1",
+      "category": "유머",
+      "views": 13103,
+      "likes": 63,
+      "comments": 60,
+      "score": 92.98,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -395,29 +315,109 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 77.45,
-      "rising_rank": 9,
-      "window_minutes": 116
+      "rising_score": 81.05,
+      "rising_rank": 5,
+      "window_minutes": 107
+    },
+    {
+      "source": "더쿠",
+      "title": "와 그릭요거트 17종에서 2종만 합격함;",
+      "url": "https://theqoo.net/hot/4444864796",
+      "category": "이슈",
+      "views": 50670,
+      "likes": 0,
+      "comments": 412,
+      "score": 68.21,
+      "change": 9,
+      "current_rank": 21,
+      "new_entry": false,
+      "delta_views": 8426,
+      "delta_likes": 0,
+      "delta_comments": 36,
+      "rank_gain": 9,
+      "rising_score": 80.28,
+      "rising_rank": 6,
+      "window_minutes": 107
+    },
+    {
+      "source": "디시인사이드",
+      "title": "무료 주차장은 텅텅",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495927&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 2483,
+      "likes": 66,
+      "comments": 30,
+      "score": 58.21,
+      "change": 0,
+      "current_rank": 59,
+      "new_entry": false,
+      "delta_views": 1973,
+      "delta_likes": 48,
+      "delta_comments": 21,
+      "rank_gain": 0,
+      "rising_score": 78.92,
+      "rising_rank": 7,
+      "window_minutes": 107
     },
     {
       "source": "인벤",
-      "title": "X에서 말빨로 기세 올리는 한국인들",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2768162",
+      "title": "후방 ㅡ 초열 인스타",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2768174",
       "category": "이슈",
-      "views": 2744,
-      "likes": 2,
-      "comments": 10,
-      "score": 72.99,
-      "change": 3,
-      "current_rank": 9,
+      "views": 2099,
+      "likes": 0,
+      "comments": 2,
+      "score": 58.28,
+      "change": 0,
+      "current_rank": 58,
       "new_entry": false,
-      "delta_views": 1025,
+      "delta_views": 1847,
       "delta_likes": 0,
-      "delta_comments": 3,
-      "rank_gain": 3,
-      "rising_score": 77.19,
+      "delta_comments": 2,
+      "rank_gain": 0,
+      "rising_score": 76.92,
+      "rising_rank": 8,
+      "window_minutes": 107
+    },
+    {
+      "source": "디시인사이드",
+      "title": "일본 청개구리 세균 단 한 번 투여로 생쥐 암 100% 완치·재발 차단… 놀라운 항암 연구 결과",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495971&_dcbest=1&page=1",
+      "category": "이슈",
+      "views": 3077,
+      "likes": 53,
+      "comments": 20,
+      "score": 82.65,
+      "change": "NEW",
+      "current_rank": 2,
+      "new_entry": true,
+      "delta_views": 0,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 76.71,
+      "rising_rank": 9,
+      "window_minutes": 107
+    },
+    {
+      "source": "클리앙",
+      "title": "사람들을 고향에서 추방하려는 그대에게",
+      "url": "https://www.clien.net/service/board/park/19315659?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 1882,
+      "likes": 5,
+      "comments": 34,
+      "score": 71.4,
+      "change": 0,
+      "current_rank": 11,
+      "new_entry": false,
+      "delta_views": 1203,
+      "delta_likes": 2,
+      "delta_comments": 13,
+      "rank_gain": 0,
+      "rising_score": 76.59,
       "rising_rank": 10,
-      "window_minutes": 116
+      "window_minutes": 107
     }
   ],
   "issues": [
@@ -529,9 +529,9 @@
       ],
       "source_count": 3,
       "post_count": 3,
-      "score": 96.6,
+      "score": 97.72,
       "peak_score": 78.67,
-      "appearances": 3,
+      "appearances": 4,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -541,25 +541,63 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 39,
+          "rank": 23,
           "title": "제니 크리스마스 트리 근황",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768173",
-          "score": 63.07
+          "score": 67.37
         },
         {
           "source": "더쿠",
-          "rank": 53,
+          "rank": 79,
           "title": "어제자 크리스마스+연휴 전국 상황.jpg",
           "url": "https://theqoo.net/hot/4444713312",
-          "score": 58.11
+          "score": 51.79
         }
       ],
       "first_seen": "2026-12-17T23:37:42.623334+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
       "change": 0
+    },
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 97.31,
+      "peak_score": 87.84,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 3,
+          "title": "점점 늘어나는 조희대 틴핵 촉구 성명",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495947&_dcbest=1&page=1",
+          "score": 78.84
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 16,
+          "title": "오늘 조희대 파면 집회",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239847",
+          "score": 69.46
+        }
+      ],
+      "first_seen": "2026-10-03T17:31:33.747059+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": "NEW"
     },
     {
       "id": "i17d9adbd",
@@ -569,9 +607,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 89.33,
+      "score": 90.77,
       "peak_score": 77.84,
-      "appearances": 2,
+      "appearances": 3,
       "sources": [
         "뽐뿌",
         "인벤"
@@ -579,25 +617,141 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 21,
+          "rank": 30,
           "title": "장인수 \"민주당이 기득권화 되서 그런거 보다~\"",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768170",
-          "score": 68.84
+          "score": 65.62
         },
         {
           "source": "뽐뿌",
-          "rank": 82,
+          "rank": 76,
           "title": "장인수 기자 \"총학들의 극한의 비겁함\" ㅋㅋ",
           "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239971",
-          "score": 50.98
+          "score": 52.92
         }
       ],
       "first_seen": "2026-12-27T04:08:48.623607+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
+      "rank": 5,
+      "change": -1
+    },
+    {
+      "id": "i1ccde780",
+      "title": "청소년 교복 행진 , 극우단체 주도",
+      "keywords": [
+        "청소년",
+        "교복",
+        "행진"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.66,
+      "peak_score": 79.17,
+      "appearances": 2,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 12,
+          "title": "청소년 교복 행진 , 극우단체 주도",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768172",
+          "score": 71.17
+        },
+        {
+          "source": "클리앙",
+          "rank": 51,
+          "title": "[단독] 청소년 교복 행진, 극우 단체 대표가 주도한다",
+          "url": "https://www.clien.net/service/board/park/19315649?od=T31&po=0&category=0&groupCd=",
+          "score": 59.88
+        }
+      ],
+      "first_seen": "2026-12-27T06:04:42.957576+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 6,
       "change": 0
+    },
+    {
+      "id": "i8a5b95ce",
+      "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "한국은행"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.47,
+      "peak_score": 78.98,
+      "appearances": 2,
+      "sources": [
+        "뽐뿌",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 14,
+          "title": "숏츠에서 한국은행 이짤보고 빨리 보내야 겠다는 생각이 들었음",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470556",
+          "score": 69.98
+        },
+        {
+          "source": "클리앙",
+          "rank": 25,
+          "title": "김진태 한국은행 이전 발언 관련해서..",
+          "url": "https://www.clien.net/service/board/park/19315661?od=T31&po=0&category=0&groupCd=",
+          "score": 66.82
+        }
+      ],
+      "first_seen": "2026-12-20T17:25:11.958698+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
+      "change": 0
+    },
+    {
+      "id": "i80a8b9c4",
+      "title": "‘떠오르는’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "떠오르는"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 89.17,
+      "peak_score": 79.7,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 13,
+          "title": "요새 해외 영화계에서 불만으로 떠오르는 상황",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495937&_dcbest=1&page=1",
+          "score": 70.7
+        },
+        {
+          "source": "더쿠",
+          "rank": 70,
+          "title": "떠오르는 한가인 닮은 꼴 아이돌 닮았다 vs 안 닮았다",
+          "url": "https://theqoo.net/hot/4444734253",
+          "score": 54.95
+        }
+      ],
+      "first_seen": "2026-12-27T07:51:26.340145+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
     },
     {
       "id": "i85fe1706",
@@ -634,21 +788,163 @@
       "last_seen": "2026-12-27T06:04:42.957576+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": 0
+      "rank": 9,
+      "change": -4
+    },
+    {
+      "id": "ie861fdd4",
+      "title": "‘솔직히’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "솔직히"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 85.71,
+      "peak_score": 76.24,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 24,
+          "title": "솔직히 소니 색감이 카메라 회사중 원탑 아닌가?",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495965&_dcbest=1&page=1",
+          "score": 67.24
+        },
+        {
+          "source": "더쿠",
+          "rank": 88,
+          "title": "난 솔직히 해리포터 영화만 본 팬들한테 편견있음",
+          "url": "https://theqoo.net/hot/4444850085",
+          "score": 50.05
+        }
+      ],
+      "first_seen": "2026-11-30T03:44:57.722993+09:00",
+      "last_seen": "2026-12-27T07:51:26.340145+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 10,
+      "change": "NEW"
+    }
+  ],
+  "realtime_issues": [
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 87.84,
+      "peak_score": 87.84,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 3,
+          "title": "점점 늘어나는 조희대 틴핵 촉구 성명",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495947&_dcbest=1&page=1",
+          "score": 78.84
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 16,
+          "title": "오늘 조희대 파면 집회",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239847",
+          "score": 69.46
+        }
+      ],
+      "rank": 1,
+      "change": "NEW"
+    },
+    {
+      "id": "ib3876eed",
+      "title": "‘사람들을’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "사람들을"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 80.4,
+      "peak_score": 80.4,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 11,
+          "title": "사람들을 고향에서 추방하려는 그대에게",
+          "url": "https://www.clien.net/service/board/park/19315659?od=T31&po=0&category=0&groupCd=",
+          "score": 71.4
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 17,
+          "title": "박상수 페북업) 한동훈 꼭 죽여라 말하는 사람들을 마중하라 한다",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495949&_dcbest=1&page=1",
+          "score": 68.82
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i80a8b9c4",
+      "title": "‘떠오르는’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "떠오르는"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 79.7,
+      "peak_score": 79.7,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 13,
+          "title": "요새 해외 영화계에서 불만으로 떠오르는 상황",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495937&_dcbest=1&page=1",
+          "score": 70.7
+        },
+        {
+          "source": "더쿠",
+          "rank": 70,
+          "title": "떠오르는 한가인 닮은 꼴 아이돌 닮았다 vs 안 닮았다",
+          "url": "https://theqoo.net/hot/4444734253",
+          "score": 54.95
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
     },
     {
       "id": "i1ccde780",
       "title": "청소년 교복 행진 , 극우단체 주도",
       "keywords": [
-        "행진",
         "청소년",
-        "교복"
+        "교복",
+        "행진"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 87.51,
-      "peak_score": 78.04,
+      "score": 79.17,
+      "peak_score": 79.17,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -657,25 +953,21 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 18,
+          "rank": 12,
           "title": "청소년 교복 행진 , 극우단체 주도",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768172",
-          "score": 70.04
+          "score": 71.17
         },
         {
           "source": "클리앙",
-          "rank": 19,
+          "rank": 51,
           "title": "[단독] 청소년 교복 행진, 극우 단체 대표가 주도한다",
           "url": "https://www.clien.net/service/board/park/19315649?od=T31&po=0&category=0&groupCd=",
-          "score": 69.5
+          "score": 59.88
         }
       ],
-      "first_seen": "2026-12-27T06:04:42.957576+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 6,
-      "change": "NEW"
+      "rank": 4,
+      "change": -2
     },
     {
       "id": "i8a5b95ce",
@@ -685,8 +977,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 86.07,
-      "peak_score": 76.6,
+      "score": 78.98,
+      "peak_score": 78.98,
       "appearances": 1,
       "sources": [
         "뽐뿌",
@@ -694,37 +986,33 @@
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 23,
-          "title": "김진태 한국은행 이전 발언 관련해서..",
-          "url": "https://www.clien.net/service/board/park/19315661?od=T31&po=0&category=0&groupCd=",
-          "score": 67.6
+          "source": "뽐뿌",
+          "rank": 14,
+          "title": "숏츠에서 한국은행 이짤보고 빨리 보내야 겠다는 생각이 들었음",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470556",
+          "score": 69.98
         },
         {
-          "source": "뽐뿌",
-          "rank": 52,
-          "title": "명패 반납한 한국은행 직원들 근황",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240053",
-          "score": 58.43
+          "source": "클리앙",
+          "rank": 25,
+          "title": "김진태 한국은행 이전 발언 관련해서..",
+          "url": "https://www.clien.net/service/board/park/19315661?od=T31&po=0&category=0&groupCd=",
+          "score": 66.82
         }
       ],
-      "first_seen": "2026-12-20T17:25:11.958698+09:00",
-      "last_seen": "2026-12-27T06:04:42.957576+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 7,
-      "change": "NEW"
+      "rank": 5,
+      "change": -1
     },
     {
-      "id": "i9f100fdb",
-      "title": "‘연예대상’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i1d7537d6",
+      "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "연예대상"
+        "크리스마스"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 85.31,
-      "peak_score": 75.84,
+      "score": 76.37,
+      "peak_score": 76.37,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -732,197 +1020,55 @@
       ],
       "posts": [
         {
+          "source": "인벤",
+          "rank": 23,
+          "title": "제니 크리스마스 트리 근황",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768173",
+          "score": 67.37
+        },
+        {
           "source": "더쿠",
-          "rank": 9,
-          "title": "[2026 KBS 40th 연예대상🏆] 🏆대상🏆 김영희 (w. 수상소감)",
-          "url": "https://theqoo.net/hot/4444872934",
-          "score": 66.84
-        },
-        {
-          "source": "인벤",
-          "rank": 98,
-          "title": "리센느 러브어택. 위드 | KBS 연예대상",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768145",
-          "score": 48.79
+          "rank": 79,
+          "title": "어제자 크리스마스+연휴 전국 상황.jpg",
+          "url": "https://theqoo.net/hot/4444713312",
+          "score": 51.79
         }
       ],
-      "first_seen": "2026-12-27T02:30:10.195623+09:00",
-      "last_seen": "2026-12-27T02:30:10.195623+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 8,
-      "change": -2
+      "rank": 6,
+      "change": 0
     },
     {
-      "id": "icc70e34e",
-      "title": "존잘남이 탄 붕어빵 줄때",
+      "id": "ie861fdd4",
+      "title": "‘솔직히’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "존잘남이",
-        "붕어빵"
+        "솔직히"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 82.35,
-      "peak_score": 70.86,
-      "appearances": 2,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 71,
-          "title": "존잘남이 탄 붕어빵 줄때",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768134",
-          "score": 51.81
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 92,
-          "title": "존잘남이 붕어빵 팔때 여자손님 표정",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239799",
-          "score": 48.48
-        }
-      ],
-      "first_seen": "2026-12-27T02:30:10.195623+09:00",
-      "last_seen": "2026-12-27T04:08:48.623607+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 9,
-      "change": -2
-    },
-    {
-      "id": "i11bc5a40",
-      "title": "‘없다는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "없다는"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 76.58,
-      "peak_score": 67.11,
+      "score": 76.24,
+      "peak_score": 76.24,
       "appearances": 1,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "더쿠",
+        "디시인사이드"
       ],
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 53,
-          "title": "한국 저출산 걱정할거 없다는 새끼 ㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495791&_dcbest=1&page=1",
-          "score": 58.11
-        },
-        {
-          "source": "클리앙",
-          "rank": 100,
-          "title": "음식 만드는 데 조리용 도구가 하나도 없다는 영상.short",
-          "url": "https://www.clien.net/service/board/park/19315641?od=T31&po=0&category=0&groupCd=",
-          "score": 48.47
-        }
-      ],
-      "first_seen": "2026-12-27T02:30:10.195623+09:00",
-      "last_seen": "2026-12-27T02:30:10.195623+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 10,
-      "change": -2
-    }
-  ],
-  "realtime_issues": [
-    {
-      "id": "i321ae6e0",
-      "title": "40주년 KBS 연예대상의 대상은 개그우먼 김영희!",
-      "keywords": [
-        "kbs",
-        "김영희",
-        "대상",
-        "연예대상",
-        "연예대상의",
-        "대상은",
-        "개그우먼",
-        "40주년"
-      ],
-      "source_count": 4,
-      "post_count": 5,
-      "score": 95.52,
-      "peak_score": 95.52,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "뽐뿌",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 10,
-          "title": "40주년 KBS 연예대상의 대상은 개그우먼 김영희!",
-          "url": "https://www.clien.net/service/board/park/19315651?od=T31&po=0&category=0&groupCd=",
-          "score": 72.52
+          "rank": 24,
+          "title": "솔직히 소니 색감이 카메라 회사중 원탑 아닌가?",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495965&_dcbest=1&page=1",
+          "score": 67.24
         },
         {
           "source": "더쿠",
-          "rank": 25,
-          "title": "[2026 KBS 40th 연예대상🏆] 🏆대상🏆 김영희 (w. 수상소감)",
-          "url": "https://theqoo.net/hot/4444872934",
-          "score": 66.68
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 70,
-          "title": "kbs 연예대상 대상 김영희 수상",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240160",
-          "score": 54.39
-        },
-        {
-          "source": "인벤",
-          "rank": 83,
-          "title": "40주년 KBS 연예대상의 대상은 개그우먼 김영희!",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768155",
-          "score": 50.78
+          "rank": 88,
+          "title": "난 솔직히 해리포터 영화만 본 팬들한테 편견있음",
+          "url": "https://theqoo.net/hot/4444850085",
+          "score": 50.05
         }
       ],
-      "rank": 1,
-      "change": 0
-    },
-    {
-      "id": "i1ccde780",
-      "title": "청소년 교복 행진 , 극우단체 주도",
-      "keywords": [
-        "행진",
-        "청소년",
-        "교복"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 78.04,
-      "peak_score": 78.04,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 18,
-          "title": "청소년 교복 행진 , 극우단체 주도",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768172",
-          "score": 70.04
-        },
-        {
-          "source": "클리앙",
-          "rank": 19,
-          "title": "[단독] 청소년 교복 행진, 극우 단체 대표가 주도한다",
-          "url": "https://www.clien.net/service/board/park/19315649?od=T31&po=0&category=0&groupCd=",
-          "score": 69.5
-        }
-      ],
-      "rank": 2,
+      "rank": 7,
       "change": "NEW"
     },
     {
@@ -933,8 +1079,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 77.84,
-      "peak_score": 77.84,
+      "score": 74.62,
+      "peak_score": 74.62,
       "appearances": 1,
       "sources": [
         "뽐뿌",
@@ -943,280 +1089,89 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 21,
+          "rank": 30,
           "title": "장인수 \"민주당이 기득권화 되서 그런거 보다~\"",
           "url": "https://www.inven.co.kr/board/webzine/2097/2768170",
-          "score": 68.84
+          "score": 65.62
         },
         {
           "source": "뽐뿌",
-          "rank": 82,
+          "rank": 76,
           "title": "장인수 기자 \"총학들의 극한의 비겁함\" ㅋㅋ",
           "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239971",
-          "score": 50.98
-        }
-      ],
-      "rank": 3,
-      "change": 0
-    },
-    {
-      "id": "i8a5b95ce",
-      "title": "‘한국은행’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "한국은행"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 76.6,
-      "peak_score": 76.6,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 23,
-          "title": "김진태 한국은행 이전 발언 관련해서..",
-          "url": "https://www.clien.net/service/board/park/19315661?od=T31&po=0&category=0&groupCd=",
-          "score": 67.6
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 52,
-          "title": "명패 반납한 한국은행 직원들 근황",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240053",
-          "score": 58.43
-        }
-      ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "i85fe1706",
-      "title": "‘새로운’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "새로운"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 75.91,
-      "peak_score": 75.91,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 24,
-          "title": "산타 카리나 새로운 각도",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768165",
-          "score": 66.91
-        },
-        {
-          "source": "클리앙",
-          "rank": 54,
-          "title": "이재명 대통령 x 새로운 글",
-          "url": "https://www.clien.net/service/board/park/19315635?od=T31&po=0&category=0&groupCd=",
-          "score": 57.94
-        }
-      ],
-      "rank": 5,
-      "change": 0
-    },
-    {
-      "id": "i1d7537d6",
-      "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "크리스마스"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 72.07,
-      "peak_score": 72.07,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 39,
-          "title": "제니 크리스마스 트리 근황",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768173",
-          "score": 63.07
-        },
-        {
-          "source": "더쿠",
-          "rank": 53,
-          "title": "어제자 크리스마스+연휴 전국 상황.jpg",
-          "url": "https://theqoo.net/hot/4444713312",
-          "score": 58.11
-        }
-      ],
-      "rank": 6,
-      "change": -4
-    },
-    {
-      "id": "id1e04ed2",
-      "title": "아니 해리포터 스네이프 ㄹㅇ 등장내내 저표정임",
-      "keywords": [
-        "스네이프",
-        "해리포터"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 66.89,
-      "peak_score": 66.89,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 51,
-          "title": "아니 해리포터 스네이프 ㄹㅇ 등장내내 저표정임",
-          "url": "https://theqoo.net/hot/4444833549",
-          "score": 58.89
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 92,
-          "title": "연기력 논란 해리포터 스네이프 배역 근황",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92963",
-          "score": 48.77
-        }
-      ],
-      "rank": 7,
-      "change": -3
-    },
-    {
-      "id": "if553a5cf",
-      "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "트럼프"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 66.14,
-      "peak_score": 66.14,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 59,
-          "title": "SCIF) 트럼프, 2026 중간선거 조작·외국 개입 보고서… “2027년 1월 2일 기밀 해제·전격 공개”",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495897&_dcbest=1&page=1",
-          "score": 57.14
-        },
-        {
-          "source": "인벤",
-          "rank": 94,
-          "title": "트럼프 대통령의 행정명령으로 공개된 미확인 비행물체 영상들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768152",
-          "score": 47.53
+          "score": 52.92
         }
       ],
       "rank": 8,
-      "change": "NEW"
+      "change": -5
     }
   ],
   "keywords": [
     {
-      "keyword": "연예대상",
-      "score": 182.71,
-      "post_count": 6,
-      "source_count": 5,
-      "best_rank": 10,
+      "keyword": "상황",
+      "score": 150.92,
+      "post_count": 4,
+      "source_count": 4,
+      "best_rank": 13,
       "sources": [
         "더쿠",
         "디시인사이드",
         "뽐뿌",
-        "인벤",
-        "클리앙"
+        "인벤"
       ],
       "aliases": [],
       "rank": 1,
-      "change": 0
+      "change": 9
     },
     {
-      "keyword": "kbs",
-      "score": 155.03,
-      "post_count": 5,
-      "source_count": 4,
-      "best_rank": 10,
+      "keyword": "조희대",
+      "score": 132.11,
+      "post_count": 3,
+      "source_count": 3,
+      "best_rank": 3,
       "sources": [
-        "더쿠",
+        "디시인사이드",
         "뽐뿌",
-        "인벤",
-        "클리앙"
+        "인벤"
       ],
-      "aliases": [
-        "대상"
-      ],
+      "aliases": [],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "keyword": "김영희",
-      "score": 149.57,
-      "post_count": 4,
-      "source_count": 4,
-      "best_rank": 10,
+      "keyword": "일본",
+      "score": 105.02,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 2,
       "sources": [
         "더쿠",
-        "뽐뿌",
-        "인벤",
-        "클리앙"
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 3,
-      "change": -1
+      "change": "NEW"
     },
     {
-      "keyword": "대해",
-      "score": 108.12,
+      "keyword": "한국은행",
+      "score": 98.81,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 3,
+      "best_rank": 14,
       "sources": [
-        "디시인사이드",
+        "뽐뿌",
         "클리앙"
       ],
       "aliases": [],
       "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "keyword": "무료",
-      "score": 99.5,
-      "post_count": 3,
-      "source_count": 2,
-      "best_rank": 11,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "aliases": [],
-      "rank": 5,
-      "change": "NEW"
+      "change": 4
     },
     {
       "keyword": "청소년",
-      "score": 98.04,
+      "score": 95.83,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 18,
+      "best_rank": 12,
       "sources": [
         "인벤",
         "클리앙"
@@ -1225,178 +1180,194 @@
         "교복",
         "행진"
       ],
-      "rank": 6,
-      "change": "NEW"
+      "rank": 5,
+      "change": 1
     },
     {
-      "keyword": "40주년",
-      "score": 91.84,
+      "keyword": "대해",
+      "score": 94.94,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 7,
       "sources": [
-        "인벤",
+        "디시인사이드",
         "클리앙"
       ],
-      "aliases": [
-        "개그우먼"
-      ],
-      "rank": 7,
+      "aliases": [],
+      "rank": 6,
       "change": -2
     },
     {
-      "keyword": "한국은행",
-      "score": 90.88,
+      "keyword": "연예대상",
+      "score": 92.55,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 23,
+      "best_rank": 31,
       "sources": [
-        "뽐뿌",
+        "더쿠",
         "클리앙"
+      ],
+      "aliases": [
+        "kbs",
+        "김영희",
+        "대상"
+      ],
+      "rank": 7,
+      "change": -6
+    },
+    {
+      "keyword": "떠오르",
+      "score": 92.32,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 13,
+      "sources": [
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "새로운",
-      "score": 90.36,
+      "keyword": "효과",
+      "score": 89.95,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 24,
+      "best_rank": 39,
       "sources": [
         "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 9,
-      "change": 0
+      "change": "NEW"
     },
     {
-      "keyword": "상황",
-      "score": 90.06,
+      "keyword": "대표",
+      "score": 87.14,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 27,
+      "best_rank": 48,
       "sources": [
-        "더쿠",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 10,
-      "change": 1
+      "change": "NEW"
     },
     {
-      "keyword": "vs",
-      "score": 89.2,
+      "keyword": "ai",
+      "score": 86.79,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 28,
+      "best_rank": 41,
       "sources": [
-        "더쿠",
+        "디시인사이드",
         "클리앙"
       ],
       "aliases": [],
       "rank": 11,
-      "change": -5
+      "change": "NEW"
     },
     {
       "keyword": "크리스마스",
-      "score": 88.17,
+      "score": 86.68,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 39,
+      "best_rank": 23,
       "sources": [
         "더쿠",
         "인벤"
       ],
       "aliases": [],
       "rank": 12,
-      "change": -8
+      "change": 0
     },
     {
       "keyword": "장인수",
-      "score": 86.65,
+      "score": 86.12,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 21,
+      "best_rank": 30,
       "sources": [
         "뽐뿌",
         "인벤"
       ],
       "aliases": [],
       "rank": 13,
-      "change": -5
+      "change": 0
     },
     {
-      "keyword": "해리포터",
-      "score": 86.15,
-      "post_count": 3,
+      "keyword": "솔직히",
+      "score": 85.22,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 51,
+      "best_rank": 24,
       "sources": [
         "더쿠",
-        "뽐뿌"
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 14,
-      "change": -11
+      "change": "NEW"
     },
     {
-      "keyword": "스네이프",
-      "score": 80.15,
+      "keyword": "vs",
+      "score": 84.45,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 51,
+      "best_rank": 46,
       "sources": [
         "더쿠",
-        "뽐뿌"
+        "클리앙"
       ],
       "aliases": [],
       "rank": 15,
-      "change": -5
+      "change": -4
     }
   ],
   "community_leaders": [
     {
       "source": "디시인사이드",
-      "title": "(정보글) Bitter Lesson으로 예측하는 2027년 AI 혁신.",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495923&_dcbest=1&page=1",
-      "score": 84.41,
-      "views": 4894,
-      "comments": 30
+      "title": "모욕죄 레전드",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495969&_dcbest=1&page=1",
+      "score": 92.98,
+      "views": 13103,
+      "comments": 60
     },
     {
       "source": "인벤",
-      "title": "주민 사망하게 한 택배기사",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2768164",
-      "score": 82.76,
-      "views": 3454,
-      "comments": 17
+      "title": "유리한테 고소 당한 새끼 제발로 등장ㅋㅋㅋㅋㅋㅋ",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2768177",
+      "score": 78.22,
+      "views": 2437,
+      "comments": 11
+    },
+    {
+      "source": "뽐뿌",
+      "title": "충격) 이번 대학교 시위의 본질.. 1장으로 설명 ㄷ..jpg",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240148",
+      "score": 74.03,
+      "views": 5495,
+      "comments": 22
     },
     {
       "source": "클리앙",
       "title": "박시영TV라는 채널에서 시국에 대해 논하는 걸 들었는데 참 한심하네요",
       "url": "https://www.clien.net/service/board/park/19315655?od=T31&po=0&category=0&groupCd=",
-      "score": 78.49,
-      "views": 2034,
-      "comments": 31
-    },
-    {
-      "source": "뽐뿌",
-      "title": "왕복 75만원짜리 비행기가 완판된 이유",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116599",
-      "score": 76.1,
-      "views": 20961,
-      "comments": 63
+      "score": 73.79,
+      "views": 3078,
+      "comments": 44
     },
     {
       "source": "더쿠",
       "title": "강아지 산책한다니까 개 얼겠다라고 한 남자 어때",
       "url": "https://theqoo.net/hot/4444898192",
-      "score": 69.0,
-      "views": 20747,
-      "comments": 303
+      "score": 72.84,
+      "views": 31757,
+      "comments": 389
     }
   ]
 }
