@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-27T11:03:06.952677+09:00",
+  "collected_at": "2026-12-27T15:50:48.484719+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,49 +11,91 @@
   "rankings": {
     "realtime": [
       {
-        "id": "id1e04ed2",
-        "title": "‘스네이프’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1ccde780",
+        "title": "‘청소년’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "스네이프"
+          "청소년"
         ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 85.0,
-        "peak_score": 85.0,
+        "source_count": 3,
+        "post_count": 4,
+        "score": 88.79,
+        "peak_score": 88.79,
         "appearances": 1,
         "sources": [
-          "더쿠",
-          "디시인사이드"
+          "디시인사이드",
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "더쿠",
-            "rank": 11,
-            "title": "드라마 해리포터 스네이프 배우 (파파 에시에두) 이사람 영국 연극계에서 인정받는 배우임",
-            "url": "https://theqoo.net/hot/4444951285",
-            "score": 75.0
+            "source": "인벤",
+            "rank": 14,
+            "title": "'청소년 교복 행진' 운영진, 'X재명 구속' 차량에서 물품 지원받아",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768272",
+            "score": 70.79
           },
           {
             "source": "디시인사이드",
-            "rank": 82,
-            "title": "싱글벙글 스네이프 캐스팅이 인종 빼고 봐도 아쉬운 건",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496017&_dcbest=1&page=1",
-            "score": 53.63
+            "rank": 30,
+            "title": "국회 청소년 교복행진 실시간 ㄷㄷㄷㄷ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496134&_dcbest=1&page=1",
+            "score": 64.06
+          },
+          {
+            "source": "클리앙",
+            "rank": 67,
+            "title": "청소년 기득권이 뭔말입니까 ㅋㅋㅋㅋ",
+            "url": "https://www.clien.net/service/board/park/19315843?od=T31&po=0&category=0&groupCd=",
+            "score": 55.6
           }
         ],
         "rank": 1,
-        "change": "NEW"
+        "change": 6
       },
       {
-        "id": "icbcc6f0d",
-        "title": "‘12월’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1060e3b1",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "12월"
+          "조희대"
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 81.36,
-        "peak_score": 81.36,
+        "score": 74.14,
+        "peak_score": 74.14,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 28,
+            "title": "조희대 대법원장 [탄핵소추 사유 6가지] - 경청과 소통",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768271",
+            "score": 64.14
+          },
+          {
+            "source": "클리앙",
+            "rank": 76,
+            "title": "조희대 탄핵이 그렇게 중요하면 민주당이 이재명도 임기후에 재판받으라고 하면 됨",
+            "url": "https://www.clien.net/service/board/park/19315847?od=T31&po=0&category=0&groupCd=",
+            "score": 53.53
+          }
+        ],
+        "rank": 2,
+        "change": "NEW"
+      },
+      {
+        "id": "i7e3aa208",
+        "title": "‘교복행진’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "교복행진"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 91.1,
+        "peak_score": 91.1,
         "appearances": 1,
         "sources": [
           "디시인사이드",
@@ -61,36 +103,33 @@
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 12,
-            "title": "12월 '가수 브랜드 평판'",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496032&_dcbest=1&page=1",
-            "score": 71.36
+            "source": "인벤",
+            "rank": 2,
+            "title": "지금 중고등학생 교복행진 상황ㅋㅋㅋㅋㅋ",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768281",
+            "score": 82.1
           },
           {
-            "source": "인벤",
-            "rank": 79,
-            "title": "12월 27일 일요일 날씨 + 운세",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768203",
-            "score": 54.49
+            "source": "디시인사이드",
+            "rank": 30,
+            "title": "국회 청소년 교복행진 실시간 ㄷㄷㄷㄷ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496134&_dcbest=1&page=1",
+            "score": 64.06
           }
         ],
-        "rank": 2,
+        "rank": 3,
         "change": "NEW"
       },
       {
-        "id": "i9f100fdb",
-        "title": "kbs 연예대상 대상 김영희 수상",
+        "id": "i49fa6a6d",
+        "title": "‘싫어하는’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "대상",
-          "kbs",
-          "연예대상",
-          "김영희"
+          "싫어하는"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 87.44,
-        "peak_score": 87.44,
+        "score": 82.37,
+        "peak_score": 82.37,
         "appearances": 1,
         "sources": [
           "더쿠",
@@ -98,159 +137,93 @@
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 4,
-            "title": "kbs 연예대상 대상 김영희 수상",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240160",
-            "score": 79.44
-          },
-          {
             "source": "더쿠",
-            "rank": 60,
-            "title": "[2026 KBS 40th 연예대상🏆] 🏆대상🏆 김영희 (w. 수상소감)",
-            "url": "https://theqoo.net/hot/4444872934",
-            "score": 58.89
-          }
-        ],
-        "rank": 3,
-        "change": "NEW"
-      },
-      {
-        "id": "i3f6f6153",
-        "title": "‘중고생’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "중고생"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 75.07,
-        "peak_score": 75.07,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 22,
-            "title": "[속보] 오늘 오후 대법원장 탄핵 반대 중고생 교복행진에 경찰 200여명 배치",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768202",
-            "score": 66.07
+            "rank": 7,
+            "title": "게이 커뮤니티에서 말하는 게이 유튜버 싫어하는 이유",
+            "url": "https://theqoo.net/hot/4445031103",
+            "score": 73.37
           },
           {
-            "source": "디시인사이드",
-            "rank": 37,
-            "title": "동국대도 '탄핵 규탄' 결의…오늘 중고생 '교복행진'",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496011&_dcbest=1&page=1",
-            "score": 63.21
+            "source": "뽐뿌",
+            "rank": 58,
+            "title": "일본인들도 싫어하는 일본 문화",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240519",
+            "score": 56.78
           }
         ],
         "rank": 4,
         "change": "NEW"
       },
       {
-        "id": "i9b1a5a6e",
-        "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i4e02d9ce",
+        "title": "‘합니다’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "대법원장"
+          "합니다"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 75.07,
-        "peak_score": 75.07,
+        "score": 77.0,
+        "peak_score": 77.0,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "인벤"
+          "더쿠",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 22,
-            "title": "[속보] 오늘 오후 대법원장 탄핵 반대 중고생 교복행진에 경찰 200여명 배치",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768202",
-            "score": 66.07
+            "source": "더쿠",
+            "rank": 20,
+            "title": "우리는 민주당 이재명을 반드시 끌어내려야 합니다. 여러분 저는 창조주 하나님을 믿습니다.",
+            "url": "https://theqoo.net/hot/4445081561",
+            "score": 68.0
           },
           {
-            "source": "디시인사이드",
-            "rank": 85,
-            "title": "한동훈 페북업) 이재명 대통령. 제 사진은 써도 좋지만, “대법원장 탄핵에나 응답하세요.”",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495977&_dcbest=1&page=1",
-            "score": 52.76
+            "source": "클리앙",
+            "rank": 91,
+            "title": "요즘 사람들이 화가 많은거같긴 합니다.",
+            "url": "https://www.clien.net/service/board/park/19315854?od=T31&po=0&category=0&groupCd=",
+            "score": 50.43
           }
         ],
         "rank": 5,
         "change": "NEW"
       },
       {
-        "id": "i36ddd5fd",
-        "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "if3b29a24",
+        "title": "이혼전문 변호사가 말하는 결혼의 진짜 조건",
         "keywords": [
-          "민주당"
+          "이혼전문",
+          "조건",
+          "말하는",
+          "변호사가",
+          "결혼의"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 71.84,
-        "peak_score": 71.84,
+        "score": 58.97,
+        "peak_score": 58.97,
         "appearances": 1,
         "sources": [
-          "인벤",
-          "클리앙"
+          "뽐뿌",
+          "인벤"
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 38,
-            "title": "공기관 지방 나눠주기 = 민주당 DNA",
-            "url": "https://www.clien.net/service/board/park/19315715?od=T31&po=0&category=0&groupCd=",
-            "score": 62.84
+            "source": "인벤",
+            "rank": 87,
+            "title": "이혼전문 변호사가 말하는 결혼의 진짜 조건",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768261",
+            "score": 50.97
           },
           {
-            "source": "인벤",
-            "rank": 75,
-            "title": "이낙연 “대학생들의 국회 행진, 민주당 향한 진군…기성정치에 통렬한 항의”",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768186",
-            "score": 55.2
+            "source": "뽐뿌",
+            "rank": 94,
+            "title": "이혼전문 변호사가 말하는 결혼의 진짜 조건",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=daily_life&no=29755",
+            "score": 49.64
           }
         ],
         "rank": 6,
-        "change": -5
-      },
-      {
-        "id": "i1ccde780",
-        "title": "[단독] 청소년 교복 행진, 극우 단체 대표가 주도한다",
-        "keywords": [
-          "청소년",
-          "교복",
-          "행진"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 65.48,
-        "peak_score": 65.48,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 63,
-            "title": "[단독] 청소년 교복 행진, 극우 단체 대표가 주도한다",
-            "url": "https://www.clien.net/service/board/park/19315727?od=T31&po=0&category=0&groupCd=",
-            "score": 57.48
-          },
-          {
-            "source": "인벤",
-            "rank": 86,
-            "title": "청소년 교복 행진 , 극우단체 주도",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768172",
-            "score": 51.93
-          }
-        ],
-        "rank": 7,
         "change": "NEW"
       }
     ],
@@ -317,6 +290,52 @@
         "change": 0
       },
       {
+        "id": "i1ccde780",
+        "title": "‘청소년’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "청소년"
+        ],
+        "source_count": 3,
+        "post_count": 4,
+        "score": 108.84,
+        "peak_score": 88.79,
+        "appearances": 4,
+        "sources": [
+          "디시인사이드",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 14,
+            "title": "'청소년 교복 행진' 운영진, 'X재명 구속' 차량에서 물품 지원받아",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768272",
+            "score": 70.79
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 30,
+            "title": "국회 청소년 교복행진 실시간 ㄷㄷㄷㄷ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496134&_dcbest=1&page=1",
+            "score": 64.06
+          },
+          {
+            "source": "클리앙",
+            "rank": 67,
+            "title": "청소년 기득권이 뭔말입니까 ㅋㅋㅋㅋ",
+            "url": "https://www.clien.net/service/board/park/19315843?od=T31&po=0&category=0&groupCd=",
+            "score": 55.6
+          }
+        ],
+        "first_seen": "2026-12-27T06:04:42.957576+09:00",
+        "last_seen": "2026-12-27T15:50:48.484719+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 4,
+        "rank": 2,
+        "change": 9
+      },
+      {
         "id": "ie861fdd4",
         "title": "‘솔직히’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -359,8 +378,8 @@
         "last_seen": "2026-12-27T09:45:17.770311+09:00",
         "latest_source_count": 3,
         "latest_post_count": 3,
-        "rank": 2,
-        "change": 0
+        "rank": 3,
+        "change": -1
       },
       {
         "id": "id1e04ed2",
@@ -398,7 +417,85 @@
         "last_seen": "2026-12-27T11:03:06.952677+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 3,
+        "rank": 4,
+        "change": -1
+      },
+      {
+        "id": "i7e3aa208",
+        "title": "‘교복행진’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "교복행진"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 100.57,
+        "peak_score": 91.1,
+        "appearances": 1,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 2,
+            "title": "지금 중고등학생 교복행진 상황ㅋㅋㅋㅋㅋ",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768281",
+            "score": 82.1
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 30,
+            "title": "국회 청소년 교복행진 실시간 ㄷㄷㄷㄷ",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496134&_dcbest=1&page=1",
+            "score": 64.06
+          }
+        ],
+        "first_seen": "2026-12-27T15:50:48.484719+09:00",
+        "last_seen": "2026-12-27T15:50:48.484719+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i1060e3b1",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "조희대"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 100.33,
+        "peak_score": 87.84,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 28,
+            "title": "조희대 대법원장 [탄핵소추 사유 6가지] - 경청과 소통",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768271",
+            "score": 64.14
+          },
+          {
+            "source": "클리앙",
+            "rank": 76,
+            "title": "조희대 탄핵이 그렇게 중요하면 민주당이 이재명도 임기후에 재판받으라고 하면 됨",
+            "url": "https://www.clien.net/service/board/park/19315847?od=T31&po=0&category=0&groupCd=",
+            "score": 53.53
+          }
+        ],
+        "first_seen": "2026-10-03T17:31:33.747059+09:00",
+        "last_seen": "2026-12-27T15:50:48.484719+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
+        "rank": 6,
         "change": 0
       },
       {
@@ -440,8 +537,8 @@
         "last_seen": "2026-12-27T11:03:06.952677+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 4,
-        "change": 12
+        "rank": 7,
+        "change": -3
       },
       {
         "id": "i1d7537d6",
@@ -480,46 +577,8 @@
         "last_seen": "2026-12-27T07:51:26.340145+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
-        "change": -1
-      },
-      {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "조희대"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 97.31,
-        "peak_score": 87.84,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "디시인사이드",
-            "rank": 3,
-            "title": "점점 늘어나는 조희대 틴핵 촉구 성명",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495947&_dcbest=1&page=1",
-            "score": 78.84
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 16,
-            "title": "오늘 조희대 파면 집회",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239847",
-            "score": 69.46
-          }
-        ],
-        "first_seen": "2026-10-03T17:31:33.747059+09:00",
-        "last_seen": "2026-12-27T07:51:26.340145+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 6,
-        "change": -1
+        "rank": 8,
+        "change": -3
       },
       {
         "id": "i039fd79c",
@@ -556,8 +615,8 @@
         "last_seen": "2026-12-27T09:45:17.770311+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": -1
+        "rank": 9,
+        "change": -2
       },
       {
         "id": "i38c371f9",
@@ -594,8 +653,8 @@
         "last_seen": "2026-12-27T09:45:17.770311+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": -1
+        "rank": 10,
+        "change": -2
       },
       {
         "id": "i75068d19",
@@ -632,8 +691,8 @@
         "last_seen": "2026-12-27T09:45:17.770311+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": -1
+        "rank": 11,
+        "change": -2
       },
       {
         "id": "i36ddd5fd",
@@ -671,48 +730,8 @@
         "last_seen": "2026-12-27T11:03:06.952677+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": -1
-      },
-      {
-        "id": "i1ccde780",
-        "title": "[단독] 청소년 교복 행진, 극우 단체 대표가 주도한다",
-        "keywords": [
-          "청소년",
-          "교복",
-          "행진"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 92.1,
-        "peak_score": 79.17,
-        "appearances": 3,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 63,
-            "title": "[단독] 청소년 교복 행진, 극우 단체 대표가 주도한다",
-            "url": "https://www.clien.net/service/board/park/19315727?od=T31&po=0&category=0&groupCd=",
-            "score": 57.48
-          },
-          {
-            "source": "인벤",
-            "rank": 86,
-            "title": "청소년 교복 행진 , 극우단체 주도",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768172",
-            "score": 51.93
-          }
-        ],
-        "first_seen": "2026-12-27T06:04:42.957576+09:00",
-        "last_seen": "2026-12-27T11:03:06.952677+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 11,
-        "change": 0
+        "rank": 12,
+        "change": -2
       },
       {
         "id": "i17d9adbd",
@@ -750,8 +769,46 @@
         "last_seen": "2026-12-27T09:45:17.770311+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": -2
+        "rank": 13,
+        "change": -1
+      },
+      {
+        "id": "i49fa6a6d",
+        "title": "‘싫어하는’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "싫어하는"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 91.84,
+        "peak_score": 82.37,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "뽐뿌"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 7,
+            "title": "게이 커뮤니티에서 말하는 게이 유튜버 싫어하는 이유",
+            "url": "https://theqoo.net/hot/4445031103",
+            "score": 73.37
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 58,
+            "title": "일본인들도 싫어하는 일본 문화",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240519",
+            "score": 56.78
+          }
+        ],
+        "first_seen": "2026-12-09T14:34:30.404763+09:00",
+        "last_seen": "2026-12-27T15:50:48.484719+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 14,
+        "change": "NEW"
       },
       {
         "id": "icbcc6f0d",
@@ -788,8 +845,8 @@
         "last_seen": "2026-12-27T11:03:06.952677+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 13,
-        "change": "NEW"
+        "rank": 15,
+        "change": -2
       },
       {
         "id": "i8a5b95ce",
@@ -826,7 +883,7 @@
         "last_seen": "2026-12-27T07:51:26.340145+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
+        "rank": 16,
         "change": -2
       },
       {
@@ -864,7 +921,7 @@
         "last_seen": "2026-12-27T07:51:26.340145+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
+        "rank": 17,
         "change": -2
       },
       {
@@ -902,7 +959,7 @@
         "last_seen": "2026-12-27T06:04:42.957576+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
+        "rank": 18,
         "change": -2
       },
       {
@@ -940,123 +997,46 @@
         "last_seen": "2026-12-27T09:45:17.770311+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
+        "rank": 19,
         "change": -2
       },
       {
-        "id": "i9b1a5a6e",
-        "title": "‘대법원장’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i4e02d9ce",
+        "title": "‘합니다’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "대법원장"
+          "합니다"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 84.54,
-        "peak_score": 75.07,
+        "score": 86.47,
+        "peak_score": 77.0,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "인벤"
+          "더쿠",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 22,
-            "title": "[속보] 오늘 오후 대법원장 탄핵 반대 중고생 교복행진에 경찰 200여명 배치",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768202",
-            "score": 66.07
+            "source": "더쿠",
+            "rank": 20,
+            "title": "우리는 민주당 이재명을 반드시 끌어내려야 합니다. 여러분 저는 창조주 하나님을 믿습니다.",
+            "url": "https://theqoo.net/hot/4445081561",
+            "score": 68.0
           },
           {
-            "source": "디시인사이드",
-            "rank": 85,
-            "title": "한동훈 페북업) 이재명 대통령. 제 사진은 써도 좋지만, “대법원장 탄핵에나 응답하세요.”",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495977&_dcbest=1&page=1",
-            "score": 52.76
+            "source": "클리앙",
+            "rank": 91,
+            "title": "요즘 사람들이 화가 많은거같긴 합니다.",
+            "url": "https://www.clien.net/service/board/park/19315854?od=T31&po=0&category=0&groupCd=",
+            "score": 50.43
           }
         ],
-        "first_seen": "2026-11-19T21:56:23.822682+09:00",
-        "last_seen": "2026-12-27T11:03:06.952677+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": "NEW"
-      },
-      {
-        "id": "i3f6f6153",
-        "title": "‘중고생’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "중고생"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 84.54,
-        "peak_score": 75.07,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 22,
-            "title": "[속보] 오늘 오후 대법원장 탄핵 반대 중고생 교복행진에 경찰 200여명 배치",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768202",
-            "score": 66.07
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 37,
-            "title": "동국대도 '탄핵 규탄' 결의…오늘 중고생 '교복행진'",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496011&_dcbest=1&page=1",
-            "score": 63.21
-          }
-        ],
-        "first_seen": "2026-12-27T11:03:06.952677+09:00",
-        "last_seen": "2026-12-27T11:03:06.952677+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": "NEW"
-      },
-      {
-        "id": "icc70e34e",
-        "title": "존잘남이 탄 붕어빵 줄때",
-        "keywords": [
-          "존잘남이",
-          "붕어빵"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 82.35,
-        "peak_score": 70.86,
-        "appearances": 2,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 71,
-            "title": "존잘남이 탄 붕어빵 줄때",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768134",
-            "score": 51.81
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 92,
-            "title": "존잘남이 붕어빵 팔때 여자손님 표정",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239799",
-            "score": 48.48
-          }
-        ],
-        "first_seen": "2026-12-27T02:30:10.195623+09:00",
-        "last_seen": "2026-12-27T04:08:48.623607+09:00",
+        "first_seen": "2026-11-28T13:19:13.509768+09:00",
+        "last_seen": "2026-12-27T15:50:48.484719+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 20,
-        "change": -3
+        "change": "NEW"
       }
     ],
     "weekly": [
@@ -1068,9 +1048,9 @@
         ],
         "source_count": 4,
         "post_count": 7,
-        "score": 146.37,
+        "score": 146.57,
         "peak_score": 111.28,
-        "appearances": 24,
+        "appearances": 25,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1080,24 +1060,24 @@
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 3,
-            "title": "점점 늘어나는 조희대 틴핵 촉구 성명",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495947&_dcbest=1&page=1",
-            "score": 78.84
+            "source": "인벤",
+            "rank": 28,
+            "title": "조희대 대법원장 [탄핵소추 사유 6가지] - 경청과 소통",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768271",
+            "score": 64.14
           },
           {
-            "source": "뽐뿌",
-            "rank": 16,
-            "title": "오늘 조희대 파면 집회",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239847",
-            "score": 69.46
+            "source": "클리앙",
+            "rank": 76,
+            "title": "조희대 탄핵이 그렇게 중요하면 민주당이 이재명도 임기후에 재판받으라고 하면 됨",
+            "url": "https://www.clien.net/service/board/park/19315847?od=T31&po=0&category=0&groupCd=",
+            "score": 53.53
           }
         ],
         "first_seen": "2026-10-03T17:31:33.747059+09:00",
-        "last_seen": "2026-12-27T07:51:26.340145+09:00",
+        "last_seen": "2026-12-27T15:50:48.484719+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 2,
+        "latest_post_count": 3,
         "rank": 1,
         "change": 0
       },
@@ -1912,7 +1892,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 20,
-        "change": "NEW"
+        "change": 0
       }
     ],
     "monthly": [
@@ -1924,9 +1904,9 @@
         ],
         "source_count": 4,
         "post_count": 7,
-        "score": 148.2,
+        "score": 148.28,
         "peak_score": 111.28,
-        "appearances": 35,
+        "appearances": 36,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1936,24 +1916,24 @@
         ],
         "posts": [
           {
-            "source": "디시인사이드",
-            "rank": 3,
-            "title": "점점 늘어나는 조희대 틴핵 촉구 성명",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495947&_dcbest=1&page=1",
-            "score": 78.84
+            "source": "인벤",
+            "rank": 28,
+            "title": "조희대 대법원장 [탄핵소추 사유 6가지] - 경청과 소통",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2768271",
+            "score": 64.14
           },
           {
-            "source": "뽐뿌",
-            "rank": 16,
-            "title": "오늘 조희대 파면 집회",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239847",
-            "score": 69.46
+            "source": "클리앙",
+            "rank": 76,
+            "title": "조희대 탄핵이 그렇게 중요하면 민주당이 이재명도 임기후에 재판받으라고 하면 됨",
+            "url": "https://www.clien.net/service/board/park/19315847?od=T31&po=0&category=0&groupCd=",
+            "score": 53.53
           }
         ],
         "first_seen": "2026-10-03T17:31:33.747059+09:00",
-        "last_seen": "2026-12-27T07:51:26.340145+09:00",
+        "last_seen": "2026-12-27T15:50:48.484719+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 2,
+        "latest_post_count": 3,
         "rank": 1,
         "change": 0
       },
