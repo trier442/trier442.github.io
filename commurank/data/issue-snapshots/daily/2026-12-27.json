@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-27",
   "label": "2026년 12월 27일",
-  "collected_at": "2026-12-27T15:50:48.484719+09:00",
+  "collected_at": "2026-12-27T17:41:42.743410+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -75,43 +75,38 @@
       ],
       "source_count": 3,
       "post_count": 4,
-      "score": 108.84,
+      "score": 109.75,
       "peak_score": 88.79,
-      "appearances": 4,
+      "appearances": 5,
       "sources": [
+        "더쿠",
         "디시인사이드",
+        "뽐뿌",
         "인벤",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 14,
-          "title": "'청소년 교복 행진' 운영진, 'X재명 구속' 차량에서 물품 지원받아",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768272",
-          "score": 70.79
+          "source": "뽐뿌",
+          "rank": 28,
+          "title": "청소년 교복 행진에 윤어게인 단체 관여.jpg",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240653",
+          "score": 65.24
         },
         {
-          "source": "디시인사이드",
-          "rank": 30,
-          "title": "국회 청소년 교복행진 실시간 ㄷㄷㄷㄷ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496134&_dcbest=1&page=1",
-          "score": 64.06
-        },
-        {
-          "source": "클리앙",
-          "rank": 67,
-          "title": "청소년 기득권이 뭔말입니까 ㅋㅋㅋㅋ",
-          "url": "https://www.clien.net/service/board/park/19315843?od=T31&po=0&category=0&groupCd=",
-          "score": 55.6
+          "source": "더쿠",
+          "rank": 78,
+          "title": "오늘 청소년 탄핵 반대에서 나온 주술회전, 료이키 텐카이(영역 전개)",
+          "url": "https://theqoo.net/hot/4445090018",
+          "score": 52.37
         }
       ],
       "first_seen": "2026-12-27T06:04:42.957576+09:00",
-      "last_seen": "2026-12-27T15:50:48.484719+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 4,
+      "last_seen": "2026-12-27T17:41:42.743410+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
       "rank": 2,
-      "change": 9
+      "change": 0
     },
     {
       "id": "ie861fdd4",
@@ -157,7 +152,87 @@
       "latest_source_count": 3,
       "latest_post_count": 3,
       "rank": 3,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "i36ddd5fd",
+      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "민주당"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 101.95,
+      "peak_score": 83.02,
+      "appearances": 3,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 6,
+          "title": "꼰대들 때문에 민주당 반감만 늘어나요",
+          "url": "https://www.clien.net/service/board/park/19315945?od=T31&po=0&category=0&groupCd=",
+          "score": 74.02
+        },
+        {
+          "source": "더쿠",
+          "rank": 10,
+          "title": "우리는 민주당 이재명을 반드시 끌어내려야 합니다. 여러분 저는 창조주 하나님을 믿습니다.",
+          "url": "https://theqoo.net/hot/4445081561",
+          "score": 72.21
+        }
+      ],
+      "first_seen": "2026-09-30T08:46:44.153676+09:00",
+      "last_seen": "2026-12-27T17:41:42.743410+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": 8
+    },
+    {
+      "id": "i1060e3b1",
+      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "조희대"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 101.77,
+      "peak_score": 87.84,
+      "appearances": 3,
+      "sources": [
+        "디시인사이드",
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 13,
+          "title": "[속보] 곽상언 \"조희대 탄핵, 이제라도 취소\" 與 지도부에 건의",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2768317",
+          "score": 70.73
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 85,
+          "title": "난리난 조희대 업무추진비",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240672",
+          "score": 49.93
+        }
+      ],
+      "first_seen": "2026-10-03T17:31:33.747059+09:00",
+      "last_seen": "2026-12-27T17:41:42.743410+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 3,
+      "rank": 5,
+      "change": 1
     },
     {
       "id": "id1e04ed2",
@@ -195,8 +270,8 @@
       "last_seen": "2026-12-27T11:03:06.952677+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 4,
-      "change": -1
+      "rank": 6,
+      "change": -2
     },
     {
       "id": "i7e3aa208",
@@ -233,48 +308,8 @@
       "last_seen": "2026-12-27T15:50:48.484719+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "i1060e3b1",
-      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "조희대"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 100.33,
-      "peak_score": 87.84,
-      "appearances": 2,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 28,
-          "title": "조희대 대법원장 [탄핵소추 사유 6가지] - 경청과 소통",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768271",
-          "score": 64.14
-        },
-        {
-          "source": "클리앙",
-          "rank": 76,
-          "title": "조희대 탄핵이 그렇게 중요하면 민주당이 이재명도 임기후에 재판받으라고 하면 됨",
-          "url": "https://www.clien.net/service/board/park/19315847?od=T31&po=0&category=0&groupCd=",
-          "score": 53.53
-        }
-      ],
-      "first_seen": "2026-10-03T17:31:33.747059+09:00",
-      "last_seen": "2026-12-27T15:50:48.484719+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 6,
-      "change": 0
+      "rank": 7,
+      "change": -2
     },
     {
       "id": "i9f100fdb",
@@ -315,8 +350,8 @@
       "last_seen": "2026-12-27T11:03:06.952677+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
-      "change": -3
+      "rank": 8,
+      "change": -1
     },
     {
       "id": "i1d7537d6",
@@ -355,8 +390,8 @@
       "last_seen": "2026-12-27T07:51:26.340145+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": -3
+      "rank": 9,
+      "change": -1
     },
     {
       "id": "i039fd79c",
@@ -393,8 +428,8 @@
       "last_seen": "2026-12-27T09:45:17.770311+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
-      "change": -2
+      "rank": 10,
+      "change": -1
     },
     {
       "id": "i38c371f9",
@@ -431,8 +466,8 @@
       "last_seen": "2026-12-27T09:45:17.770311+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 10,
-      "change": -2
+      "rank": 11,
+      "change": -1
     },
     {
       "id": "i75068d19",
@@ -469,47 +504,8 @@
       "last_seen": "2026-12-27T09:45:17.770311+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 11,
-      "change": -2
-    },
-    {
-      "id": "i36ddd5fd",
-      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "민주당"
-      ],
-      "source_count": 3,
-      "post_count": 4,
-      "score": 94.75,
-      "peak_score": 77.26,
-      "appearances": 2,
-      "sources": [
-        "디시인사이드",
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 38,
-          "title": "공기관 지방 나눠주기 = 민주당 DNA",
-          "url": "https://www.clien.net/service/board/park/19315715?od=T31&po=0&category=0&groupCd=",
-          "score": 62.84
-        },
-        {
-          "source": "인벤",
-          "rank": 75,
-          "title": "이낙연 “대학생들의 국회 행진, 민주당 향한 진군…기성정치에 통렬한 항의”",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768186",
-          "score": 55.2
-        }
-      ],
-      "first_seen": "2026-09-30T08:46:44.153676+09:00",
-      "last_seen": "2026-12-27T11:03:06.952677+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 12,
-      "change": -2
+      "change": -1
     },
     {
       "id": "i17d9adbd",
@@ -548,7 +544,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 13,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i49fa6a6d",
@@ -586,7 +582,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 14,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "icbcc6f0d",
@@ -624,7 +620,7 @@
       "latest_source_count": 2,
       "latest_post_count": 3,
       "rank": 15,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i8a5b95ce",
@@ -662,7 +658,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 16,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i80a8b9c4",
@@ -700,7 +696,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 17,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i85fe1706",
@@ -738,7 +734,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 18,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i9f5e1ed4",
@@ -776,7 +772,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 19,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i4e02d9ce",
@@ -814,7 +810,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 20,
-      "change": "NEW"
+      "change": 0
     }
   ]
 }
