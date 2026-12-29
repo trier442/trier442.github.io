@@ -2,57 +2,111 @@
   "version": 1,
   "date": "2026-12-30",
   "label": "2026년 12월 30일",
-  "collected_at": "2026-12-30T00:59:40.961842+09:00",
+  "collected_at": "2026-12-30T04:11:20.942079+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘전현무’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #내년. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘MBC 연예대상 김연경 대상 수상’입니다. 실시간 키워드 상위: #김연경. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 5,
     "ok_sources": 5,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 6,
-    "keywords": 20,
-    "top100_views": 1048850,
-    "top100_comments": 9288
+    "daily_issues": 9,
+    "keywords": 18,
+    "top100_views": 654497,
+    "top100_comments": 4940
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘전현무’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i436f636b"
+      "title": "MBC 연예대상 김연경 대상 수상",
+      "text": "4개 커뮤니티에서 5개 관련 인기글이 포착됐습니다.",
+      "issue_id": "i9f100fdb"
     },
     {
       "type": "post",
-      "title": "이재명과 김민석이 한국정치 수십년은 후퇴시키네",
+      "title": "삶이 아주 비참해졌네요",
       "text": "뽐뿌에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242457"
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239752"
     },
     {
       "type": "keyword",
-      "title": "#내년",
-      "text": "3개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
-      "keyword": "내년"
+      "title": "#김연경",
+      "text": "4개 커뮤니티 · 5개 인기글에서 함께 등장했습니다.",
+      "keyword": "김연경"
     }
   ],
   "top_posts": [
+    {
+      "title": "삶이 아주 비참해졌네요",
+      "source": "뽐뿌",
+      "category": "이슈",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239752",
+      "first_seen": "2026-12-30T04:11:20.942079+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
+      "peak_score": 87.87,
+      "max_views": 10260,
+      "max_likes": 26,
+      "max_comments": 97,
+      "appearances": 1,
+      "score": 97.26,
+      "views": 10260,
+      "likes": 26,
+      "comments": 97,
+      "change": "NEW"
+    },
     {
       "title": "이재명과 김민석이 한국정치 수십년은 후퇴시키네",
       "source": "뽐뿌",
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242457",
       "first_seen": "2026-12-30T00:59:40.961842+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
       "peak_score": 85.81,
-      "max_views": 5017,
-      "max_likes": 86,
-      "max_comments": 24,
+      "max_views": 7749,
+      "max_likes": 126,
+      "max_comments": 38,
+      "appearances": 2,
+      "score": 96.01,
+      "views": 7749,
+      "likes": 126,
+      "comments": 38,
+      "change": -1
+    },
+    {
+      "title": "SBS는 리센느 연말 무대를 망쳐놓고",
+      "source": "클리앙",
+      "category": "이슈",
+      "url": "https://www.clien.net/service/board/park/19317244?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2026-12-30T04:11:20.942079+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
+      "peak_score": 80.25,
+      "max_views": 2579,
+      "max_likes": 0,
+      "max_comments": 0,
       "appearances": 1,
-      "score": 95.2,
-      "views": 5017,
-      "likes": 86,
-      "comments": 24,
+      "score": 89.64,
+      "views": 2579,
+      "likes": 0,
+      "comments": 0,
+      "change": "NEW"
+    },
+    {
+      "title": "이재명대통령 보수선언",
+      "source": "디시인사이드",
+      "category": "이슈",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497667&_dcbest=1&page=1",
+      "first_seen": "2026-12-30T04:11:20.942079+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
+      "peak_score": 80.14,
+      "max_views": 2169,
+      "max_likes": 105,
+      "max_comments": 65,
+      "appearances": 1,
+      "score": 89.53,
+      "views": 2169,
+      "likes": 105,
+      "comments": 65,
       "change": "NEW"
     },
     {
@@ -61,17 +115,17 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243472",
       "first_seen": "2026-12-30T00:59:40.961842+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
       "peak_score": 79.24,
-      "max_views": 12286,
-      "max_likes": 32,
-      "max_comments": 30,
-      "appearances": 1,
-      "score": 88.63,
-      "views": 12286,
-      "likes": 32,
-      "comments": 30,
-      "change": "NEW"
+      "max_views": 14457,
+      "max_likes": 35,
+      "max_comments": 34,
+      "appearances": 2,
+      "score": 89.44,
+      "views": 14457,
+      "likes": 35,
+      "comments": 34,
+      "change": -3
     },
     {
       "title": "나 너무 못된것같아.. 아는 언니 애 못낫다고만 생각들어",
@@ -79,17 +133,17 @@
       "category": "이슈",
       "url": "https://theqoo.net/hot/4446291109",
       "first_seen": "2026-12-29T20:41:11.640271+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
       "peak_score": 78.21,
-      "max_views": 91758,
+      "max_views": 95545,
       "max_likes": 0,
-      "max_comments": 672,
-      "appearances": 2,
-      "score": 88.41,
-      "views": 91758,
+      "max_comments": 686,
+      "appearances": 3,
+      "score": 88.98,
+      "views": 95545,
       "likes": 0,
-      "comments": 672,
-      "change": 14
+      "comments": 686,
+      "change": -3
     },
     {
       "title": "[단독] 박정희 육성 튼 유치원 재롱잔치... 학부모들 \"충격\"",
@@ -97,17 +151,17 @@
       "category": "이슈",
       "url": "https://theqoo.net/hot/4446297215",
       "first_seen": "2026-12-29T20:41:11.640271+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
       "peak_score": 76.37,
-      "max_views": 67009,
+      "max_views": 69467,
       "max_likes": 0,
-      "max_comments": 641,
-      "appearances": 2,
-      "score": 86.57,
-      "views": 67009,
+      "max_comments": 652,
+      "appearances": 3,
+      "score": 87.14,
+      "views": 69467,
       "likes": 0,
-      "comments": 641,
-      "change": 18
+      "comments": 652,
+      "change": -3
     },
     {
       "title": "이게 말이 되는 소리인가요?",
@@ -115,34 +169,34 @@
       "category": "이슈",
       "url": "https://www.clien.net/service/board/park/19317226?od=T31&po=0&category=0&groupCd=",
       "first_seen": "2026-12-30T00:59:40.961842+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
       "peak_score": 76.01,
-      "max_views": 1866,
-      "max_likes": 4,
+      "max_views": 4076,
+      "max_likes": 6,
       "max_comments": 16,
-      "appearances": 1,
-      "score": 85.4,
-      "views": 1866,
-      "likes": 4,
+      "appearances": 2,
+      "score": 86.21,
+      "views": 4076,
+      "likes": 6,
       "comments": 16,
-      "change": "NEW"
+      "change": -3
     },
     {
-      "title": "싱글벙글 백종원선생님식 \"소고기 전문점\" 너비아니",
-      "source": "디시인사이드",
-      "category": "이슈",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497572&_dcbest=1&page=1",
-      "first_seen": "2026-12-30T00:59:40.961842+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
-      "peak_score": 75.45,
-      "max_views": 11571,
-      "max_likes": 91,
-      "max_comments": 107,
+      "title": "MBC 연예대상 김연경 대상 수상",
+      "source": "인벤",
+      "category": "연예",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769219",
+      "first_seen": "2026-12-30T04:11:20.942079+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
+      "peak_score": 76.47,
+      "max_views": 1301,
+      "max_likes": 2,
+      "max_comments": 14,
       "appearances": 1,
-      "score": 84.84,
-      "views": 11571,
-      "likes": 91,
-      "comments": 107,
+      "score": 85.86,
+      "views": 1301,
+      "likes": 2,
+      "comments": 14,
       "change": "NEW"
     },
     {
@@ -151,123 +205,149 @@
       "category": "이슈",
       "url": "https://theqoo.net/hot/4446275494",
       "first_seen": "2026-12-29T16:45:02.448737+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
       "peak_score": 74.05,
-      "max_views": 94436,
+      "max_views": 99383,
       "max_likes": 0,
-      "max_comments": 462,
-      "appearances": 3,
-      "score": 84.82,
-      "views": 94436,
+      "max_comments": 472,
+      "appearances": 4,
+      "score": 85.27,
+      "views": 99383,
       "likes": 0,
-      "comments": 462,
-      "change": 29
-    },
-    {
-      "title": "[단독] 연말 대목 성심당서 근로자 손가락 절단 사고…작업장 폐쇄 [세상&]",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4446316239",
-      "first_seen": "2026-12-29T20:41:11.640271+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
-      "peak_score": 73.68,
-      "max_views": 92852,
-      "max_likes": 0,
-      "max_comments": 363,
-      "appearances": 2,
-      "score": 83.88,
-      "views": 92852,
-      "likes": 0,
-      "comments": 363,
-      "change": 34
-    },
-    {
-      "title": "수상소감으로 그 동안의 논란들 사과하는 전현무",
-      "source": "인벤",
-      "category": "연예",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769198",
-      "first_seen": "2026-12-30T00:59:40.961842+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
-      "peak_score": 73.99,
-      "max_views": 2393,
-      "max_likes": 1,
-      "max_comments": 19,
-      "appearances": 1,
-      "score": 83.38,
-      "views": 2393,
-      "likes": 1,
-      "comments": 19,
-      "change": "NEW"
-    },
-    {
-      "title": "시국선언 집회 돈 존나 뿌림",
-      "source": "인벤",
-      "category": "생활",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769205",
-      "first_seen": "2026-12-30T00:59:40.961842+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
-      "peak_score": 73.45,
-      "max_views": 791,
-      "max_likes": 3,
-      "max_comments": 5,
-      "appearances": 1,
-      "score": 82.84,
-      "views": 791,
-      "likes": 3,
-      "comments": 5,
-      "change": "NEW"
+      "comments": 472,
+      "change": -3
     }
   ],
   "rising": [
     {
-      "source": "더쿠",
-      "title": "“9급 초임 공무원 좋겠네”… 내년 월 300만원 받는다",
-      "url": "https://theqoo.net/hot/4446375004",
+      "source": "디시인사이드",
+      "title": "싱글벙글 한국이 ai에 대해 우호적인 이유",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497597&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 54955,
-      "likes": 0,
-      "comments": 486,
-      "score": 60.74,
+      "views": 8473,
+      "likes": 116,
+      "comments": 237,
+      "score": 49.32,
       "change": 0,
-      "current_rank": 42,
+      "current_rank": 88,
       "new_entry": false,
-      "delta_views": 35814,
-      "delta_likes": 0,
-      "delta_comments": 245,
+      "delta_views": 6315,
+      "delta_likes": 85,
+      "delta_comments": 171,
       "rank_gain": 0,
-      "rising_score": 86.54,
+      "rising_score": 100.0,
       "rising_rank": 1,
-      "window_minutes": 258
-    },
-    {
-      "source": "더쿠",
-      "title": "중국어 까막눈 원덬이 상하이에서 안 굶어 뒤지려고 작성한 글입니다.",
-      "url": "https://theqoo.net/hot/4446357012",
-      "category": "이슈",
-      "views": 47304,
-      "likes": 0,
-      "comments": 1119,
-      "score": 60.58,
-      "change": 0,
-      "current_rank": 43,
-      "new_entry": false,
-      "delta_views": 31250,
-      "delta_likes": 0,
-      "delta_comments": 740,
-      "rank_gain": 0,
-      "rising_score": 80.13,
-      "rising_rank": 2,
-      "window_minutes": 258
+      "window_minutes": 192
     },
     {
       "source": "뽐뿌",
       "title": "이재명과 김민석이 한국정치 수십년은 후퇴시키네",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242457",
       "category": "이슈",
-      "views": 5017,
-      "likes": 86,
-      "comments": 24,
-      "score": 85.81,
+      "views": 7749,
+      "likes": 126,
+      "comments": 38,
+      "score": 49.4,
+      "change": 0,
+      "current_rank": 87,
+      "new_entry": false,
+      "delta_views": 2732,
+      "delta_likes": 40,
+      "delta_comments": 14,
+      "rank_gain": 0,
+      "rising_score": 100.0,
+      "rising_rank": 2,
+      "window_minutes": 192
+    },
+    {
+      "source": "인벤",
+      "title": "시국선언 집회 돈 존나 뿌림",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769205",
+      "category": "생활",
+      "views": 3520,
+      "likes": 6,
+      "comments": 14,
+      "score": 73.22,
+      "change": 0,
+      "current_rank": 7,
+      "new_entry": false,
+      "delta_views": 2729,
+      "delta_likes": 3,
+      "delta_comments": 9,
+      "rank_gain": 0,
+      "rising_score": 91.42,
+      "rising_rank": 3,
+      "window_minutes": 192
+    },
+    {
+      "source": "인벤",
+      "title": "2026년 영화 중 흥행 수익 10억 달러를 돌파한 영화들",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769207",
+      "category": "연예",
+      "views": 2431,
+      "likes": 0,
+      "comments": 1,
+      "score": 56.37,
+      "change": 0,
+      "current_rank": 58,
+      "new_entry": false,
+      "delta_views": 1949,
+      "delta_likes": 0,
+      "delta_comments": 0,
+      "rank_gain": 0,
+      "rising_score": 84.38,
+      "rising_rank": 4,
+      "window_minutes": 192
+    },
+    {
+      "source": "클리앙",
+      "title": "1월 5일 유시민 출격",
+      "url": "https://www.clien.net/service/board/park/19317228?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 2272,
+      "likes": 5,
+      "comments": 8,
+      "score": 57.02,
+      "change": 0,
+      "current_rank": 56,
+      "new_entry": false,
+      "delta_views": 1342,
+      "delta_likes": 3,
+      "delta_comments": 4,
+      "rank_gain": 0,
+      "rising_score": 82.34,
+      "rising_rank": 5,
+      "window_minutes": 192
+    },
+    {
+      "source": "인벤",
+      "title": "수상소감으로 그 동안의 논란들 사과하는 전현무",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769198",
+      "category": "연예",
+      "views": 3853,
+      "likes": 1,
+      "comments": 27,
+      "score": 59.66,
+      "change": 0,
+      "current_rank": 49,
+      "new_entry": false,
+      "delta_views": 1460,
+      "delta_likes": 0,
+      "delta_comments": 8,
+      "rank_gain": 0,
+      "rising_score": 80.24,
+      "rising_rank": 6,
+      "window_minutes": 192
+    },
+    {
+      "source": "뽐뿌",
+      "title": "삶이 아주 비참해졌네요",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239752",
+      "category": "이슈",
+      "views": 10260,
+      "likes": 26,
+      "comments": 97,
+      "score": 87.87,
       "change": "NEW",
       "current_rank": 1,
       "new_entry": true,
@@ -275,19 +355,39 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 78.04,
-      "rising_rank": 3,
-      "window_minutes": 258
+      "rising_score": 78.91,
+      "rising_rank": 7,
+      "window_minutes": 192
     },
     {
-      "source": "뽐뿌",
-      "title": "조희대 변호인 주장의 근거",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243472",
+      "source": "더쿠",
+      "title": "김민, 방송사고인 줄…신인상 받고 '입꾹' 퇴장, 전현무도 \"굉장히 당황스럽다\" (MBC 연예대상)",
+      "url": "https://theqoo.net/hot/4446443589",
+      "category": "연예",
+      "views": 52778,
+      "likes": 0,
+      "comments": 224,
+      "score": 49.58,
+      "change": 0,
+      "current_rank": 85,
+      "new_entry": false,
+      "delta_views": 18516,
+      "delta_likes": 0,
+      "delta_comments": 45,
+      "rank_gain": 0,
+      "rising_score": 77.69,
+      "rising_rank": 8,
+      "window_minutes": 192
+    },
+    {
+      "source": "클리앙",
+      "title": "SBS는 리센느 연말 무대를 망쳐놓고",
+      "url": "https://www.clien.net/service/board/park/19317244?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 12286,
-      "likes": 32,
-      "comments": 30,
-      "score": 79.24,
+      "views": 2579,
+      "likes": 0,
+      "comments": 0,
+      "score": 80.25,
       "change": "NEW",
       "current_rank": 2,
       "new_entry": true,
@@ -295,19 +395,19 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 75.28,
-      "rising_rank": 4,
-      "window_minutes": 258
+      "rising_score": 75.7,
+      "rising_rank": 9,
+      "window_minutes": 192
     },
     {
-      "source": "클리앙",
-      "title": "이게 말이 되는 소리인가요?",
-      "url": "https://www.clien.net/service/board/park/19317226?od=T31&po=0&category=0&groupCd=",
+      "source": "디시인사이드",
+      "title": "이재명대통령 보수선언",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497667&_dcbest=1&page=1",
       "category": "이슈",
-      "views": 1866,
-      "likes": 4,
-      "comments": 16,
-      "score": 76.01,
+      "views": 2169,
+      "likes": 105,
+      "comments": 65,
+      "score": 80.14,
       "change": "NEW",
       "current_rank": 3,
       "new_entry": true,
@@ -315,112 +415,71 @@
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 73.92,
-      "rising_rank": 5,
-      "window_minutes": 258
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 백종원선생님식 \"소고기 전문점\" 너비아니",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497572&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 11571,
-      "likes": 91,
-      "comments": 107,
-      "score": 75.45,
-      "change": "NEW",
-      "current_rank": 4,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 73.69,
-      "rising_rank": 6,
-      "window_minutes": 258
-    },
-    {
-      "source": "인벤",
-      "title": "수상소감으로 그 동안의 논란들 사과하는 전현무",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769198",
-      "category": "연예",
-      "views": 2393,
-      "likes": 1,
-      "comments": 19,
-      "score": 73.99,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 73.08,
-      "rising_rank": 7,
-      "window_minutes": 258
-    },
-    {
-      "source": "인벤",
-      "title": "시국선언 집회 돈 존나 뿌림",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769205",
-      "category": "생활",
-      "views": 791,
-      "likes": 3,
-      "comments": 5,
-      "score": 73.45,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 72.85,
-      "rising_rank": 8,
-      "window_minutes": 258
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 오늘자 정형식 썸네일 ㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497595&_dcbest=1&page=1",
-      "category": "유머",
-      "views": 2452,
-      "likes": 96,
-      "comments": 23,
-      "score": 72.87,
-      "change": "NEW",
-      "current_rank": 7,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 72.61,
-      "rising_rank": 9,
-      "window_minutes": 258
-    },
-    {
-      "source": "디시인사이드",
-      "title": "싱글벙글 한국이 ai에 대해 우호적인 이유",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497597&_dcbest=1&page=1",
-      "category": "이슈",
-      "views": 2158,
-      "likes": 31,
-      "comments": 66,
-      "score": 71.95,
-      "change": "NEW",
-      "current_rank": 8,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 72.22,
+      "rising_score": 75.66,
       "rising_rank": 10,
-      "window_minutes": 258
+      "window_minutes": 192
     }
   ],
   "issues": [
+    {
+      "id": "i9f100fdb",
+      "title": "MBC 연예대상 김연경 대상 수상",
+      "keywords": [
+        "mbc",
+        "연예대상",
+        "김연경",
+        "대상",
+        "수상"
+      ],
+      "source_count": 4,
+      "post_count": 5,
+      "score": 121.96,
+      "peak_score": 99.47,
+      "appearances": 2,
+      "sources": [
+        "더쿠",
+        "디시인사이드",
+        "뽐뿌",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 4,
+          "title": "MBC 연예대상 김연경 대상 수상",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769219",
+          "score": 76.47
+        },
+        {
+          "source": "더쿠",
+          "rank": 6,
+          "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
+          "url": "https://theqoo.net/hot/4446556119",
+          "score": 75.0
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 28,
+          "title": "김연경 대상 가능하지않음??",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497645&_dcbest=1&page=1",
+          "score": 65.71
+        },
+        {
+          "source": "클리앙",
+          "rank": 38,
+          "title": "MBC 연예대상 김연경 대상 수상",
+          "url": "https://www.clien.net/service/board/park/19317246?od=T31&po=0&category=0&groupCd=",
+          "score": 62.44
+        }
+      ],
+      "first_seen": "2026-12-27T02:30:10.195623+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
+      "latest_source_count": 4,
+      "latest_post_count": 5,
+      "rank": 1,
+      "change": 4
+    },
     {
       "id": "i436f636b",
       "title": "‘전현무’ 관련 글이 여러 커뮤니티에서 화제",
@@ -456,8 +515,8 @@
       "last_seen": "2026-12-30T00:59:40.961842+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 1,
-      "change": "NEW"
+      "rank": 2,
+      "change": -1
     },
     {
       "id": "iead2b930",
@@ -494,8 +553,8 @@
       "last_seen": "2026-12-30T00:59:40.961842+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": "NEW"
+      "rank": 3,
+      "change": -1
     },
     {
       "id": "ifd5a2cc3",
@@ -532,8 +591,8 @@
       "last_seen": "2026-12-30T00:59:40.961842+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": 6
+      "rank": 4,
+      "change": -1
     },
     {
       "id": "i30bd76ba",
@@ -570,46 +629,45 @@
       "last_seen": "2026-12-30T00:59:40.961842+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": "NEW"
+      "rank": 5,
+      "change": -1
     },
     {
-      "id": "i9f100fdb",
-      "title": "MBC 연예대상 포토월 구자욱",
+      "id": "i71d2ce21",
+      "title": "‘엔믹스’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "mbc",
-        "연예대상"
+        "엔믹스"
       ],
       "source_count": 2,
-      "post_count": 4,
-      "score": 83.52,
-      "peak_score": 72.05,
+      "post_count": 2,
+      "score": 82.47,
+      "peak_score": 73.0,
       "appearances": 1,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "뽐뿌",
+        "인벤"
       ],
       "posts": [
         {
-          "source": "더쿠",
-          "rank": 35,
-          "title": "MBC 연예대상 포토월 구자욱",
-          "url": "https://theqoo.net/hot/4446412899",
-          "score": 62.05
+          "source": "뽐뿌",
+          "rank": 34,
+          "title": "엔믹스 오해원 근황",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243673",
+          "score": 64.0
         },
         {
-          "source": "뽐뿌",
-          "rank": 64,
-          "title": "오늘자) MBC 연예대상 수상소감 레전드",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243590",
-          "score": 56.71
+          "source": "인벤",
+          "rank": 61,
+          "title": "엔믹스 설윤 검스",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769210",
+          "score": 55.74
         }
       ],
-      "first_seen": "2026-12-27T02:30:10.195623+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
+      "first_seen": "2026-12-30T04:11:20.942079+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 4,
-      "rank": 5,
+      "latest_post_count": 2,
+      "rank": 6,
       "change": "NEW"
     },
     {
@@ -647,331 +705,361 @@
       "last_seen": "2026-12-30T00:59:40.961842+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
+      "rank": 7,
+      "change": -1
+    },
+    {
+      "id": "i3edbb211",
+      "title": "‘만드는’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "만드는"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 78.84,
+      "peak_score": 69.37,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 46,
+          "title": "인도 빵 만드는 공장..gif",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243419",
+          "score": 60.37
+        },
+        {
+          "source": "인벤",
+          "rank": 50,
+          "title": "ㅎㅂ) 방구석에서 만드는 숏폼 드라마",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769199",
+          "score": 59.31
+        }
+      ],
+      "first_seen": "2026-11-10T05:11:52.337844+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
+    },
+    {
+      "id": "i36ddd5fd",
+      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "민주당"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 77.7,
+      "peak_score": 68.23,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 51,
+          "title": "박민영 오늘 민주당 김민석 독대했다고 입턴거 맞네 링크까지 싹다 민주파출소에 보냄",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497649&_dcbest=1&page=1",
+          "score": 59.23
+        },
+        {
+          "source": "인벤",
+          "rank": 81,
+          "title": "대통령직은 전쟁면허 아니다\" 미 민주당, 쿠바 공습에 예산 차단·탄핵론도",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769197",
+          "score": 51.48
+        }
+      ],
+      "first_seen": "2026-09-30T08:46:44.153676+09:00",
+      "last_seen": "2026-12-30T04:11:20.942079+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 9,
       "change": "NEW"
     }
   ],
   "realtime_issues": [
     {
       "id": "i9f100fdb",
-      "title": "MBC 연예대상 포토월 구자욱",
+      "title": "MBC 연예대상 김연경 대상 수상",
       "keywords": [
         "mbc",
-        "연예대상"
+        "연예대상",
+        "김연경",
+        "대상",
+        "수상"
       ],
-      "source_count": 2,
-      "post_count": 4,
-      "score": 72.05,
-      "peak_score": 72.05,
+      "source_count": 4,
+      "post_count": 5,
+      "score": 99.47,
+      "peak_score": 99.47,
       "appearances": 1,
       "sources": [
         "더쿠",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "더쿠",
-          "rank": 35,
-          "title": "MBC 연예대상 포토월 구자욱",
-          "url": "https://theqoo.net/hot/4446412899",
-          "score": 62.05
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 64,
-          "title": "오늘자) MBC 연예대상 수상소감 레전드",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243590",
-          "score": 56.71
-        }
-      ],
-      "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "id": "i436f636b",
-      "title": "‘전현무’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "전현무"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 82.99,
-      "peak_score": 82.99,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 5,
-          "title": "수상소감으로 그 동안의 논란들 사과하는 전현무",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769198",
-          "score": 73.99
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 84,
-          "title": "[MBC 연예대상] 전현무 \"눈살 찌푸리게 한 일 많았다…제 잘못\"",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_broadcast&no=440830",
-          "score": 51.75
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
-    },
-    {
-      "id": "iead2b930",
-      "title": "‘오늘자’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "오늘자"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 81.87,
-      "peak_score": 81.87,
-      "appearances": 1,
-      "sources": [
         "디시인사이드",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "디시인사이드",
-          "rank": 7,
-          "title": "싱글벙글 오늘자 정형식 썸네일 ㅋㅋㅋㅋㅋㅋ",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497595&_dcbest=1&page=1",
-          "score": 72.87
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 64,
-          "title": "오늘자) MBC 연예대상 수상소감 레전드",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243590",
-          "score": 56.71
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "id": "i30bd76ba",
-      "title": "‘달라지는’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "달라지는"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 79.93,
-      "peak_score": 79.93,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 10,
-          "title": "2027년도 한국의 달라지는 제도 총정리",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=551082",
-          "score": 70.93
-        },
-        {
-          "source": "클리앙",
-          "rank": 62,
-          "title": "정권따라 사법부 독립성의 잣대가 달라지는 언론",
-          "url": "https://www.clien.net/service/board/park/19317233?od=T31&po=0&category=0&groupCd=",
-          "score": 57.32
-        }
-      ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "id": "ifd5a2cc3",
-      "title": "‘한국의’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "한국의"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 79.93,
-      "peak_score": 79.93,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 10,
-          "title": "2027년도 한국의 달라지는 제도 총정리",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=551082",
-          "score": 70.93
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 98,
-          "title": "싱글벙글 한국의 6가지 계층",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497534&_dcbest=1&page=1",
-          "score": 46.39
-        }
-      ],
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "i24ae49e9",
-      "title": "‘2026년’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "2026년"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 69.83,
-      "peak_score": 69.83,
-      "appearances": 1,
-      "sources": [
         "인벤",
         "클리앙"
       ],
       "posts": [
         {
           "source": "인벤",
-          "rank": 41,
-          "title": "2026년 영화 중 흥행 수익 10억 달러를 돌파한 영화들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769207",
-          "score": 60.83
+          "rank": 4,
+          "title": "MBC 연예대상 김연경 대상 수상",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769219",
+          "score": 76.47
+        },
+        {
+          "source": "더쿠",
+          "rank": 6,
+          "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
+          "url": "https://theqoo.net/hot/4446556119",
+          "score": 75.0
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 28,
+          "title": "김연경 대상 가능하지않음??",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497645&_dcbest=1&page=1",
+          "score": 65.71
         },
         {
           "source": "클리앙",
-          "rank": 46,
-          "title": "커뮤니티 사이트 순위 2026년 12월",
-          "url": "https://www.clien.net/service/board/park/19317210?od=T31&po=0&category=0&groupCd=",
-          "score": 59.84
+          "rank": 38,
+          "title": "MBC 연예대상 김연경 대상 수상",
+          "url": "https://www.clien.net/service/board/park/19317246?od=T31&po=0&category=0&groupCd=",
+          "score": 62.44
         }
       ],
-      "rank": 6,
+      "rank": 1,
+      "change": 0
+    },
+    {
+      "id": "i71d2ce21",
+      "title": "‘엔믹스’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "엔믹스"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 73.0,
+      "peak_score": 73.0,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 34,
+          "title": "엔믹스 오해원 근황",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243673",
+          "score": 64.0
+        },
+        {
+          "source": "인벤",
+          "rank": 61,
+          "title": "엔믹스 설윤 검스",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769210",
+          "score": 55.74
+        }
+      ],
+      "rank": 2,
+      "change": "NEW"
+    },
+    {
+      "id": "i3edbb211",
+      "title": "‘만드는’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "만드는"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 69.37,
+      "peak_score": 69.37,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 46,
+          "title": "인도 빵 만드는 공장..gif",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10243419",
+          "score": 60.37
+        },
+        {
+          "source": "인벤",
+          "rank": 50,
+          "title": "ㅎㅂ) 방구석에서 만드는 숏폼 드라마",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769199",
+          "score": 59.31
+        }
+      ],
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "i36ddd5fd",
+      "title": "‘민주당’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "민주당"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 68.23,
+      "peak_score": 68.23,
+      "appearances": 1,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "디시인사이드",
+          "rank": 51,
+          "title": "박민영 오늘 민주당 김민석 독대했다고 입턴거 맞네 링크까지 싹다 민주파출소에 보냄",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497649&_dcbest=1&page=1",
+          "score": 59.23
+        },
+        {
+          "source": "인벤",
+          "rank": 81,
+          "title": "대통령직은 전쟁면허 아니다\" 미 민주당, 쿠바 공습에 예산 차단·탄핵론도",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769197",
+          "score": 51.48
+        }
+      ],
+      "rank": 4,
       "change": "NEW"
     }
   ],
   "keywords": [
     {
-      "keyword": "내년",
-      "score": 125.9,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 13,
+      "keyword": "김연경",
+      "score": 165.28,
+      "post_count": 5,
+      "source_count": 4,
+      "best_rank": 4,
       "sources": [
         "더쿠",
-        "뽐뿌",
-        "인벤"
+        "디시인사이드",
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 1,
       "change": "NEW"
     },
     {
-      "keyword": "전현무",
-      "score": 123.24,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 5,
+      "keyword": "대상",
+      "score": 160.85,
+      "post_count": 4,
+      "source_count": 4,
+      "best_rank": 4,
       "sources": [
         "더쿠",
-        "뽐뿌",
-        "인벤"
+        "디시인사이드",
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
       "rank": 2,
       "change": "NEW"
     },
     {
-      "keyword": "월급",
-      "score": 116.53,
-      "post_count": 3,
+      "keyword": "연예대상",
+      "score": 137.64,
+      "post_count": 5,
       "source_count": 3,
-      "best_rank": 13,
+      "best_rank": 4,
       "sources": [
-        "디시인사이드",
-        "뽐뿌",
-        "인벤"
+        "더쿠",
+        "인벤",
+        "클리앙"
       ],
-      "aliases": [],
+      "aliases": [
+        "mbc"
+      ],
       "rank": 3,
-      "change": "NEW"
+      "change": 2
     },
     {
-      "keyword": "나온",
-      "score": 105.99,
-      "post_count": 3,
-      "source_count": 3,
-      "best_rank": 69,
+      "keyword": "존나",
+      "score": 103.38,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 7,
       "sources": [
-        "디시인사이드",
-        "뽐뿌",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 4,
       "change": "NEW"
     },
     {
-      "keyword": "연예대상",
-      "score": 103.23,
-      "post_count": 5,
+      "keyword": "수상",
+      "score": 102.25,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 35,
+      "best_rank": 4,
       "sources": [
-        "더쿠",
-        "뽐뿌"
+        "인벤",
+        "클리앙"
       ],
-      "aliases": [
-        "mbc"
-      ],
+      "aliases": [],
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "한국",
-      "score": 101.83,
-      "post_count": 3,
+      "keyword": "대법원",
+      "score": 100.21,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 8,
+      "best_rank": 10,
       "sources": [
         "디시인사이드",
-        "뽐뿌"
+        "클리앙"
       ],
-      "aliases": [],
+      "aliases": [
+        "헌재"
+      ],
       "rank": 6,
-      "change": -3
+      "change": "NEW"
     },
     {
       "keyword": "수상소감",
-      "score": 97.51,
+      "score": 99.39,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 5,
+      "best_rank": 6,
       "sources": [
-        "뽐뿌",
+        "더쿠",
         "인벤"
       ],
       "aliases": [],
       "rank": 7,
-      "change": "NEW"
+      "change": 0
     },
     {
-      "keyword": "오늘자",
-      "score": 96.41,
+      "keyword": "너네",
+      "score": 97.95,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 7,
+      "best_rank": 15,
       "sources": [
-        "디시인사이드",
-        "뽐뿌"
+        "더쿠",
+        "디시인사이드"
       ],
       "aliases": [],
       "rank": 8,
@@ -979,143 +1067,143 @@
     },
     {
       "keyword": "결국",
-      "score": 95.99,
+      "score": 92.34,
       "post_count": 3,
       "source_count": 2,
-      "best_rank": 18,
+      "best_rank": 25,
       "sources": [
-        "인벤",
+        "디시인사이드",
         "클리앙"
       ],
       "aliases": [],
       "rank": 9,
-      "change": "NEW"
+      "change": 0
     },
     {
-      "keyword": "달라지",
-      "score": 95.05,
+      "keyword": "쿠바",
+      "score": 90.84,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 12,
       "sources": [
-        "뽐뿌",
-        "클리앙"
+        "디시인사이드",
+        "인벤"
       ],
       "aliases": [],
       "rank": 10,
       "change": "NEW"
     },
     {
-      "keyword": "레오",
-      "score": 91.66,
+      "keyword": "엔믹스",
+      "score": 87.6,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 28,
+      "best_rank": 34,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 11,
       "change": "NEW"
     },
     {
-      "keyword": "순위",
-      "score": 91.55,
+      "keyword": "만드",
+      "score": 87.48,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 22,
+      "best_rank": 46,
       "sources": [
-        "디시인사이드",
-        "클리앙"
+        "뽐뿌",
+        "인벤"
       ],
       "aliases": [],
       "rank": 12,
       "change": "NEW"
     },
     {
-      "keyword": "2026년",
-      "score": 88.69,
+      "keyword": "기사",
+      "score": 83.08,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 41,
+      "best_rank": 26,
       "sources": [
-        "인벤",
-        "클리앙"
+        "디시인사이드",
+        "인벤"
       ],
       "aliases": [],
       "rank": 13,
       "change": "NEW"
     },
     {
-      "keyword": "중국",
-      "score": 88.44,
+      "keyword": "민주당",
+      "score": 81.9,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 14,
+      "best_rank": 51,
       "sources": [
         "디시인사이드",
         "인벤"
       ],
       "aliases": [],
       "rank": 14,
-      "change": -2
+      "change": "NEW"
     },
     {
-      "keyword": "중간보고서",
-      "score": 88.04,
+      "keyword": "전현무",
+      "score": 81.45,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 23,
+      "best_rank": 49,
       "sources": [
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 15,
-      "change": "NEW"
+      "change": -13
     }
   ],
   "community_leaders": [
     {
       "source": "뽐뿌",
-      "title": "이재명과 김민석이 한국정치 수십년은 후퇴시키네",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10242457",
-      "score": 85.81,
-      "views": 5017,
-      "comments": 24
+      "title": "삶이 아주 비참해졌네요",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239752",
+      "score": 87.87,
+      "views": 10260,
+      "comments": 97
     },
     {
       "source": "클리앙",
-      "title": "이게 말이 되는 소리인가요?",
-      "url": "https://www.clien.net/service/board/park/19317226?od=T31&po=0&category=0&groupCd=",
-      "score": 76.01,
-      "views": 1866,
-      "comments": 16
+      "title": "SBS는 리센느 연말 무대를 망쳐놓고",
+      "url": "https://www.clien.net/service/board/park/19317244?od=T31&po=0&category=0&groupCd=",
+      "score": 80.25,
+      "views": 2579,
+      "comments": 0
     },
     {
       "source": "디시인사이드",
-      "title": "싱글벙글 백종원선생님식 \"소고기 전문점\" 너비아니",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497572&_dcbest=1&page=1",
-      "score": 75.45,
-      "views": 11571,
-      "comments": 107
+      "title": "이재명대통령 보수선언",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497667&_dcbest=1&page=1",
+      "score": 80.14,
+      "views": 2169,
+      "comments": 65
     },
     {
       "source": "인벤",
-      "title": "수상소감으로 그 동안의 논란들 사과하는 전현무",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2769198",
-      "score": 73.99,
-      "views": 2393,
-      "comments": 19
+      "title": "MBC 연예대상 김연경 대상 수상",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2769219",
+      "score": 76.47,
+      "views": 1301,
+      "comments": 14
     },
     {
       "source": "더쿠",
-      "title": "신축아파트에 있다는 음식물쓰레기 배출구",
-      "url": "https://theqoo.net/hot/4446454099",
-      "score": 71.68,
-      "views": 48176,
-      "comments": 362
+      "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
+      "url": "https://theqoo.net/hot/4446556119",
+      "score": 75.0,
+      "views": 21379,
+      "comments": 324
     }
   ]
 }
