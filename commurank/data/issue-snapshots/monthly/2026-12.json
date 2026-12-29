@@ -3,7 +3,7 @@
   "period": "monthly",
   "key": "2026-12",
   "label": "2026년 12월",
-  "collected_at": "2026-12-29T12:34:59.430866+09:00",
+  "collected_at": "2026-12-29T16:45:02.448737+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -146,15 +146,16 @@
     },
     {
       "id": "ife021da2",
-      "title": "‘난리난’ 관련 글이 여러 커뮤니티에서 화제",
+      "title": "현재 난리난 오이값 근황",
       "keywords": [
-        "난리난"
+        "난리난",
+        "오이값"
       ],
       "source_count": 3,
       "post_count": 3,
-      "score": 139.29,
+      "score": 139.63,
       "peak_score": 115.09,
-      "appearances": 13,
+      "appearances": 14,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -164,31 +165,24 @@
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 42,
-          "title": "밤 사이에 진짜로 난리난 게임 업계",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2768596",
-          "score": 63.32
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 81,
-          "title": "현재) 난리난 경기 남부 까마귀떼 근황 ㄷ..jpg",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241509",
-          "score": 54.57
-        },
-        {
           "source": "더쿠",
-          "rank": 95,
-          "title": "훈육 잘한다고 댓글 난리난 눈사람 건드리지 말라고 무한 잡도리 하는 아들 아버지",
-          "url": "https://theqoo.net/hot/4445429169",
-          "score": 49.63
+          "rank": 41,
+          "title": "현재 난리난 오이값 근황",
+          "url": "https://theqoo.net/hot/4446258844",
+          "score": 60.53
+        },
+        {
+          "source": "인벤",
+          "rank": 85,
+          "title": "현재 난리난 오이값 근황",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769025",
+          "score": 48.09
         }
       ],
       "first_seen": "2026-09-29T11:40:38.000414+09:00",
-      "last_seen": "2026-12-28T15:01:17.292415+09:00",
-      "latest_source_count": 3,
-      "latest_post_count": 3,
+      "last_seen": "2026-12-29T16:45:02.448737+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
       "rank": 4,
       "change": 0
     },
