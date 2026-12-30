@@ -3,24 +3,23 @@
   "period": "daily",
   "key": "2026-12-30",
   "label": "2026년 12월 30일",
-  "collected_at": "2026-12-30T07:09:05.625741+09:00",
+  "collected_at": "2026-12-30T09:39:44.959645+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
       "id": "i9f100fdb",
-      "title": "MBC 연예대상 김연경 대상 수상",
+      "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
       "keywords": [
-        "mbc",
-        "연예대상",
-        "김연경",
         "대상",
-        "수상"
+        "김연경",
+        "연예대상",
+        "mbc"
       ],
       "source_count": 4,
       "post_count": 5,
-      "score": 130.01,
+      "score": 131.13,
       "peak_score": 106.08,
-      "appearances": 3,
+      "appearances": 4,
       "sources": [
         "더쿠",
         "디시인사이드",
@@ -30,38 +29,24 @@
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 5,
-          "title": "MBC 연예대상 김연경 대상 수상",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769219",
-          "score": 83.08
-        },
-        {
           "source": "더쿠",
           "rank": 8,
           "title": "[2026 MBC 연예대상🏆] 대상 - 김연경 (w. 수상소감)",
           "url": "https://theqoo.net/hot/4446556119",
-          "score": 80.0
+          "score": 73.05
         },
         {
-          "source": "클리앙",
-          "rank": 28,
+          "source": "인벤",
+          "rank": 86,
           "title": "MBC 연예대상 김연경 대상 수상",
-          "url": "https://www.clien.net/service/board/park/19317246?od=T31&po=0&category=0&groupCd=",
-          "score": 68.06
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 74,
-          "title": "[MBC 연예대상] 김연경, '신인감독'에서 '예능 대상'으로…\"함께해서 행복\"(종합)",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_broadcast&no=440833",
-          "score": 52.23
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769219",
+          "score": 49.26
         }
       ],
       "first_seen": "2026-12-27T02:30:10.195623+09:00",
-      "last_seen": "2026-12-30T07:09:05.625741+09:00",
-      "latest_source_count": 4,
-      "latest_post_count": 5,
+      "last_seen": "2026-12-30T09:39:44.959645+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
       "rank": 1,
       "change": 0
     },
@@ -101,7 +86,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 2,
-      "change": 7
+      "change": 0
     },
     {
       "id": "i436f636b",
@@ -139,7 +124,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
-      "change": -1
+      "change": 0
     },
     {
       "id": "iead2b930",
@@ -177,7 +162,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": -1
+      "change": 0
     },
     {
       "id": "ifd5a2cc3",
@@ -215,7 +200,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i30bd76ba",
@@ -253,7 +238,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 6,
-      "change": -1
+      "change": 0
     },
     {
       "id": "i71d2ce21",
@@ -291,7 +276,45 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 7,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "ia7635bb8",
+      "title": "‘에픽게임즈’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "에픽게임즈"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 81.41,
+      "peak_score": 71.94,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "뽐뿌",
+          "rank": 41,
+          "title": "[에픽게임즈] The Survivalists (무료/무료)",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759619",
+          "score": 62.94
+        },
+        {
+          "source": "인벤",
+          "rank": 44,
+          "title": "에픽게임즈 무료배포 '더 서바이벌리스트' 12월 31일 오전 1시 종료",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769252",
+          "score": 62.13
+        }
+      ],
+      "first_seen": "2026-12-30T09:39:44.959645+09:00",
+      "last_seen": "2026-12-30T09:39:44.959645+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
     },
     {
       "id": "i24ae49e9",
@@ -328,7 +351,7 @@
       "last_seen": "2026-12-30T00:59:40.961842+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
+      "rank": 9,
       "change": -1
     },
     {
@@ -366,7 +389,7 @@
       "last_seen": "2026-12-30T04:11:20.942079+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 9,
+      "rank": 10,
       "change": -1
     }
   ]
