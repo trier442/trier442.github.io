@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2026-12-31",
   "label": "2026년 12월 31일",
-  "collected_at": "2026-12-31T00:25:16.411068+09:00",
+  "collected_at": "2026-12-31T02:37:17.592317+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -14,9 +14,9 @@
       ],
       "source_count": 3,
       "post_count": 5,
-      "score": 116.08,
+      "score": 118.1,
       "peak_score": 99.61,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "디시인사이드",
         "인벤",
@@ -25,32 +25,32 @@
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 4,
+          "rank": 1,
           "title": "헌재 \"조희대 헌재 재판관 기피신청 기각\"",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497731&_dcbest=1&page=1",
           "score": 80.61
         },
         {
-          "source": "클리앙",
-          "rank": 8,
-          "title": "조희대, 사법부는 자신에게도 같은 잣대를 적용해야 합니다.",
-          "url": "https://www.clien.net/service/board/park/19317647?od=T31&po=0&category=0&groupCd=",
-          "score": 74.96
-        },
-        {
           "source": "인벤",
-          "rank": 31,
+          "rank": 23,
           "title": "조희대 탄핵 반대 ‘청년 단체’ 25곳 전수 조사...계엄 옹호·리박스쿨 관련 단체도 참여",
           "url": "https://www.inven.co.kr/board/webzine/2097/2769549",
-          "score": 67.44
+          "score": 66.31
+        },
+        {
+          "source": "클리앙",
+          "rank": 63,
+          "title": "조희대, 사법부는 자신에게도 같은 잣대를 적용해야 합니다.",
+          "url": "https://www.clien.net/service/board/park/19317647?od=T31&po=0&category=0&groupCd=",
+          "score": 57.28
         }
       ],
       "first_seen": "2026-10-03T17:31:33.747059+09:00",
-      "last_seen": "2026-12-31T00:25:16.411068+09:00",
+      "last_seen": "2026-12-31T02:37:17.592317+09:00",
       "latest_source_count": 3,
-      "latest_post_count": 5,
+      "latest_post_count": 4,
       "rank": 1,
-      "change": 1
+      "change": 0
     },
     {
       "id": "i36ddd5fd",
@@ -60,9 +60,9 @@
       ],
       "source_count": 3,
       "post_count": 4,
-      "score": 112.06,
+      "score": 114.08,
       "peak_score": 96.59,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "디시인사이드",
         "인벤",
@@ -71,32 +71,141 @@
       "posts": [
         {
           "source": "디시인사이드",
-          "rank": 5,
+          "rank": 2,
           "title": "[돌발영상] 민주당 면전에서도 할 말은 한다",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497743&_dcbest=1&page=1",
           "score": 78.59
         },
         {
-          "source": "인벤",
-          "rank": 11,
-          "title": "김어준의 입을 어찌할꼬... '탄핵 반대' 학생들 비난하며 음모론 제기, 전전긍긍 민주당",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769538",
-          "score": 74.05
-        },
-        {
           "source": "클리앙",
-          "rank": 15,
+          "rank": 6,
           "title": "민주당 지지율 떨어지니, 아주 고소해죽겠네요",
           "url": "https://www.clien.net/service/board/park/19317668?od=T31&po=0&category=0&groupCd=",
-          "score": 71.36
+          "score": 74.62
+        },
+        {
+          "source": "인벤",
+          "rank": 66,
+          "title": "김어준의 입을 어찌할꼬... '탄핵 반대' 학생들 비난하며 음모론 제기, 전전긍긍 민주당",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769538",
+          "score": 57.05
         }
       ],
       "first_seen": "2026-09-30T08:46:44.153676+09:00",
-      "last_seen": "2026-12-31T00:25:16.411068+09:00",
+      "last_seen": "2026-12-31T02:37:17.592317+09:00",
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 2,
-      "change": 3
+      "change": 0
+    },
+    {
+      "id": "id1e9decd",
+      "title": "[2026 SBS 연예대상🏆] 대상 - 유재석 (w. 수상소감)",
+      "keywords": [
+        "유재석",
+        "대상",
+        "연예대상",
+        "sbs",
+        "수상소감",
+        "9번째"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 106.31,
+      "peak_score": 90.84,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 7,
+          "title": "[2026 SBS 연예대상🏆] 대상 - 유재석 (w. 수상소감)",
+          "url": "https://theqoo.net/hot/4447111004",
+          "score": 73.84
+        },
+        {
+          "source": "인벤",
+          "rank": 14,
+          "title": "SBS 연예대상 유재석 9번째 대상 수상",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769564",
+          "score": 68.79
+        },
+        {
+          "source": "클리앙",
+          "rank": 45,
+          "title": "SBS 연예대상 유재석 9번째 대상 수상",
+          "url": "https://www.clien.net/service/board/park/19317678?od=T31&po=0&category=0&groupCd=",
+          "score": 60.06
+        },
+        {
+          "source": "인벤",
+          "rank": 38,
+          "title": "유재석 대상 수상소감 \"언젠가 이 무대에서 사라지겠지만\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769570",
+          "score": 61.74
+        }
+      ],
+      "first_seen": "2026-12-31T02:37:17.592317+09:00",
+      "last_seen": "2026-12-31T02:37:17.592317+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 4,
+      "rank": 3,
+      "change": "NEW"
+    },
+    {
+      "id": "id2c13c1a",
+      "title": "2026 MBC 연기대상 올해의 드라마상 <21세기 대군부인>",
+      "keywords": [
+        "mbc",
+        "연기대상",
+        "21세기",
+        "드라마상",
+        "올해의",
+        "대군부인"
+      ],
+      "source_count": 3,
+      "post_count": 4,
+      "score": 97.52,
+      "peak_score": 82.05,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 24,
+          "title": "2026 MBC 연기대상 올해의 드라마상 <21세기 대군부인>",
+          "url": "https://theqoo.net/hot/4447079789",
+          "score": 66.05
+        },
+        {
+          "source": "인벤",
+          "rank": 32,
+          "title": "MBC 연기대상 지성 대상 수상,올해의 드라마상 21세기 대군부인",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769556",
+          "score": 63.75
+        },
+        {
+          "source": "클리앙",
+          "rank": 44,
+          "title": "MBC 연기대상 지성 대상 수상,올해의 드라마상 21세기 대군부인",
+          "url": "https://www.clien.net/service/board/park/19317674?od=T31&po=0&category=0&groupCd=",
+          "score": 60.11
+        }
+      ],
+      "first_seen": "2026-12-31T02:37:17.592317+09:00",
+      "last_seen": "2026-12-31T02:37:17.592317+09:00",
+      "latest_source_count": 3,
+      "latest_post_count": 4,
+      "rank": 4,
+      "change": "NEW"
     },
     {
       "id": "i039fd79c",
@@ -106,35 +215,35 @@
       ],
       "source_count": 2,
       "post_count": 3,
-      "score": 89.43,
+      "score": 91.45,
       "peak_score": 78.96,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "디시인사이드",
         "인벤"
       ],
       "posts": [
         {
-          "source": "인벤",
-          "rank": 24,
-          "title": "민주당, '이재명 계엄설' 허위적시 고발…박민영 \"친청 그룹에서 나오던 얘기\"",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769548",
-          "score": 68.96
-        },
-        {
           "source": "디시인사이드",
-          "rank": 67,
+          "rank": 69,
           "title": "이재명 계곡정비 팩트체크 념글좀",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497693&_dcbest=1&page=1",
           "score": 56.59
+        },
+        {
+          "source": "인벤",
+          "rank": 70,
+          "title": "민주당, '이재명 계엄설' 허위적시 고발…박민영 \"친청 그룹에서 나오던 얘기\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769548",
+          "score": 56.18
         }
       ],
       "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2026-12-31T00:25:16.411068+09:00",
+      "last_seen": "2026-12-31T02:37:17.592317+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 3,
-      "change": 3
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": -2
     },
     {
       "id": "i9785fc48",
@@ -144,9 +253,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 87.68,
+      "score": 89.7,
       "peak_score": 78.21,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
         "디시인사이드"
@@ -154,25 +263,63 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 21,
+          "rank": 48,
           "title": "목수 20년 만에 드디어 내 집 인테리어했다.jpg",
           "url": "https://theqoo.net/hot/4447002964",
-          "score": 69.21
+          "score": 59.42
         },
         {
           "source": "디시인사이드",
-          "rank": 62,
+          "rank": 52,
           "title": "드디어 업무조정위 1차 회의 시작했네",
           "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497741&_dcbest=1&page=1",
           "score": 58.7
         }
       ],
       "first_seen": "2026-10-04T11:44:43.352420+09:00",
-      "last_seen": "2026-12-31T00:25:16.411068+09:00",
+      "last_seen": "2026-12-31T02:37:17.592317+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
-      "change": "NEW"
+      "rank": 6,
+      "change": -2
+    },
+    {
+      "id": "i41476af0",
+      "title": "‘박민영’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "박민영"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 89.45,
+      "peak_score": 77.96,
+      "appearances": 2,
+      "sources": [
+        "디시인사이드",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 70,
+          "title": "민주당, '이재명 계엄설' 허위적시 고발…박민영 \"친청 그룹에서 나오던 얘기\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769548",
+          "score": 56.18
+        },
+        {
+          "source": "디시인사이드",
+          "rank": 98,
+          "title": "김종혁 페북에서 박민영 민형사상 가만 안둔다함",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497711&_dcbest=1&page=1",
+          "score": 48.38
+        }
+      ],
+      "first_seen": "2026-12-31T00:25:16.411068+09:00",
+      "last_seen": "2026-12-31T02:37:17.592317+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
+      "change": -1
     },
     {
       "id": "iad0d53ce",
@@ -213,46 +360,8 @@
       "last_seen": "2026-12-31T00:25:16.411068+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "i41476af0",
-      "title": "‘박민영’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "박민영"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 87.43,
-      "peak_score": 77.96,
-      "appearances": 1,
-      "sources": [
-        "디시인사이드",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 24,
-          "title": "민주당, '이재명 계엄설' 허위적시 고발…박민영 \"친청 그룹에서 나오던 얘기\"",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769548",
-          "score": 68.96
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 92,
-          "title": "김종혁 페북에서 박민영 민형사상 가만 안둔다함",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497711&_dcbest=1&page=1",
-          "score": 48.38
-        }
-      ],
-      "first_seen": "2026-12-31T00:25:16.411068+09:00",
-      "last_seen": "2026-12-31T00:25:16.411068+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 6,
-      "change": "NEW"
+      "rank": 8,
+      "change": -3
     },
     {
       "id": "i98963170",
@@ -289,8 +398,8 @@
       "last_seen": "2026-12-31T00:25:16.411068+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 7,
-      "change": "NEW"
+      "rank": 9,
+      "change": -2
     },
     {
       "id": "i4b473c72",
@@ -333,7 +442,45 @@
       "last_seen": "2026-12-31T00:25:16.411068+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
+      "rank": 10,
+      "change": -2
+    },
+    {
+      "id": "i1579cbbc",
+      "title": "‘학생들’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "학생들"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 79.61,
+      "peak_score": 70.14,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 41,
+          "title": "학생들 겁이 없네요",
+          "url": "https://www.clien.net/service/board/park/19317677?od=T31&po=0&category=0&groupCd=",
+          "score": 61.14
+        },
+        {
+          "source": "인벤",
+          "rank": 66,
+          "title": "김어준의 입을 어찌할꼬... '탄핵 반대' 학생들 비난하며 음모론 제기, 전전긍긍 민주당",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769538",
+          "score": 57.05
+        }
+      ],
+      "first_seen": "2026-12-23T04:10:43.860243+09:00",
+      "last_seen": "2026-12-31T02:37:17.592317+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 11,
       "change": "NEW"
     }
   ]
