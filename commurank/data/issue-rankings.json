@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2026-12-30T11:47:46.652941+09:00",
+  "collected_at": "2026-12-30T16:19:29.542996+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,68 +11,82 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i9f5e1ed4",
-        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "인스타"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 81.77,
-        "peak_score": 81.77,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 9,
-            "title": "이수현 300만 인스타 탈퇴",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769289",
-            "score": 71.77
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 70,
-            "title": "한동훈 인스타 정비하는거 담당자 선정만 잘하면 됨",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497723&_dcbest=1&page=1",
-            "score": 52.21
-          }
-        ],
-        "rank": 1,
-        "change": "NEW"
-      },
-      {
         "id": "i039fd79c",
         "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
           "이재명"
         ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 80.47,
-        "peak_score": 80.47,
+        "source_count": 3,
+        "post_count": 4,
+        "score": 74.59,
+        "peak_score": 74.59,
         "appearances": 1,
         "sources": [
+          "더쿠",
           "디시인사이드",
-          "인벤"
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 11,
-            "title": "이재명 대통령 인스타 업로드 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769293",
-            "score": 70.47
-          },
-          {
             "source": "디시인사이드",
-            "rank": 58,
+            "rank": 70,
             "title": "이재명 계곡정비 팩트체크 념글좀",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497693&_dcbest=1&page=1",
             "score": 56.59
+          },
+          {
+            "source": "클리앙",
+            "rank": 76,
+            "title": "이재명 정부 첫 검찰총장 후보자에 이정현 공소청 차장검사",
+            "url": "https://www.clien.net/service/board/park/19317449?od=T31&po=0&category=0&groupCd=",
+            "score": 53.82
+          },
+          {
+            "source": "더쿠",
+            "rank": 84,
+            "title": "거의 범죄와의 전쟁 수준인 이재명 정부 근황 35가지ㄷㄷ",
+            "url": "https://theqoo.net/hot/4446746896",
+            "score": 51.53
+          }
+        ],
+        "rank": 1,
+        "change": 1
+      },
+      {
+        "id": "ieca2f779",
+        "title": "[속보] 김의겸, 탄핵소추단 돌연 사임…'자신없다' 발언 사과 2시간여만",
+        "keywords": [
+          "발언",
+          "돌연",
+          "사과",
+          "2시간여만",
+          "탄핵소추단",
+          "자신없다",
+          "김의겸"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 85.57,
+        "peak_score": 85.57,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "[속보] 김의겸, 탄핵소추단 돌연 사임…'자신없다' 발언 사과 2시간여만",
+            "url": "https://www.clien.net/service/board/park/19317468?od=T31&po=0&category=0&groupCd=",
+            "score": 77.57
+          },
+          {
+            "source": "인벤",
+            "rank": 42,
+            "title": "김의겸, 탄핵소추단 돌연 사임…자신없다 발언 사과 2시간여만",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2769405",
+            "score": 63.15
           }
         ],
         "rank": 2,
@@ -86,111 +100,81 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 90.0,
-        "peak_score": 90.0,
+        "score": 81.74,
+        "peak_score": 81.74,
         "appearances": 1,
         "sources": [
           "더쿠",
-          "인벤"
+          "클리앙"
         ],
         "posts": [
           {
             "source": "더쿠",
-            "rank": 2,
+            "rank": 13,
             "title": "박나래, 매니저 갑질 누명 벗었다…공소청·노동청 '혐의없음'",
             "url": "https://theqoo.net/hot/4446671182",
-            "score": 81.0
+            "score": 72.74
           },
           {
-            "source": "인벤",
-            "rank": 30,
-            "title": "[속보] 공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769292",
-            "score": 63.96
+            "source": "클리앙",
+            "rank": 76,
+            "title": "이재명 정부 첫 검찰총장 후보자에 이정현 공소청 차장검사",
+            "url": "https://www.clien.net/service/board/park/19317449?od=T31&po=0&category=0&groupCd=",
+            "score": 53.82
           }
         ],
         "rank": 3,
-        "change": "NEW"
+        "change": 0
       },
       {
-        "id": "i1060e3b1",
-        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i344d50e9",
+        "title": "‘이수정’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "조희대"
+          "이수정"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 89.61,
-        "peak_score": 89.61,
+        "score": 77.0,
+        "peak_score": 77.0,
         "appearances": 1,
         "sources": [
-          "디시인사이드",
-          "인벤"
+          "더쿠",
+          "디시인사이드"
         ],
         "posts": [
           {
             "source": "디시인사이드",
-            "rank": 3,
-            "title": "헌재 \"조희대 헌재 재판관 기피신청 기각\"",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497731&_dcbest=1&page=1",
-            "score": 80.61
+            "rank": 24,
+            "title": "[단독] “쌍방울 측이 선관위 서버 관리”…이수정, 2심 역전 승소",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497713&_dcbest=1&page=1",
+            "score": 68.0
           },
           {
-            "source": "인벤",
-            "rank": 68,
-            "title": "김민석 “조희대 탄핵에 국민 공감 더 많아질 것”",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769275",
-            "score": 53.56
+            "source": "더쿠",
+            "rank": 90,
+            "title": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
+            "url": "https://theqoo.net/hot/4446668791",
+            "score": 49.58
           }
         ],
         "rank": 4,
         "change": "NEW"
       },
       {
-        "id": "ia4c9a0a3",
-        "title": "‘오세훈’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i721be183",
+        "title": "서산 스쿨존 교통사고로 숨진 아이의 아버지 청원 글",
         "keywords": [
-          "오세훈"
+          "아버지",
+          "숨진",
+          "서산",
+          "교통사고로",
+          "아이의",
+          "스쿨존"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 85.64,
-        "peak_score": 85.64,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 5,
-            "title": "[속보] 차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769287",
-            "score": 76.64
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 31,
-            "title": "조원씨앤아이) 차기 대선 적합도 오세훈 23.2%, 2위권과 격차 두 자릿수",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497737&_dcbest=1&page=1",
-            "score": 63.68
-          }
-        ],
-        "rank": 5,
-        "change": "NEW"
-      },
-      {
-        "id": "i59daf6ff",
-        "title": "한때 유행하던 회귀대비 필수 암기사항",
-        "keywords": [
-          "필수",
-          "암기사항"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 69.92,
-        "peak_score": 69.92,
+        "score": 71.59,
+        "peak_score": 71.59,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -200,89 +184,54 @@
           {
             "source": "클리앙",
             "rank": 38,
-            "title": "한때 유행하던 회귀대비 필수 암기사항",
-            "url": "https://www.clien.net/service/board/park/19317343?od=T31&po=0&category=0&groupCd=",
-            "score": 61.92
+            "title": "서산 스쿨존 교통사고로 숨진 아이의 아버지 청원 글",
+            "url": "https://www.clien.net/service/board/park/19317444?od=T31&po=0&category=0&groupCd=",
+            "score": 63.59
           },
           {
             "source": "인벤",
-            "rank": 40,
-            "title": "과거로 회귀 빙의 환생 대비 필수 암기사항",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769286",
-            "score": 60.93
+            "rank": 46,
+            "title": "서산 스쿨존 교통사고로 숨진 아이의 아버지 청원 글",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2769379",
+            "score": 62.29
           }
         ],
-        "rank": 6,
+        "rank": 5,
         "change": "NEW"
       },
       {
-        "id": "ibc14d430",
-        "title": "회사 사장님이 강아지 산책을 부탁했다",
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "회사",
-          "사장님이"
+          "인스타"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 66.23,
-        "peak_score": 66.23,
+        "score": 67.13,
+        "peak_score": 67.13,
         "appearances": 1,
         "sources": [
-          "더쿠",
+          "디시인사이드",
           "인벤"
         ],
         "posts": [
           {
             "source": "인벤",
-            "rank": 48,
-            "title": "회사 사장님이 강아지 산책을 부탁했다",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769267",
-            "score": 58.23
+            "rank": 62,
+            "title": "빵귤 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2769402",
+            "score": 58.13
           },
           {
-            "source": "더쿠",
-            "rank": 57,
-            "title": "회사 사장님이 강아지를 산책시켜달라고 합니다 + 후기",
-            "url": "https://theqoo.net/hot/4446610648",
-            "score": 56.76
+            "source": "디시인사이드",
+            "rank": 81,
+            "title": "한동훈 인스타 정비하는거 담당자 선정만 잘하면 됨",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497723&_dcbest=1&page=1",
+            "score": 52.21
           }
         ],
-        "rank": 7,
-        "change": "NEW"
-      },
-      {
-        "id": "i4e02d9ce",
-        "title": "‘합니다’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "합니다"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 65.76,
-        "peak_score": 65.76,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 57,
-            "title": "회사 사장님이 강아지를 산책시켜달라고 합니다 + 후기",
-            "url": "https://theqoo.net/hot/4446610648",
-            "score": 56.76
-          },
-          {
-            "source": "클리앙",
-            "rank": 88,
-            "title": "새해 첫 시작을 북한산에 가보려 합니다.",
-            "url": "https://www.clien.net/service/board/park/19317352?od=T31&po=0&category=0&groupCd=",
-            "score": 46.33
-          }
-        ],
-        "rank": 8,
-        "change": "NEW"
+        "rank": 6,
+        "change": -5
       }
     ],
     "daily": [
@@ -338,35 +287,36 @@
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 99.47,
+        "score": 101.49,
         "peak_score": 90.0,
-        "appearances": 1,
+        "appearances": 2,
         "sources": [
           "더쿠",
-          "인벤"
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
             "source": "더쿠",
-            "rank": 2,
+            "rank": 13,
             "title": "박나래, 매니저 갑질 누명 벗었다…공소청·노동청 '혐의없음'",
             "url": "https://theqoo.net/hot/4446671182",
-            "score": 81.0
+            "score": 72.74
           },
           {
-            "source": "인벤",
-            "rank": 30,
-            "title": "[속보] 공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769292",
-            "score": 63.96
+            "source": "클리앙",
+            "rank": 76,
+            "title": "이재명 정부 첫 검찰총장 후보자에 이정현 공소청 차장검사",
+            "url": "https://www.clien.net/service/board/park/19317449?od=T31&po=0&category=0&groupCd=",
+            "score": 53.82
           }
         ],
         "first_seen": "2026-12-30T11:47:46.652941+09:00",
-        "last_seen": "2026-12-30T11:47:46.652941+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 2,
-        "change": "NEW"
+        "change": 0
       },
       {
         "id": "i36ddd5fd",
@@ -404,7 +354,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 3,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i1060e3b1",
@@ -442,7 +392,54 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 4,
-        "change": "NEW"
+        "change": 0
+      },
+      {
+        "id": "i039fd79c",
+        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "이재명"
+        ],
+        "source_count": 3,
+        "post_count": 4,
+        "score": 97.96,
+        "peak_score": 80.47,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "디시인사이드",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 70,
+            "title": "이재명 계곡정비 팩트체크 념글좀",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497693&_dcbest=1&page=1",
+            "score": 56.59
+          },
+          {
+            "source": "클리앙",
+            "rank": 76,
+            "title": "이재명 정부 첫 검찰총장 후보자에 이정현 공소청 차장검사",
+            "url": "https://www.clien.net/service/board/park/19317449?od=T31&po=0&category=0&groupCd=",
+            "score": 53.82
+          },
+          {
+            "source": "더쿠",
+            "rank": 84,
+            "title": "거의 범죄와의 전쟁 수준인 이재명 정부 근황 35가지ㄷㄷ",
+            "url": "https://theqoo.net/hot/4446746896",
+            "score": 51.53
+          }
+        ],
+        "first_seen": "2026-09-27T13:38:37.715424+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 4,
+        "rank": 5,
+        "change": 4
       },
       {
         "id": "ia4c9a0a3",
@@ -479,8 +476,90 @@
         "last_seen": "2026-12-30T11:47:46.652941+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
+        "rank": 6,
+        "change": -1
+      },
+      {
+        "id": "ieca2f779",
+        "title": "[속보] 김의겸, 탄핵소추단 돌연 사임…'자신없다' 발언 사과 2시간여만",
+        "keywords": [
+          "발언",
+          "돌연",
+          "사과",
+          "2시간여만",
+          "탄핵소추단",
+          "자신없다",
+          "김의겸"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.04,
+        "peak_score": 85.57,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "[속보] 김의겸, 탄핵소추단 돌연 사임…'자신없다' 발언 사과 2시간여만",
+            "url": "https://www.clien.net/service/board/park/19317468?od=T31&po=0&category=0&groupCd=",
+            "score": 77.57
+          },
+          {
+            "source": "인벤",
+            "rank": 42,
+            "title": "김의겸, 탄핵소추단 돌연 사임…자신없다 발언 사과 2시간여만",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2769405",
+            "score": 63.15
+          }
+        ],
+        "first_seen": "2026-12-30T16:19:29.542996+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 7,
         "change": "NEW"
+      },
+      {
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "인스타"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 94.26,
+        "peak_score": 81.77,
+        "appearances": 2,
+        "sources": [
+          "디시인사이드",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 62,
+            "title": "빵귤 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2769402",
+            "score": 58.13
+          },
+          {
+            "source": "디시인사이드",
+            "rank": 81,
+            "title": "한동훈 인스타 정비하는거 담당자 선정만 잘하면 됨",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497723&_dcbest=1&page=1",
+            "score": 52.21
+          }
+        ],
+        "first_seen": "2026-09-29T08:23:09.958029+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 8,
+        "change": -1
       },
       {
         "id": "i436f636b",
@@ -517,46 +596,8 @@
         "last_seen": "2026-12-30T00:59:40.961842+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
+        "rank": 9,
         "change": -3
-      },
-      {
-        "id": "i9f5e1ed4",
-        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "인스타"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 92.24,
-        "peak_score": 81.77,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 9,
-            "title": "이수현 300만 인스타 탈퇴",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769289",
-            "score": 71.77
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 70,
-            "title": "한동훈 인스타 정비하는거 담당자 선정만 잘하면 됨",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497723&_dcbest=1&page=1",
-            "score": 52.21
-          }
-        ],
-        "first_seen": "2026-09-29T08:23:09.958029+09:00",
-        "last_seen": "2026-12-30T11:47:46.652941+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 7,
-        "change": "NEW"
       },
       {
         "id": "iead2b930",
@@ -593,46 +634,8 @@
         "last_seen": "2026-12-30T00:59:40.961842+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": -4
-      },
-      {
-        "id": "i039fd79c",
-        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "이재명"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 90.94,
-        "peak_score": 80.47,
-        "appearances": 1,
-        "sources": [
-          "디시인사이드",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 11,
-            "title": "이재명 대통령 인스타 업로드 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769293",
-            "score": 70.47
-          },
-          {
-            "source": "디시인사이드",
-            "rank": 58,
-            "title": "이재명 계곡정비 팩트체크 념글좀",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497693&_dcbest=1&page=1",
-            "score": 56.59
-          }
-        ],
-        "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-30T11:47:46.652941+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 9,
-        "change": "NEW"
+        "rank": 10,
+        "change": -2
       },
       {
         "id": "ifd5a2cc3",
@@ -669,8 +672,8 @@
         "last_seen": "2026-12-30T00:59:40.961842+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": -5
+        "rank": 11,
+        "change": -1
       },
       {
         "id": "i30bd76ba",
@@ -707,8 +710,46 @@
         "last_seen": "2026-12-30T00:59:40.961842+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": -5
+        "rank": 12,
+        "change": -1
+      },
+      {
+        "id": "i344d50e9",
+        "title": "‘이수정’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "이수정"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 86.47,
+        "peak_score": 77.0,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "디시인사이드"
+        ],
+        "posts": [
+          {
+            "source": "디시인사이드",
+            "rank": 24,
+            "title": "[단독] “쌍방울 측이 선관위 서버 관리”…이수정, 2심 역전 승소",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497713&_dcbest=1&page=1",
+            "score": 68.0
+          },
+          {
+            "source": "더쿠",
+            "rank": 90,
+            "title": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
+            "url": "https://theqoo.net/hot/4446668791",
+            "score": 49.58
+          }
+        ],
+        "first_seen": "2026-12-30T16:19:29.542996+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 13,
+        "change": "NEW"
       },
       {
         "id": "i71d2ce21",
@@ -745,8 +786,8 @@
         "last_seen": "2026-12-30T04:11:20.942079+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": -5
+        "rank": 14,
+        "change": -2
       },
       {
         "id": "ia7635bb8",
@@ -783,8 +824,51 @@
         "last_seen": "2026-12-30T09:39:44.959645+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
-        "change": -5
+        "rank": 15,
+        "change": -2
+      },
+      {
+        "id": "i721be183",
+        "title": "서산 스쿨존 교통사고로 숨진 아이의 아버지 청원 글",
+        "keywords": [
+          "아버지",
+          "숨진",
+          "서산",
+          "교통사고로",
+          "아이의",
+          "스쿨존"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 81.06,
+        "peak_score": 71.59,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 38,
+            "title": "서산 스쿨존 교통사고로 숨진 아이의 아버지 청원 글",
+            "url": "https://www.clien.net/service/board/park/19317444?od=T31&po=0&category=0&groupCd=",
+            "score": 63.59
+          },
+          {
+            "source": "인벤",
+            "rank": 46,
+            "title": "서산 스쿨존 교통사고로 숨진 아이의 아버지 청원 글",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2769379",
+            "score": 62.29
+          }
+        ],
+        "first_seen": "2026-12-30T16:19:29.542996+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 16,
+        "change": "NEW"
       },
       {
         "id": "i59daf6ff",
@@ -822,8 +906,8 @@
         "last_seen": "2026-12-30T11:47:46.652941+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": "NEW"
+        "rank": 17,
+        "change": -3
       },
       {
         "id": "i24ae49e9",
@@ -860,8 +944,8 @@
         "last_seen": "2026-12-30T00:59:40.961842+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": -6
+        "rank": 18,
+        "change": -3
       },
       {
         "id": "i3edbb211",
@@ -898,8 +982,8 @@
         "last_seen": "2026-12-30T04:11:20.942079+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -6
+        "rank": 19,
+        "change": -3
       },
       {
         "id": "ibc14d430",
@@ -936,46 +1020,8 @@
         "last_seen": "2026-12-30T11:47:46.652941+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 17,
-        "change": "NEW"
-      },
-      {
-        "id": "i4e02d9ce",
-        "title": "‘합니다’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "합니다"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 75.23,
-        "peak_score": 65.76,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 57,
-            "title": "회사 사장님이 강아지를 산책시켜달라고 합니다 + 후기",
-            "url": "https://theqoo.net/hot/4446610648",
-            "score": 56.76
-          },
-          {
-            "source": "클리앙",
-            "rank": 88,
-            "title": "새해 첫 시작을 북한산에 가보려 합니다.",
-            "url": "https://www.clien.net/service/board/park/19317352?od=T31&po=0&category=0&groupCd=",
-            "score": 46.33
-          }
-        ],
-        "first_seen": "2026-11-28T13:19:13.509768+09:00",
-        "last_seen": "2026-12-30T11:47:46.652941+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 18,
-        "change": "NEW"
+        "rank": 20,
+        "change": -3
       }
     ],
     "weekly": [
@@ -1161,10 +1207,10 @@
           "이재명"
         ],
         "source_count": 3,
-        "post_count": 3,
-        "score": 105.42,
+        "post_count": 4,
+        "score": 107.09,
         "peak_score": 84.69,
-        "appearances": 6,
+        "appearances": 7,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1173,24 +1219,31 @@
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 11,
-            "title": "이재명 대통령 인스타 업로드 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769293",
-            "score": 70.47
-          },
-          {
             "source": "디시인사이드",
-            "rank": 58,
+            "rank": 70,
             "title": "이재명 계곡정비 팩트체크 념글좀",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497693&_dcbest=1&page=1",
             "score": 56.59
+          },
+          {
+            "source": "클리앙",
+            "rank": 76,
+            "title": "이재명 정부 첫 검찰총장 후보자에 이정현 공소청 차장검사",
+            "url": "https://www.clien.net/service/board/park/19317449?od=T31&po=0&category=0&groupCd=",
+            "score": 53.82
+          },
+          {
+            "source": "더쿠",
+            "rank": 84,
+            "title": "거의 범죄와의 전쟁 수준인 이재명 정부 근황 35가지ㄷㄷ",
+            "url": "https://theqoo.net/hot/4446746896",
+            "score": 51.53
           }
         ],
         "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-30T11:47:46.652941+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 4,
         "rank": 5,
         "change": 0
       },
@@ -1268,7 +1321,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 7,
-        "change": 3
+        "change": 0
       },
       {
         "id": "i80cae878",
@@ -1306,7 +1359,46 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 8,
-        "change": -1
+        "change": 0
+      },
+      {
+        "id": "id96e4c5e",
+        "title": "‘공소청’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "공소청"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 101.49,
+        "peak_score": 90.0,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 13,
+            "title": "박나래, 매니저 갑질 누명 벗었다…공소청·노동청 '혐의없음'",
+            "url": "https://theqoo.net/hot/4446671182",
+            "score": 72.74
+          },
+          {
+            "source": "클리앙",
+            "rank": 76,
+            "title": "이재명 정부 첫 검찰총장 후보자에 이정현 공소청 차장검사",
+            "url": "https://www.clien.net/service/board/park/19317449?od=T31&po=0&category=0&groupCd=",
+            "score": 53.82
+          }
+        ],
+        "first_seen": "2026-12-30T11:47:46.652941+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 9,
+        "change": 2
       },
       {
         "id": "i36ddd5fd",
@@ -1344,7 +1436,7 @@
         "last_seen": "2026-12-30T07:09:05.625741+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
+        "rank": 10,
         "change": -1
       },
       {
@@ -1382,46 +1474,8 @@
         "last_seen": "2026-12-29T05:58:40.906902+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": -1
-      },
-      {
-        "id": "id96e4c5e",
-        "title": "‘공소청’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "공소청"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 99.47,
-        "peak_score": 90.0,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 2,
-            "title": "박나래, 매니저 갑질 누명 벗었다…공소청·노동청 '혐의없음'",
-            "url": "https://theqoo.net/hot/4446671182",
-            "score": 81.0
-          },
-          {
-            "source": "인벤",
-            "rank": 30,
-            "title": "[속보] 공소청, '군무이탈 및 방조' 아들·추미애 모두 무혐의",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769292",
-            "score": 63.96
-          }
-        ],
-        "first_seen": "2026-12-30T11:47:46.652941+09:00",
-        "last_seen": "2026-12-30T11:47:46.652941+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 11,
-        "change": "NEW"
+        "change": -1
       },
       {
         "id": "ifd5a2cc3",
@@ -1460,7 +1514,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 12,
-        "change": -1
+        "change": 0
       },
       {
         "id": "icbcc6f0d",
@@ -1498,7 +1552,7 @@
         "latest_source_count": 2,
         "latest_post_count": 4,
         "rank": 13,
-        "change": -1
+        "change": 0
       },
       {
         "id": "i9b1a5a6e",
@@ -1536,7 +1590,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 14,
-        "change": -1
+        "change": 0
       },
       {
         "id": "iaeb2a3d9",
@@ -1574,7 +1628,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 15,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ic2a4d72b",
@@ -1616,7 +1670,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 16,
-        "change": -1
+        "change": 0
       },
       {
         "id": "ia4c9a0a3",
@@ -1654,6 +1708,50 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 17,
+        "change": 0
+      },
+      {
+        "id": "ieca2f779",
+        "title": "[속보] 김의겸, 탄핵소추단 돌연 사임…'자신없다' 발언 사과 2시간여만",
+        "keywords": [
+          "발언",
+          "돌연",
+          "사과",
+          "2시간여만",
+          "탄핵소추단",
+          "자신없다",
+          "김의겸"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 95.04,
+        "peak_score": 85.57,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 9,
+            "title": "[속보] 김의겸, 탄핵소추단 돌연 사임…'자신없다' 발언 사과 2시간여만",
+            "url": "https://www.clien.net/service/board/park/19317468?od=T31&po=0&category=0&groupCd=",
+            "score": 77.57
+          },
+          {
+            "source": "인벤",
+            "rank": 42,
+            "title": "김의겸, 탄핵소추단 돌연 사임…자신없다 발언 사과 2시간여만",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2769405",
+            "score": 63.15
+          }
+        ],
+        "first_seen": "2026-12-30T16:19:29.542996+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 18,
         "change": "NEW"
       },
       {
@@ -1691,84 +1789,46 @@
         "last_seen": "2026-12-29T05:58:40.906902+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 18,
-        "change": -2
+        "rank": 19,
+        "change": -1
       },
       {
-        "id": "i9a8a03d9",
-        "title": "‘연예인’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i9f5e1ed4",
+        "title": "‘인스타’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "연예인"
+          "인스타"
         ],
         "source_count": 2,
-        "post_count": 2,
-        "score": 92.65,
-        "peak_score": 83.18,
-        "appearances": 1,
+        "post_count": 3,
+        "score": 94.26,
+        "peak_score": 81.77,
+        "appearances": 2,
         "sources": [
           "디시인사이드",
           "인벤"
         ],
         "posts": [
           {
+            "source": "인벤",
+            "rank": 62,
+            "title": "빵귤 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2769402",
+            "score": 58.13
+          },
+          {
             "source": "디시인사이드",
-            "rank": 11,
-            "title": "싱글벙글 진짜 유명하다는데 개인적으로 안 와닿는 연예인",
-            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496849&_dcbest=1&page=1",
-            "score": 74.18
-          },
-          {
-            "source": "인벤",
             "rank": 81,
-            "title": "남자끼리 이브 보낸 연예인",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2768689",
-            "score": 50.58
+            "title": "한동훈 인스타 정비하는거 담당자 선정만 잘하면 됨",
+            "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497723&_dcbest=1&page=1",
+            "score": 52.21
           }
         ],
-        "first_seen": "2026-12-28T19:23:41.754964+09:00",
-        "last_seen": "2026-12-28T19:23:41.754964+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -2
-      },
-      {
-        "id": "i1d7537d6",
-        "title": "‘크리스마스’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "크리스마스"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 92.52,
-        "peak_score": 83.05,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 10,
-            "title": "크리스마스 한파는 맛보기였고 이제 진짜 한파가 시작됨",
-            "url": "https://theqoo.net/hot/4446275494",
-            "score": 74.05
-          },
-          {
-            "source": "인벤",
-            "rank": 40,
-            "title": "크리스마스 지나고 쿠팡의 반품 회수 내역",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769133",
-            "score": 62.43
-          }
-        ],
-        "first_seen": "2026-12-17T23:37:42.623334+09:00",
-        "last_seen": "2026-12-29T20:41:11.640271+09:00",
+        "first_seen": "2026-09-29T08:23:09.958029+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 20,
-        "change": -2
+        "change": "NEW"
       }
     ],
     "monthly": [
@@ -1960,9 +2020,9 @@
         ],
         "source_count": 3,
         "post_count": 8,
-        "score": 137.5,
+        "score": 137.76,
         "peak_score": 106.78,
-        "appearances": 18,
+        "appearances": 19,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1972,23 +2032,23 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 9,
-            "title": "이수현 300만 인스타 탈퇴",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769289",
-            "score": 71.77
+            "rank": 62,
+            "title": "빵귤 인스타",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2769402",
+            "score": 58.13
           },
           {
             "source": "디시인사이드",
-            "rank": 70,
+            "rank": 81,
             "title": "한동훈 인스타 정비하는거 담당자 선정만 잘하면 됨",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497723&_dcbest=1&page=1",
             "score": 52.21
           }
         ],
         "first_seen": "2026-09-29T08:23:09.958029+09:00",
-        "last_seen": "2026-12-30T11:47:46.652941+09:00",
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 3,
+        "latest_post_count": 2,
         "rank": 5,
         "change": 0
       },
@@ -2000,9 +2060,9 @@
         ],
         "source_count": 4,
         "post_count": 6,
-        "score": 136.78,
+        "score": 136.92,
         "peak_score": 101.0,
-        "appearances": 34,
+        "appearances": 35,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -2012,24 +2072,31 @@
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 11,
-            "title": "이재명 대통령 인스타 업로드 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769293",
-            "score": 70.47
-          },
-          {
             "source": "디시인사이드",
-            "rank": 58,
+            "rank": 70,
             "title": "이재명 계곡정비 팩트체크 념글좀",
             "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497693&_dcbest=1&page=1",
             "score": 56.59
+          },
+          {
+            "source": "클리앙",
+            "rank": 76,
+            "title": "이재명 정부 첫 검찰총장 후보자에 이정현 공소청 차장검사",
+            "url": "https://www.clien.net/service/board/park/19317449?od=T31&po=0&category=0&groupCd=",
+            "score": 53.82
+          },
+          {
+            "source": "더쿠",
+            "rank": 84,
+            "title": "거의 범죄와의 전쟁 수준인 이재명 정부 근황 35가지ㄷㄷ",
+            "url": "https://theqoo.net/hot/4446746896",
+            "score": 51.53
           }
         ],
         "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-30T11:47:46.652941+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
+        "last_seen": "2026-12-30T16:19:29.542996+09:00",
+        "latest_source_count": 3,
+        "latest_post_count": 4,
         "rank": 6,
         "change": 0
       },
