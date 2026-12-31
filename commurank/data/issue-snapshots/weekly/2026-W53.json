@@ -3,7 +3,7 @@
   "period": "weekly",
   "key": "2026-W53",
   "label": "2026.12.28 ~ 01.03",
-  "collected_at": "2026-12-31T20:39:57.602406+09:00",
+  "collected_at": "2027-01-01T02:10:27.467227+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -304,7 +304,7 @@
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 7,
-      "change": 1
+      "change": 0
     },
     {
       "id": "id1e9decd",
@@ -362,7 +362,7 @@
       "latest_source_count": 3,
       "latest_post_count": 4,
       "rank": 8,
-      "change": -1
+      "change": 0
     },
     {
       "id": "icbcc6f0d",
@@ -779,6 +779,49 @@
       "change": 0
     },
     {
+      "id": "i40293d93",
+      "title": "SBS 연기대상 소지섭 대상 수상",
+      "keywords": [
+        "연기대상",
+        "sbs",
+        "대상",
+        "2026",
+        "수상",
+        "소지섭"
+      ],
+      "source_count": 2,
+      "post_count": 4,
+      "score": 99.79,
+      "peak_score": 88.32,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 3,
+          "title": "SBS 연기대상 소지섭 대상 수상",
+          "url": "https://www.clien.net/service/board/park/19318254?od=T31&po=0&category=0&groupCd=",
+          "score": 78.32
+        },
+        {
+          "source": "더쿠",
+          "rank": 9,
+          "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
+          "url": "https://theqoo.net/hot/4447745420",
+          "score": 73.68
+        }
+      ],
+      "first_seen": "2027-01-01T02:10:27.467227+09:00",
+      "last_seen": "2027-01-01T02:10:27.467227+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 4,
+      "rank": 18,
+      "change": "NEW"
+    },
+    {
       "id": "i1579cbbc",
       "title": "‘학생들’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -813,8 +856,8 @@
       "last_seen": "2026-12-31T07:57:18.688524+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 18,
-      "change": 0
+      "rank": 19,
+      "change": -1
     },
     {
       "id": "iad0d53ce",
@@ -855,47 +898,8 @@
       "last_seen": "2026-12-31T06:34:22.648404+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 19,
-      "change": 0
-    },
-    {
-      "id": "ifd5a2cc3",
-      "title": "‘한국의’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "한국의"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 96.89,
-      "peak_score": 85.4,
-      "appearances": 2,
-      "sources": [
-        "더쿠",
-        "디시인사이드",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 10,
-          "title": "2027년도 한국의 달라지는 제도 총정리",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=551082",
-          "score": 70.93
-        },
-        {
-          "source": "디시인사이드",
-          "rank": 98,
-          "title": "싱글벙글 한국의 6가지 계층",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497534&_dcbest=1&page=1",
-          "score": 46.39
-        }
-      ],
-      "first_seen": "2026-09-30T17:58:06.192419+09:00",
-      "last_seen": "2026-12-30T00:59:40.961842+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 20,
-      "change": 0
+      "change": -1
     }
   ]
 }
