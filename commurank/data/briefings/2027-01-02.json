@@ -2,9 +2,9 @@
   "version": 1,
   "date": "2027-01-02",
   "label": "2027년 01월 02일",
-  "collected_at": "2027-01-02T04:02:34.029483+09:00",
+  "collected_at": "2027-01-02T07:08:34.973796+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘10년’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #새해. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘이재명’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #새해. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
     "sources": 4,
     "ok_sources": 4,
@@ -12,16 +12,16 @@
     "realtime_posts": 100,
     "daily_posts": 100,
     "daily_issues": 8,
-    "keywords": 14,
-    "top100_views": 864459,
-    "top100_comments": 6262
+    "keywords": 12,
+    "top100_views": 6227794,
+    "top100_comments": 26965
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "2개 커뮤니티에서 3개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i1f297e84"
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "text": "2개 커뮤니티에서 4개 관련 인기글이 포착됐습니다.",
+      "issue_id": "i039fd79c"
     },
     {
       "type": "post",
@@ -49,7 +49,7 @@
       "max_likes": 4,
       "max_comments": 101,
       "appearances": 2,
-      "score": 97.43,
+      "score": 97.17,
       "views": 29680,
       "likes": 4,
       "comments": 101,
@@ -61,17 +61,17 @@
       "category": "이슈",
       "url": "https://www.clien.net/service/board/park/19318624?od=T31&po=0&category=0&groupCd=",
       "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "peak_score": 85.7,
-      "max_views": 2821,
-      "max_likes": 7,
-      "max_comments": 38,
-      "appearances": 1,
-      "score": 95.09,
-      "views": 2821,
-      "likes": 7,
-      "comments": 38,
-      "change": "NEW"
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
+      "peak_score": 86.4,
+      "max_views": 4769,
+      "max_likes": 9,
+      "max_comments": 43,
+      "appearances": 2,
+      "score": 96.6,
+      "views": 4769,
+      "likes": 9,
+      "comments": 43,
+      "change": 0
     },
     {
       "title": "충격이라는 삼성전자 영업이익 근황 ㄷ.jpg",
@@ -79,16 +79,52 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246619",
       "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
       "peak_score": 85.23,
-      "max_views": 25788,
+      "max_views": 32004,
+      "max_likes": 6,
+      "max_comments": 68,
+      "appearances": 2,
+      "score": 95.43,
+      "views": 32004,
+      "likes": 6,
+      "comments": 68,
+      "change": 0
+    },
+    {
+      "title": "이게 사실이면 노벨 의학상 감 아닌가요?",
+      "source": "뽐뿌",
+      "category": "이슈",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246719",
+      "first_seen": "2027-01-02T01:00:02.869745+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
+      "peak_score": 84.13,
+      "max_views": 21510,
       "max_likes": 5,
-      "max_comments": 60,
-      "appearances": 1,
-      "score": 94.62,
-      "views": 25788,
+      "max_comments": 59,
+      "appearances": 2,
+      "score": 94.33,
+      "views": 21510,
       "likes": 5,
-      "comments": 60,
+      "comments": 59,
+      "change": "NEW"
+    },
+    {
+      "title": "로또 세금 ㅈ 되네",
+      "source": "뽐뿌",
+      "category": "이슈",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246764",
+      "first_seen": "2027-01-02T01:00:02.869745+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
+      "peak_score": 82.46,
+      "max_views": 22642,
+      "max_likes": 2,
+      "max_comments": 71,
+      "appearances": 2,
+      "score": 92.66,
+      "views": 22642,
+      "likes": 2,
+      "comments": 71,
       "change": "NEW"
     },
     {
@@ -97,330 +133,332 @@
       "category": "이슈",
       "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986417",
       "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
       "peak_score": 81.66,
-      "max_views": 19209,
+      "max_views": 23046,
       "max_likes": 2,
-      "max_comments": 57,
-      "appearances": 1,
-      "score": 91.05,
-      "views": 19209,
-      "likes": 2,
-      "comments": 57,
-      "change": "NEW"
-    },
-    {
-      "title": "구미 밤하늘에 등장한 박정희 얼굴",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4448244997",
-      "first_seen": "2027-01-02T01:00:02.869745+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "peak_score": 77.53,
-      "max_views": 30450,
-      "max_likes": 0,
-      "max_comments": 415,
+      "max_comments": 66,
       "appearances": 2,
-      "score": 87.73,
-      "views": 30450,
-      "likes": 0,
-      "comments": 415,
-      "change": 13
+      "score": 91.86,
+      "views": 23046,
+      "likes": 2,
+      "comments": 66,
+      "change": -2
     },
     {
-      "title": "네이버가 지금 큰일난 이유",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246200",
-      "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "peak_score": 77.34,
-      "max_views": 10707,
-      "max_likes": 16,
-      "max_comments": 42,
-      "appearances": 1,
-      "score": 86.73,
-      "views": 10707,
-      "likes": 16,
-      "comments": 42,
-      "change": "NEW"
-    },
-    {
-      "title": "김어준, 청년 보수화 10년 계획 - 여당 당혹",
+      "title": "혼자서 AI로 애니메이션을 만들어봤습니다",
       "source": "인벤",
       "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770252",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770260",
       "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "peak_score": 76.64,
-      "max_views": 1633,
-      "max_likes": 0,
-      "max_comments": 17,
-      "appearances": 1,
-      "score": 86.03,
-      "views": 1633,
-      "likes": 0,
-      "comments": 17,
-      "change": "NEW"
-    },
-    {
-      "title": "오늘 런칭한 카카페 신작 웹소설 댓글창 상태.jpg",
-      "source": "더쿠",
-      "category": "생활",
-      "url": "https://theqoo.net/hot/4448108397",
-      "first_seen": "2027-01-01T20:38:01.186820+09:00",
-      "last_seen": "2027-01-02T01:00:02.869745+09:00",
-      "peak_score": 75.0,
-      "max_views": 65435,
-      "max_likes": 0,
-      "max_comments": 687,
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
+      "peak_score": 80.61,
+      "max_views": 2491,
+      "max_likes": 2,
+      "max_comments": 5,
       "appearances": 2,
-      "score": 84.94,
-      "views": 65435,
-      "likes": 0,
-      "comments": 687,
-      "change": -6
+      "score": 90.81,
+      "views": 2491,
+      "likes": 2,
+      "comments": 5,
+      "change": 7
     },
     {
-      "title": "이화영이 옥중 편지를 작성했네요",
+      "title": "ㅅㅍ)듄3 개재밌게 본 거 같은 외국인ㅋㅋㅋ",
+      "source": "인벤",
+      "category": "유머",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770255",
+      "first_seen": "2027-01-02T04:02:34.029483+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
+      "peak_score": 80.2,
+      "max_views": 2907,
+      "max_likes": 0,
+      "max_comments": 0,
+      "appearances": 2,
+      "score": 90.4,
+      "views": 2907,
+      "likes": 0,
+      "comments": 0,
+      "change": 36
+    },
+    {
+      "title": "건보 난리났나요",
+      "source": "뽐뿌",
+      "category": "이슈",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246812",
+      "first_seen": "2027-01-02T04:02:34.029483+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
+      "peak_score": 80.16,
+      "max_views": 20666,
+      "max_likes": 34,
+      "max_comments": 60,
+      "appearances": 2,
+      "score": 90.36,
+      "views": 20666,
+      "likes": 34,
+      "comments": 60,
+      "change": 36
+    },
+    {
+      "title": "이런 대통령에게 새해 복많이 받으라는 소리가 나오겠습니까?",
       "source": "클리앙",
       "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19318619?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2027-01-02T01:00:02.869745+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "peak_score": 74.52,
-      "max_views": 3290,
-      "max_likes": 4,
-      "max_comments": 16,
+      "url": "https://www.clien.net/service/board/park/19318631?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2027-01-02T04:02:34.029483+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
+      "peak_score": 78.88,
+      "max_views": 2255,
+      "max_likes": 5,
+      "max_comments": 6,
       "appearances": 2,
-      "score": 84.72,
-      "views": 3290,
-      "likes": 4,
-      "comments": 16,
-      "change": 16
-    },
-    {
-      "title": "이재명 대통령을 찍은 이유 단 한가지.",
-      "source": "클리앙",
-      "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2027-01-02T01:00:02.869745+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "peak_score": 74.46,
-      "max_views": 2311,
-      "max_likes": 0,
-      "max_comments": 24,
-      "appearances": 2,
-      "score": 84.66,
-      "views": 2311,
-      "likes": 0,
-      "comments": 24,
-      "change": -7
+      "score": 89.08,
+      "views": 2255,
+      "likes": 5,
+      "comments": 6,
+      "change": 20
     }
   ],
   "rising": [
     {
       "source": "인벤",
-      "title": "ㅇㅎ) 40대 일본여성",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770217",
-      "category": "이슈",
-      "views": 6765,
-      "likes": 2,
-      "comments": 26,
-      "score": 40.67,
-      "change": 0,
-      "current_rank": 85,
+      "title": "ㅅㅍ)듄3 개재밌게 본 거 같은 외국인ㅋㅋㅋ",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770255",
+      "category": "유머",
+      "views": 2907,
+      "likes": 0,
+      "comments": 0,
+      "score": 80.2,
+      "change": 17,
+      "current_rank": 5,
       "new_entry": false,
-      "delta_views": 3276,
+      "delta_views": 1629,
       "delta_likes": 0,
-      "delta_comments": 5,
-      "rank_gain": 0,
-      "rising_score": 93.65,
+      "delta_comments": 0,
+      "rank_gain": 17,
+      "rising_score": 96.25,
       "rising_rank": 1,
-      "window_minutes": 183
+      "window_minutes": 186
     },
     {
       "source": "인벤",
-      "title": "[속보] 중국 최대 부동산 개발사 부채 과다로 파산 확정",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770220",
+      "title": "이재명 대통령님 화이팅!! 사랑합니다~~~",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770261",
       "category": "이슈",
-      "views": 3951,
+      "views": 1778,
       "likes": 0,
-      "comments": 18,
-      "score": 47.13,
-      "change": 0,
-      "current_rank": 66,
-      "new_entry": false,
-      "delta_views": 1926,
-      "delta_likes": 0,
-      "delta_comments": 6,
-      "rank_gain": 0,
-      "rising_score": 92.72,
-      "rising_rank": 2,
-      "window_minutes": 183
-    },
-    {
-      "source": "클리앙",
-      "title": "이화영이 옥중 편지를 작성했네요",
-      "url": "https://www.clien.net/service/board/park/19318619?od=T31&po=0&category=0&groupCd=",
-      "category": "이슈",
-      "views": 3290,
-      "likes": 4,
       "comments": 16,
-      "score": 74.52,
-      "change": 13,
-      "current_rank": 7,
+      "score": 78.02,
+      "change": 11,
+      "current_rank": 10,
       "new_entry": false,
-      "delta_views": 2242,
-      "delta_likes": 2,
-      "delta_comments": 13,
-      "rank_gain": 13,
-      "rising_score": 91.18,
-      "rising_rank": 3,
-      "window_minutes": 183
+      "delta_views": 1511,
+      "delta_likes": 0,
+      "delta_comments": 14,
+      "rank_gain": 11,
+      "rising_score": 92.11,
+      "rising_rank": 2,
+      "window_minutes": 186
     },
     {
       "source": "더쿠",
-      "title": "구미 밤하늘에 등장한 박정희 얼굴",
-      "url": "https://theqoo.net/hot/4448244997",
-      "category": "이슈",
-      "views": 30450,
+      "title": "한식이 설사를 유발하는 음식인것 같다는 외국인들",
+      "url": "https://theqoo.net/hot/4448256014",
+      "category": "생활",
+      "views": 42691,
       "likes": 0,
-      "comments": 415,
-      "score": 77.53,
-      "change": 9,
-      "current_rank": 4,
+      "comments": 257,
+      "score": 73.53,
+      "change": 0,
+      "current_rank": 14,
       "new_entry": false,
-      "delta_views": 16441,
+      "delta_views": 12916,
       "delta_likes": 0,
-      "delta_comments": 182,
-      "rank_gain": 9,
-      "rising_score": 86.97,
-      "rising_rank": 4,
-      "window_minutes": 183
+      "delta_comments": 32,
+      "rank_gain": 0,
+      "rising_score": 91.63,
+      "rising_rank": 3,
+      "window_minutes": 186
     },
     {
       "source": "클리앙",
       "title": "이화영은 억울하게 구속되어 있는게 아닙니다.",
       "url": "https://www.clien.net/service/board/park/19318624?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 2821,
-      "likes": 7,
-      "comments": 38,
-      "score": 85.7,
-      "change": "NEW",
+      "views": 4769,
+      "likes": 9,
+      "comments": 43,
+      "score": 86.4,
+      "change": 0,
       "current_rank": 1,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
+      "new_entry": false,
+      "delta_views": 1948,
+      "delta_likes": 2,
+      "delta_comments": 5,
       "rank_gain": 0,
-      "rising_score": 77.99,
-      "rising_rank": 5,
-      "window_minutes": 183
-    },
-    {
-      "source": "뽐뿌",
-      "title": "충격이라는 삼성전자 영업이익 근황 ㄷ.jpg",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246619",
-      "category": "이슈",
-      "views": 25788,
-      "likes": 5,
-      "comments": 60,
-      "score": 85.23,
-      "change": "NEW",
-      "current_rank": 2,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 77.8,
-      "rising_rank": 6,
-      "window_minutes": 183
+      "rising_score": 91.3,
+      "rising_rank": 4,
+      "window_minutes": 186
     },
     {
       "source": "더쿠",
-      "title": "본방으로 보니 더 충격적인 임영웅 & 현봉식 '거리에서' 사기극 (풀버전)",
-      "url": "https://theqoo.net/hot/4448233295",
+      "title": "[개늑시2] 말 안 통하는 보호자와 한계 도달한 강형욱",
+      "url": "https://theqoo.net/hot/4448262922",
       "category": "이슈",
-      "views": 33179,
+      "views": 27579,
       "likes": 0,
-      "comments": 270,
-      "score": 53.58,
+      "comments": 183,
+      "score": 69.84,
       "change": 0,
-      "current_rank": 48,
+      "current_rank": 23,
       "new_entry": false,
-      "delta_views": 11595,
+      "delta_views": 11830,
       "delta_likes": 0,
-      "delta_comments": 66,
+      "delta_comments": 41,
       "rank_gain": 0,
-      "rising_score": 77.27,
-      "rising_rank": 7,
-      "window_minutes": 183
-    },
-    {
-      "source": "클리앙",
-      "title": "이재명 대통령을 찍은 이유 단 한가지.",
-      "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
-      "category": "이슈",
-      "views": 2311,
-      "likes": 0,
-      "comments": 24,
-      "score": 73.31,
-      "change": 0,
-      "current_rank": 8,
-      "new_entry": false,
-      "delta_views": 1462,
-      "delta_likes": 0,
-      "delta_comments": 5,
-      "rank_gain": 0,
-      "rising_score": 76.77,
-      "rising_rank": 8,
-      "window_minutes": 183
-    },
-    {
-      "source": "뽐뿌",
-      "title": "요새 외제차 망해가고있죠?",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986417",
-      "category": "이슈",
-      "views": 19209,
-      "likes": 2,
-      "comments": 57,
-      "score": 81.66,
-      "change": "NEW",
-      "current_rank": 3,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 76.3,
-      "rising_rank": 9,
-      "window_minutes": 183
+      "rising_score": 91.18,
+      "rising_rank": 5,
+      "window_minutes": 186
     },
     {
       "source": "뽐뿌",
       "title": "네이버가 지금 큰일난 이유",
       "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246200",
       "category": "이슈",
-      "views": 10707,
-      "likes": 16,
-      "comments": 42,
-      "score": 77.34,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
+      "views": 19817,
+      "likes": 35,
+      "comments": 69,
+      "score": 76.49,
+      "change": 0,
+      "current_rank": 11,
+      "new_entry": false,
+      "delta_views": 9110,
+      "delta_likes": 19,
+      "delta_comments": 27,
+      "rank_gain": 0,
+      "rising_score": 89.31,
+      "rising_rank": 6,
+      "window_minutes": 186
+    },
+    {
+      "source": "클리앙",
+      "title": "이런 대통령에게 새해 복많이 받으라는 소리가 나오겠습니까?",
+      "url": "https://www.clien.net/service/board/park/19318631?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 2255,
+      "likes": 5,
+      "comments": 6,
+      "score": 78.88,
+      "change": 10,
+      "current_rank": 7,
+      "new_entry": false,
+      "delta_views": 1591,
+      "delta_likes": 3,
+      "delta_comments": 4,
+      "rank_gain": 10,
+      "rising_score": 89.29,
+      "rising_rank": 7,
+      "window_minutes": 186
+    },
+    {
+      "source": "인벤",
+      "title": "김어준, 청년 보수화 10년 계획 - 여당 당혹",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770252",
+      "category": "이슈",
+      "views": 2953,
+      "likes": 2,
+      "comments": 37,
+      "score": 78.41,
+      "change": 0,
+      "current_rank": 8,
+      "new_entry": false,
+      "delta_views": 1320,
+      "delta_likes": 2,
+      "delta_comments": 20,
+      "rank_gain": 0,
+      "rising_score": 87.53,
+      "rising_rank": 8,
+      "window_minutes": 186
+    },
+    {
+      "source": "더쿠",
+      "title": "성당 교회 절 다 다녀본 후기",
+      "url": "https://theqoo.net/hot/4448257981",
+      "category": "이슈",
+      "views": 32690,
+      "likes": 0,
+      "comments": 217,
+      "score": 69.68,
+      "change": 0,
+      "current_rank": 24,
+      "new_entry": false,
+      "delta_views": 11266,
+      "delta_likes": 0,
+      "delta_comments": 36,
+      "rank_gain": 0,
+      "rising_score": 85.29,
+      "rising_rank": 9,
+      "window_minutes": 186
+    },
+    {
+      "source": "클리앙",
+      "title": "공포스러웠던 접신 경험 (경상남도 밀양)",
+      "url": "https://www.clien.net/service/board/park/19318626?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 3036,
+      "likes": 2,
+      "comments": 5,
+      "score": 70.63,
+      "change": 0,
+      "current_rank": 21,
+      "new_entry": false,
+      "delta_views": 1388,
       "delta_likes": 0,
       "delta_comments": 0,
       "rank_gain": 0,
-      "rising_score": 74.48,
+      "rising_score": 84.09,
       "rising_rank": 10,
-      "window_minutes": 183
+      "window_minutes": 186
     }
   ],
   "issues": [
+    {
+      "id": "i039fd79c",
+      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "이재명"
+      ],
+      "source_count": 2,
+      "post_count": 4,
+      "score": 103.95,
+      "peak_score": 89.02,
+      "appearances": 3,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 10,
+          "title": "이재명 대통령님 화이팅!! 사랑합니다~~~",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2770261",
+          "score": 78.02
+        },
+        {
+          "source": "클리앙",
+          "rank": 17,
+          "title": "이재명 대통령을 찍은 이유 단 한가지.",
+          "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
+          "score": 71.91
+        }
+      ],
+      "first_seen": "2026-09-27T13:38:37.715424+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 4,
+      "rank": 1,
+      "change": 1
+    },
     {
       "id": "i1f297e84",
       "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
@@ -457,44 +495,6 @@
       "last_seen": "2027-01-02T04:02:34.029483+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 1,
-      "change": 3
-    },
-    {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명"
-      ],
-      "source_count": 2,
-      "post_count": 4,
-      "score": 97.95,
-      "peak_score": 84.46,
-      "appearances": 2,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 8,
-          "title": "이재명 대통령을 찍은 이유 단 한가지.",
-          "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
-          "score": 73.31
-        },
-        {
-          "source": "인벤",
-          "rank": 21,
-          "title": "이재명 대통령님 화이팅!! 사랑합니다~~~",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770261",
-          "score": 67.34
-        }
-      ],
-      "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 4,
       "rank": 2,
       "change": -1
     },
@@ -534,7 +534,48 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 3,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "i6d87d9e3",
+      "title": "2027년에 데뷔 예정인 아이돌들",
+      "keywords": [
+        "2027년에",
+        "예정인",
+        "아이돌들",
+        "데뷔"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 89.92,
+      "peak_score": 78.43,
+      "appearances": 2,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 22,
+          "title": "2027년에 데뷔 예정인 아이돌들",
+          "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
+          "score": 70.43
+        },
+        {
+          "source": "인벤",
+          "rank": 37,
+          "title": "2027년에 데뷔 예정인 아이돌들",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
+          "score": 60.25
+        }
+      ],
+      "first_seen": "2027-01-02T04:02:34.029483+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 4,
+      "change": 2
     },
     {
       "id": "i00e5b777",
@@ -577,7 +618,7 @@
       "last_seen": "2027-01-02T01:00:02.869745+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 4,
+      "rank": 5,
       "change": -1
     },
     {
@@ -615,49 +656,8 @@
       "last_seen": "2027-01-02T04:02:34.029483+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "i6d87d9e3",
-      "title": "2027년에 데뷔 예정인 아이돌들",
-      "keywords": [
-        "예정인",
-        "2027년에",
-        "데뷔",
-        "아이돌들"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 82.28,
-      "peak_score": 72.81,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 26,
-          "title": "2027년에 데뷔 예정인 아이돌들",
-          "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
-          "score": 64.81
-        },
-        {
-          "source": "인벤",
-          "rank": 33,
-          "title": "2027년에 데뷔 예정인 아이돌들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
-          "score": 60.63
-        }
-      ],
-      "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
       "rank": 6,
-      "change": "NEW"
+      "change": -1
     },
     {
       "id": "iae209e51",
@@ -695,7 +695,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 7,
-      "change": -2
+      "change": 0
     },
     {
       "id": "i89b385da",
@@ -705,9 +705,9 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 70.68,
+      "score": 72.7,
       "peak_score": 61.21,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "더쿠",
         "클리앙"
@@ -715,25 +715,25 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 52,
+          "rank": 57,
           "title": "노래를 너무 잘해서 반응 좋은 '성시경의 고막남친' 임영웅 미니콘서트 무대모음",
           "url": "https://theqoo.net/hot/4448244521",
-          "score": 52.21
+          "score": 50.05
         },
         {
           "source": "클리앙",
           "rank": 63,
           "title": "[자작] 새해 기념으로 노래를 한 곡 만들어 봤습니다 (자작곡, 뮤직비디오)",
           "url": "https://www.clien.net/service/board/park/19318620?od=T31&po=0&category=0&groupCd=",
-          "score": 49.06
+          "score": 47.35
         }
       ],
       "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
+      "last_seen": "2027-01-02T07:08:34.973796+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 8,
-      "change": "NEW"
+      "change": 0
     }
   ],
   "realtime_issues": [
@@ -745,8 +745,8 @@
       ],
       "source_count": 2,
       "post_count": 4,
-      "score": 84.31,
-      "peak_score": 84.31,
+      "score": 89.02,
+      "peak_score": 89.02,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -754,105 +754,36 @@
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 8,
-          "title": "이재명 대통령을 찍은 이유 단 한가지.",
-          "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
-          "score": 73.31
-        },
-        {
           "source": "인벤",
-          "rank": 21,
+          "rank": 10,
           "title": "이재명 대통령님 화이팅!! 사랑합니다~~~",
           "url": "https://www.inven.co.kr/board/webzine/2097/2770261",
-          "score": 67.34
+          "score": 78.02
+        },
+        {
+          "source": "클리앙",
+          "rank": 17,
+          "title": "이재명 대통령을 찍은 이유 단 한가지.",
+          "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
+          "score": 71.91
         }
       ],
       "rank": 1,
       "change": 0
     },
     {
-      "id": "i1f297e84",
-      "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "10년",
-        "김어준"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 85.64,
-      "peak_score": 85.64,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 6,
-          "title": "김어준, 청년 보수화 10년 계획 - 여당 당혹",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770252",
-          "score": 76.64
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 41,
-          "title": "김어준 \"10대 극우화, 보수가 10년 이상 기획했다\"",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246747",
-          "score": 56.88
-        }
-      ],
-      "rank": 2,
-      "change": 0
-    },
-    {
-      "id": "i2c099e33",
-      "title": "‘외국인’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "외국인"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 75.65,
-      "peak_score": 75.65,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 22,
-          "title": "ㅅㅍ)듄3 개재밌게 본 거 같은 외국인ㅋㅋㅋ",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770255",
-          "score": 66.65
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 53,
-          "title": "한국이 진짜 안전한지 실험한 외국인 mp4",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246656",
-          "score": 51.95
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
       "id": "i6d87d9e3",
       "title": "2027년에 데뷔 예정인 아이돌들",
       "keywords": [
-        "예정인",
         "2027년에",
-        "데뷔",
-        "아이돌들"
+        "예정인",
+        "아이돌들",
+        "데뷔"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 72.81,
-      "peak_score": 72.81,
+      "score": 78.43,
+      "peak_score": 78.43,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -861,21 +792,21 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 26,
+          "rank": 22,
           "title": "2027년에 데뷔 예정인 아이돌들",
           "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
-          "score": 64.81
+          "score": 70.43
         },
         {
           "source": "인벤",
-          "rank": 33,
+          "rank": 37,
           "title": "2027년에 데뷔 예정인 아이돌들",
           "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
-          "score": 60.63
+          "score": 60.25
         }
       ],
-      "rank": 4,
-      "change": "NEW"
+      "rank": 2,
+      "change": 2
     },
     {
       "id": "i89b385da",
@@ -885,8 +816,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 61.21,
-      "peak_score": 61.21,
+      "score": 59.05,
+      "peak_score": 59.05,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -895,64 +826,30 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 52,
+          "rank": 57,
           "title": "노래를 너무 잘해서 반응 좋은 '성시경의 고막남친' 임영웅 미니콘서트 무대모음",
           "url": "https://theqoo.net/hot/4448244521",
-          "score": 52.21
+          "score": 50.05
         },
         {
           "source": "클리앙",
           "rank": 63,
           "title": "[자작] 새해 기념으로 노래를 한 곡 만들어 봤습니다 (자작곡, 뮤직비디오)",
           "url": "https://www.clien.net/service/board/park/19318620?od=T31&po=0&category=0&groupCd=",
-          "score": 49.06
+          "score": 47.35
         }
       ],
-      "rank": 5,
-      "change": "NEW"
-    },
-    {
-      "id": "i1060e3b1",
-      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "조희대"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 56.02,
-      "peak_score": 56.02,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 67,
-          "title": "계엄 때 군인이었던 명지대 학생 조희대 탄핵필요하다",
-          "url": "https://www.clien.net/service/board/park/19318590?od=T31&po=0&category=0&groupCd=",
-          "score": 47.02
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 94,
-          "title": "조희대 천대엽 한 방에 잡을 묘수 찾아낸 김경호 변호사",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246760",
-          "score": 37.71
-        }
-      ],
-      "rank": 6,
-      "change": -3
+      "rank": 3,
+      "change": 2
     }
   ],
   "keywords": [
     {
       "keyword": "새해",
-      "score": 164.81,
+      "score": 162.21,
       "post_count": 6,
       "source_count": 4,
-      "best_rank": 13,
+      "best_rank": 7,
       "sources": [
         "더쿠",
         "뽐뿌",
@@ -965,10 +862,10 @@
     },
     {
       "keyword": "노래",
-      "score": 113.03,
+      "score": 112.4,
       "post_count": 3,
       "source_count": 3,
-      "best_rank": 45,
+      "best_rank": 46,
       "sources": [
         "더쿠",
         "인벤",
@@ -976,57 +873,28 @@
       ],
       "aliases": [],
       "rank": 2,
-      "change": "NEW"
+      "change": 0
     },
     {
       "keyword": "이재명",
-      "score": 104.12,
+      "score": 104.97,
       "post_count": 4,
       "source_count": 2,
-      "best_rank": 8,
+      "best_rank": 10,
       "sources": [
         "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 3,
-      "change": 1
-    },
-    {
-      "keyword": "김어준",
-      "score": 100.19,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 6,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "aliases": [
-        "10년"
-      ],
-      "rank": 4,
-      "change": "NEW"
-    },
-    {
-      "keyword": "인스타",
-      "score": 97.19,
-      "post_count": 8,
-      "source_count": 1,
-      "best_rank": 58,
-      "sources": [
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 5,
-      "change": -3
+      "change": 0
     },
     {
       "keyword": "2027년에",
-      "score": 92.72,
+      "score": 93.46,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 26,
+      "best_rank": 22,
       "sources": [
         "인벤",
         "클리앙"
@@ -1036,119 +904,118 @@
         "아이돌들",
         "예정인"
       ],
-      "rank": 6,
-      "change": "NEW"
+      "rank": 4,
+      "change": 2
     },
     {
-      "keyword": "외국인",
-      "score": 89.84,
+      "keyword": "인스타",
+      "score": 89.9,
+      "post_count": 7,
+      "source_count": 1,
+      "best_rank": 54,
+      "sources": [
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 5,
+      "change": 0
+    },
+    {
+      "keyword": "후방",
+      "score": 81.78,
+      "post_count": 6,
+      "source_count": 1,
+      "best_rank": 65,
+      "sources": [
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 6,
+      "change": 2
+    },
+    {
+      "keyword": "중국",
+      "score": 81.59,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 22,
+      "best_rank": 29,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 7,
+      "change": 2
+    },
+    {
+      "keyword": "1월",
+      "score": 80.75,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 27,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 8,
+      "change": 2
+    },
+    {
+      "keyword": "계엄",
+      "score": 76.29,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 70,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 9,
+      "change": 2
+    },
+    {
+      "keyword": "40대",
+      "score": 76.27,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 62,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 10,
+      "change": 2
+    },
+    {
+      "keyword": "최대",
+      "score": 71.41,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 85,
       "sources": [
         "뽐뿌",
         "인벤"
       ],
       "aliases": [],
-      "rank": 7,
+      "rank": 11,
       "change": "NEW"
     },
     {
-      "keyword": "후방",
-      "score": 89.45,
-      "post_count": 7,
-      "source_count": 1,
-      "best_rank": 60,
-      "sources": [
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 8,
-      "change": -5
-    },
-    {
-      "keyword": "중국",
-      "score": 88.71,
-      "post_count": 3,
-      "source_count": 2,
-      "best_rank": 20,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 9,
-      "change": -4
-    },
-    {
-      "keyword": "1월",
-      "score": 82.37,
+      "keyword": "대표",
+      "score": 71.14,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 23,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 10,
-      "change": 1
-    },
-    {
-      "keyword": "계엄",
-      "score": 78.56,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 67,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 11,
-      "change": 2
-    },
-    {
-      "keyword": "40대",
-      "score": 78.12,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 56,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 12,
-      "change": -4
-    },
-    {
-      "keyword": "사는",
-      "score": 77.35,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 55,
+      "best_rank": 85,
       "sources": [
         "더쿠",
         "뽐뿌"
       ],
       "aliases": [],
-      "rank": 13,
+      "rank": 12,
       "change": "NEW"
-    },
-    {
-      "keyword": "조희대",
-      "score": 74.78,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 67,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 14,
-      "change": -7
     }
   ],
   "community_leaders": [
@@ -1156,33 +1023,33 @@
       "source": "클리앙",
       "title": "이화영은 억울하게 구속되어 있는게 아닙니다.",
       "url": "https://www.clien.net/service/board/park/19318624?od=T31&po=0&category=0&groupCd=",
-      "score": 85.7,
-      "views": 2821,
-      "comments": 38
+      "score": 86.4,
+      "views": 4769,
+      "comments": 43
     },
     {
       "source": "뽐뿌",
-      "title": "충격이라는 삼성전자 영업이익 근황 ㄷ.jpg",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246619",
-      "score": 85.23,
-      "views": 25788,
-      "comments": 60
+      "title": "이게 사실이면 노벨 의학상 감 아닌가요?",
+      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246719",
+      "score": 84.13,
+      "views": 21510,
+      "comments": 59
+    },
+    {
+      "source": "인벤",
+      "title": "혼자서 AI로 애니메이션을 만들어봤습니다",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770260",
+      "score": 80.61,
+      "views": 2491,
+      "comments": 5
     },
     {
       "source": "더쿠",
       "title": "구미 밤하늘에 등장한 박정희 얼굴",
       "url": "https://theqoo.net/hot/4448244997",
-      "score": 77.53,
-      "views": 30450,
-      "comments": 415
-    },
-    {
-      "source": "인벤",
-      "title": "김어준, 청년 보수화 10년 계획 - 여당 당혹",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770252",
-      "score": 76.64,
-      "views": 1633,
-      "comments": 17
+      "score": 75.37,
+      "views": 37873,
+      "comments": 442
     }
   ]
 }
