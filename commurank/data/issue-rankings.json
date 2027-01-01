@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2027-01-01T20:38:01.186820+09:00",
+  "collected_at": "2027-01-02T01:00:02.869745+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,16 +11,83 @@
   "rankings": {
     "realtime": [
       {
-        "id": "i9a08c679",
-        "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
+        "id": "i039fd79c",
+        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "윈터",
-          "에스파"
+          "이재명"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 84.46,
+        "peak_score": 84.46,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 2,
+            "title": "이재명 대통령을 찍은 이유 단 한가지.",
+            "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
+            "score": 74.46
+          },
+          {
+            "source": "인벤",
+            "rank": 17,
+            "title": "2016년 이재명 성남 시장님 잘 지내십니까?",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770227",
+            "score": 66.69
+          }
+        ],
+        "rank": 1,
+        "change": "NEW"
+      },
+      {
+        "id": "i1f297e84",
+        "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "10년"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 74.25,
+        "peak_score": 74.25,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 22,
+            "title": "김어준 \"10대 극우화, 보수가 10년 이상 기획했다\"",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246747",
+            "score": 64.25
+          },
+          {
+            "source": "인벤",
+            "rank": 77,
+            "title": "사장님 한마디에 술집 10년 단골 된 이유",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770205",
+            "score": 42.2
+          }
+        ],
+        "rank": 2,
+        "change": "NEW"
+      },
+      {
+        "id": "i1060e3b1",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "조희대"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 76.9,
-        "peak_score": 76.9,
+        "score": 82.71,
+        "peak_score": 82.71,
         "appearances": 1,
         "sources": [
           "뽐뿌",
@@ -28,267 +95,109 @@
         ],
         "posts": [
           {
-            "source": "클리앙",
-            "rank": 17,
-            "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
-            "url": "https://www.clien.net/service/board/park/19318540?od=T31&po=0&category=0&groupCd=",
-            "score": 68.9
+            "source": "뽐뿌",
+            "rank": 3,
+            "title": "조희대 천대엽 한 방에 잡을 묘수 찾아낸 김경호 변호사",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246760",
+            "score": 73.71
           },
           {
-            "source": "뽐뿌",
-            "rank": 78,
-            "title": "에스파 윈터 ,2억 기부",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246324",
-            "score": 43.5
+            "source": "클리앙",
+            "rank": 49,
+            "title": "계엄 때 군인이었던 명지대 학생 조희대 탄핵필요하다",
+            "url": "https://www.clien.net/service/board/park/19318590?od=T31&po=0&category=0&groupCd=",
+            "score": 55.48
           }
         ],
-        "rank": 1,
+        "rank": 3,
         "change": "NEW"
       },
       {
-        "id": "i6968d8ae",
-        "title": "‘제주도’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i00e5b777",
+        "title": "文, 金에 화합 주문하며 '대학생 선동·오도됐다 규정하면 안돼'",
         "keywords": [
-          "제주도"
+          "선동",
+          "화합",
+          "대학생",
+          "오도됐다",
+          "안돼",
+          "주문하며",
+          "규정하면"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 74.42,
-        "peak_score": 74.42,
+        "score": 75.84,
+        "peak_score": 75.84,
         "appearances": 1,
         "sources": [
-          "더쿠",
-          "인벤"
+          "인벤",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 26,
-            "title": "제주도 기름 유출 사태 민심 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770144",
-            "score": 65.42
+            "source": "클리앙",
+            "rank": 14,
+            "title": "文, 金에 화합 주문하며 '대학생 선동·오도됐다 규정하면 안돼'",
+            "url": "https://www.clien.net/service/board/park/19318597?od=T31&po=0&category=0&groupCd=",
+            "score": 67.84
           },
           {
-            "source": "더쿠",
-            "rank": 93,
-            "title": "생각보다 훨씬 심각한 제주도 상황.jpg",
-            "url": "https://theqoo.net/hot/4447899408",
-            "score": 35.16
+            "source": "인벤",
+            "rank": 38,
+            "title": "文, 金에 화합 주문하며 대학생 선동·오도됐다 규정하면 안돼",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770214",
+            "score": 60.25
           }
         ],
-        "rank": 2,
+        "rank": 4,
+        "change": "NEW"
+      },
+      {
+        "id": "iae209e51",
+        "title": "‘충격적인’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "충격적인"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 67.53,
+        "peak_score": 67.53,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 43,
+            "title": "본방으로 보니 더 충격적인 임영웅 & 현봉식 '거리에서' 사기극 (풀버전)",
+            "url": "https://theqoo.net/hot/4448233295",
+            "score": 58.53
+          },
+          {
+            "source": "클리앙",
+            "rank": 95,
+            "title": "이사 2개월 만에 알게 된 충격적인 사실.",
+            "url": "https://www.clien.net/service/board/park/19318564?od=T31&po=0&category=0&groupCd=",
+            "score": 34.21
+          }
+        ],
+        "rank": 5,
         "change": "NEW"
       }
     ],
     "daily": [
       {
-        "id": "i40293d93",
-        "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
+        "id": "i039fd79c",
+        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "연기대상",
-          "2026",
-          "sbs",
-          "대상",
-          "소지섭"
-        ],
-        "source_count": 3,
-        "post_count": 6,
-        "score": 113.73,
-        "peak_score": 91.68,
-        "appearances": 4,
-        "sources": [
-          "더쿠",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 16,
-            "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
-            "url": "https://theqoo.net/hot/4447745420",
-            "score": 71.53
-          },
-          {
-            "source": "인벤",
-            "rank": 74,
-            "title": "SBS 연기대상 소지섭 대상 수상",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769901",
-            "score": 43.25
-          }
-        ],
-        "first_seen": "2027-01-01T02:10:27.467227+09:00",
-        "last_seen": "2027-01-01T09:22:27.607303+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 4,
-        "rank": 1,
-        "change": 0
-      },
-      {
-        "id": "i4605a36e",
-        "title": "‘가요대제전’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "가요대제전"
-        ],
-        "source_count": 2,
-        "post_count": 4,
-        "score": 112.96,
-        "peak_score": 96.0,
-        "appearances": 5,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 48,
-            "title": "가요대제전 프로미스나인 공연",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770076",
-            "score": 56.73
-          },
-          {
-            "source": "더쿠",
-            "rank": 85,
-            "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
-            "url": "https://theqoo.net/hot/4447775367",
-            "score": 40.63
-          }
-        ],
-        "first_seen": "2027-01-01T04:05:14.248893+09:00",
-        "last_seen": "2027-01-01T16:32:40.370427+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 2,
-        "change": 0
-      },
-      {
-        "id": "ie89894c8",
-        "title": "‘2027년’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "2027년"
-        ],
-        "source_count": 2,
-        "post_count": 4,
-        "score": 106.0,
-        "peak_score": 91.07,
-        "appearances": 3,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 15,
-            "title": "2027년 대박 날 운명인 사람 발표",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769912",
-            "score": 72.18
-          },
-          {
-            "source": "클리앙",
-            "rank": 56,
-            "title": "[2027 대통령 신년사] 2027년, ‘민생 역전’으로 국민 삶의 대도약을 이루겠습니다",
-            "url": "https://www.clien.net/service/board/park/19318301?od=T31&po=0&category=0&groupCd=",
-            "score": 51.52
-          }
-        ],
-        "first_seen": "2026-11-20T06:23:58.197530+09:00",
-        "last_seen": "2027-01-01T09:22:27.607303+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 4,
-        "rank": 3,
-        "change": 0
-      },
-      {
-        "id": "i6c9318cd",
-        "title": "정미년 우리나라 새해 일출",
-        "keywords": [
-          "새해",
-          "우리나라",
-          "정미년",
-          "일출"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 101.01,
-        "peak_score": 91.54,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 2,
-            "title": "정미년 우리나라 새해 일출",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769921",
-            "score": 83.54
-          },
-          {
-            "source": "클리앙",
-            "rank": 61,
-            "title": "정미년 우리나라 새해 일출",
-            "url": "https://www.clien.net/service/board/park/19318288?od=T31&po=0&category=0&groupCd=",
-            "score": 49.11
-          }
-        ],
-        "first_seen": "2026-12-07T11:20:35.078979+09:00",
-        "last_seen": "2027-01-01T09:22:27.607303+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 4,
-        "change": 0
-      },
-      {
-        "id": "i6a048271",
-        "title": "‘kbs’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "kbs"
+          "이재명"
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 91.38,
-        "peak_score": 77.45,
-        "appearances": 3,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 25,
-            "title": "확 바뀌는 KBS 보도 뉴스 시사 프로그램 진행자들과 2027년 버전 애국가",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769914",
-            "score": 62.84
-          },
-          {
-            "source": "더쿠",
-            "rank": 87,
-            "title": "[2026 KBS 연기대상🏆] 대상 - 남궁민, 장혁 (w. 수상소감)",
-            "url": "https://theqoo.net/hot/4447639855",
-            "score": 37.95
-          }
-        ],
-        "first_seen": "2026-12-15T08:21:10.278367+09:00",
-        "last_seen": "2027-01-01T09:22:27.607303+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 5,
-        "change": 0
-      },
-      {
-        "id": "ibe65703e",
-        "title": "‘가짜뉴스’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "가짜뉴스"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 90.2,
-        "peak_score": 80.73,
+        "score": 94.93,
+        "peak_score": 84.46,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -296,389 +205,81 @@
         ],
         "posts": [
           {
+            "source": "클리앙",
+            "rank": 2,
+            "title": "이재명 대통령을 찍은 이유 단 한가지.",
+            "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
+            "score": 74.46
+          },
+          {
             "source": "인벤",
-            "rank": 10,
-            "title": "국회 국정감사 증언, 증인 선서 거부한 고위공직자 - 가짜뉴스 아닙니다.",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770000",
-            "score": 71.73
-          },
-          {
-            "source": "클리앙",
-            "rank": 34,
-            "title": "가짜뉴스 잡는다는 한준호.행안부엔 서울대 철학과?",
-            "url": "https://www.clien.net/service/board/park/19318355?od=T31&po=0&category=0&groupCd=",
-            "score": 60.48
-          }
-        ],
-        "first_seen": "2027-01-01T12:16:30.645082+09:00",
-        "last_seen": "2027-01-01T12:16:30.645082+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 6,
-        "change": 0
-      },
-      {
-        "id": "icd157463",
-        "title": "‘새해인사’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "새해인사"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 89.36,
-        "peak_score": 79.89,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 12,
-            "title": "국회의원 박은정 새해인사.jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246256",
-            "score": 70.89
-          },
-          {
-            "source": "더쿠",
-            "rank": 39,
-            "title": "양양군수 새해인사 영상 도랏",
-            "url": "https://theqoo.net/hot/4447882440",
-            "score": 59.58
-          }
-        ],
-        "first_seen": "2027-01-01T16:32:40.370427+09:00",
-        "last_seen": "2027-01-01T16:32:40.370427+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 7,
-        "change": 0
-      },
-      {
-        "id": "ife021da2",
-        "title": "‘난리난’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "난리난"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 89.0,
-        "peak_score": 79.53,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 11,
-            "title": "중국에서 보이콧한다고 난리난 신작드라마",
-            "url": "https://theqoo.net/hot/4447863531",
-            "score": 70.53
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 79,
-            "title": "최근 난리난 건강보험공단 ㄷ",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29424",
-            "score": 40.8
-          }
-        ],
-        "first_seen": "2026-09-29T11:40:38.000414+09:00",
-        "last_seen": "2027-01-01T12:16:30.645082+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 8,
-        "change": 0
-      },
-      {
-        "id": "i9a08c679",
-        "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
-        "keywords": [
-          "윈터",
-          "에스파"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 88.39,
-        "peak_score": 76.9,
-        "appearances": 2,
-        "sources": [
-          "더쿠",
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
             "rank": 17,
-            "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
-            "url": "https://www.clien.net/service/board/park/19318540?od=T31&po=0&category=0&groupCd=",
-            "score": 68.9
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 78,
-            "title": "에스파 윈터 ,2억 기부",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246324",
-            "score": 43.5
+            "title": "2016년 이재명 성남 시장님 잘 지내십니까?",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770227",
+            "score": 66.69
           }
         ],
-        "first_seen": "2027-01-01T12:16:30.645082+09:00",
-        "last_seen": "2027-01-01T20:38:01.186820+09:00",
+        "first_seen": "2026-09-27T13:38:37.715424+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
         "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 9,
-        "change": 1
-      },
-      {
-        "id": "ib341f5ee",
-        "title": "‘현봉식’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "현봉식"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 87.08,
-        "peak_score": 77.61,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 14,
-            "title": "소리On) 의외로 노래 존나 잘부르는 현봉식",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770072",
-            "score": 68.61
-          },
-          {
-            "source": "더쿠",
-            "rank": 86,
-            "title": "일본인, 중국인들까지 제대로 속아버린 현봉식 & 임영웅의 사기극(?)",
-            "url": "https://theqoo.net/hot/4447880359",
-            "score": 39.42
-          }
-        ],
-        "first_seen": "2027-01-01T16:32:40.370427+09:00",
-        "last_seen": "2027-01-01T16:32:40.370427+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 10,
-        "change": -1
-      },
-      {
-        "id": "i24ae49e9",
-        "title": "2026년 마지막날 걸그룹 공연 모음집",
-        "keywords": [
-          "모음집",
-          "마지막날",
-          "2026년"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 84.22,
-        "peak_score": 71.29,
-        "appearances": 3,
-        "sources": [
-          "뽐뿌",
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 37,
-            "title": "2026년 마지막날 걸그룹 공연 모음집",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769911",
-            "score": 58.8
-          },
-          {
-            "source": "클리앙",
-            "rank": 54,
-            "title": "2026년 마지막날 걸그룹들 공연 모음집",
-            "url": "https://www.clien.net/service/board/park/19318263?od=T31&po=0&category=0&groupCd=",
-            "score": 48.25
-          }
-        ],
-        "first_seen": "2026-10-31T23:50:52.976309+09:00",
-        "last_seen": "2027-01-01T07:40:25.816940+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 11,
-        "change": 0
-      },
-      {
-        "id": "i6968d8ae",
-        "title": "‘제주도’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "제주도"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 83.89,
-        "peak_score": 74.42,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 26,
-            "title": "제주도 기름 유출 사태 민심 근황",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770144",
-            "score": 65.42
-          },
-          {
-            "source": "더쿠",
-            "rank": 93,
-            "title": "생각보다 훨씬 심각한 제주도 상황.jpg",
-            "url": "https://theqoo.net/hot/4447899408",
-            "score": 35.16
-          }
-        ],
-        "first_seen": "2027-01-01T20:38:01.186820+09:00",
-        "last_seen": "2027-01-01T20:38:01.186820+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 12,
+        "latest_post_count": 3,
+        "rank": 1,
         "change": "NEW"
       },
       {
-        "id": "if9cd266d",
-        "title": "‘미얀마’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1060e3b1",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "미얀마"
+          "조희대"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 83.52,
-        "peak_score": 74.05,
+        "score": 92.18,
+        "peak_score": 82.71,
         "appearances": 1,
         "sources": [
-          "더쿠",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 29,
-            "title": "[속보] 가수 비, 유엔 인권 특별보고관 만류에도 미얀마 공연 강행",
-            "url": "https://theqoo.net/hot/4447900972",
-            "score": 65.05
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 87,
-            "title": "비, 미얀마 공연 논란 해명…\"정치적 목적 없는 순수 민간 행사\"",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_broadcast&no=440963",
-            "score": 39.17
-          }
-        ],
-        "first_seen": "2027-01-01T16:32:40.370427+09:00",
-        "last_seen": "2027-01-01T16:32:40.370427+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 13,
-        "change": -1
-      },
-      {
-        "id": "ief3133bb",
-        "title": "새해 복 많이 받으세요~~",
-        "keywords": [
-          "새해",
-          "많이",
-          "받으세요"
-        ],
-        "source_count": 2,
-        "post_count": 5,
-        "score": 83.29,
-        "peak_score": 68.8,
-        "appearances": 2,
-        "sources": [
-          "인벤",
+          "뽐뿌",
           "클리앙"
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 82,
-            "title": "새해 복 많이 받으세요~~",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769897",
-            "score": 39.14
+            "source": "뽐뿌",
+            "rank": 3,
+            "title": "조희대 천대엽 한 방에 잡을 묘수 찾아낸 김경호 변호사",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246760",
+            "score": 73.71
           },
           {
             "source": "클리앙",
-            "rank": 88,
-            "title": "새해 복 많이 받으세요",
-            "url": "https://www.clien.net/service/board/park/19318287?od=T31&po=0&category=0&groupCd=",
-            "score": 37.63
+            "rank": 49,
+            "title": "계엄 때 군인이었던 명지대 학생 조희대 탄핵필요하다",
+            "url": "https://www.clien.net/service/board/park/19318590?od=T31&po=0&category=0&groupCd=",
+            "score": 55.48
           }
         ],
-        "first_seen": "2027-01-01T04:05:14.248893+09:00",
-        "last_seen": "2027-01-01T09:22:27.607303+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 14,
-        "change": -1
-      },
-      {
-        "id": "iba2719ef",
-        "title": "‘one’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "one"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 83.12,
-        "peak_score": 73.65,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "뽐뿌",
-            "rank": 27,
-            "title": "alldocube iplay70 mini pro에 one ui 9.0",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=androidtab&no=205868",
-            "score": 64.65
-          },
-          {
-            "source": "더쿠",
-            "rank": 76,
-            "title": "[2026 MBC 가요대제전] IVE 안유진 X ADP 우찬 - Only One (보아 커버)",
-            "url": "https://theqoo.net/hot/4447652794",
-            "score": 43.26
-          }
-        ],
-        "first_seen": "2027-01-01T04:05:14.248893+09:00",
-        "last_seen": "2027-01-01T04:05:14.248893+09:00",
+        "first_seen": "2026-10-03T17:31:33.747059+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": -1
+        "rank": 2,
+        "change": "NEW"
       },
       {
-        "id": "i4359f85d",
-        "title": "오늘 나온 신년 여론조사들",
+        "id": "i00e5b777",
+        "title": "文, 金에 화합 주문하며 '대학생 선동·오도됐다 규정하면 안돼'",
         "keywords": [
-          "나온",
-          "신년",
-          "여론조사들"
+          "선동",
+          "화합",
+          "대학생",
+          "오도됐다",
+          "안돼",
+          "주문하며",
+          "규정하면"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 83.06,
-        "peak_score": 73.59,
+        "score": 85.31,
+        "peak_score": 75.84,
         "appearances": 1,
         "sources": [
           "인벤",
@@ -687,152 +288,36 @@
         "posts": [
           {
             "source": "클리앙",
-            "rank": 26,
-            "title": "오늘 나온 신년 여론조사들",
-            "url": "https://www.clien.net/service/board/park/19318458?od=T31&po=0&category=0&groupCd=",
-            "score": 65.59
+            "rank": 14,
+            "title": "文, 金에 화합 주문하며 '대학생 선동·오도됐다 규정하면 안돼'",
+            "url": "https://www.clien.net/service/board/park/19318597?od=T31&po=0&category=0&groupCd=",
+            "score": 67.84
           },
           {
             "source": "인벤",
-            "rank": 28,
-            "title": "오늘 나온 신년 여론조사들",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770074",
-            "score": 65.37
+            "rank": 38,
+            "title": "文, 金에 화합 주문하며 대학생 선동·오도됐다 규정하면 안돼",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770214",
+            "score": 60.25
           }
         ],
-        "first_seen": "2027-01-01T16:32:40.370427+09:00",
-        "last_seen": "2027-01-01T16:32:40.370427+09:00",
+        "first_seen": "2027-01-02T01:00:02.869745+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -1
+        "rank": 3,
+        "change": "NEW"
       },
       {
-        "id": "ic315b929",
-        "title": "‘sbs’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i1f297e84",
+        "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "sbs"
-        ],
-        "source_count": 2,
-        "post_count": 7,
-        "score": 81.92,
-        "peak_score": 67.45,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 48,
-            "title": "SBS 드라마 '피라밋' 스페셜 티저",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769994",
-            "score": 55.45
-          },
-          {
-            "source": "더쿠",
-            "rank": 57,
-            "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
-            "url": "https://theqoo.net/hot/4447745420",
-            "score": 52.58
-          }
-        ],
-        "first_seen": "2026-12-22T08:39:49.687976+09:00",
-        "last_seen": "2027-01-01T12:16:30.645082+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 7,
-        "rank": 17,
-        "change": -1
-      },
-      {
-        "id": "ibb35f05f",
-        "title": "‘어떻게’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "어떻게"
+          "10년"
         ],
         "source_count": 2,
         "post_count": 3,
-        "score": 79.81,
-        "peak_score": 69.34,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 37,
-            "title": "헌재에서 가/부 탄핵 결과 나오면 어떻게 될까요",
-            "url": "https://www.clien.net/service/board/park/19318292?od=T31&po=0&category=0&groupCd=",
-            "score": 59.34
-          },
-          {
-            "source": "인벤",
-            "rank": 49,
-            "title": "설문: 대학생 시국선언, 시민들은 어떻게 보십니까",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769903",
-            "score": 55.13
-          }
-        ],
-        "first_seen": "2026-09-28T19:49:36.308484+09:00",
-        "last_seen": "2027-01-01T09:22:27.607303+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 18,
-        "change": -1
-      },
-      {
-        "id": "icf79215f",
-        "title": "1월 1일 금요일 날씨 + 운세",
-        "keywords": [
-          "운세",
-          "1일",
-          "1월"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 78.08,
-        "peak_score": 68.61,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 31,
-            "title": "1월 1일 금요일 날씨 + 운세",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769925",
-            "score": 60.61
-          },
-          {
-            "source": "더쿠",
-            "rank": 45,
-            "title": "🍀1월 1일 별자리/띠별 운세🍀",
-            "url": "https://theqoo.net/hot/4447700399",
-            "score": 56.89
-          }
-        ],
-        "first_seen": "2027-01-01T09:22:27.607303+09:00",
-        "last_seen": "2027-01-01T09:22:27.607303+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -1
-      },
-      {
-        "id": "i2272efa7",
-        "title": "‘리센느’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "리센느"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 75.2,
-        "peak_score": 65.73,
+        "score": 84.72,
+        "peak_score": 74.25,
         "appearances": 1,
         "sources": [
           "뽐뿌",
@@ -840,26 +325,64 @@
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 44,
-            "title": "[Special Clip] RESCENE (리센느) 2027 새해 인사 영상",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769997",
-            "score": 56.73
+            "source": "뽐뿌",
+            "rank": 22,
+            "title": "김어준 \"10대 극우화, 보수가 10년 이상 기획했다\"",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246747",
+            "score": 64.25
           },
           {
-            "source": "뽐뿌",
-            "rank": 51,
-            "title": "리센느 방송 3사 무대 꾸민거보니까 왜 스케줄 없다고한줄 알겠다",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=rescene&no=4054",
-            "score": 54.4
+            "source": "인벤",
+            "rank": 77,
+            "title": "사장님 한마디에 술집 10년 단골 된 이유",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770205",
+            "score": 42.2
           }
         ],
-        "first_seen": "2026-09-27T12:58:49.050910+09:00",
-        "last_seen": "2027-01-01T12:16:30.645082+09:00",
+        "first_seen": "2027-01-02T01:00:02.869745+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
+        "rank": 4,
+        "change": "NEW"
+      },
+      {
+        "id": "iae209e51",
+        "title": "‘충격적인’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "충격적인"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 77.0,
+        "peak_score": 67.53,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "더쿠",
+            "rank": 43,
+            "title": "본방으로 보니 더 충격적인 임영웅 & 현봉식 '거리에서' 사기극 (풀버전)",
+            "url": "https://theqoo.net/hot/4448233295",
+            "score": 58.53
+          },
+          {
+            "source": "클리앙",
+            "rank": 95,
+            "title": "이사 2개월 만에 알게 된 충격적인 사실.",
+            "url": "https://www.clien.net/service/board/park/19318564?od=T31&po=0&category=0&groupCd=",
+            "score": 34.21
+          }
+        ],
+        "first_seen": "2026-10-10T06:11:57.425375+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 20,
-        "change": -1
+        "rank": 5,
+        "change": "NEW"
       }
     ],
     "weekly": [
@@ -906,15 +429,15 @@
       },
       {
         "id": "i1060e3b1",
-        "title": "‘조희대가’ 관련 글이 여러 커뮤니티에서 화제",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "조희대가"
+          "조희대"
         ],
         "source_count": 3,
         "post_count": 5,
-        "score": 124.12,
+        "score": 124.6,
         "peak_score": 99.61,
-        "appearances": 9,
+        "appearances": 10,
         "sources": [
           "디시인사이드",
           "뽐뿌",
@@ -925,20 +448,20 @@
           {
             "source": "뽐뿌",
             "rank": 3,
-            "title": "[50억] 대법원이 조희대가 국민 세금으로 먹은 밥값을 가지고 사기를 쳤네요.",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10245511",
-            "score": 78.79
+            "title": "조희대 천대엽 한 방에 잡을 묘수 찾아낸 김경호 변호사",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246760",
+            "score": 73.71
           },
           {
-            "source": "인벤",
-            "rank": 65,
-            "title": "조희대가 내린 가장 끔찍한 판결",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769802",
-            "score": 50.03
+            "source": "클리앙",
+            "rank": 49,
+            "title": "계엄 때 군인이었던 명지대 학생 조희대 탄핵필요하다",
+            "url": "https://www.clien.net/service/board/park/19318590?od=T31&po=0&category=0&groupCd=",
+            "score": 55.48
           }
         ],
         "first_seen": "2026-10-03T17:31:33.747059+09:00",
-        "last_seen": "2026-12-31T20:39:57.602406+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 2,
@@ -1203,9 +726,9 @@
         ],
         "source_count": 3,
         "post_count": 4,
-        "score": 110.42,
+        "score": 110.76,
         "peak_score": 85.22,
-        "appearances": 13,
+        "appearances": 14,
         "sources": [
           "더쿠",
           "디시인사이드",
@@ -1215,31 +738,24 @@
         ],
         "posts": [
           {
-            "source": "인벤",
-            "rank": 16,
-            "title": "이재명 대통령의 연말인사와 지지층에게 도움과 결집호소",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769814",
-            "score": 67.22
-          },
-          {
             "source": "클리앙",
-            "rank": 27,
-            "title": "이재명 대통렁님을 공격하는 이유",
-            "url": "https://www.clien.net/service/board/park/19318099?od=T31&po=0&category=0&groupCd=",
-            "score": 62.43
+            "rank": 2,
+            "title": "이재명 대통령을 찍은 이유 단 한가지.",
+            "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
+            "score": 74.46
           },
           {
-            "source": "더쿠",
-            "rank": 50,
-            "title": "[속보] 전국 대학생 대표자회의 \"이재명 입장 밝혀야…8일 2차 총궐기\"",
-            "url": "https://theqoo.net/hot/4447377003",
-            "score": 53.74
+            "source": "인벤",
+            "rank": 17,
+            "title": "2016년 이재명 성남 시장님 잘 지내십니까?",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770227",
+            "score": 66.69
           }
         ],
         "first_seen": "2026-09-27T13:38:37.715424+09:00",
-        "last_seen": "2026-12-31T20:39:57.602406+09:00",
-        "latest_source_count": 3,
-        "latest_post_count": 4,
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
         "rank": 9,
         "change": 0
       },
@@ -1906,6 +1422,82 @@
         "change": 0
       },
       {
+        "id": "i039fd79c",
+        "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "이재명"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 94.93,
+        "peak_score": 84.46,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 2,
+            "title": "이재명 대통령을 찍은 이유 단 한가지.",
+            "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
+            "score": 74.46
+          },
+          {
+            "source": "인벤",
+            "rank": 17,
+            "title": "2016년 이재명 성남 시장님 잘 지내십니까?",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770227",
+            "score": 66.69
+          }
+        ],
+        "first_seen": "2026-09-27T13:38:37.715424+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
+        "rank": 5,
+        "change": "NEW"
+      },
+      {
+        "id": "i1060e3b1",
+        "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "조희대"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 92.18,
+        "peak_score": 82.71,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 3,
+            "title": "조희대 천대엽 한 방에 잡을 묘수 찾아낸 김경호 변호사",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246760",
+            "score": 73.71
+          },
+          {
+            "source": "클리앙",
+            "rank": 49,
+            "title": "계엄 때 군인이었던 명지대 학생 조희대 탄핵필요하다",
+            "url": "https://www.clien.net/service/board/park/19318590?od=T31&po=0&category=0&groupCd=",
+            "score": 55.48
+          }
+        ],
+        "first_seen": "2026-10-03T17:31:33.747059+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 6,
+        "change": "NEW"
+      },
+      {
         "id": "i6a048271",
         "title": "‘kbs’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
@@ -1940,8 +1532,8 @@
         "last_seen": "2027-01-01T09:22:27.607303+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 5,
-        "change": 0
+        "rank": 7,
+        "change": -2
       },
       {
         "id": "ibe65703e",
@@ -1978,8 +1570,8 @@
         "last_seen": "2027-01-01T12:16:30.645082+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 6,
-        "change": 0
+        "rank": 8,
+        "change": -2
       },
       {
         "id": "icd157463",
@@ -2016,8 +1608,8 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 7,
-        "change": 0
+        "rank": 9,
+        "change": -2
       },
       {
         "id": "ife021da2",
@@ -2054,8 +1646,8 @@
         "last_seen": "2027-01-01T12:16:30.645082+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 8,
-        "change": 0
+        "rank": 10,
+        "change": -2
       },
       {
         "id": "i9a08c679",
@@ -2095,8 +1687,8 @@
         "last_seen": "2027-01-01T20:38:01.186820+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": 1
+        "rank": 11,
+        "change": -2
       },
       {
         "id": "ib341f5ee",
@@ -2133,8 +1725,90 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 10,
-        "change": -1
+        "rank": 12,
+        "change": -2
+      },
+      {
+        "id": "i00e5b777",
+        "title": "文, 金에 화합 주문하며 '대학생 선동·오도됐다 규정하면 안돼'",
+        "keywords": [
+          "선동",
+          "화합",
+          "대학생",
+          "오도됐다",
+          "안돼",
+          "주문하며",
+          "규정하면"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 85.31,
+        "peak_score": 75.84,
+        "appearances": 1,
+        "sources": [
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 14,
+            "title": "文, 金에 화합 주문하며 '대학생 선동·오도됐다 규정하면 안돼'",
+            "url": "https://www.clien.net/service/board/park/19318597?od=T31&po=0&category=0&groupCd=",
+            "score": 67.84
+          },
+          {
+            "source": "인벤",
+            "rank": 38,
+            "title": "文, 金에 화합 주문하며 대학생 선동·오도됐다 규정하면 안돼",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770214",
+            "score": 60.25
+          }
+        ],
+        "first_seen": "2027-01-02T01:00:02.869745+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 13,
+        "change": "NEW"
+      },
+      {
+        "id": "i1f297e84",
+        "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "10년"
+        ],
+        "source_count": 2,
+        "post_count": 3,
+        "score": 84.72,
+        "peak_score": 74.25,
+        "appearances": 1,
+        "sources": [
+          "뽐뿌",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "뽐뿌",
+            "rank": 22,
+            "title": "김어준 \"10대 극우화, 보수가 10년 이상 기획했다\"",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246747",
+            "score": 64.25
+          },
+          {
+            "source": "인벤",
+            "rank": 77,
+            "title": "사장님 한마디에 술집 10년 단골 된 이유",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770205",
+            "score": 42.2
+          }
+        ],
+        "first_seen": "2027-01-02T01:00:02.869745+09:00",
+        "last_seen": "2027-01-02T01:00:02.869745+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 3,
+        "rank": 14,
+        "change": "NEW"
       },
       {
         "id": "i24ae49e9",
@@ -2174,8 +1848,8 @@
         "last_seen": "2027-01-01T07:40:25.816940+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 11,
-        "change": 0
+        "rank": 15,
+        "change": -4
       },
       {
         "id": "i6968d8ae",
@@ -2212,8 +1886,8 @@
         "last_seen": "2027-01-01T20:38:01.186820+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": "NEW"
+        "rank": 16,
+        "change": -4
       },
       {
         "id": "if9cd266d",
@@ -2250,8 +1924,8 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 13,
-        "change": -1
+        "rank": 17,
+        "change": -4
       },
       {
         "id": "ief3133bb",
@@ -2290,8 +1964,8 @@
         "last_seen": "2027-01-01T09:22:27.607303+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 14,
-        "change": -1
+        "rank": 18,
+        "change": -4
       },
       {
         "id": "iba2719ef",
@@ -2328,8 +2002,8 @@
         "last_seen": "2027-01-01T04:05:14.248893+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": -1
+        "rank": 19,
+        "change": -4
       },
       {
         "id": "i4359f85d",
@@ -2368,162 +2042,8 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 16,
-        "change": -1
-      },
-      {
-        "id": "ic315b929",
-        "title": "‘sbs’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "sbs"
-        ],
-        "source_count": 2,
-        "post_count": 7,
-        "score": 81.92,
-        "peak_score": 67.45,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 48,
-            "title": "SBS 드라마 '피라밋' 스페셜 티저",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769994",
-            "score": 55.45
-          },
-          {
-            "source": "더쿠",
-            "rank": 57,
-            "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
-            "url": "https://theqoo.net/hot/4447745420",
-            "score": 52.58
-          }
-        ],
-        "first_seen": "2026-12-22T08:39:49.687976+09:00",
-        "last_seen": "2027-01-01T12:16:30.645082+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 7,
-        "rank": 17,
-        "change": -1
-      },
-      {
-        "id": "ibb35f05f",
-        "title": "‘어떻게’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "어떻게"
-        ],
-        "source_count": 2,
-        "post_count": 3,
-        "score": 79.81,
-        "peak_score": 69.34,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 37,
-            "title": "헌재에서 가/부 탄핵 결과 나오면 어떻게 될까요",
-            "url": "https://www.clien.net/service/board/park/19318292?od=T31&po=0&category=0&groupCd=",
-            "score": 59.34
-          },
-          {
-            "source": "인벤",
-            "rank": 49,
-            "title": "설문: 대학생 시국선언, 시민들은 어떻게 보십니까",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769903",
-            "score": 55.13
-          }
-        ],
-        "first_seen": "2026-09-28T19:49:36.308484+09:00",
-        "last_seen": "2027-01-01T09:22:27.607303+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 3,
-        "rank": 18,
-        "change": -1
-      },
-      {
-        "id": "icf79215f",
-        "title": "1월 1일 금요일 날씨 + 운세",
-        "keywords": [
-          "운세",
-          "1일",
-          "1월"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 78.08,
-        "peak_score": 68.61,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 31,
-            "title": "1월 1일 금요일 날씨 + 운세",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769925",
-            "score": 60.61
-          },
-          {
-            "source": "더쿠",
-            "rank": 45,
-            "title": "🍀1월 1일 별자리/띠별 운세🍀",
-            "url": "https://theqoo.net/hot/4447700399",
-            "score": 56.89
-          }
-        ],
-        "first_seen": "2027-01-01T09:22:27.607303+09:00",
-        "last_seen": "2027-01-01T09:22:27.607303+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
-        "rank": 19,
-        "change": -1
-      },
-      {
-        "id": "i2272efa7",
-        "title": "‘리센느’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "리센느"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 75.2,
-        "peak_score": 65.73,
-        "appearances": 1,
-        "sources": [
-          "뽐뿌",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 44,
-            "title": "[Special Clip] RESCENE (리센느) 2027 새해 인사 영상",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769997",
-            "score": 56.73
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 51,
-            "title": "리센느 방송 3사 무대 꾸민거보니까 왜 스케줄 없다고한줄 알겠다",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=rescene&no=4054",
-            "score": 54.4
-          }
-        ],
-        "first_seen": "2026-09-27T12:58:49.050910+09:00",
-        "last_seen": "2027-01-01T12:16:30.645082+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": -1
+        "change": -4
       }
     ]
   }
