@@ -3,7 +3,7 @@
   "period": "daily",
   "key": "2027-01-01",
   "label": "2027년 01월 01일",
-  "collected_at": "2027-01-01T09:22:27.607303+09:00",
+  "collected_at": "2027-01-01T12:16:30.645082+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
     {
@@ -51,16 +51,15 @@
     },
     {
       "id": "i4605a36e",
-      "title": "MBC 가요대제전 A2O lite",
+      "title": "‘가요대제전’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "가요대제전",
-        "mbc"
+        "가요대제전"
       ],
       "source_count": 2,
       "post_count": 4,
-      "score": 110.93,
+      "score": 112.05,
       "peak_score": 96.0,
-      "appearances": 3,
+      "appearances": 4,
       "sources": [
         "더쿠",
         "인벤"
@@ -68,30 +67,23 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 4,
+          "rank": 17,
           "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
           "url": "https://theqoo.net/hot/4447775367",
-          "score": 80.84
+          "score": 65.89
         },
         {
           "source": "인벤",
-          "rank": 57,
-          "title": "MBC 가요대제전 A2O lite",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2769909",
-          "score": 51.47
-        },
-        {
-          "source": "더쿠",
-          "rank": 86,
-          "title": "[2026 MBC 가요대제전] IVE 안유진 X ADP 우찬 - Only One (보아 커버)",
-          "url": "https://theqoo.net/hot/4447652794",
-          "score": 38.11
+          "rank": 27,
+          "title": "가요대제전 ITZY 유나",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769981",
+          "score": 62.37
         }
       ],
       "first_seen": "2027-01-01T04:05:14.248893+09:00",
-      "last_seen": "2027-01-01T09:22:27.607303+09:00",
+      "last_seen": "2027-01-01T12:16:30.645082+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
+      "latest_post_count": 2,
       "rank": 2,
       "change": 0
     },
@@ -172,7 +164,7 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 4,
-      "change": "NEW"
+      "change": 0
     },
     {
       "id": "i6a048271",
@@ -210,7 +202,121 @@
       "latest_source_count": 2,
       "latest_post_count": 2,
       "rank": 5,
-      "change": -1
+      "change": 0
+    },
+    {
+      "id": "ibe65703e",
+      "title": "‘가짜뉴스’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "가짜뉴스"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 90.2,
+      "peak_score": 80.73,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 10,
+          "title": "국회 국정감사 증언, 증인 선서 거부한 고위공직자 - 가짜뉴스 아닙니다.",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2770000",
+          "score": 71.73
+        },
+        {
+          "source": "클리앙",
+          "rank": 34,
+          "title": "가짜뉴스 잡는다는 한준호.행안부엔 서울대 철학과?",
+          "url": "https://www.clien.net/service/board/park/19318355?od=T31&po=0&category=0&groupCd=",
+          "score": 60.48
+        }
+      ],
+      "first_seen": "2027-01-01T12:16:30.645082+09:00",
+      "last_seen": "2027-01-01T12:16:30.645082+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 6,
+      "change": "NEW"
+    },
+    {
+      "id": "ife021da2",
+      "title": "‘난리난’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "난리난"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 89.0,
+      "peak_score": 79.53,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "뽐뿌"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 11,
+          "title": "중국에서 보이콧한다고 난리난 신작드라마",
+          "url": "https://theqoo.net/hot/4447863531",
+          "score": 70.53
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 79,
+          "title": "최근 난리난 건강보험공단 ㄷ",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29424",
+          "score": 40.8
+        }
+      ],
+      "first_seen": "2026-09-29T11:40:38.000414+09:00",
+      "last_seen": "2027-01-01T12:16:30.645082+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 7,
+      "change": "NEW"
+    },
+    {
+      "id": "i9a08c679",
+      "title": "‘에스파’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "에스파"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 84.36,
+      "peak_score": 74.89,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 17,
+          "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
+          "url": "https://theqoo.net/hot/4447775367",
+          "score": 65.89
+        },
+        {
+          "source": "인벤",
+          "rank": 52,
+          "title": "카리나 땡땡이 검스 (에스파)",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769978",
+          "score": 53.57
+        }
+      ],
+      "first_seen": "2027-01-01T12:16:30.645082+09:00",
+      "last_seen": "2027-01-01T12:16:30.645082+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
+      "change": "NEW"
     },
     {
       "id": "i24ae49e9",
@@ -250,8 +356,8 @@
       "last_seen": "2027-01-01T07:40:25.816940+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 6,
-      "change": -1
+      "rank": 9,
+      "change": -3
     },
     {
       "id": "ief3133bb",
@@ -290,8 +396,8 @@
       "last_seen": "2027-01-01T09:22:27.607303+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 7,
-      "change": 0
+      "rank": 10,
+      "change": -3
     },
     {
       "id": "iba2719ef",
@@ -328,8 +434,46 @@
       "last_seen": "2027-01-01T04:05:14.248893+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 8,
-      "change": -2
+      "rank": 11,
+      "change": -3
+    },
+    {
+      "id": "ic315b929",
+      "title": "‘sbs’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "sbs"
+      ],
+      "source_count": 2,
+      "post_count": 7,
+      "score": 81.92,
+      "peak_score": 67.45,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 48,
+          "title": "SBS 드라마 '피라밋' 스페셜 티저",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769994",
+          "score": 55.45
+        },
+        {
+          "source": "더쿠",
+          "rank": 57,
+          "title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
+          "url": "https://theqoo.net/hot/4447745420",
+          "score": 52.58
+        }
+      ],
+      "first_seen": "2026-12-22T08:39:49.687976+09:00",
+      "last_seen": "2027-01-01T12:16:30.645082+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 7,
+      "rank": 12,
+      "change": "NEW"
     },
     {
       "id": "ibb35f05f",
@@ -366,8 +510,8 @@
       "last_seen": "2027-01-01T09:22:27.607303+09:00",
       "latest_source_count": 2,
       "latest_post_count": 3,
-      "rank": 9,
-      "change": "NEW"
+      "rank": 13,
+      "change": -4
     },
     {
       "id": "icf79215f",
@@ -406,7 +550,45 @@
       "last_seen": "2027-01-01T09:22:27.607303+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 10,
+      "rank": 14,
+      "change": -4
+    },
+    {
+      "id": "i2272efa7",
+      "title": "‘리센느’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "리센느"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 75.2,
+      "peak_score": 65.73,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 44,
+          "title": "[Special Clip] RESCENE (리센느) 2027 새해 인사 영상",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769997",
+          "score": 56.73
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 51,
+          "title": "리센느 방송 3사 무대 꾸민거보니까 왜 스케줄 없다고한줄 알겠다",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=rescene&no=4054",
+          "score": 54.4
+        }
+      ],
+      "first_seen": "2026-09-27T12:58:49.050910+09:00",
+      "last_seen": "2027-01-01T12:16:30.645082+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 15,
       "change": "NEW"
     },
     {
@@ -444,8 +626,8 @@
       "last_seen": "2027-01-01T07:40:25.816940+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 11,
-      "change": -3
+      "rank": 16,
+      "change": -5
     },
     {
       "id": "ib7de7f0a",
@@ -484,8 +666,47 @@
       "last_seen": "2027-01-01T07:40:25.816940+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 12,
-      "change": -3
+      "rank": 17,
+      "change": -5
+    },
+    {
+      "id": "ieaebee8a",
+      "title": "ㅇㅎ) 요즘 핫한 운동법",
+      "keywords": [
+        "운동법",
+        "핫한"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 61.41,
+      "peak_score": 51.94,
+      "appearances": 1,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 74,
+          "title": "ㅇㅎ) 요즘 핫한 운동법",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2769966",
+          "score": 43.94
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 75,
+          "title": "(후방) 요즘 핫한 운동법.mp4",
+          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=801736",
+          "score": 43.82
+        }
+      ],
+      "first_seen": "2027-01-01T12:16:30.645082+09:00",
+      "last_seen": "2027-01-01T12:16:30.645082+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 18,
+      "change": "NEW"
     }
   ]
 }
