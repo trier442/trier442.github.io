@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "collected_at": "2027-01-01T16:32:40.370427+09:00",
+  "collected_at": "2027-01-01T20:38:01.186820+09:00",
   "timezone": "Asia/Seoul",
   "period_basis": {
     "realtime": "현재 여러 커뮤니티에서 동시에 포착된 이슈",
@@ -11,49 +11,50 @@
   "rankings": {
     "realtime": [
       {
-        "id": "icd157463",
-        "title": "‘새해인사’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i9a08c679",
+        "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
         "keywords": [
-          "새해인사"
+          "윈터",
+          "에스파"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 79.89,
-        "peak_score": 79.89,
+        "score": 76.9,
+        "peak_score": 76.9,
         "appearances": 1,
         "sources": [
-          "더쿠",
-          "뽐뿌"
+          "뽐뿌",
+          "클리앙"
         ],
         "posts": [
           {
-            "source": "뽐뿌",
-            "rank": 12,
-            "title": "국회의원 박은정 새해인사.jpg",
-            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246256",
-            "score": 70.89
+            "source": "클리앙",
+            "rank": 17,
+            "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
+            "url": "https://www.clien.net/service/board/park/19318540?od=T31&po=0&category=0&groupCd=",
+            "score": 68.9
           },
           {
-            "source": "더쿠",
-            "rank": 39,
-            "title": "양양군수 새해인사 영상 도랏",
-            "url": "https://theqoo.net/hot/4447882440",
-            "score": 59.58
+            "source": "뽐뿌",
+            "rank": 78,
+            "title": "에스파 윈터 ,2억 기부",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246324",
+            "score": 43.5
           }
         ],
         "rank": 1,
         "change": "NEW"
       },
       {
-        "id": "ib341f5ee",
-        "title": "‘현봉식’ 관련 글이 여러 커뮤니티에서 화제",
+        "id": "i6968d8ae",
+        "title": "‘제주도’ 관련 글이 여러 커뮤니티에서 화제",
         "keywords": [
-          "현봉식"
+          "제주도"
         ],
         "source_count": 2,
         "post_count": 2,
-        "score": 77.61,
-        "peak_score": 77.61,
+        "score": 74.42,
+        "peak_score": 74.42,
         "appearances": 1,
         "sources": [
           "더쿠",
@@ -62,192 +63,20 @@
         "posts": [
           {
             "source": "인벤",
-            "rank": 14,
-            "title": "소리On) 의외로 노래 존나 잘부르는 현봉식",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770072",
-            "score": 68.61
+            "rank": 26,
+            "title": "제주도 기름 유출 사태 민심 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770144",
+            "score": 65.42
           },
           {
             "source": "더쿠",
-            "rank": 86,
-            "title": "일본인, 중국인들까지 제대로 속아버린 현봉식 & 임영웅의 사기극(?)",
-            "url": "https://theqoo.net/hot/4447880359",
-            "score": 39.42
+            "rank": 93,
+            "title": "생각보다 훨씬 심각한 제주도 상황.jpg",
+            "url": "https://theqoo.net/hot/4447899408",
+            "score": 35.16
           }
         ],
         "rank": 2,
-        "change": "NEW"
-      },
-      {
-        "id": "if9cd266d",
-        "title": "‘미얀마’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "미얀마"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 74.05,
-        "peak_score": 74.05,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "뽐뿌"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 29,
-            "title": "[속보] 가수 비, 유엔 인권 특별보고관 만류에도 미얀마 공연 강행",
-            "url": "https://theqoo.net/hot/4447900972",
-            "score": 65.05
-          },
-          {
-            "source": "뽐뿌",
-            "rank": 87,
-            "title": "비, 미얀마 공연 논란 해명…\"정치적 목적 없는 순수 민간 행사\"",
-            "url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_broadcast&no=440963",
-            "score": 39.17
-          }
-        ],
-        "rank": 3,
-        "change": "NEW"
-      },
-      {
-        "id": "i4359f85d",
-        "title": "오늘 나온 신년 여론조사들",
-        "keywords": [
-          "나온",
-          "신년",
-          "여론조사들"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 73.59,
-        "peak_score": 73.59,
-        "appearances": 1,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "클리앙",
-            "rank": 26,
-            "title": "오늘 나온 신년 여론조사들",
-            "url": "https://www.clien.net/service/board/park/19318458?od=T31&po=0&category=0&groupCd=",
-            "score": 65.59
-          },
-          {
-            "source": "인벤",
-            "rank": 28,
-            "title": "오늘 나온 신년 여론조사들",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770074",
-            "score": 65.37
-          }
-        ],
-        "rank": 4,
-        "change": "NEW"
-      },
-      {
-        "id": "i4605a36e",
-        "title": "‘가요대제전’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "가요대제전"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 65.73,
-        "peak_score": 65.73,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 48,
-            "title": "가요대제전 프로미스나인 공연",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770076",
-            "score": 56.73
-          },
-          {
-            "source": "더쿠",
-            "rank": 85,
-            "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
-            "url": "https://theqoo.net/hot/4447775367",
-            "score": 40.63
-          }
-        ],
-        "rank": 5,
-        "change": -1
-      },
-      {
-        "id": "i0c5d6d6b",
-        "title": "‘당황한’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "당황한"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 50.02,
-        "peak_score": 50.02,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 83,
-            "title": "예상치못한 한국인의 그윽함에 당황한 일본인",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770050",
-            "score": 41.02
-          },
-          {
-            "source": "더쿠",
-            "rank": 85,
-            "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
-            "url": "https://theqoo.net/hot/4447775367",
-            "score": 40.63
-          }
-        ],
-        "rank": 6,
-        "change": "NEW"
-      },
-      {
-        "id": "i3ccc2d51",
-        "title": "‘일본인’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "일본인"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 50.02,
-        "peak_score": 50.02,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 83,
-            "title": "예상치못한 한국인의 그윽함에 당황한 일본인",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2770050",
-            "score": 41.02
-          },
-          {
-            "source": "더쿠",
-            "rank": 86,
-            "title": "일본인, 중국인들까지 제대로 속아버린 현봉식 & 임영웅의 사기극(?)",
-            "url": "https://theqoo.net/hot/4447880359",
-            "score": 39.42
-          }
-        ],
-        "rank": 7,
         "change": "NEW"
       }
     ],
@@ -524,7 +353,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 7,
-        "change": "NEW"
+        "change": 0
       },
       {
         "id": "ife021da2",
@@ -562,7 +391,48 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 8,
-        "change": -1
+        "change": 0
+      },
+      {
+        "id": "i9a08c679",
+        "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
+        "keywords": [
+          "윈터",
+          "에스파"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 88.39,
+        "peak_score": 76.9,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 17,
+            "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
+            "url": "https://www.clien.net/service/board/park/19318540?od=T31&po=0&category=0&groupCd=",
+            "score": 68.9
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 78,
+            "title": "에스파 윈터 ,2억 기부",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246324",
+            "score": 43.5
+          }
+        ],
+        "first_seen": "2027-01-01T12:16:30.645082+09:00",
+        "last_seen": "2027-01-01T20:38:01.186820+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 9,
+        "change": 1
       },
       {
         "id": "ib341f5ee",
@@ -599,46 +469,8 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": "NEW"
-      },
-      {
-        "id": "i9a08c679",
-        "title": "‘에스파’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "에스파"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 84.36,
-        "peak_score": 74.89,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 17,
-            "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
-            "url": "https://theqoo.net/hot/4447775367",
-            "score": 65.89
-          },
-          {
-            "source": "인벤",
-            "rank": 52,
-            "title": "카리나 땡땡이 검스 (에스파)",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769978",
-            "score": 53.57
-          }
-        ],
-        "first_seen": "2027-01-01T12:16:30.645082+09:00",
-        "last_seen": "2027-01-01T12:16:30.645082+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 10,
-        "change": -2
+        "change": -1
       },
       {
         "id": "i24ae49e9",
@@ -679,7 +511,45 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 11,
-        "change": -2
+        "change": 0
+      },
+      {
+        "id": "i6968d8ae",
+        "title": "‘제주도’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "제주도"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 83.89,
+        "peak_score": 74.42,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 26,
+            "title": "제주도 기름 유출 사태 민심 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770144",
+            "score": 65.42
+          },
+          {
+            "source": "더쿠",
+            "rank": 93,
+            "title": "생각보다 훨씬 심각한 제주도 상황.jpg",
+            "url": "https://theqoo.net/hot/4447899408",
+            "score": 35.16
+          }
+        ],
+        "first_seen": "2027-01-01T20:38:01.186820+09:00",
+        "last_seen": "2027-01-01T20:38:01.186820+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 12,
+        "change": "NEW"
       },
       {
         "id": "if9cd266d",
@@ -716,8 +586,8 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": "NEW"
+        "rank": 13,
+        "change": -1
       },
       {
         "id": "ief3133bb",
@@ -756,8 +626,8 @@
         "last_seen": "2027-01-01T09:22:27.607303+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 13,
-        "change": -3
+        "rank": 14,
+        "change": -1
       },
       {
         "id": "iba2719ef",
@@ -794,8 +664,8 @@
         "last_seen": "2027-01-01T04:05:14.248893+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": -3
+        "rank": 15,
+        "change": -1
       },
       {
         "id": "i4359f85d",
@@ -834,8 +704,8 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": "NEW"
+        "rank": 16,
+        "change": -1
       },
       {
         "id": "ic315b929",
@@ -872,8 +742,8 @@
         "last_seen": "2027-01-01T12:16:30.645082+09:00",
         "latest_source_count": 2,
         "latest_post_count": 7,
-        "rank": 16,
-        "change": -4
+        "rank": 17,
+        "change": -1
       },
       {
         "id": "ibb35f05f",
@@ -910,8 +780,8 @@
         "last_seen": "2027-01-01T09:22:27.607303+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 17,
-        "change": -4
+        "rank": 18,
+        "change": -1
       },
       {
         "id": "icf79215f",
@@ -950,8 +820,8 @@
         "last_seen": "2027-01-01T09:22:27.607303+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 18,
-        "change": -4
+        "rank": 19,
+        "change": -1
       },
       {
         "id": "i2272efa7",
@@ -988,46 +858,8 @@
         "last_seen": "2027-01-01T12:16:30.645082+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 19,
-        "change": -4
-      },
-      {
-        "id": "i3ba581fa",
-        "title": "‘정미년’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "정미년"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 74.8,
-        "peak_score": 63.31,
-        "appearances": 2,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 57,
-            "title": "정미년 새해 다들 양껏 복 많이 받으세요!",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769885",
-            "score": 47.84
-          },
-          {
-            "source": "클리앙",
-            "rank": 99,
-            "title": "2027년 정미년 새해 복 많이 받으세요~!",
-            "url": "https://www.clien.net/service/board/park/19318236?od=T31&po=0&category=0&groupCd=",
-            "score": 11.73
-          }
-        ],
-        "first_seen": "2027-01-01T04:05:14.248893+09:00",
-        "last_seen": "2027-01-01T07:40:25.816940+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": -4
+        "change": -1
       }
     ],
     "weekly": [
@@ -2185,7 +2017,7 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 7,
-        "change": "NEW"
+        "change": 0
       },
       {
         "id": "ife021da2",
@@ -2223,7 +2055,48 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 8,
-        "change": -1
+        "change": 0
+      },
+      {
+        "id": "i9a08c679",
+        "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
+        "keywords": [
+          "윈터",
+          "에스파"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 88.39,
+        "peak_score": 76.9,
+        "appearances": 2,
+        "sources": [
+          "더쿠",
+          "뽐뿌",
+          "인벤",
+          "클리앙"
+        ],
+        "posts": [
+          {
+            "source": "클리앙",
+            "rank": 17,
+            "title": "지상파에 생일 광고 넣은 에스파 윈터 팬덤",
+            "url": "https://www.clien.net/service/board/park/19318540?od=T31&po=0&category=0&groupCd=",
+            "score": 68.9
+          },
+          {
+            "source": "뽐뿌",
+            "rank": 78,
+            "title": "에스파 윈터 ,2억 기부",
+            "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246324",
+            "score": 43.5
+          }
+        ],
+        "first_seen": "2027-01-01T12:16:30.645082+09:00",
+        "last_seen": "2027-01-01T20:38:01.186820+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 9,
+        "change": 1
       },
       {
         "id": "ib341f5ee",
@@ -2260,46 +2133,8 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 9,
-        "change": "NEW"
-      },
-      {
-        "id": "i9a08c679",
-        "title": "‘에스파’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "에스파"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 84.36,
-        "peak_score": 74.89,
-        "appearances": 1,
-        "sources": [
-          "더쿠",
-          "인벤"
-        ],
-        "posts": [
-          {
-            "source": "더쿠",
-            "rank": 17,
-            "title": "가요대제전 광고 리스트 보고 당황한 에스파 윈터",
-            "url": "https://theqoo.net/hot/4447775367",
-            "score": 65.89
-          },
-          {
-            "source": "인벤",
-            "rank": 52,
-            "title": "카리나 땡땡이 검스 (에스파)",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769978",
-            "score": 53.57
-          }
-        ],
-        "first_seen": "2027-01-01T12:16:30.645082+09:00",
-        "last_seen": "2027-01-01T12:16:30.645082+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 10,
-        "change": -2
+        "change": -1
       },
       {
         "id": "i24ae49e9",
@@ -2340,7 +2175,45 @@
         "latest_source_count": 2,
         "latest_post_count": 2,
         "rank": 11,
-        "change": -2
+        "change": 0
+      },
+      {
+        "id": "i6968d8ae",
+        "title": "‘제주도’ 관련 글이 여러 커뮤니티에서 화제",
+        "keywords": [
+          "제주도"
+        ],
+        "source_count": 2,
+        "post_count": 2,
+        "score": 83.89,
+        "peak_score": 74.42,
+        "appearances": 1,
+        "sources": [
+          "더쿠",
+          "인벤"
+        ],
+        "posts": [
+          {
+            "source": "인벤",
+            "rank": 26,
+            "title": "제주도 기름 유출 사태 민심 근황",
+            "url": "https://www.inven.co.kr/board/webzine/2097/2770144",
+            "score": 65.42
+          },
+          {
+            "source": "더쿠",
+            "rank": 93,
+            "title": "생각보다 훨씬 심각한 제주도 상황.jpg",
+            "url": "https://theqoo.net/hot/4447899408",
+            "score": 35.16
+          }
+        ],
+        "first_seen": "2027-01-01T20:38:01.186820+09:00",
+        "last_seen": "2027-01-01T20:38:01.186820+09:00",
+        "latest_source_count": 2,
+        "latest_post_count": 2,
+        "rank": 12,
+        "change": "NEW"
       },
       {
         "id": "if9cd266d",
@@ -2377,8 +2250,8 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 12,
-        "change": "NEW"
+        "rank": 13,
+        "change": -1
       },
       {
         "id": "ief3133bb",
@@ -2417,8 +2290,8 @@
         "last_seen": "2027-01-01T09:22:27.607303+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 13,
-        "change": -3
+        "rank": 14,
+        "change": -1
       },
       {
         "id": "iba2719ef",
@@ -2455,8 +2328,8 @@
         "last_seen": "2027-01-01T04:05:14.248893+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 14,
-        "change": -3
+        "rank": 15,
+        "change": -1
       },
       {
         "id": "i4359f85d",
@@ -2495,8 +2368,8 @@
         "last_seen": "2027-01-01T16:32:40.370427+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 15,
-        "change": "NEW"
+        "rank": 16,
+        "change": -1
       },
       {
         "id": "ic315b929",
@@ -2533,8 +2406,8 @@
         "last_seen": "2027-01-01T12:16:30.645082+09:00",
         "latest_source_count": 2,
         "latest_post_count": 7,
-        "rank": 16,
-        "change": -4
+        "rank": 17,
+        "change": -1
       },
       {
         "id": "ibb35f05f",
@@ -2571,8 +2444,8 @@
         "last_seen": "2027-01-01T09:22:27.607303+09:00",
         "latest_source_count": 2,
         "latest_post_count": 3,
-        "rank": 17,
-        "change": -4
+        "rank": 18,
+        "change": -1
       },
       {
         "id": "icf79215f",
@@ -2611,8 +2484,8 @@
         "last_seen": "2027-01-01T09:22:27.607303+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 18,
-        "change": -4
+        "rank": 19,
+        "change": -1
       },
       {
         "id": "i2272efa7",
@@ -2649,46 +2522,8 @@
         "last_seen": "2027-01-01T12:16:30.645082+09:00",
         "latest_source_count": 2,
         "latest_post_count": 2,
-        "rank": 19,
-        "change": -4
-      },
-      {
-        "id": "i3ba581fa",
-        "title": "‘정미년’ 관련 글이 여러 커뮤니티에서 화제",
-        "keywords": [
-          "정미년"
-        ],
-        "source_count": 2,
-        "post_count": 2,
-        "score": 74.8,
-        "peak_score": 63.31,
-        "appearances": 2,
-        "sources": [
-          "인벤",
-          "클리앙"
-        ],
-        "posts": [
-          {
-            "source": "인벤",
-            "rank": 57,
-            "title": "정미년 새해 다들 양껏 복 많이 받으세요!",
-            "url": "https://www.inven.co.kr/board/webzine/2097/2769885",
-            "score": 47.84
-          },
-          {
-            "source": "클리앙",
-            "rank": 99,
-            "title": "2027년 정미년 새해 복 많이 받으세요~!",
-            "url": "https://www.clien.net/service/board/park/19318236?od=T31&po=0&category=0&groupCd=",
-            "score": 11.73
-          }
-        ],
-        "first_seen": "2027-01-01T04:05:14.248893+09:00",
-        "last_seen": "2027-01-01T07:40:25.816940+09:00",
-        "latest_source_count": 2,
-        "latest_post_count": 2,
         "rank": 20,
-        "change": -4
+        "change": -1
       }
     ]
   }
