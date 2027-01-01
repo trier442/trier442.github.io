@@ -3,9 +3,48 @@
   "period": "daily",
   "key": "2027-01-02",
   "label": "2027년 01월 02일",
-  "collected_at": "2027-01-02T01:00:02.869745+09:00",
+  "collected_at": "2027-01-02T04:02:34.029483+09:00",
   "timezone": "Asia/Seoul",
   "issues": [
+    {
+      "id": "i1f297e84",
+      "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "10년",
+        "김어준"
+      ],
+      "source_count": 2,
+      "post_count": 3,
+      "score": 98.13,
+      "peak_score": 85.64,
+      "appearances": 2,
+      "sources": [
+        "뽐뿌",
+        "인벤"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 6,
+          "title": "김어준, 청년 보수화 10년 계획 - 여당 당혹",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2770252",
+          "score": 76.64
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 41,
+          "title": "김어준 \"10대 극우화, 보수가 10년 이상 기획했다\"",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246747",
+          "score": 56.88
+        }
+      ],
+      "first_seen": "2027-01-02T01:00:02.869745+09:00",
+      "last_seen": "2027-01-02T04:02:34.029483+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 1,
+      "change": 3
+    },
     {
       "id": "i039fd79c",
       "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
@@ -13,10 +52,10 @@
         "이재명"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 94.93,
+      "post_count": 4,
+      "score": 97.95,
       "peak_score": 84.46,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "인벤",
         "클리앙"
@@ -24,25 +63,25 @@
       "posts": [
         {
           "source": "클리앙",
-          "rank": 2,
+          "rank": 8,
           "title": "이재명 대통령을 찍은 이유 단 한가지.",
           "url": "https://www.clien.net/service/board/park/19318618?od=T31&po=0&category=0&groupCd=",
-          "score": 74.46
+          "score": 73.31
         },
         {
           "source": "인벤",
-          "rank": 17,
-          "title": "2016년 이재명 성남 시장님 잘 지내십니까?",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770227",
-          "score": 66.69
+          "rank": 21,
+          "title": "이재명 대통령님 화이팅!! 사랑합니다~~~",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2770261",
+          "score": 67.34
         }
       ],
       "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2027-01-02T01:00:02.869745+09:00",
+      "last_seen": "2027-01-02T04:02:34.029483+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 1,
-      "change": "NEW"
+      "latest_post_count": 4,
+      "rank": 2,
+      "change": -1
     },
     {
       "id": "i1060e3b1",
@@ -52,35 +91,35 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 92.18,
+      "score": 94.2,
       "peak_score": 82.71,
-      "appearances": 1,
+      "appearances": 2,
       "sources": [
         "뽐뿌",
         "클리앙"
       ],
       "posts": [
         {
-          "source": "뽐뿌",
-          "rank": 3,
-          "title": "조희대 천대엽 한 방에 잡을 묘수 찾아낸 김경호 변호사",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246760",
-          "score": 73.71
-        },
-        {
           "source": "클리앙",
-          "rank": 49,
+          "rank": 67,
           "title": "계엄 때 군인이었던 명지대 학생 조희대 탄핵필요하다",
           "url": "https://www.clien.net/service/board/park/19318590?od=T31&po=0&category=0&groupCd=",
-          "score": 55.48
+          "score": 47.02
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 94,
+          "title": "조희대 천대엽 한 방에 잡을 묘수 찾아낸 김경호 변호사",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246760",
+          "score": 37.71
         }
       ],
       "first_seen": "2026-10-03T17:31:33.747059+09:00",
-      "last_seen": "2027-01-02T01:00:02.869745+09:00",
+      "last_seen": "2027-01-02T04:02:34.029483+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 2,
-      "change": "NEW"
+      "rank": 3,
+      "change": -1
     },
     {
       "id": "i00e5b777",
@@ -123,19 +162,19 @@
       "last_seen": "2027-01-02T01:00:02.869745+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 3,
-      "change": "NEW"
+      "rank": 4,
+      "change": -1
     },
     {
-      "id": "i1f297e84",
-      "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "i2c099e33",
+      "title": "‘외국인’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "10년"
+        "외국인"
       ],
       "source_count": 2,
-      "post_count": 3,
-      "score": 84.72,
-      "peak_score": 74.25,
+      "post_count": 2,
+      "score": 85.12,
+      "peak_score": 75.65,
       "appearances": 1,
       "sources": [
         "뽐뿌",
@@ -143,25 +182,66 @@
       ],
       "posts": [
         {
-          "source": "뽐뿌",
+          "source": "인벤",
           "rank": 22,
-          "title": "김어준 \"10대 극우화, 보수가 10년 이상 기획했다\"",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246747",
-          "score": 64.25
+          "title": "ㅅㅍ)듄3 개재밌게 본 거 같은 외국인ㅋㅋㅋ",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2770255",
+          "score": 66.65
+        },
+        {
+          "source": "뽐뿌",
+          "rank": 53,
+          "title": "한국이 진짜 안전한지 실험한 외국인 mp4",
+          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246656",
+          "score": 51.95
+        }
+      ],
+      "first_seen": "2026-10-02T04:00:21.148239+09:00",
+      "last_seen": "2027-01-02T04:02:34.029483+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 5,
+      "change": "NEW"
+    },
+    {
+      "id": "i6d87d9e3",
+      "title": "2027년에 데뷔 예정인 아이돌들",
+      "keywords": [
+        "예정인",
+        "2027년에",
+        "데뷔",
+        "아이돌들"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 82.28,
+      "peak_score": 72.81,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "클리앙",
+          "rank": 26,
+          "title": "2027년에 데뷔 예정인 아이돌들",
+          "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
+          "score": 64.81
         },
         {
           "source": "인벤",
-          "rank": 77,
-          "title": "사장님 한마디에 술집 10년 단골 된 이유",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770205",
-          "score": 42.2
+          "rank": 33,
+          "title": "2027년에 데뷔 예정인 아이돌들",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
+          "score": 60.63
         }
       ],
-      "first_seen": "2027-01-02T01:00:02.869745+09:00",
-      "last_seen": "2027-01-02T01:00:02.869745+09:00",
+      "first_seen": "2027-01-02T04:02:34.029483+09:00",
+      "last_seen": "2027-01-02T04:02:34.029483+09:00",
       "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 4,
+      "latest_post_count": 2,
+      "rank": 6,
       "change": "NEW"
     },
     {
@@ -199,7 +279,45 @@
       "last_seen": "2027-01-02T01:00:02.869745+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 5,
+      "rank": 7,
+      "change": -2
+    },
+    {
+      "id": "i89b385da",
+      "title": "‘노래를’ 관련 글이 여러 커뮤니티에서 화제",
+      "keywords": [
+        "노래를"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 70.68,
+      "peak_score": 61.21,
+      "appearances": 1,
+      "sources": [
+        "더쿠",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "더쿠",
+          "rank": 52,
+          "title": "노래를 너무 잘해서 반응 좋은 '성시경의 고막남친' 임영웅 미니콘서트 무대모음",
+          "url": "https://theqoo.net/hot/4448244521",
+          "score": 52.21
+        },
+        {
+          "source": "클리앙",
+          "rank": 63,
+          "title": "[자작] 새해 기념으로 노래를 한 곡 만들어 봤습니다 (자작곡, 뮤직비디오)",
+          "url": "https://www.clien.net/service/board/park/19318620?od=T31&po=0&category=0&groupCd=",
+          "score": 49.06
+        }
+      ],
+      "first_seen": "2027-01-02T04:02:34.029483+09:00",
+      "last_seen": "2027-01-02T04:02:34.029483+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 8,
       "change": "NEW"
     }
   ]
