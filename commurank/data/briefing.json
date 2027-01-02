@@ -1,779 +1,427 @@
 {
   "version": 1,
-  "date": "2027-01-02",
-  "label": "2027년 01월 02일",
-  "collected_at": "2027-01-02T23:36:47.985137+09:00",
+  "date": "2027-01-03",
+  "label": "2027년 01월 03일",
+  "collected_at": "2027-01-03T01:39:42.916744+09:00",
   "timezone": "Asia/Seoul",
-  "overview": "오늘 가장 두드러진 이슈는 ‘‘이재명’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #이란. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
+  "overview": "오늘 가장 두드러진 이슈는 ‘‘당근에’ 관련 글이 여러 커뮤니티에서 화제’입니다. 실시간 키워드 상위: #vs. 직전 수집 대비 급상승 글 5개를 별도로 추적 중입니다.",
   "stats": {
-    "sources": 4,
-    "ok_sources": 4,
+    "sources": 3,
+    "ok_sources": 3,
     "cached_sources": 0,
     "realtime_posts": 100,
     "daily_posts": 100,
-    "daily_issues": 20,
-    "keywords": 20,
-    "top100_views": 6359919,
-    "top100_comments": 28047
+    "daily_issues": 3,
+    "keywords": 13,
+    "top100_views": 1280231,
+    "top100_comments": 8450
   },
   "highlights": [
     {
       "type": "issue",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "text": "2개 커뮤니티에서 4개 관련 인기글이 포착됐습니다.",
-      "issue_id": "i039fd79c"
+      "title": "‘당근에’ 관련 글이 여러 커뮤니티에서 화제",
+      "text": "2개 커뮤니티에서 2개 관련 인기글이 포착됐습니다.",
+      "issue_id": "ief056f17"
     },
     {
       "type": "post",
-      "title": "이화영은 억울하게 구속되어 있는게 아닙니다.",
-      "text": "클리앙에서 현재 상위권에 오른 인기글입니다.",
-      "url": "https://www.clien.net/service/board/park/19318624?od=T31&po=0&category=0&groupCd="
+      "title": "친엄마 발인날 헬스장 간 게 미친놈이래",
+      "text": "인벤에서 현재 상위권에 오른 인기글입니다.",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770515"
     },
     {
       "type": "keyword",
-      "title": "#이란",
-      "text": "3개 커뮤니티 · 5개 인기글에서 함께 등장했습니다.",
-      "keyword": "이란"
+      "title": "#vs",
+      "text": "2개 커뮤니티 · 3개 인기글에서 함께 등장했습니다.",
+      "keyword": "vs"
     }
   ],
   "top_posts": [
     {
-      "title": "이화영은 억울하게 구속되어 있는게 아닙니다.",
+      "title": "친엄마 발인날 헬스장 간 게 미친놈이래",
+      "source": "인벤",
+      "category": "이슈",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770515",
+      "first_seen": "2027-01-03T01:39:42.916744+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 81.87,
+      "max_views": 2308,
+      "max_likes": 0,
+      "max_comments": 13,
+      "appearances": 1,
+      "score": 91.26,
+      "views": 2308,
+      "likes": 0,
+      "comments": 13,
+      "change": "NEW"
+    },
+    {
+      "title": "대법원장 업무추진비 연도별 집행액",
+      "source": "클리앙",
+      "category": "생활",
+      "url": "https://www.clien.net/service/board/park/19319004?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2027-01-03T01:39:42.916744+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 81.19,
+      "max_views": 1765,
+      "max_likes": 4,
+      "max_comments": 27,
+      "appearances": 1,
+      "score": 90.58,
+      "views": 1765,
+      "likes": 4,
+      "comments": 27,
+      "change": "NEW"
+    },
+    {
+      "title": "분위기가 꽤 바뀌었더군요. 학생들 도대체 뭔 소리하는 거냐고..",
       "source": "클리앙",
       "category": "이슈",
-      "url": "https://www.clien.net/service/board/park/19318624?od=T31&po=0&category=0&groupCd=",
-      "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T09:41:50.502765+09:00",
-      "peak_score": 86.4,
-      "max_views": 7485,
-      "max_likes": 12,
-      "max_comments": 52,
-      "appearances": 3,
-      "score": 96.01,
-      "views": 7485,
-      "likes": 12,
-      "comments": 52,
-      "change": 0
-    },
-    {
-      "title": "한국이 진짜 안전한지 실험한 외국인 mp4",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246656",
-      "first_seen": "2027-01-02T01:00:02.869745+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "peak_score": 87.23,
-      "max_views": 29680,
-      "max_likes": 4,
-      "max_comments": 101,
-      "appearances": 2,
-      "score": 95.8,
-      "views": 29680,
-      "likes": 4,
-      "comments": 101,
-      "change": 0
-    },
-    {
-      "title": "[단독] \"진짜, 멍뭉커플이 탄생했다\"…박보영♥공명, 연상연하 데이트",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4448336422",
-      "first_seen": "2027-01-02T11:44:49.409614+09:00",
-      "last_seen": "2027-01-02T18:39:32.808781+09:00",
-      "peak_score": 84.68,
-      "max_views": 128819,
-      "max_likes": 0,
-      "max_comments": 928,
-      "appearances": 3,
-      "score": 95.04,
-      "views": 128819,
-      "likes": 0,
-      "comments": 928,
-      "change": 0
-    },
-    {
-      "title": "날씨때문에 난리났다는 평창휴게소 근황",
-      "source": "더쿠",
-      "category": "이슈",
-      "url": "https://theqoo.net/hot/4448280638",
-      "first_seen": "2027-01-02T07:08:34.973796+09:00",
-      "last_seen": "2027-01-02T16:13:33.379159+09:00",
-      "peak_score": 84.0,
-      "max_views": 114444,
-      "max_likes": 0,
-      "max_comments": 346,
-      "appearances": 4,
-      "score": 94.6,
-      "views": 114444,
-      "likes": 0,
-      "comments": 346,
-      "change": 0
-    },
-    {
-      "title": "충격이라는 삼성전자 영업이익 근황 ㄷ.jpg",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246619",
-      "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T07:08:34.973796+09:00",
-      "peak_score": 85.23,
-      "max_views": 32004,
-      "max_likes": 6,
-      "max_comments": 68,
-      "appearances": 2,
-      "score": 94.05,
-      "views": 32004,
-      "likes": 6,
-      "comments": 68,
-      "change": 0
-    },
-    {
-      "title": "안쓰는 글픽카드 간만에 나눔할까합니다",
-      "source": "인벤",
-      "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770423",
-      "first_seen": "2027-01-02T18:39:32.808781+09:00",
-      "last_seen": "2027-01-02T18:39:32.808781+09:00",
-      "peak_score": 84.74,
-      "max_views": 1298,
-      "max_likes": 19,
-      "max_comments": 42,
+      "url": "https://www.clien.net/service/board/park/19318996?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2027-01-03T01:39:42.916744+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 80.27,
+      "max_views": 3398,
+      "max_likes": 13,
+      "max_comments": 19,
       "appearances": 1,
-      "score": 93.71,
-      "views": 1298,
-      "likes": 19,
-      "comments": 42,
-      "change": 0
+      "score": 89.66,
+      "views": 3398,
+      "likes": 13,
+      "comments": 19,
+      "change": "NEW"
     },
     {
-      "title": "이게 사실이면 노벨 의학상 감 아닌가요?",
-      "source": "뽐뿌",
+      "title": "지금 케톡에서 플타는 중인 오늘 뜬 박보영 공명 디패기사 충격적 사실...(삭제하면 디패가 범인)",
+      "source": "더쿠",
       "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246719",
-      "first_seen": "2027-01-02T01:00:02.869745+09:00",
-      "last_seen": "2027-01-02T07:08:34.973796+09:00",
-      "peak_score": 84.13,
-      "max_views": 21510,
-      "max_likes": 5,
-      "max_comments": 59,
+      "url": "https://theqoo.net/hot/4448625956",
+      "first_seen": "2027-01-02T23:36:47.985137+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 78.53,
+      "max_views": 95495,
+      "max_likes": 0,
+      "max_comments": 629,
       "appearances": 2,
-      "score": 92.95,
-      "views": 21510,
-      "likes": 5,
-      "comments": 59,
-      "change": 0
+      "score": 88.73,
+      "views": 95495,
+      "likes": 0,
+      "comments": 629,
+      "change": 16
     },
     {
-      "title": "로또 세금 ㅈ 되네",
-      "source": "뽐뿌",
+      "title": "해열제 먹여 어린이집 보냈다고 아동학대라는 남편",
+      "source": "인벤",
+      "category": "생활",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770501",
+      "first_seen": "2027-01-02T23:36:47.985137+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 78.07,
+      "max_views": 2909,
+      "max_likes": 0,
+      "max_comments": 25,
+      "appearances": 2,
+      "score": 88.27,
+      "views": 2909,
+      "likes": 0,
+      "comments": 25,
+      "change": 18
+    },
+    {
+      "title": "중고지만 인생 드림카 샀습니다 축하해주세요",
+      "source": "클리앙",
       "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246764",
-      "first_seen": "2027-01-02T01:00:02.869745+09:00",
-      "last_seen": "2027-01-02T07:08:34.973796+09:00",
-      "peak_score": 82.46,
-      "max_views": 22642,
-      "max_likes": 2,
-      "max_comments": 71,
-      "appearances": 2,
-      "score": 91.28,
-      "views": 22642,
-      "likes": 2,
-      "comments": 71,
-      "change": 0
+      "url": "https://www.clien.net/service/board/park/19319012?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2027-01-03T01:39:42.916744+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 77.09,
+      "max_views": 1304,
+      "max_likes": 3,
+      "max_comments": 7,
+      "appearances": 1,
+      "score": 86.48,
+      "views": 1304,
+      "likes": 3,
+      "comments": 7,
+      "change": "NEW"
     },
     {
-      "title": "요새 외제차 망해가고있죠?",
-      "source": "뽐뿌",
-      "category": "이슈",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986417",
-      "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T07:08:34.973796+09:00",
-      "peak_score": 81.66,
-      "max_views": 23046,
-      "max_likes": 2,
-      "max_comments": 66,
+      "title": "현 사회를 보여주는 풍자짤",
+      "source": "인벤",
+      "category": "유머",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770508",
+      "first_seen": "2027-01-02T23:36:47.985137+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 73.38,
+      "max_views": 3036,
+      "max_likes": 4,
+      "max_comments": 8,
       "appearances": 2,
-      "score": 90.48,
-      "views": 23046,
-      "likes": 2,
-      "comments": 66,
-      "change": 0
+      "score": 83.58,
+      "views": 3036,
+      "likes": 4,
+      "comments": 8,
+      "change": "NEW"
     },
     {
-      "title": "카더라) 현재 중국과 미국에서 도는 비야디 (BYD) 파산 찌라시",
+      "title": "숯가마 200만원 구인업체, 이번엔 주방보조 구인 논란.",
       "source": "인벤",
       "category": "이슈",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770381",
-      "first_seen": "2027-01-02T16:13:33.379159+09:00",
-      "last_seen": "2027-01-02T18:39:32.808781+09:00",
-      "peak_score": 80.52,
-      "max_views": 6531,
-      "max_likes": 0,
-      "max_comments": 36,
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770506",
+      "first_seen": "2027-01-02T23:36:47.985137+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 72.34,
+      "max_views": 2859,
+      "max_likes": 1,
+      "max_comments": 10,
       "appearances": 2,
-      "score": 90.3,
-      "views": 6531,
-      "likes": 0,
-      "comments": 36,
-      "change": 0
+      "score": 82.54,
+      "views": 2859,
+      "likes": 1,
+      "comments": 10,
+      "change": 41
+    },
+    {
+      "title": "술캠 갔다가 아침에 미군한테 수치 당함",
+      "source": "인벤",
+      "category": "유머",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770514",
+      "first_seen": "2027-01-03T01:39:42.916744+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 72.86,
+      "max_views": 3053,
+      "max_likes": 1,
+      "max_comments": 6,
+      "appearances": 1,
+      "score": 82.25,
+      "views": 3053,
+      "likes": 1,
+      "comments": 6,
+      "change": "NEW"
+    },
+    {
+      "title": "건강보험공단 사태는 정권이 날아갈 사안입니다.",
+      "source": "클리앙",
+      "category": "생활",
+      "url": "https://www.clien.net/service/board/park/19318982?od=T31&po=0&category=0&groupCd=",
+      "first_seen": "2027-01-02T23:36:47.985137+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "peak_score": 71.73,
+      "max_views": 3679,
+      "max_likes": 24,
+      "max_comments": 19,
+      "appearances": 2,
+      "score": 81.93,
+      "views": 3679,
+      "likes": 24,
+      "comments": 19,
+      "change": 45
     }
   ],
   "rising": [
     {
       "source": "더쿠",
-      "title": "탈코르셋 운동 성공한거 맞음 그래서 이젠 화장 안해도 안색 지적하는 것도 매너 없단 인식으로 자리잡고 화장 안해도 예전처럼 뭐라고 안함",
-      "url": "https://theqoo.net/hot/4448520692",
+      "title": "[로이터 속보] 이라크 남부, 석유 수출 전면 중단.. 유가 폭등 예약 ㅎㄷㄷ",
+      "url": "https://theqoo.net/hot/4448680771",
       "category": "이슈",
-      "views": 76209,
+      "views": 37208,
       "likes": 0,
-      "comments": 797,
-      "score": 57.11,
-      "change": 0,
-      "current_rank": 48,
+      "comments": 385,
+      "score": 64.37,
+      "change": 10,
+      "current_rank": 22,
       "new_entry": false,
-      "delta_views": 57601,
+      "delta_views": 32304,
       "delta_likes": 0,
-      "delta_comments": 460,
-      "rank_gain": 0,
-      "rising_score": 90.0,
+      "delta_comments": 315,
+      "rank_gain": 10,
+      "rising_score": 96.67,
       "rising_rank": 1,
-      "window_minutes": 297
-    },
-    {
-      "source": "더쿠",
-      "title": "지금 케톡에서 플타는 중인 오늘 뜬 박보영 공명 디패기사 충격적 사실...(삭제하면 디패가 범인)",
-      "url": "https://theqoo.net/hot/4448625956",
-      "category": "이슈",
-      "views": 73150,
-      "likes": 0,
-      "comments": 554,
-      "score": 78.53,
-      "change": "NEW",
-      "current_rank": 1,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.98,
-      "rising_rank": 2,
-      "window_minutes": 297
-    },
-    {
-      "source": "인벤",
-      "title": "해열제 먹여 어린이집 보냈다고 아동학대라는 남편",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770501",
-      "category": "생활",
-      "views": 1117,
-      "likes": 0,
-      "comments": 18,
-      "score": 78.07,
-      "change": "NEW",
-      "current_rank": 2,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 74.79,
-      "rising_rank": 3,
-      "window_minutes": 297
-    },
-    {
-      "source": "인벤",
-      "title": "숯가마 200만원 구인업체, 이번엔 주방보조 구인 논란.",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770506",
-      "category": "이슈",
-      "views": 579,
-      "likes": 0,
-      "comments": 8,
-      "score": 72.34,
-      "change": "NEW",
-      "current_rank": 3,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 72.38,
-      "rising_rank": 4,
-      "window_minutes": 297
+      "window_minutes": 123
     },
     {
       "source": "클리앙",
       "title": "건강보험공단 사태는 정권이 날아갈 사안입니다.",
       "url": "https://www.clien.net/service/board/park/19318982?od=T31&po=0&category=0&groupCd=",
       "category": "생활",
-      "views": 773,
-      "likes": 7,
-      "comments": 2,
-      "score": 71.73,
-      "change": "NEW",
-      "current_rank": 4,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
+      "views": 3679,
+      "likes": 24,
+      "comments": 19,
+      "score": 64.95,
+      "change": 0,
+      "current_rank": 18,
+      "new_entry": false,
+      "delta_views": 2906,
+      "delta_likes": 17,
+      "delta_comments": 17,
       "rank_gain": 0,
-      "rising_score": 72.13,
-      "rising_rank": 5,
-      "window_minutes": 297
+      "rising_score": 95.2,
+      "rising_rank": 2,
+      "window_minutes": 123
     },
     {
       "source": "인벤",
-      "title": "건설안전산업기사 문제 질문 좀",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770504",
-      "category": "이슈",
-      "views": 553,
-      "likes": 0,
+      "title": "현 사회를 보여주는 풍자짤",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770508",
+      "category": "유머",
+      "views": 3036,
+      "likes": 4,
       "comments": 8,
-      "score": 69.49,
-      "change": "NEW",
-      "current_rank": 5,
-      "new_entry": true,
-      "delta_views": 0,
-      "delta_likes": 0,
-      "delta_comments": 0,
-      "rank_gain": 0,
-      "rising_score": 71.19,
-      "rising_rank": 6,
-      "window_minutes": 297
+      "score": 73.38,
+      "change": 28,
+      "current_rank": 6,
+      "new_entry": false,
+      "delta_views": 2819,
+      "delta_likes": 4,
+      "delta_comments": 8,
+      "rank_gain": 28,
+      "rising_score": 94.23,
+      "rising_rank": 3,
+      "window_minutes": 123
     },
     {
-      "source": "더쿠",
-      "title": "디자이너 바뀌고 매출 엄청 올랐다는 샤넬 요즘 감성.jpg",
-      "url": "https://theqoo.net/hot/4448589445",
+      "source": "인벤",
+      "title": "미국의 이란 폭격. MOAB 위력",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770493",
       "category": "이슈",
-      "views": 69745,
+      "views": 4381,
       "likes": 0,
-      "comments": 414,
-      "score": 69.21,
-      "change": "NEW",
-      "current_rank": 6,
-      "new_entry": true,
-      "delta_views": 0,
+      "comments": 14,
+      "score": 62.06,
+      "change": 0,
+      "current_rank": 24,
+      "new_entry": false,
+      "delta_views": 2599,
       "delta_likes": 0,
-      "delta_comments": 0,
+      "delta_comments": 7,
       "rank_gain": 0,
-      "rising_score": 71.07,
-      "rising_rank": 7,
-      "window_minutes": 297
+      "rising_score": 88.66,
+      "rising_rank": 4,
+      "window_minutes": 123
     },
     {
       "source": "더쿠",
       "title": "추적60분에서 다룬 2030 상대 빌라 떠넘기기 실태",
       "url": "https://theqoo.net/hot/4448663026",
       "category": "이슈",
-      "views": 31827,
+      "views": 62210,
       "likes": 0,
-      "comments": 262,
-      "score": 67.84,
-      "change": "NEW",
-      "current_rank": 7,
-      "new_entry": true,
-      "delta_views": 0,
+      "comments": 418,
+      "score": 69.21,
+      "change": 0,
+      "current_rank": 12,
+      "new_entry": false,
+      "delta_views": 30383,
       "delta_likes": 0,
-      "delta_comments": 0,
+      "delta_comments": 156,
       "rank_gain": 0,
-      "rising_score": 70.49,
-      "rising_rank": 8,
-      "window_minutes": 297
+      "rising_score": 88.46,
+      "rising_rank": 5,
+      "window_minutes": 123
     },
     {
-      "source": "뽐뿌",
-      "title": "삼전 닉스 실시간 추정가 ㄷ",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471701",
+      "source": "클리앙",
+      "title": "AI가 발전해도 대한민국에서 망하지 않을 직업. 의사",
+      "url": "https://www.clien.net/service/board/park/19318985?od=T31&po=0&category=0&groupCd=",
       "category": "이슈",
-      "views": 3851,
-      "likes": 2,
+      "views": 2419,
+      "likes": 1,
       "comments": 12,
-      "score": 67.84,
-      "change": "NEW",
-      "current_rank": 8,
-      "new_entry": true,
-      "delta_views": 0,
+      "score": 53.89,
+      "change": 0,
+      "current_rank": 46,
+      "new_entry": false,
+      "delta_views": 1974,
       "delta_likes": 0,
-      "delta_comments": 0,
+      "delta_comments": 10,
       "rank_gain": 0,
-      "rising_score": 70.49,
-      "rising_rank": 9,
-      "window_minutes": 297
+      "rising_score": 86.9,
+      "rising_rank": 6,
+      "window_minutes": 123
+    },
+    {
+      "source": "더쿠",
+      "title": "파스타면 비싼거 쓰는 거 이해할 수 없다는 파브리",
+      "url": "https://theqoo.net/hot/4448652649",
+      "category": "유머",
+      "views": 52037,
+      "likes": 0,
+      "comments": 353,
+      "score": 59.05,
+      "change": 0,
+      "current_rank": 37,
+      "new_entry": false,
+      "delta_views": 26233,
+      "delta_likes": 0,
+      "delta_comments": 144,
+      "rank_gain": 0,
+      "rising_score": 80.77,
+      "rising_rank": 7,
+      "window_minutes": 123
     },
     {
       "source": "인벤",
-      "title": "삼국지3(1992년작) 해봤습니다.",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770495",
-      "category": "게임",
-      "views": 962,
-      "likes": 5,
-      "comments": 8,
-      "score": 67.56,
-      "change": "NEW",
-      "current_rank": 9,
-      "new_entry": true,
-      "delta_views": 0,
+      "title": "연예인 얼굴 크기",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770490",
+      "category": "연예",
+      "views": 4956,
+      "likes": 0,
+      "comments": 9,
+      "score": 54.11,
+      "change": 0,
+      "current_rank": 45,
+      "new_entry": false,
+      "delta_views": 2860,
       "delta_likes": 0,
-      "delta_comments": 0,
+      "delta_comments": 2,
       "rank_gain": 0,
-      "rising_score": 70.38,
+      "rising_score": 79.17,
+      "rising_rank": 8,
+      "window_minutes": 123
+    },
+    {
+      "source": "클리앙",
+      "title": "머스크가 트위터 인수후에 x는 어마어마하게 커졌네요",
+      "url": "https://www.clien.net/service/board/park/19318984?od=T31&po=0&category=0&groupCd=",
+      "category": "이슈",
+      "views": 2257,
+      "likes": 0,
+      "comments": 6,
+      "score": 54.7,
+      "change": 0,
+      "current_rank": 44,
+      "new_entry": false,
+      "delta_views": 1773,
+      "delta_likes": 0,
+      "delta_comments": 5,
+      "rank_gain": 0,
+      "rising_score": 78.63,
+      "rising_rank": 9,
+      "window_minutes": 123
+    },
+    {
+      "source": "인벤",
+      "title": "당근에 올라온 월 200만원 구인 공고",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770492",
+      "category": "이슈",
+      "views": 3457,
+      "likes": 0,
+      "comments": 19,
+      "score": 61.92,
+      "change": 0,
+      "current_rank": 28,
+      "new_entry": false,
+      "delta_views": 1733,
+      "delta_likes": 0,
+      "delta_comments": 9,
+      "rank_gain": 0,
+      "rising_score": 78.45,
       "rising_rank": 10,
-      "window_minutes": 297
+      "window_minutes": 123
     }
   ],
   "issues": [
     {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명"
-      ],
-      "source_count": 2,
-      "post_count": 4,
-      "score": 105.07,
-      "peak_score": 89.02,
-      "appearances": 4,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 75,
-          "title": "이재명 한국은행 사태 한 짤 요약",
-          "url": "https://www.clien.net/service/board/park/19318936?od=T31&po=0&category=0&groupCd=",
-          "score": 43.33
-        },
-        {
-          "source": "인벤",
-          "rank": 100,
-          "title": "이재명 대통령 떡국 영상 ‘20대 ‘85.4%’ 부정평가’ 자막 삭제 후 재게시 빈축",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770468",
-          "score": 33.74
-        }
-      ],
-      "first_seen": "2026-09-27T13:38:37.715424+09:00",
-      "last_seen": "2027-01-02T23:36:47.985137+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 3,
-      "rank": 1,
-      "change": 0
-    },
-    {
-      "id": "i1ba3dd92",
-      "title": "‘건보공단’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "건보공단"
-      ],
-      "source_count": 2,
-      "post_count": 4,
-      "score": 101.18,
-      "peak_score": 89.71,
-      "appearances": 1,
-      "sources": [
-        "더쿠",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 2,
-          "title": "건보공단 슈킹건은 4050이 직장인총회를 열어야 합니다",
-          "url": "https://www.clien.net/service/board/park/19318696?od=T31&po=0&category=0&groupCd=",
-          "score": 78.71
-        },
-        {
-          "source": "더쿠",
-          "rank": 71,
-          "title": "5·6급 직원을 4급으로 입력해 월급 더 타간 건보공단",
-          "url": "https://theqoo.net/hot/4448215780",
-          "score": 38.63
-        }
-      ],
-      "first_seen": "2027-01-02T11:44:49.409614+09:00",
-      "last_seen": "2027-01-02T11:44:49.409614+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 4,
-      "rank": 2,
-      "change": 0
-    },
-    {
-      "id": "i1f297e84",
-      "title": "‘10년’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "10년",
-        "김어준"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 98.13,
-      "peak_score": 85.64,
-      "appearances": 2,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 6,
-          "title": "김어준, 청년 보수화 10년 계획 - 여당 당혹",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770252",
-          "score": 76.64
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 41,
-          "title": "김어준 \"10대 극우화, 보수가 10년 이상 기획했다\"",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246747",
-          "score": 56.88
-        }
-      ],
-      "first_seen": "2027-01-02T01:00:02.869745+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 3,
-      "change": 0
-    },
-    {
-      "id": "i1060e3b1",
-      "title": "‘조희대’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "조희대"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 94.2,
-      "peak_score": 82.71,
-      "appearances": 2,
-      "sources": [
-        "뽐뿌",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 67,
-          "title": "계엄 때 군인이었던 명지대 학생 조희대 탄핵필요하다",
-          "url": "https://www.clien.net/service/board/park/19318590?od=T31&po=0&category=0&groupCd=",
-          "score": 47.02
-        },
-        {
-          "source": "뽐뿌",
-          "rank": 94,
-          "title": "조희대 천대엽 한 방에 잡을 묘수 찾아낸 김경호 변호사",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246760",
-          "score": 37.71
-        }
-      ],
-      "first_seen": "2026-10-03T17:31:33.747059+09:00",
-      "last_seen": "2027-01-02T04:02:34.029483+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 4,
-      "change": 0
-    },
-    {
-      "id": "i70f39dd0",
-      "title": "‘byd’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "byd"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 92.03,
-      "peak_score": 82.56,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 5,
-          "title": "BYD 파산설 뜸 ㄷㄷ..jpg",
-          "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986498",
-          "score": 73.56
-        },
-        {
-          "source": "인벤",
-          "rank": 75,
-          "title": "카더라) 현재 중국과 미국에서 도는 비야디 (BYD) 파산 찌라시",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770381",
-          "score": 44.86
-        }
-      ],
-      "first_seen": "2027-01-02T18:39:32.808781+09:00",
-      "last_seen": "2027-01-02T18:39:32.808781+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 5,
-      "change": 0
-    },
-    {
-      "id": "i6d87d9e3",
-      "title": "2027년에 데뷔 예정인 아이돌들",
-      "keywords": [
-        "2027년에",
-        "아이돌들",
-        "데뷔",
-        "예정인"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 91.36,
-      "peak_score": 78.43,
-      "appearances": 3,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 58,
-          "title": "2027년에 데뷔 예정인 아이돌들",
-          "url": "https://www.clien.net/service/board/park/19318629?od=T31&po=0&category=0&groupCd=",
-          "score": 52.47
-        },
-        {
-          "source": "인벤",
-          "rank": 87,
-          "title": "2027년에 데뷔 예정인 아이돌들",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770254",
-          "score": 37.94
-        }
-      ],
-      "first_seen": "2027-01-02T04:02:34.029483+09:00",
-      "last_seen": "2027-01-02T09:41:50.502765+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 6,
-      "change": 0
-    },
-    {
-      "id": "i29f25407",
-      "title": "‘월요일’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "월요일"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 88.48,
-      "peak_score": 76.99,
-      "appearances": 2,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 51,
-          "title": "월요일 국장 큰일이네요.",
-          "url": "https://www.clien.net/service/board/park/19318650?od=T31&po=0&category=0&groupCd=",
-          "score": 50.5
-        },
-        {
-          "source": "인벤",
-          "rank": 90,
-          "title": "월요일 또 작살나겠네",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770276",
-          "score": 27.78
-        }
-      ],
-      "first_seen": "2026-11-23T01:25:27.602370+09:00",
-      "last_seen": "2027-01-02T11:44:49.409614+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 7,
-      "change": 0
-    },
-    {
-      "id": "if553a5cf",
-      "title": "‘트럼프’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "트럼프"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 86.93,
-      "peak_score": 73.0,
-      "appearances": 3,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 51,
-          "title": "[속보/더힐] 민주당, 트럼프 탄핵안 작성중. 1월3일 국회제출.",
-          "url": "https://www.clien.net/service/board/park/19318855?od=T31&po=0&category=0&groupCd=",
-          "score": 55.09
-        },
-        {
-          "source": "인벤",
-          "rank": 77,
-          "title": "트럼프, 결국 대규모 공습…이란 최고지도자 생사 불명 / JTBC 이 시각 뉴스룸",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770396",
-          "score": 43.65
-        }
-      ],
-      "first_seen": "2026-10-02T11:10:36.587418+09:00",
-      "last_seen": "2027-01-02T18:39:32.808781+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 8,
-      "change": 0
-    },
-    {
-      "id": "i00e5b777",
-      "title": "文, 金에 화합 주문하며 '대학생 선동·오도됐다 규정하면 안돼'",
-      "keywords": [
-        "선동",
-        "화합",
-        "대학생",
-        "오도됐다",
-        "안돼",
-        "주문하며",
-        "규정하면"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 85.31,
-      "peak_score": 75.84,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 14,
-          "title": "文, 金에 화합 주문하며 '대학생 선동·오도됐다 규정하면 안돼'",
-          "url": "https://www.clien.net/service/board/park/19318597?od=T31&po=0&category=0&groupCd=",
-          "score": 67.84
-        },
-        {
-          "source": "인벤",
-          "rank": 38,
-          "title": "文, 金에 화합 주문하며 대학생 선동·오도됐다 규정하면 안돼",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770214",
-          "score": 60.25
-        }
-      ],
-      "first_seen": "2027-01-02T01:00:02.869745+09:00",
-      "last_seen": "2027-01-02T01:00:02.869745+09:00",
-      "latest_source_count": 2,
-      "latest_post_count": 2,
-      "rank": 9,
-      "change": 0
-    },
-    {
       "id": "ief056f17",
       "title": "‘당근에’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
@@ -781,8 +429,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 85.22,
-      "peak_score": 75.75,
+      "score": 80.39,
+      "peak_score": 70.92,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -791,110 +439,40 @@
       "posts": [
         {
           "source": "인벤",
-          "rank": 12,
+          "rank": 28,
           "title": "당근에 올라온 월 200만원 구인 공고",
           "url": "https://www.inven.co.kr/board/webzine/2097/2770492",
-          "score": 66.75
+          "score": 61.92
         },
         {
           "source": "클리앙",
-          "rank": 47,
+          "rank": 84,
           "title": "스피커 시세를 보려고 당근에 들어갔는데 오우야.....",
           "url": "https://www.clien.net/service/board/park/19318960?od=T31&po=0&category=0&groupCd=",
-          "score": 57.21
+          "score": 28.67
         }
       ],
       "first_seen": "2027-01-02T23:36:47.985137+09:00",
-      "last_seen": "2027-01-02T23:36:47.985137+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
       "latest_source_count": 2,
       "latest_post_count": 2,
-      "rank": 10,
-      "change": "NEW"
-    }
-  ],
-  "realtime_issues": [
-    {
-      "id": "i039fd79c",
-      "title": "‘이재명’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "이재명"
-      ],
-      "source_count": 2,
-      "post_count": 3,
-      "score": 53.33,
-      "peak_score": 53.33,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "클리앙",
-          "rank": 75,
-          "title": "이재명 한국은행 사태 한 짤 요약",
-          "url": "https://www.clien.net/service/board/park/19318936?od=T31&po=0&category=0&groupCd=",
-          "score": 43.33
-        },
-        {
-          "source": "인벤",
-          "rank": 100,
-          "title": "이재명 대통령 떡국 영상 ‘20대 ‘85.4%’ 부정평가’ 자막 삭제 후 재게시 빈축",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770468",
-          "score": 33.74
-        }
-      ],
       "rank": 1,
-      "change": "NEW"
-    },
-    {
-      "id": "ief056f17",
-      "title": "‘당근에’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "당근에"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 75.75,
-      "peak_score": 75.75,
-      "appearances": 1,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "posts": [
-        {
-          "source": "인벤",
-          "rank": 12,
-          "title": "당근에 올라온 월 200만원 구인 공고",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770492",
-          "score": 66.75
-        },
-        {
-          "source": "클리앙",
-          "rank": 47,
-          "title": "스피커 시세를 보려고 당근에 들어갔는데 오우야.....",
-          "url": "https://www.clien.net/service/board/park/19318960?od=T31&po=0&category=0&groupCd=",
-          "score": 57.21
-        }
-      ],
-      "rank": 2,
-      "change": "NEW"
+      "change": 9
     },
     {
       "id": "i62eda18f",
-      "title": "운전자들 반가워할 소식...'우회전' 구조부터 바꾼다",
+      "title": "운전자들 반가워할 소식...'우회전' 구조부터 바꾼다 [자막뉴스]",
       "keywords": [
-        "우회전",
-        "구조부터",
         "바꾼다",
+        "우회전",
         "반가워할",
+        "구조부터",
         "운전자들"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 71.91,
-      "peak_score": 71.91,
+      "score": 61.89,
+      "peak_score": 52.42,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -902,56 +480,26 @@
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 18,
-          "title": "운전자들 반가워할 소식...'우회전' 구조부터 바꾼다",
-          "url": "https://www.clien.net/service/board/park/19318964?od=T31&po=0&category=0&groupCd=",
-          "score": 63.91
-        },
-        {
           "source": "더쿠",
-          "rank": 52,
+          "rank": 60,
           "title": "운전자들 반가워할 소식...'우회전' 구조부터 바꾼다 [자막뉴스]",
           "url": "https://theqoo.net/hot/4448585848",
-          "score": 55.05
-        }
-      ],
-      "rank": 3,
-      "change": "NEW"
-    },
-    {
-      "id": "i5c6da920",
-      "title": "‘중국에서’ 관련 글이 여러 커뮤니티에서 화제",
-      "keywords": [
-        "중국에서"
-      ],
-      "source_count": 2,
-      "post_count": 2,
-      "score": 71.88,
-      "peak_score": 71.88,
-      "appearances": 1,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "posts": [
-        {
-          "source": "뽐뿌",
-          "rank": 23,
-          "title": "중국에서 임금체불하다가 대참사 ㄷㄷ.jpg",
-          "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10247620",
-          "score": 62.88
+          "score": 44.42
         },
         {
-          "source": "인벤",
-          "rank": 80,
-          "title": "중국에서 1.2천만회 터진 애니, 한국인 반응은?",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770475",
-          "score": 40.68
+          "source": "클리앙",
+          "rank": 65,
+          "title": "운전자들 반가워할 소식...'우회전' 구조부터 바꾼다",
+          "url": "https://www.clien.net/service/board/park/19318964?od=T31&po=0&category=0&groupCd=",
+          "score": 40.21
         }
       ],
-      "rank": 4,
-      "change": "NEW"
+      "first_seen": "2027-01-02T23:36:47.985137+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 2,
+      "change": 14
     },
     {
       "id": "i4afad682",
@@ -961,8 +509,8 @@
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 69.24,
-      "peak_score": 69.24,
+      "score": 59.04,
+      "peak_score": 49.57,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -970,33 +518,77 @@
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 37,
-          "title": "집단으로 세배하는 윤어게인",
-          "url": "https://www.clien.net/service/board/park/19318976?od=T31&po=0&category=0&groupCd=",
-          "score": 60.24
-        },
-        {
           "source": "인벤",
-          "rank": 59,
+          "rank": 64,
           "title": "서울구치소 윤석열 독방 향해 '집단 세배'‥도심 흔든 \"윤어게인\"",
           "url": "https://www.inven.co.kr/board/webzine/2097/2770483",
-          "score": 52.77
+          "score": 40.57
+        },
+        {
+          "source": "클리앙",
+          "rank": 71,
+          "title": "집단으로 세배하는 윤어게인",
+          "url": "https://www.clien.net/service/board/park/19318976?od=T31&po=0&category=0&groupCd=",
+          "score": 36.67
         }
       ],
-      "rank": 5,
-      "change": "NEW"
-    },
+      "first_seen": "2026-12-27T17:41:42.743410+09:00",
+      "last_seen": "2027-01-03T01:39:42.916744+09:00",
+      "latest_source_count": 2,
+      "latest_post_count": 2,
+      "rank": 3,
+      "change": 16
+    }
+  ],
+  "realtime_issues": [
     {
-      "id": "i92288094",
-      "title": "‘헬스장’ 관련 글이 여러 커뮤니티에서 화제",
+      "id": "ief056f17",
+      "title": "‘당근에’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "헬스장"
+        "당근에"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 47.0,
-      "peak_score": 47.0,
+      "score": 70.92,
+      "peak_score": 70.92,
+      "appearances": 1,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "posts": [
+        {
+          "source": "인벤",
+          "rank": 28,
+          "title": "당근에 올라온 월 200만원 구인 공고",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2770492",
+          "score": 61.92
+        },
+        {
+          "source": "클리앙",
+          "rank": 84,
+          "title": "스피커 시세를 보려고 당근에 들어갔는데 오우야.....",
+          "url": "https://www.clien.net/service/board/park/19318960?od=T31&po=0&category=0&groupCd=",
+          "score": 28.67
+        }
+      ],
+      "rank": 1,
+      "change": 1
+    },
+    {
+      "id": "i62eda18f",
+      "title": "운전자들 반가워할 소식...'우회전' 구조부터 바꾼다 [자막뉴스]",
+      "keywords": [
+        "바꾼다",
+        "우회전",
+        "반가워할",
+        "구조부터",
+        "운전자들"
+      ],
+      "source_count": 2,
+      "post_count": 2,
+      "score": 52.42,
+      "peak_score": 52.42,
       "appearances": 1,
       "sources": [
         "더쿠",
@@ -1005,36 +597,32 @@
       "posts": [
         {
           "source": "더쿠",
-          "rank": 89,
-          "title": "친엄마 발인날 헬스장 간 게 미친놈이야?",
-          "url": "https://theqoo.net/hot/4448454807",
-          "score": 38.0
+          "rank": 60,
+          "title": "운전자들 반가워할 소식...'우회전' 구조부터 바꾼다 [자막뉴스]",
+          "url": "https://theqoo.net/hot/4448585848",
+          "score": 44.42
         },
         {
           "source": "클리앙",
-          "rank": 90,
-          "title": "매 국 노가 걸러지는 헬스장",
-          "url": "https://www.clien.net/service/board/park/19318935?od=T31&po=0&category=0&groupCd=",
-          "score": 37.74
+          "rank": 65,
+          "title": "운전자들 반가워할 소식...'우회전' 구조부터 바꾼다",
+          "url": "https://www.clien.net/service/board/park/19318964?od=T31&po=0&category=0&groupCd=",
+          "score": 40.21
         }
       ],
-      "rank": 6,
-      "change": "NEW"
+      "rank": 2,
+      "change": 1
     },
     {
-      "id": "i70dea756",
-      "title": "이재명 대통령 떡국 영상 ‘20대 ‘85.4%’ 부정평가’ 자막 삭제 후 재게시 빈축",
+      "id": "i4afad682",
+      "title": "‘윤어게인’ 관련 글이 여러 커뮤니티에서 화제",
       "keywords": [
-        "이재명",
-        "20대",
-        "재게시",
-        "자막",
-        "부정평가"
+        "윤어게인"
       ],
       "source_count": 2,
       "post_count": 2,
-      "score": 41.81,
-      "peak_score": 41.81,
+      "score": 49.57,
+      "peak_score": 49.57,
       "appearances": 1,
       "sources": [
         "인벤",
@@ -1042,92 +630,89 @@
       ],
       "posts": [
         {
-          "source": "클리앙",
-          "rank": 99,
-          "title": "이재명 대통령 떡국 영상 ‘20대 ‘85.4%’ 부정평가’ 자막 삭제 후 재게시 빈축",
-          "url": "https://www.clien.net/service/board/park/19318934?od=T31&po=0&category=0&groupCd=",
-          "score": 33.81
+          "source": "인벤",
+          "rank": 64,
+          "title": "서울구치소 윤석열 독방 향해 '집단 세배'‥도심 흔든 \"윤어게인\"",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2770483",
+          "score": 40.57
         },
         {
-          "source": "인벤",
-          "rank": 100,
-          "title": "이재명 대통령 떡국 영상 ‘20대 ‘85.4%’ 부정평가’ 자막 삭제 후 재게시 빈축",
-          "url": "https://www.inven.co.kr/board/webzine/2097/2770468",
-          "score": 33.74
+          "source": "클리앙",
+          "rank": 71,
+          "title": "집단으로 세배하는 윤어게인",
+          "url": "https://www.clien.net/service/board/park/19318976?od=T31&po=0&category=0&groupCd=",
+          "score": 36.67
         }
       ],
-      "rank": 7,
-      "change": "NEW"
+      "rank": 3,
+      "change": 2
     }
   ],
   "keywords": [
     {
-      "keyword": "이란",
-      "score": 132.09,
-      "post_count": 5,
-      "source_count": 3,
-      "best_rank": 13,
+      "keyword": "vs",
+      "score": 98.42,
+      "post_count": 3,
+      "source_count": 2,
+      "best_rank": 9,
       "sources": [
-        "뽐뿌",
-        "인벤",
-        "클리앙"
+        "더쿠",
+        "인벤"
       ],
       "aliases": [],
       "rank": 1,
-      "change": 12
+      "change": "NEW"
     },
     {
       "keyword": "중국",
-      "score": 99.62,
-      "post_count": 3,
+      "score": 91.56,
+      "post_count": 2,
       "source_count": 2,
-      "best_rank": 10,
+      "best_rank": 31,
       "sources": [
-        "뽐뿌",
+        "더쿠",
         "인벤"
       ],
       "aliases": [],
       "rank": 2,
-      "change": "NEW"
+      "change": 0
     },
     {
-      "keyword": "미국",
-      "score": 98.97,
+      "keyword": "가격",
+      "score": 86.33,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 13,
+      "best_rank": 32,
       "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "aliases": [
-        "폭격"
-      ],
-      "rank": 3,
-      "change": 2
-    },
-    {
-      "keyword": "엄청",
-      "score": 96.73,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 6,
-      "sources": [
-        "더쿠",
-        "뽐뿌"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
-      "rank": 4,
+      "rank": 3,
       "change": "NEW"
     },
     {
       "keyword": "당근",
-      "score": 95.31,
+      "score": 81.48,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 12,
+      "best_rank": 28,
       "sources": [
         "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 4,
+      "change": 1
+    },
+    {
+      "keyword": "운동",
+      "score": 80.96,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 58,
+      "sources": [
+        "더쿠",
         "클리앙"
       ],
       "aliases": [],
@@ -1135,11 +720,39 @@
       "change": "NEW"
     },
     {
-      "keyword": "운전자들",
-      "score": 91.19,
+      "keyword": "이란",
+      "score": 80.67,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 18,
+      "best_rank": 24,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 6,
+      "change": -5
+    },
+    {
+      "keyword": "유가",
+      "score": 80.4,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 22,
+      "sources": [
+        "더쿠",
+        "인벤"
+      ],
+      "aliases": [],
+      "rank": 7,
+      "change": 7
+    },
+    {
+      "keyword": "운전자들",
+      "score": 79.09,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 60,
       "sources": [
         "더쿠",
         "클리앙"
@@ -1150,43 +763,29 @@
         "반가워할",
         "우회전"
       ],
-      "rank": 6,
-      "change": "NEW"
+      "rank": 8,
+      "change": -2
     },
     {
-      "keyword": "최근",
-      "score": 89.73,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 16,
-      "sources": [
-        "더쿠",
-        "뽐뿌"
-      ],
-      "aliases": [],
-      "rank": 7,
-      "change": "NEW"
-    },
-    {
-      "keyword": "새해",
-      "score": 87.74,
+      "keyword": "다시",
+      "score": 77.58,
       "post_count": 3,
       "source_count": 2,
-      "best_rank": 24,
+      "best_rank": 58,
       "sources": [
-        "뽐뿌",
-        "인벤"
+        "인벤",
+        "클리앙"
       ],
       "aliases": [],
-      "rank": 8,
+      "rank": 9,
       "change": "NEW"
     },
     {
       "keyword": "윤어게인",
-      "score": 86.54,
+      "score": 76.85,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 37,
+      "best_rank": 64,
       "sources": [
         "인벤",
         "클리앙"
@@ -1194,126 +793,75 @@
       "aliases": [
         "집단"
       ],
-      "rank": 9,
-      "change": "NEW"
-    },
-    {
-      "keyword": "구매",
-      "score": 86.46,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 22,
-      "sources": [
-        "뽐뿌",
-        "인벤"
-      ],
-      "aliases": [],
       "rank": 10,
-      "change": "NEW"
-    },
-    {
-      "keyword": "담배",
-      "score": 84.93,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 22,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 11,
-      "change": "NEW"
+      "change": -1
     },
     {
       "keyword": "나라",
-      "score": 82.7,
+      "score": 70.99,
       "post_count": 2,
       "source_count": 2,
-      "best_rank": 26,
+      "best_rank": 72,
+      "sources": [
+        "인벤",
+        "클리앙"
+      ],
+      "aliases": [],
+      "rank": 11,
+      "change": 1
+    },
+    {
+      "keyword": "희망",
+      "score": 69.12,
+      "post_count": 2,
+      "source_count": 2,
+      "best_rank": 85,
       "sources": [
         "인벤",
         "클리앙"
       ],
       "aliases": [],
       "rank": 12,
-      "change": "NEW"
+      "change": 3
     },
     {
-      "keyword": "회장",
-      "score": 82.15,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 24,
+      "keyword": "새해",
+      "score": 67.7,
+      "post_count": 3,
+      "source_count": 1,
+      "best_rank": 8,
       "sources": [
-        "뽐뿌",
         "인벤"
       ],
       "aliases": [],
       "rank": 13,
-      "change": "NEW"
-    },
-    {
-      "keyword": "유가",
-      "score": 81.11,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 32,
-      "sources": [
-        "더쿠",
-        "인벤"
-      ],
-      "aliases": [],
-      "rank": 14,
-      "change": "NEW"
-    },
-    {
-      "keyword": "희망",
-      "score": 80.1,
-      "post_count": 2,
-      "source_count": 2,
-      "best_rank": 55,
-      "sources": [
-        "인벤",
-        "클리앙"
-      ],
-      "aliases": [],
-      "rank": 15,
-      "change": "NEW"
+      "change": -5
     }
   ],
   "community_leaders": [
     {
-      "source": "더쿠",
-      "title": "지금 케톡에서 플타는 중인 오늘 뜬 박보영 공명 디패기사 충격적 사실...(삭제하면 디패가 범인)",
-      "url": "https://theqoo.net/hot/4448625956",
-      "score": 78.53,
-      "views": 73150,
-      "comments": 554
-    },
-    {
       "source": "인벤",
-      "title": "해열제 먹여 어린이집 보냈다고 아동학대라는 남편",
-      "url": "https://www.inven.co.kr/board/webzine/2097/2770501",
-      "score": 78.07,
-      "views": 1117,
-      "comments": 18
+      "title": "친엄마 발인날 헬스장 간 게 미친놈이래",
+      "url": "https://www.inven.co.kr/board/webzine/2097/2770515",
+      "score": 81.87,
+      "views": 2308,
+      "comments": 13
     },
     {
       "source": "클리앙",
-      "title": "건강보험공단 사태는 정권이 날아갈 사안입니다.",
-      "url": "https://www.clien.net/service/board/park/19318982?od=T31&po=0&category=0&groupCd=",
-      "score": 71.73,
-      "views": 773,
-      "comments": 2
+      "title": "대법원장 업무추진비 연도별 집행액",
+      "url": "https://www.clien.net/service/board/park/19319004?od=T31&po=0&category=0&groupCd=",
+      "score": 81.19,
+      "views": 1765,
+      "comments": 27
     },
     {
-      "source": "뽐뿌",
-      "title": "삼전 닉스 실시간 추정가 ㄷ",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471701",
-      "score": 67.84,
-      "views": 3851,
-      "comments": 12
+      "source": "더쿠",
+      "title": "지금 케톡에서 플타는 중인 오늘 뜬 박보영 공명 디패기사 충격적 사실...(삭제하면 디패가 범인)",
+      "url": "https://theqoo.net/hot/4448625956",
+      "score": 74.89,
+      "views": 95495,
+      "comments": 629
     }
   ]
 }
